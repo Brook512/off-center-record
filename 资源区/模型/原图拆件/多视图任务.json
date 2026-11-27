@@ -1,0 +1,29 @@
+{
+  "arm": {
+    "studio": "https://studio.tripo3d.ai/zh/workspace/generate/cc5d5b73-f8be-463f-9f68-c639d24a1c99",
+    "views": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ]
+  },
+  "head": {
+    "studio": "https://studio.tripo3d.ai/zh/workspace/generate/b029e916-d272-4d55-8991-578f6c4dcfc2",
+    "views": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ]
+  },
+  "bearing": {
+    "studio": "https://studio.tripo3d.ai/zh/workspace/generate/ed1a9324-a1ed-41e1-9bde-38c08574d37f",
+    "views": [
+      "front",
+      "left",
+      "right",
+      "back"
+    ]
+  }
+}
