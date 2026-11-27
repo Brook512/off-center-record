@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>偏心唱片 · 三面演出</title><link rel="stylesheet" href="show.css"><script src="show-rules.js"></script><script src="show-ui.js"></script>
+<style>
+:root{--blue:#2045ed;--ink:#151821;--paper:#f6f4ea;--orange:#fd692c;--rule:#c8c9c0;--sub:#55594f;--nature:#117158;--note:#224ec5;--rock:#a73323;color:var(--ink);background:var(--paper);font:15px/1.55 "Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0}button,select{font:inherit}button{color:inherit;cursor:pointer}button:disabled{cursor:default;opacity:.44}button:focus-visible,select:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1380px;margin:auto;padding:20px clamp(12px,3vw,46px) 42px}header,.row,.sectionhead,.tabs,.controls,.tabsbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:12px}h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,3vw,42px);letter-spacing:-2px;line-height:1.1;font-weight:900}.brand small{margin-left:11px;color:var(--blue);font:bold 12px/1 monospace;letter-spacing:1px}.btn{border:1px solid var(--ink);padding:6px 11px;background:transparent;border-radius:3px;font-size:13px;font-weight:700}.btn:hover:not(:disabled),.tab:hover,.chip:hover:not(:disabled){background:#dedfd6}.btn.bl{background:var(--blue);color:#fff;border-color:var(--blue)}.btn.bl:hover:not(:disabled){background:#142faa}.btn.ink{background:var(--ink);color:var(--paper)}
+.main{display:grid;grid-template-columns:minmax(240px,.75fr) minmax(420px,1.3fr);margin-top:18px;border:2px solid var(--ink);overflow:hidden}
+.stats{padding:clamp(14px,2.2vw,32px);display:flex;flex-direction:column;justify-content:center;border-right:2px solid var(--ink);min-width:0}.cap{font:700 11px/1.4 monospace;letter-spacing:1.1px;color:var(--sub)}.score{font:900 clamp(40px,7vw,84px)/1.1 Consolas,monospace;letter-spacing:-5px}.score em{font:700 15px sans-serif;letter-spacing:0;margin-left:8px}.statline{display:flex;gap:15px;flex-wrap:wrap;border-block:1px solid var(--rule);padding:9px 0;margin:12px 0}.statline span{font-size:13px}.statline b{font:800 21px Consolas,monospace}.status{min-height:2.8em;font-size:14px}.outcome{color:var(--blue);font-weight:800;margin-top:6px}
+.tabletop{background:#eeece2;display:grid;place-items:center;min-height:290px;position:relative;padding:12px;overflow:hidden}.tabletop:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 11px,#1111 12px);opacity:.20;pointer-events:none}.disc{width:min(72vw,29vh + 12vw,365px);aspect-ratio:1;position:relative;border-radius:100%;background:repeating-radial-gradient(circle,#171a20 0 5px,#252830 6px,#171a20 8px);box-shadow:7px 8px 0 #10101830;border:3px solid var(--ink)}.disc:before{content:"";position:absolute;inset:15%;border:1px dashed #b3b7c1;border-radius:50%}.label{position:absolute;inset:32%;border-radius:50%;background:var(--blue);display:grid;place-items:center;color:white;font:bold 12px monospace;letter-spacing:1px}.label:before{content:"";display:block;width:9px;height:9px;background:var(--paper);border-radius:50%;position:absolute;top:calc(50% - 4px)}.label span{position:absolute;top:68%}
+.node{position:absolute;transform:translate(-50%,-50%);border:2px solid #f6f4ea78;border-radius:50%;background:#171a20;color:var(--paper);width:17%;height:17%;display:grid;place-items:center}.node .sprite{width:50%;height:50%}.node small{position:absolute;bottom:-7px;right:-6px;background:var(--ink);color:var(--paper);font:bold 10px monospace;padding:0 3px}.node.on{background:var(--orange);border-color:#fff;color:var(--ink);box-shadow:0 0 0 3px #101018}.node.paid{box-shadow:0 0 0 3px var(--blue),0 0 0 5px white}
+.deck{grid-column:1/-1;background:var(--blue);color:#fff;padding:15px 20px;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}.keys{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.key{border:0;background:none;color:white;display:grid;justify-items:center;gap:4px;padding:4px 1px;min-width:0}.keytop{background:var(--ink);width:clamp(40px,4.7vw,64px);height:clamp(40px,4.7vw,64px);border:2px solid white;box-shadow:0 4px 0 #091963;border-radius:50%;position:relative;display:grid;place-items:center}.key .sprite{height:54%;width:54%}.key.armed .keytop,.key.hit .keytop{background:var(--orange);color:var(--ink)}.key.hit .keytop{outline:2px dashed white;outline-offset:3px}.key small{font:12px/1.3 monospace;white-space:nowrap}.badge{position:absolute;right:-7px;bottom:-4px;color:var(--ink);background:var(--paper);border:1px solid var(--ink);padding:0 4px;font:700 12px monospace}.actions{display:grid;gap:6px;min-width:110px}.spin{border:0;background:var(--paper);color:var(--ink);border-radius:4px;font-size:18px;font-weight:900;padding:9px 18px}.clear{border:1px solid #fffa;background:transparent;color:white;font-size:12px;border-radius:3px;padding:3px}
+.sectionhead{justify-content:space-between;border-bottom:2px solid var(--ink);padding:0 0 7px;margin:22px 0 10px}.sectionhead h2{font-size:20px}.tabs{gap:3px}.tab{border:0;background:transparent;padding:6px 10px;font-weight:700}.tab.sel{background:var(--ink);color:white}.bench{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}.bench>div+div{border-left:1px solid var(--rule);padding-left:20px}h3{font-size:16px;margin:5px 0}.sub,.hint{font-size:13px;color:var(--sub)}.hint{margin:5px 0}.controls{margin:8px 0}.chip{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--rule);padding:4px 8px;background:transparent;border-radius:3px;font-size:13px}.chip.sel{outline:2px solid var(--blue);background:#dce1ff}.chips{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0}.sprite{display:inline-block;vertical-align:middle;width:22px;height:22px;shape-rendering:crispEdges}.fam{display:inline-flex;gap:3px;font:700 12px monospace;align-items:center;padding:3px 6px;border:1px solid var(--rule)}.fam.n{color:var(--nature)}.fam.m{color:var(--note)}.fam.r{color:var(--rock)}.fam.active{border:2px solid currentColor}.result{background:#ebeae1;padding:10px;border-left:3px solid var(--blue);margin:8px 0}.log{padding-left:20px;line-height:1.65;font-size:13px;margin:5px 0}.notice{color:#813100;font-weight:bold;font-size:13px}.retail{display:grid;grid-template-columns:repeat(auto-fit,minmax(134px,1fr));gap:6px;margin:6px 0}.retail button{text-align:left}.retail small{display:block;font:11px/1.45 monospace;color:var(--sub)}select{border:1px solid var(--ink);background:var(--paper);padding:5px;max-width:100%}[hidden]{display:none !important}.famline{display:flex;gap:5px;flex-wrap:wrap}.foot{margin-top:18px;color:var(--sub);font-size:12px}
+@media(max-width:760px){.wrap{padding:12px}.brand small{display:none}.main{grid-template-columns:.78fr 1.22fr}.stats{padding:9px}.tabletop{min-height:230px;padding:8px}.disc{width:min(47vw,265px)}.deck{padding:10px;grid-template-columns:1fr}.actions{display:flex;justify-content:center}.statline{gap:8px}.bench{grid-template-columns:1fr}.bench>div+div{padding:0;border:0}.sectionhead{align-items:flex-start}.key small{font-size:10px}.statline b{font-size:16px}.score{font-size:42px}.node small{font-size:8px}.label span{font-size:8px}}
+#giftShortcut small{display:block}#giftShortcut h3 small{display:inline}#giftShortcut .chip{text-align:left;padding:5px 8px}#giftShortcut .sprite{flex:none}
+</style></head><body><div class="wrap">
+<header><div class="brand"><h1>偏心唱片<small>OFF-CENTRE RECORDS</small></h1></div><div class="row"><button class="btn" id="switchMode">去构筑试听台</button><button class="btn" id="mute">声音开启</button><button class="btn" id="reset">重置实验台</button></div></header>
+<div id="showBar"></div><div id="showRack"></div><main class="main"><section class="stats"><span class="cap">CREDIT / 钱包</span><div class="score"><span id="wallet"></span><em>分</em></div><div class="statline"><span>已押 <b id="staked"></b></span><span>热度 <b id="heat"></b></span><span>乐句 <b id="phrase"></b>/3</span></div><p id="status" class="status" role="status"></p><p id="outcome" class="outcome"></p><p id="turnExplanation" class="turn-explanation" hidden></p><div id="giftShortcut" hidden></div></section><section class="tabletop" aria-label="六声道黑胶唱盘"><div id="disc" class="disc"></div></section><section class="deck"><div class="keys" id="keys"></div><div class="actions"><button class="spin" id="spin">▶ 启动</button><button class="clear" id="clear">撤回本转押分</button></div></section></main>
+<div class="sectionhead"><h2 id="panelTitle">演出后台</h2><div class="tabs" id="tabs"></div></div><section id="panel"></section>
+<p class="foot" id="foot">圆键每按一次押 1 分，每转合计 1–3 分。1 枚币 = 10 分。实验台可随时重置，刷新页面重新开始。</p></div><script>
+'use strict';
+const $=id=>document.getElementById(id);
+const F={n:'自然',m:'音符',r:'摇滚'};
+const glyphs={
+water:['0001000','0011000','0011100','0111110','1111111','1111111','0111110'],
+eighth:['0011110','0010010','0010000','0010000','1110000','1110000','0100000'],
+pick:['0111110','1111111','1110111','1111111','0111110','0011100','0001000'],
+sprout:['1100011','1110111','0111110','0001000','0001000','0001000','0111110'],
+rest:['0011000','0001100','0011000','0110000','0011100','0000110','0001100'],
+fuzz:['0101010','0101010','1111111','0010100','1111111','0101010','0101010'],
+fire:['0001000','0011000','1011100','1111110','1110111','1100011','0111110'],
+storm:['0001110','0011100','0111000','1111110','0001100','0011000','0110000'],
+hill:['0001000','0011100','0011100','0110110','1100011','1111111','1111111'],
+gold:['0011100','0110110','1100011','1000001','1100011','0110110','0011100'],
+chord:['0011111','0010101','0010101','0010101','1111101','1100111','0000110'],
+clef:['0001100','0010110','0011000','0111100','1101010','0111110','0001000'],
+amp:['1111111','1001001','1111111','1011101','1100011','1011101','1111111'],
+drum:['0111110','1111111','1010101','1101011','1010101','1101011','0111110']};
+const defs={water:['水滴','n'],eighth:['八分音','m'],pick:['拨片','r'],sprout:['木芽','n'],rest:['休止','m'],fuzz:['失真','r'],fire:['火种','n'],storm:['震雷','n'],hill:['土丘','n'],gold:['金环','n'],chord:['和弦','m'],clef:['谱号','m'],amp:['音箱','r'],drum:['军鼓','r']};
+const devices={delay:'延迟踏板',cross:'跨槽唱针'},ds={delay:'上一转押空，本转押中，热度 +2',cross:'连续两转押中不同声道，热度 +2'};
+const base=['water','eighth','pick','sprout','rest','fuzz'], weights=[2,3,3,2,1,1],mult=[5,4,4,6,10,12];
+function icon(id){let d='';glyphs[id].forEach((row,y)=>[...row].forEach((x,i)=>{if(x==='1')d+='M'+i+' '+y+'h1v1h-1z'}));return '<svg aria-hidden="true" class="sprite" viewBox="0 0 7 7"><path fill="currentColor" d="'+d+'"/></svg>'}
+function fresh(){return {wallet:10,bets:[0,0,0,0,0,0],heat:0,phrase:0,nature:0,slots:base.slice(),owned:base.slice(),ownedDev:[],device:null,coupons:0,gift:1,breaks:0,round:0,prevHit:null,prevSlot:null,history:[],last:null,mode:'normal'}}
+const layouts={n2:base,n3:['water','eighth','pick','sprout','fire','fuzz'],n4:['water','storm','pick','sprout','fire','fuzz'],mixed:['water','eighth','chord','sprout','rest','fire'],all:['water','storm','gold','sprout','fire','hill']};
+const names={n2:'2 自然',n3:'3 自然',n4:'4 自然',mixed:'3 自然 + 3 音符',all:'6 自然'};
+const sum=a=>a.reduce((x,y)=>x+y,0);function counts(slots){const c={n:0,m:0,r:0};slots.forEach(id=>c[defs[id][1]]++);return c}
+function tier(n){return n>=4?4:n>=3?3:0}function draw(x=Math.random()){let u=x*12;for(let i=0;i<6;i++){u-=weights[i];if(u<0)return i}return 5}
+function settle(s,slot){const bets=s.bets.slice(),stake=bets[slot],hit=stake>0,id=s.slots[slot],family=defs[id][1],level=tier(counts(s.slots)[family]),basePay=stake*mult[slot],totalStake=sum(bets);
+ let rebate=0,added=0,bonusSegments=0,jackHeat=0,famHeat=0,devHeat=0,famText='本转未触发家族共鸣',devText='本转未触发设备',note='';
+ if(hit){added=1;
+  if(family==='n'&&level){s.nature++;if(s.nature>=(level===4?1:2)){rebate=1;s.nature=0}famText=rebate?'自然回响 · 钱包返 1 分':'自然蓄积 · 1/2'}
+  if(family==='m'&&level){bonusSegments=level===4?2:1;added+=bonusSegments;famText='音符回声 · 乐句额外 +'+bonusSegments+' 段'}
+  if(family==='r'&&level&&stake>=2){famHeat=level===4?4:2;famText='摇滚强击 · 热度 +'+famHeat}
+  const total=s.phrase+added;jackHeat=4*Math.floor(total/3);s.phrase=total%3;
+  if((s.device==='delay'&&s.prevHit===false)||(s.device==='cross'&&s.prevHit===true&&s.prevSlot!==slot)){devHeat=2;devText=devices[s.device]+' · 热度 +2'}
+ }
+ s.wallet+=basePay+rebate;s.heat+=basePay+jackHeat+famHeat+devHeat;s.round++;s.prevHit=hit;s.prevSlot=hit?slot:null;s.bets.fill(0);
+ const out={slot,id,hit,stake,totalStake,basePay,rebate,added,bonusSegments,jackHeat,famHeat,devHeat,level,family,famText,devText};s.last=out;s.history.unshift(out);s.history.length=Math.min(s.history.length,6);return out}
+let s=ShowRules.create(),tab='build',busy=false,lit=null,selectedSlot=0,candidate='',msg='选起步设备和一套三件唱片开演。',muted=false,audio=null,master=null,timer=0,seq=0,comparison=[],compareGeneration=0;
+function context(){if(muted)return null;try{if(!audio){audio=new (window.AudioContext||window.webkitAudioContext)();master=audio.createGain();master.gain.value=.55;master.connect(audio.destination)}if(audio.state==='suspended')audio.resume().catch(()=>{});return audio}catch(e){return null}}
+function tone(f,when,len,type='sine',vol=.11,target=0){const a=context();if(!a)return;const o=a.createOscillator(),g=a.createGain(),t=a.currentTime+when;o.type=type;o.frequency.setValueAtTime(f,t);if(target)o.frequency.exponentialRampToValueAtTime(target,t+len);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+len);o.connect(g).connect(master);o.start(t);o.stop(t+len+.012)}
+const voices={water:[523,'sine',.19,330],sprout:[659,'triangle',.13,494],fire:[330,'sawtooth',.10,392],storm:[196,'square',.09,98],hill:[147,'triangle',.18,110],gold:[784,'sine',.26,988],eighth:[494,'triangle',.16,587],rest:[440,'sine',.09,330],chord:[659,'triangle',.20,784],clef:[587,'sine',.22,698],pick:[247,'sawtooth',.08,196],fuzz:[196,'square',.13,147],amp:[165,'sawtooth',.16,147],drum:[196,'triangle',.09,55]};
+function playSymbol(id,delay=0,gain=.07){const v=voices[id];tone(v[0],delay,v[2],v[1],gain,v[3])}
+function reply(r){tone(r.hit?196:98,0,.13,'sine',.15);if(!r.hit)return;playSymbol(r.id,.13,.12);
+ if(r.rebate||r.famText.includes('蓄积')){[392,494,587].slice(0,r.rebate?3:2).forEach((f,i)=>tone(f,.38+.1*i,.17,'sine',.1))}
+ if(r.bonusSegments){[330,392,494,587].slice(0,r.level===4?4:2).forEach((f,i)=>tone(f,.38+.095*i,.17,'triangle',.1))}
+ if(r.famHeat && r.family==='n'){tone(392,.72,.11,'triangle',.065);tone(587,.83,.12,'triangle',.065)}
+ if(r.famHeat && r.family==='r'){tone(147,.38,.22,'sawtooth',.06);if(r.level===4)tone(220,.56,.19,'square',.04)}
+ if(r.jackHeat)tone(784,.84,.16,'sine',.08);if(r.devHeat){
+ const units=r.deviceEvents?[...new Set(r.deviceEvents.map(event=>event.id))]:[s.device];
+ const pitches={delay:880,cross:660,boost:196,echo:740};
+ units.forEach((id,index)=>{const pitch=pitches[id],when=1.04+index*.16;tone(pitch,when,.12,id==='boost'?'sawtooth':'triangle',.075);tone(id==='cross'?990:pitch,when+.09,.13,'triangle',.045)})
+ }}
+function playing(){return !s.show || ShowRules.canSpin(s)}
+function starterMenu(){
+ const box=$('giftShortcut');
+ box.hidden=!s.show || s.show.runTurns>0 || Object.values(counts(s.slots)).some(n=>n>=3) || busy;
+ if(box.hidden)return;
+ const suggestions=s.gift?['fire','chord','amp']:s.owned.filter(id=>!s.slots.includes(id));
+ const rows=suggestions.map(id=>{
+   const family=defs[id][1];
+   const index=[2,1,0,3,4,5].find(i=>defs[s.slots[i]][1]!==family);
+   if(index===undefined)return '';
+   return '<button class="chip" data-show="install-offer" data-id="'+id+'" data-slot="'+index+'">'+icon(id)+'<span><b>'+F[family]+'三件</b> · '+defs[id][0]+'<small>替换 '+(index+1)+' 号'+defs[s.slots[index]][0]+'</small></span></button>';
+ });
+ box.innerHTML='<h3>起步唱片 <small class="sub">任选一组装盘</small></h3><div class="chips">'+rows.join('')+'</div><button class="btn" data-show="symbols">自行选片与配盘 ↓</button>';
+}
+function bet(i){if(busy||!playing())return;if(sum(s.bets)>=3||s.wallet<=0){msg='每转最多押 3 分，余额须足够。可先撤回重新押。';return render()}s.bets[i]++;s.wallet--;s.last=null;lit=null;msg='已押声道 '+(i+1)+' · '+defs[s.slots[i]][0];playSymbol(s.slots[i],0,.065);render()}
+function clearBets(){if(busy)return;s.wallet+=sum(s.bets);s.bets.fill(0);msg='本转押分已退回钱包。';render()}
+let beatTimer=0,beatCount=0,beatEnd=0;
+function stopGroove(){clearInterval(beatTimer);beatTimer=0;beatCount=0}
+function groove(){const a=context();if(!a)return;beatEnd=a.currentTime+5;if(beatTimer)return;const bass=[98,0,147,0,110,0,131,0,98,0,165,0,123,0,147,0];function playBeat(){if(muted||a.currentTime>beatEnd){stopGroove();return}const i=beatCount++%16;if(i%4===0)tone(88,0,.13,'sine',.10,42);if(i%4===2)tone(180,0,.05,'triangle',.048,75);if(bass[i])tone(bass[i],0,.19,'triangle',.065);if(i%4===1||i%4===3)tone(2200,0,.028,'square',.012,920)}playBeat();beatTimer=setInterval(playBeat,156.25)}
+function spin(fixed=false){if(busy||!playing()||(fixed&&s.show))return;if(!sum(s.bets)){msg='请先按一个图案键押分。';return render()}const slot=fixed?0:draw(),token=++seq;groove();busy=true;s.last=null;let step=0;const steps=13+slot;msg=fixed?'固定落点试听 · 声道 1 水滴':'唱针正在寻找落点…';render();
+ function tick(){if(token!==seq)return;lit=step%6;paintDisc();if(step===steps-1){const r=s.show?ShowRules.resolve(s,slot):settle(s,slot);busy=false;lit=slot;msg=r.hit?'落在已押的'+defs[r.id][0]+'，本转派彩 '+r.basePay+' 分。':'唱针落在'+defs[r.id][0]+'，本转押空。';if(s.show && s.show.phase==='intermission'){tab='build';msg+=' 本面达标，试片券 +'+r.rewardCoupons+'。'}
+ if(s.show && s.show.phase==='won')msg+=' 三面全部达标，演出完成！';
+ if(s.show && s.show.phase==='lost')msg+=' '+s.show.reason+'，离目标还差 '+(ShowRules.targets[s.show.side-1]-s.heat)+' 热度。';
+ reply(r);render();return}tone(130+lit*14,0,.04,'triangle',.045);step++;timer=setTimeout(tick,(step<8?55:90+(step-8)*22))}tick()}
+function reset(){if(s.show)return;++seq;++compareGeneration;comparison=[];stopGroove();clearTimeout(timer);busy=false;s=fresh();tab='build';lit=null;selectedSlot=0;candidate='';msg='实验台已重置。开局可免费领一张符号片。';render()}
+function preview(key){if(busy||s.show)return;comparison=[];s=fresh();s.mode=key;s.gift=0;s.slots=layouts[key].slice();s.owned=[...new Set([...base,...s.slots])];s.device=null;s.bets[0]=2;s.wallet-=2;selectedSlot=0;candidate='';lit=null;tab='ab';msg='已装入 '+names[key]+'。预设无设备、热度和自然蓄积为零；本转押水滴 2 分。';render()}
+function compareAll(){
+ if(busy||s.show)return;stopGroove();comparison=[];const token=++compareGeneration;tab='ab';busy=true;context();let idx=0;const cases=['n2','n3','n4'];
+ function next(){if(token!==compareGeneration)return;
+  if(idx>=6){busy=false;msg='三组对照结束。各组均从 10 分起、无设备，连续两转固定押水 2 分。';render();return}
+  const key=cases[Math.floor(idx/2)];if(idx%2===0){s=fresh();s.mode=key;s.gift=0;s.slots=layouts[key].slice();s.owned=[...new Set([...base,...s.slots])];comparison.push({name:names[key],credits:[],rebates:[]})}
+  s.bets[0]=2;s.wallet-=2;const r=settle(s,0);lit=0;const row=comparison[comparison.length-1];row.credits.push(s.wallet);row.rebates.push(r.rebate);msg=names[key]+'，固定水滴第 '+(idx%2+1)+' 次命中。';reply(r);render();idx++;timer=setTimeout(next,1100)
+ }next()
+}
+function fixedTrial(){if(busy||s.show)return;if(s.slots[0]!=='water'){msg='请先载入一个固定组合，确保声道 1 为水滴。';return render()}const balance=s.wallet+sum(s.bets);if(balance<2){msg='可用分不足 2，重新载入对照组合。';return render()}s.wallet=balance-2;s.bets=[2,0,0,0,0,0];spin(true)}
+function stage(){if(busy||s.show||s.breaks>=2||sum(s.bets))return;s.breaks++;s.coupons+=2;s.prevHit=null;s.prevSlot=null;s.nature=0;s.phrase=0;s.heat=0;s.last=null;lit=null;s.mode='normal';msg='第 '+s.breaks+' 次换面：+2 券，保留余额和构筑，清空本面热度、乐句、自然进度和上一转记录。';render()}
+function buy(id){if(busy||sum(s.bets))return;
+ if(s.show){
+   if(ShowRules.buySymbol(s,id)){candidate=id;msg='已收藏「'+defs[id][0]+'」。选一个声道，点击装入。';render()}
+   return;
+ }
+ if(defs[id]){if(s.owned.includes(id)||!(s.gift||s.coupons))return;if(s.gift)s.gift--;else s.coupons--;s.owned.push(id);candidate=id;msg='已收藏「'+defs[id][0]+'」。选择目标声道，再点击装入。'}else{if(!devices[id]||s.ownedDev.includes(id)||s.coupons<1)return;s.coupons--;s.ownedDev.push(id);s.device=id;msg='已将「'+devices[id]+'」放入独立设备架。'}render()}
+function install(id){if(busy||sum(s.bets))return;
+ if(s.show){
+   const old=s.slots[selectedSlot];
+   if(ShowRules.install(s,id,selectedSlot)){candidate='';lit=null;msg='声道 '+(selectedSlot+1)+' 装入'+defs[id][0]+'，'+defs[old][0]+'回到收藏。';render()}
+   return;
+ }
+ if(!s.owned.includes(id)||s.slots.includes(id))return;const old=s.slots[selectedSlot];s.slots[selectedSlot]=id;s.mode='normal';s.last=null;lit=null;candidate='';msg='声道 '+(selectedSlot+1)+' 装入'+defs[id][0]+'，'+defs[old][0]+'已回到收藏。';render()}
+function familyTags(){const c=counts(s.slots);return Object.keys(F).map(k=>'<span class="fam '+k+(tier(c[k])?' active':'')+'">'+F[k]+' '+c[k]+' · '+(tier(c[k])?tier(c[k])+'件档':'未开')+'</span>').join('')}
+function diff(id){const old=counts(s.slots),next=s.slots.slice();next[selectedSlot]=id;const nc=counts(next);return Object.keys(F).filter(k=>old[k]!==nc[k]).map(k=>F[k]+' '+old[k]+'→'+nc[k]+(tier(nc[k])===tier(old[k])?'':tier(nc[k])?'（转为'+tier(nc[k])+'件档）':'（失去共鸣）')).join('；')||'家族计数不变'}
+function paintDisc(){const el=$('disc');if(!el.children.length){el.innerHTML='<div class="label"><span>OC / 06</span></div>'+weights.map((_,i)=>{const a=(i*60-62)*Math.PI/180;return '<div class="node" data-idx="'+i+'" style="left:'+(50+35*Math.cos(a))+'%;top:'+(50+35*Math.sin(a))+'%"></div>'}).join('')}el.querySelectorAll('.node').forEach((n,i)=>{n.className='node'+(lit===i?' on':'')+(s.last&&s.last.hit&&lit===i?' paid':'');n.innerHTML=icon(s.slots[i])+'<small>0'+(i+1)+'</small>';n.title='声道 '+(i+1)+' '+defs[s.slots[i]][0]+' · 权重 '+weights[i]+'/12 · ×'+mult[i]})}
+function turnExplanation(state){
+ const r=state.last;
+ if(!state.show||!r)return '';
+ const notes=[];
+ const previous=r.previousNatural && defs[r.previousNatural][0];
+ const member=defs[r.id][0];
+ if(!r.hit && previous)notes.push('押空，连奏仍记着'+previous+'。');
+ if(r.hit && r.family==='n' && r.level>=4){
+   if(r.famHeat)notes.push(previous+' → '+member+'，连奏 +'+r.famHeat+' 热度。');
+   else if(previous===member)notes.push('再次押中'+member+'，返 1 分；下次押中另一自然片可连奏。');
+   else notes.push('已记下'+member+'，下次押中另一自然片可连奏。');
+ }else if(r.hit && previous)notes.push('押中'+member+'，自然连奏中断。');
+ if(r.hit && r.family==='m' && r.bonusSegments)notes.push('音符共 '+r.added+' 段，'+(r.jackHeat?'奏满乐句 +'+r.jackHeat+' 热度。':'进度 '+state.phrase+'/3。'));
+ return notes.join(' ');
+}
+function listSources(){const r=s.last||s.history[0];if(!r)return '<p class="hint">首次启动后，这里会列出基础派彩、家族及设备的独立来源。</p>';return '<ol class="log"><li>声道 '+(r.slot+1)+' · '+defs[r.id][0]+'，总押 '+r.totalStake+' 分；命中键押 '+r.stake+' × '+mult[r.slot]+' = '+r.basePay+' 分（同额计热度）</li><li>基础乐句 +'+(r.hit?1:0)+' 段；'+r.famText+'</li><li>满三段兑现热度 +'+r.jackHeat+'；'+r.devText+'</li></ol>'}
+function lock(){return busy||sum(s.bets)>0||(s.show&&!ShowRules.canEdit(s))}function render(){
+ const concert=Boolean(s.show);
+ const cue=turnExplanation(s);
+ $('turnExplanation').textContent=cue;
+ $('turnExplanation').hidden=!cue;
+ $('showBar').hidden=$('showRack').hidden=!concert;
+ starterMenu();
+ $('reset').hidden=concert;
+ $('switchMode').disabled=busy;
+ $('switchMode').textContent=concert?'去构筑试听台':'返回三面演出';
+ $('panelTitle').textContent=concert?'演出后台':'构筑试听台';
+ $('foot').textContent='圆键每按一次押 1 分，每转合计 1–3 分。1 枚币 = 10 分。演出与试听台各自保留进度，刷新页面重新开始。';
+ paintDisc();$('wallet').textContent=s.wallet;$('staked').textContent=sum(s.bets);$('heat').textContent=s.heat;$('phrase').textContent=s.phrase;$('status').textContent=msg;$('outcome').textContent=s.last?'本转钱包入账 +'+(s.last.basePay+s.last.rebate)+'　热度 +'+(s.last.basePay+s.last.jackHeat+s.last.famHeat+s.last.devHeat):'';$('mute').textContent=muted?'声音已关':'声音开启';$('spin').disabled=busy||!playing()||!sum(s.bets);$('clear').disabled=busy||!sum(s.bets);$('keys').innerHTML=s.slots.map((id,i)=>'<button class="key '+(s.bets[i]?'armed ':'')+(s.last&&s.last.hit&&s.last.slot===i?'hit':'')+'" data-a="bet" data-i="'+i+'" '+((busy||!playing())?'disabled':'')+' title="声道 '+(i+1)+'，概率 '+weights[i]+'/12，倍率 '+mult[i]+'"><span class="keytop">'+icon(id)+(s.bets[i]?'<span class="badge">0'+s.bets[i]+'</span>':'')+'</span><b>'+defs[id][0]+'</b><small>'+weights[i]+'/12 · ×'+mult[i]+'</small></button>').join('');
+ const tabs=concert?[['build','改装与配盘'],['log','结算记录']]:[['build','配盘与补货'],['ab','固定对照'],['log','结算记录']];
+ $('tabs').innerHTML=tabs.map(([id,t])=>'<button class="tab '+(tab===id?'sel':'')+'" data-a="tab" data-id="'+id+'">'+t+'</button>').join('');
+ const pane=$('panel'),dis=lock()?' disabled':'',bd=busy?' disabled':'';
+ if(tab==='log'){pane.innerHTML='<div class="bench"><div><h3>最近结算</h3>'+listSources()+'</div><div><h3>最近六转</h3>'+(s.history.length?s.history.map(r=>'<p class="hint">'+(r.slot+1)+' 号 '+defs[r.id][0]+' · '+(r.hit?'押中':'押空')+' · 钱包入账 '+(r.basePay+r.rebate)+' · 热度 +'+(r.basePay+r.famHeat+r.devHeat+r.jackHeat)+'</p>').join(''):'<p class="hint">尚无结算。</p>')+'</div></div>';if(concert)renderShowUI(s,busy);return}
+ if(tab==='ab'){const cmp=comparison.length?'<div class="result"><b>同起点双转对照 · 余额 / 自然返还</b>'+comparison.map(row=>'<div>'+row.name+'　10 → '+row.credits.join(' → ')+'　返 '+row.rebates.join(' / ')+'</div>').join('')+'</div>':'';pane.innerHTML='<div class="bench"><div><h3>固定落针比较</h3><p class="sub">点击组合即重置为相同起点，配好水滴押 2。每次试听固定落在声道 1。再次试听可累计第二次自然命中。</p><div class="controls"><button class="btn ink" data-a="compare"'+bd+'>▶ 三组各试听两转</button></div>'+cmp+'<div class="controls">'+Object.keys(layouts).map(k=>'<button class="btn '+(s.mode===k?'bl':'')+'" data-a="preset" data-id="'+k+'"'+bd+'>'+names[k]+'</button>').join('')+'</div><div class="controls"><button class="btn ink" data-a="fixed"'+bd+'>▶ 固定押水 2 分并落针</button><button class="btn" data-a="delaytest"'+bd+'>测试延迟踏板 · 上转押空</button><button class="btn" data-a="crosstest"'+bd+'>测试跨槽唱针 · 上转押中 2 号</button></div><p class="hint">两种设备测试只注入架位与上一转记录，不改变当前盘面、押分或家族进度。手工配盘请撤回预设押分。</p></div><div><h3>当前盘面</h3><div class="famline">'+familyTags()+'</div><p class="hint">设备：'+(devices[s.device]||'空架')+'　自然进度：'+s.nature+'</p>'+listSources()+'</div></div>';return}
+ const shelf=s.owned.filter(id=>!s.slots.includes(id));if(!shelf.includes(candidate))candidate=shelf[0]||'';
+ const storeHint=concert?'开场免费选片组成三件。符号与设备共用试片券。单买的片先入收藏，选目标声道后可装入。':'选择目标声道后可预览家族变化。点击名称即领取或购买，替下的片可免费装回。';
+ const blocked=concert&&['won','lost'].includes(s.show.phase)?'本场已结束，可重新开演。':'撤回押分或完成本转后可以改装。';
+ const symbolLocked=lock()||(concert&&!ShowRules.canShop(s));
+ const symbolOffers=Object.keys(defs).filter(id=>!s.owned.includes(id)).map(id=>{
+   const family=defs[id][1];
+   const gift=Boolean(s.gift);
+   const bonus=concert && s.show.bonusFamily===family;
+   const price=gift?'开场赠片':bonus?'同族加选':'1 券';
+   const enabled=!symbolLocked && (gift || bonus || s.coupons>0);
+   return '<button class="chip" data-a="buy" data-id="'+id+'" '+(enabled?'':'disabled')+'>'+icon(id)+'<span>'+defs[id][0]+'<small>'+F[family]+' · '+price+'</small><small>'+diff(id)+'</small></span></button>';
+ }).join('');
+ const stageButton=concert?'':'<div class="controls"><button class="btn bl" data-a="stage" '+(lock()||s.breaks>=2?'disabled':'')+'>换面补货 +2 券（'+s.breaks+'/2）</button></div>';
+ const legacyGear=concert?'':'<h3>独立设备架</h3><div class="controls">'+Object.keys(devices).map(id=>'<button class="btn '+(s.device===id?'bl':'')+'" data-a="'+(s.ownedDev.includes(id)?'equip':'buy')+'" data-id="'+id+'" '+(lock()||(!s.ownedDev.includes(id)&&!s.coupons)?'disabled':'')+'>'+devices[id]+' · '+(s.device===id?'已装':s.ownedDev.includes(id)?'装入':'1券')+'</button>').join('')+(s.device?'<button class="btn" data-a="unequip"'+dis+'>卸下</button>':'')+'</div><p class="hint">延迟踏板：'+ds.delay+'。跨槽唱针：'+ds.cross+'。</p>';
+ pane.innerHTML=(concert?'<div id="gearShop"></div>':'')+'<div class="bench"><div><h3 id="symbolShelf">唱片架 <small class="sub">免费符号 '+s.gift+' · 试片券 '+s.coupons+'</small></h3><p class="hint">'+storeHint+'</p>'+stageButton+(lock()?'<p class="notice">'+blocked+'</p>':'')+'<div class="retail">'+symbolOffers+'</div>'+legacyGear+'</div><div><h3>六槽配盘</h3><div class="famline">'+familyTags()+'</div><div class="chips">'+s.slots.map((id,i)=>'<button class="chip '+(selectedSlot===i?'sel':'')+'" data-a="slot" data-i="'+i+'"'+dis+'>'+icon(id)+(i+1)+' '+defs[id][0]+'</button>').join('')+'</div><p class="sub">目标 '+(selectedSlot+1)+' 号 · 权重 '+weights[selectedSlot]+'/12 · ×'+mult[selectedSlot]+'</p><div class="controls">'+(shelf.length?'<select id="candidate"'+dis+'>'+shelf.map(id=>'<option value="'+id+'" '+(candidate===id?'selected':'')+'>'+defs[id][0]+' / '+F[defs[id][1]]+'</option>').join('')+'</select><button class="btn ink" data-a="install"'+dis+'>装入声道</button>':'<span class="hint">收藏暂无备用片。</span>')+'</div>'+(candidate?'<p class="result">'+diff(candidate)+'</p>':'')+'<details><summary>家族规则 · 三件与四件</summary><p class="hint">只检查已押中图案所属家族。自然：三件每两次返 1 分，四件每次返 1。'+(concert?'四件起，相邻两次押中不同自然成员，后一次另加 3 热度。押空保留，押中其他家族中断。':'')+'音符：三件多 1 段，四件多 2 段。摇滚：命中键押至少 2 分，三件加 2 热度，四件加 4。每次付费命中基础 +1 段，满三段转为 4 热度。基础派彩等额计入钱包和热度，自然返还仅进钱包。五、六件沿用四件强度，提高覆盖率。</p></details><p class="hint">仅上盘计家族。'+(concert?'':'设备：'+(devices[s.device]||'空架')+'　')+'自然进度：'+s.nature+'</p>'+listSources()+'</div></div>';
+ if(concert)renderShowUI(s,busy);
+}
+const sessions=new Map();
+function switchMode(){
+ if(busy)return;
+ const inShow=Boolean(s.show),current=inShow?'show':'lab',next=inShow?'lab':'show';
+ sessions.set(current,{s,tab,lit,selectedSlot,candidate,msg,comparison});
+ const restore=sessions.get(next);
+ if(restore)({s,tab,lit,selectedSlot,candidate,msg,comparison}=restore);
+ else {s=fresh();tab='ab';lit=null;selectedSlot=0;candidate='';comparison=[];msg='自由试听。随时可以返回当前演出。'}
+ stopGroove();render();
+}
+function handleShow(action,id,slot){
+ if(!s.show||busy)return;
+ const phase=s.show.phase;
+ if(action==='listen' && phase==='intermission' && defs[id]){
+   if(!muted)playSymbol(id,0,.12);
+   return;
+ }
+ if(action==='shop'||action==='symbols'){tab='build';render();(action==='shop'?($('showDecision')||$('gearShop')):$('symbolShelf')).scrollIntoView({block:'start'});return}
+ if(action==='install-offer'){
+   const previous=s.slots[slot];
+   if(ShowRules.buyAndInstall(s,id,slot)){
+     candidate='';selectedSlot=slot;lit=null;
+     msg=defs[id][0]+'装入 '+(slot+1)+' 号，'+defs[previous][0]+'回到收藏。';
+     if(!s.show.trigger && !s.show.runTurns)msg+=' 再选一件起步设备。';
+   }
+ }
+ else if(action==='start' && ShowRules.start(s,id)){msg=playing()?'设备已接入。按圆键押分，再启动。':'设备已接入。选一套起步唱片，组成三件即可开演。'}
+ else if(action==='next' && ShowRules.next(s)){lit=null;candidate='';tab='build';msg='换面补给 +10 分。按圆键押分，开始本面演出。'}
+ else if(action==='restart' && (phase==='won'||phase==='lost')){s=ShowRules.create();tab='build';candidate='';selectedSlot=0;lit=null;msg='新一场演出。先选择开场设备。'}
+ else if(action==='equip' && ShowRules.equip(s,id)){msg='已接入'+ShowRules.devices[id].name+'。替下的设备留在收藏。'}
+ else if(action==='unequip' && ShowRules.unequip(s,id)){msg='设备已回到收藏。'}
+ render();
+}
+$('switchMode').onclick=switchMode;
+document.addEventListener('click',e=>{
+ const showAction=e.target.closest('[data-show]');
+ if(showAction&&!showAction.disabled){handleShow(showAction.dataset.show,showAction.dataset.id,Number(showAction.dataset.slot));return}
+ const b=e.target.closest('[data-a]');if(!b||b.disabled)return;const a=b.dataset.a,id=b.dataset.id,i=Number(b.dataset.i);
+ if(a==='tab'){if(s.show&&id==='ab')return;tab=id;render()}else if(a==='bet')bet(i);else if(a==='stage')stage();else if(a==='buy')buy(id);else if(a==='slot'){selectedSlot=i;render()}else if(a==='install')install(candidate);else if(a==='preset')preview(id);else if(a==='compare')compareAll();else if(a==='fixed')fixedTrial();else if(!s.show&&(a==='equip'||a==='unequip')){s.device=a==='equip'?id:null;msg='设备架已更新。';render()}else if(!s.show&&(a==='delaytest'||a==='crosstest')){const d=a==='delaytest'?'delay':'cross';s.device=d;if(!s.ownedDev.includes(d))s.ownedDev.push(d);s.prevHit=d==='cross';s.prevSlot=d==='cross'?1:null;msg='已注入设备测试条件，下一次固定试听可查看设备来源。';render()}});
+document.addEventListener('change',e=>{if(e.target.id==='candidate'){candidate=e.target.value;render()}});
+$('spin').onclick=()=>spin();$('clear').onclick=clearBets;$('reset').onclick=reset;$('mute').onclick=()=>{muted=!muted;if(master&&audio)master.gain.setTargetAtTime(muted?0:.55,audio.currentTime,.01);render()};
+window.vinylLab={state:()=>JSON.parse(JSON.stringify(s)),rules:{fresh,settle,draw,counts,tier,layouts,defs,weights,mult},preset:preview,fixedTrial};render();
+</script></body></html>
