@@ -1,0 +1,51 @@
+Rainy Night Records — 0.5 integration review and authorized fixes
+Date: 2026-12-04
+Scope: static UI/App/state review; no claim of screenshot or real-player inspection.
+
+REVIEW FINDINGS SENT TO ROOT
+1. Collection failure: archive_run previously mutated memory before persistence;
+   signature dedup then blocked retries after a failed write. Fixed below.
+2. Replay presentation: _load_replay_part updates segment/tracks/q, but final-run
+   owned_instruments and deck/discard can still describe future equipment/piles.
+   Root owns the UI follow-up; preview/budget were already hidden before review.
+3. Modal transport: paused_audio was not consumed after resume; a later details /
+   exchange modal dismissed by Escape could restart manually stopped playback.
+   Root owns the UI follow-up.
+4. Commission picker wording "换伴奏免费" was ambiguous beside paid directed
+   exchange; root owns text clarification.
+5. Static layout bounds: at most six growth offers and seven incoming cards fit
+   existing 920 px modal grids. This is not a rendered font/layout acceptance.
+
+AUTHORIZED CORE FREEZE
+Unpublished v3 schema retains rules_version 1; published v1/v2 paths unchanged.
+Production evaluation now exactly follows benchmark curve_candidate numeric
+criteria and order. Segments 1/3/5 收束; 2/4 展开:
+space: density [0.25,1.15] / [1.5,2.25]; active [1,2]; coverage <=0.65 / <=0.80;
+       tonal_voices boolean >=1, measured by non_drum_duration > 0.00001.
+groove: density [1.5,2.5] / [2.6,4.0]; active >=2; offpulse >=0.35.
+sustain: density [0.25,1.1] / [1.5,2.5]; sustain >=0.60.
+All criteria must pass for one stamp; target remains four stamps in five parts.
+Public helpers: SessionRules.phase_name(segment), run.session_phase_name().
+Preview and locked history carry phase_name. Commission and focus descriptions
+updated; note measurement, musical sources, PCM and v2 scoring unchanged.
+
+Ordinary exchange uses deck only. Incoming instrument matching focus can use
+deck/discard and costs zero. Both candidates and mutation use the same
+_session_exchange_piles helper. Other action/cost/log/RNG contracts unchanged.
+Event schema needs no extra source field: source derives from canonical state.
+Prior pre-freeze QA v3 snapshots using old scores/discard access must regenerate;
+this is not a migration or rejection policy for released v1/v2 player archives.
+
+AUTHORIZED ARCHIVE FIX
+App.archive_run now returns bool. Build candidate collection, write it, then
+replace in-memory library only on success. Existing successfully persisted
+signature is a true no-op; failure preserves old collection and can retry.
+Root owns failure presentation and the result-screen retry button.
+
+VALIDATION
+session-v5-curve-compile.log: Godot headless editor compile exit 0; no script errors.
+tests/test_archive_retry_v5.gd: 52 passed / 0 failed, real process exit 0.
+session-v5-archive-retry.json/.log: isolated actual FileAccess failure at .tmp,
+two failed attempts, disk/memory unchanged, obstruction removal, successful retry,
+dedup and strict loading of both persisted works. No player files modified.
+Independent gameplay and balance agents rerun full suites after this freeze.

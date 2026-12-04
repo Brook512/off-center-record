@@ -1,0 +1,74 @@
+{
+	"checks_failed": 0,
+	"checks_passed": 67,
+	"cues": {
+		"apply": {
+			"duration_ms": 64.9886621315193,
+			"gain_db": -23.0,
+			"mean": 0.00280657366947619,
+			"peak": 0.1783447265625,
+			"rms": 0.0301221919575284,
+			"samples": 1433,
+			"sha256": "54c56c6283371e704725b8e34b478afbb9aa373a2d69a9dad39396935c33fcd8"
+		},
+		"error": {
+			"duration_ms": 64.9886621315193,
+			"gain_db": -22.0,
+			"mean": 0.00801458045975445,
+			"peak": 0.264007568359375,
+			"rms": 0.0453022851270986,
+			"samples": 1433,
+			"sha256": "45a5c33df7f6fe97d073e0c3965be544a786a39570ce80537fb673ff5debeb47"
+		},
+		"growth": {
+			"duration_ms": 140.0,
+			"gain_db": -22.0,
+			"mean": -0.000849361438213678,
+			"peak": 0.2894287109375,
+			"rms": 0.052549143961595,
+			"samples": 3087,
+			"sha256": "f8fc6e15723647e51a5e0b4e69ffacd0826eb4e8c97c709fc18a3503ee0ece1d"
+		},
+		"hover": {
+			"duration_ms": 23.9909297052154,
+			"gain_db": -25.0,
+			"mean": 0.00111668952696715,
+			"peak": 0.146392822265625,
+			"rms": 0.03542405380671,
+			"samples": 529,
+			"sha256": "fcb820c48a9dc189c3f685fdd6bb99f87bb47eae8e8975d4e5e72601ff63c280"
+		},
+		"press": {
+			"duration_ms": 36.0090702947846,
+			"gain_db": -20.0,
+			"mean": 0.00456806634475362,
+			"peak": 0.208251953125,
+			"rms": 0.0348271859868719,
+			"samples": 794,
+			"sha256": "346d5ad897a4f029eea97fe56901c431f442cd6dda4f83914597cc242e5c652e"
+		},
+		"record": {
+			"duration_ms": 110.022675736961,
+			"gain_db": -20.0,
+			"mean": 0.00280879964930699,
+			"peak": 0.28289794921875,
+			"rms": 0.0352322766310918,
+			"samples": 2426,
+			"sha256": "8fa2c25454ed52f1c6a5ab0f0b0bac7ff5bd43d4dfe105f0bb28f528d6294d81"
+		},
+		"release": {
+			"duration_ms": 43.9909297052154,
+			"gain_db": -22.0,
+			"mean": -0.00124574641591495,
+			"peak": 0.22650146484375,
+			"rms": 0.0328808166406544,
+			"samples": 970,
+			"sha256": "5e7e9924d2aa31c26614e9d297152822c58346c3ac5554e770f7b1acdabda994"
+		}
+	},
+	"hover_interval_ms": 70,
+	"listening_review": "not asserted; numerical PCM and interaction gates only",
+	"max_voices": 4,
+	"routing": "SFX -> Master",
+	"sample_rate": 22050
+}

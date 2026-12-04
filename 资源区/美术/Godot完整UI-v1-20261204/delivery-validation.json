@@ -1,0 +1,17 @@
+{
+  "gallery_local_links_checked": 7,
+  "missing_links": [],
+  "images": 9,
+  "assets": 113,
+  "states": 42,
+  "planned": 99,
+  "reuse_candidate": 14,
+  "native_1080_images_passed": 0,
+  "native_resolution_status": "NOT_PASSED",
+  "archive": "D:\\casual\\off-center-record\\output\\Godot完整UI设计-v1-20261204.zip",
+  "archive_sha256": "36a0dceb06a0d0c9f280c2fe4e3e301fef908d923946c7c5cc7ce64cd4bf48ac",
+  "archive_bytes": 23675433,
+  "archive_entries": 20,
+  "browser_ui_tested": false,
+  "godot_runtime_modified": false
+}

@@ -1,0 +1,47 @@
+{
+  "suite": "native-release",
+  "started": "2026-12-04T04:37:04.8157430+08:00",
+  "finished": "2026-12-04T04:43:41.1124500+08:00",
+  "package": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+  "package_sha256_before": "DBAA8A9CE5A8F73F350FED8584231B8601BB6FF799EB505CB648248405590C14",
+  "package_sha256_after": "DBAA8A9CE5A8F73F350FED8584231B8601BB6FF799EB505CB648248405590C14",
+  "expected_sha256": "DBAA8A9CE5A8F73F350FED8584231B8601BB6FF799EB505CB648248405590C14",
+  "package_bytes": 208834848,
+  "engine": "D:\\Desktop\\Godot_v4.7.2-stable_mono_win64\\Godot_v4.7.2-stable_mono_win64_console.exe",
+  "arguments": [
+    "--display-driver",
+    "headless",
+    "--audio-driver",
+    "WASAPI",
+    "--verbose",
+    "--main-pack",
+    "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+    "--scene",
+    "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-qa-harness/0.4-final-all-wasapi60-20261204/native-release/native_release_runner.tscn",
+    "--",
+    "--qa",
+    "--qa-production-fps",
+    "--qa-all-classics"
+  ],
+  "external_scene": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\exported-qa-harness\\0.4-final-all-wasapi60-20261204\\native-release\\native_release_runner.tscn",
+  "test_source_sha256": {
+    "integration_runner.gd": "D1296B868000ECC66593BBB5E905C9381F7227746BE814459714A4E14838A262",
+    "input_pipeline_runner.gd": "B4E3B792B08AD2869DD16A1D0B080939AB1528BE3C462FBA31D0A1CD0D55D718",
+    "native_release_runner.gd": "CE35245E990AC7545E3A6EB5DA3BED28102A2199BE7695720CEF6EACB09DB548",
+    "quantized_interaction_runner.gd": "F7FE0BA8B56B2AEECA3AEEEFE5C28D2327E616A59417ABAFB6916E22502E7671"
+  },
+  "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-native-release-0.4-final-all-wasapi60-20261204.log",
+  "exit_code": 0,
+  "checks": 2109,
+  "failures": 0,
+  "error_lines": [],
+  "natural_playback": [
+    "NATURAL CANON: 57.143 seconds, sections=[0, 1, 2, 3, 4], max_frame=50 ms, build=1360 ms, chunk=2 ms"
+  ],
+  "requested_audio_driver": "WASAPI",
+  "requested_fps": 60,
+  "environment_lines": [
+    "NATIVE ENVIRONMENT: engine=4.7.2-stable (official) display=headless audio=WASAPI fps=60 master=0"
+  ],
+  "scope": "Production EXE PCK resources and real autoloads/scenes; external test harness; headless display and --qa with isolated saves. Master audio is muted; this does not certify visual quality or listening quality."
+}

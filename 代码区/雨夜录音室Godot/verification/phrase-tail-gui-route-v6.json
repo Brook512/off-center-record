@@ -1,0 +1,3262 @@
+{
+	"commission": "sustain",
+	"final_coins": 14,
+	"final_save": {
+		"awaiting_growth": false,
+		"coins": 14,
+		"deck": [],
+		"demo_mode": false,
+		"discard": [
+			{
+				"desc": "把短促低音放在主要脉冲之间，形成弹性的反拍。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-7",
+				"instrument": "bass",
+				"key": "bass-offbeat",
+				"level": 0,
+				"name": "反拍低音",
+				"pattern": 2,
+				"rarity": "普通",
+				"role": "bass",
+				"tags": [
+					"反拍",
+					"切分"
+				]
+			},
+			{
+				"desc": "在主要拍点之间加入细碎击打，让节奏更活跃。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-2",
+				"instrument": "drums",
+				"key": "drums-sync",
+				"level": 0,
+				"name": "错落夜行",
+				"pattern": 1,
+				"rarity": "普通",
+				"role": "drums",
+				"tags": [
+					"切分",
+					"推动"
+				]
+			},
+			{
+				"desc": "用间隔较开的击打营造呼吸感，留下更宽的节奏空间。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-3",
+				"instrument": "drums",
+				"key": "drums-half",
+				"level": 0,
+				"name": "疏拍呼吸",
+				"pattern": 2,
+				"rarity": "普通",
+				"role": "drums",
+				"tags": [
+					"半拍",
+					"留白"
+				]
+			},
+			{
+				"desc": "以较长的低音支撑当前和声；起音数量和持续时间随歌曲变化。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-5",
+				"instrument": "bass",
+				"key": "bass-roots",
+				"level": 0,
+				"name": "低音地基",
+				"pattern": 0,
+				"rarity": "普通",
+				"role": "bass",
+				"tags": [
+					"长音",
+					"稳拍"
+				]
+			}
+		],
+		"ended": true,
+		"hand": [
+			{
+				"desc": "把和声音拆成较密的短音，增加低频的运动感。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-6",
+				"instrument": "bass",
+				"key": "bass-walking",
+				"level": 0,
+				"name": "街灯漫步",
+				"pattern": 1,
+				"rarity": "普通",
+				"role": "bass",
+				"tags": [
+					"行进",
+					"展开"
+				]
+			},
+			{
+				"desc": "较规律地强调主要拍点，建立清晰的节奏参照；具体节拍随唱片变化。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-1",
+				"instrument": "drums",
+				"key": "drums-steady",
+				"level": 0,
+				"name": "雨滴稳拍",
+				"pattern": 0,
+				"rarity": "普通",
+				"role": "drums",
+				"tags": [
+					"稳拍",
+					"重音"
+				]
+			},
+			{
+				"desc": "在段落尾部集中加入连奏，强调收尾和衔接。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-4",
+				"instrument": "drums",
+				"key": "drums-fill",
+				"level": 0,
+				"name": "雨棚过门",
+				"pattern": 3,
+				"rarity": "普通",
+				"role": "drums",
+				"tags": [
+					"过门",
+					"展开"
+				]
+			},
+			{
+				"desc": "用错开的短句增加低音变化，与当前旋律形成不同的交织关系。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-8",
+				"instrument": "bass",
+				"key": "bass-answer",
+				"level": 0,
+				"name": "低声短句",
+				"pattern": 3,
+				"rarity": "普通",
+				"role": "bass",
+				"tags": [
+					"回应",
+					"留白"
+				]
+			}
+		],
+		"hand_limit": 5,
+		"history": [
+			{
+				"active_count": 1,
+				"base": 0,
+				"bonuses": [],
+				"commission_id": "sustain",
+				"criteria": [
+					{
+						"description": "收束：每个主要拍点平均0.25至1.1次起音",
+						"fit": 0.606896551724138,
+						"id": "density",
+						"met": false,
+						"name": "起音疏密",
+						"relation": "range",
+						"target": [
+							0.25,
+							1.1
+						],
+						"value": 1.8125
+					},
+					{
+						"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+						"fit": 0,
+						"id": "sustain",
+						"met": false,
+						"name": "长音支撑",
+						"relation": "min",
+						"target": 0.6,
+						"value": 0
+					}
+				],
+				"events": [],
+				"fulfillment": 0,
+				"met": false,
+				"metrics": {
+					"active_count": 1,
+					"coverage_ratio": 0.449999913573265,
+					"non_drum_duration": 0,
+					"offpulse_ratio": 0.448275862068966,
+					"onset_density": 1.8125,
+					"pulse_count": 16,
+					"sustain_ratio": 0
+				},
+				"phase_name": "收束",
+				"score": 0,
+				"segment": 1,
+				"session_rules_version": 2,
+				"session_state": {
+					"budget_before": 12,
+					"commission_id": "sustain",
+					"exchange_used": false,
+					"focus_instrument": "",
+					"purchases": [],
+					"rules_version": 2
+				},
+				"slot_count": 2,
+				"song_id": "canon-in-d",
+				"specialization": "",
+				"tracks": [
+					{
+						"active": true,
+						"card_id": "",
+						"effects": [],
+						"instrument": "keys",
+						"pattern": 0,
+						"phrase_key": "",
+						"role": "melody",
+						"song_id": "canon-in-d"
+					},
+					{
+						"active": true,
+						"card_id": "phrase-1",
+						"effects": [],
+						"instrument": "drums",
+						"pattern": 0,
+						"phrase_key": "drums-steady",
+						"phrase_part": "lead",
+						"phrase_rules_version": 2,
+						"resolved_notes": [
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 0,
+								"velocity": 0.83
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 0,
+								"velocity": 0.27
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 2,
+								"velocity": 0.39
+							},
+							{
+								"drum": "snare",
+								"duration": 1,
+								"pitch": 38,
+								"step": 4,
+								"velocity": 0.61
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 4,
+								"velocity": 0.27
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 6,
+								"velocity": 0.39
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 8,
+								"velocity": 0.83
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 8,
+								"velocity": 0.27
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 10,
+								"velocity": 0.39
+							},
+							{
+								"drum": "snare",
+								"duration": 1,
+								"pitch": 38,
+								"step": 12,
+								"velocity": 0.61
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 12,
+								"velocity": 0.27
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 14,
+								"velocity": 0.39
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 16,
+								"velocity": 0.83
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 16,
+								"velocity": 0.27
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 18,
+								"velocity": 0.39
+							},
+							{
+								"drum": "snare",
+								"duration": 1,
+								"pitch": 38,
+								"step": 20,
+								"velocity": 0.61
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 20,
+								"velocity": 0.27
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 22,
+								"velocity": 0.39
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 24,
+								"velocity": 0.83
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 24,
+								"velocity": 0.27
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 26,
+								"velocity": 0.39
+							},
+							{
+								"drum": "snare",
+								"duration": 1,
+								"pitch": 38,
+								"step": 28,
+								"velocity": 0.61
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 28,
+								"velocity": 0.27
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 30,
+								"velocity": 0.39
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 32,
+								"velocity": 0.83
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 32,
+								"velocity": 0.27
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 34,
+								"velocity": 0.39
+							},
+							{
+								"drum": "snare",
+								"duration": 1,
+								"pitch": 38,
+								"step": 36,
+								"velocity": 0.61
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 36,
+								"velocity": 0.27
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 38,
+								"velocity": 0.39
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 40,
+								"velocity": 0.83
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 40,
+								"velocity": 0.27
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 42,
+								"velocity": 0.39
+							},
+							{
+								"drum": "snare",
+								"duration": 1,
+								"pitch": 38,
+								"step": 44,
+								"velocity": 0.61
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 44,
+								"velocity": 0.27
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 46,
+								"velocity": 0.39
+							}
+						],
+						"resolved_segment": 1,
+						"resolved_source": {
+							"card_id": "phrase-1",
+							"end": 64,
+							"instrument": "drums",
+							"part": "lead",
+							"partner": "phrase-3",
+							"pattern": 0,
+							"phrase_key": "drums-steady",
+							"role": "drums",
+							"segment": 1,
+							"song_id": "canon-in-d",
+							"start": 48,
+							"version": 2
+						},
+						"resolved_version": 2,
+						"role": "drums",
+						"song_id": "canon-in-d",
+						"tail_partner": "phrase-3"
+					},
+					{
+						"active": true,
+						"card_id": "phrase-3",
+						"effects": [],
+						"instrument": "drums",
+						"pattern": 2,
+						"phrase_key": "drums-half",
+						"phrase_part": "tail",
+						"phrase_rules_version": 2,
+						"resolved_notes": [
+							{
+								"drum": "kick",
+								"duration": 2,
+								"pitch": 36,
+								"step": 48,
+								"velocity": 0.91
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 48,
+								"velocity": 0.3
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 52,
+								"velocity": 0.3
+							},
+							{
+								"drum": "snare",
+								"duration": 1.5,
+								"pitch": 38,
+								"step": 56,
+								"velocity": 0.75
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 56,
+								"velocity": 0.3
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 60,
+								"velocity": 0.3
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 62,
+								"velocity": 0.6
+							}
+						],
+						"resolved_segment": 1,
+						"resolved_source": {
+							"card_id": "phrase-3",
+							"end": 64,
+							"instrument": "drums",
+							"part": "tail",
+							"partner": "phrase-1",
+							"pattern": 2,
+							"phrase_key": "drums-half",
+							"role": "drums",
+							"segment": 1,
+							"song_id": "canon-in-d",
+							"start": 48,
+							"version": 2
+						},
+						"resolved_version": 2,
+						"role": "drums",
+						"song_id": "canon-in-d",
+						"tail_partner": "phrase-1"
+					}
+				]
+			},
+			{
+				"active_count": 2,
+				"base": 0,
+				"bonuses": [],
+				"commission_id": "sustain",
+				"criteria": [
+					{
+						"description": "展开：每个主要拍点平均1.5至2.5次起音",
+						"fit": 1,
+						"id": "density",
+						"met": true,
+						"name": "起音疏密",
+						"relation": "range",
+						"target": [
+							1.5,
+							2.5
+						],
+						"value": 2.5
+					},
+					{
+						"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+						"fit": 1,
+						"id": "sustain",
+						"met": true,
+						"name": "长音支撑",
+						"relation": "min",
+						"target": 0.6,
+						"value": 0.659279778393352
+					}
+				],
+				"events": [],
+				"fulfillment": 100,
+				"met": true,
+				"metrics": {
+					"active_count": 2,
+					"coverage_ratio": 0.759375028312206,
+					"non_drum_duration": 36.1,
+					"offpulse_ratio": 0.5,
+					"onset_density": 2.5,
+					"pulse_count": 16,
+					"sustain_ratio": 0.659279778393352
+				},
+				"phase_name": "展开",
+				"score": 1,
+				"segment": 2,
+				"session_rules_version": 2,
+				"session_state": {
+					"budget_before": 6,
+					"commission_id": "sustain",
+					"exchange_used": false,
+					"focus_instrument": "",
+					"purchases": [
+						{
+							"after_segment": 1,
+							"id": "capacity",
+							"price": 10
+						}
+					],
+					"rules_version": 2
+				},
+				"slot_count": 3,
+				"song_id": "canon-in-d",
+				"specialization": "",
+				"tracks": [
+					{
+						"active": true,
+						"card_id": "",
+						"effects": [],
+						"instrument": "keys",
+						"pattern": 0,
+						"phrase_key": "",
+						"role": "melody",
+						"song_id": "canon-in-d"
+					},
+					{
+						"active": true,
+						"card_id": "phrase-4",
+						"effects": [],
+						"instrument": "drums",
+						"pattern": 3,
+						"phrase_key": "drums-fill",
+						"phrase_part": "full",
+						"phrase_rules_version": 2,
+						"resolved_notes": [
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 0,
+								"velocity": 0.83
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 2,
+								"velocity": 0.33
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 6,
+								"velocity": 0.83
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 6,
+								"velocity": 0.33
+							},
+							{
+								"drum": "snare",
+								"duration": 1,
+								"pitch": 38,
+								"step": 8,
+								"velocity": 0.65
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 10,
+								"velocity": 0.33
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 16,
+								"velocity": 0.83
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 18,
+								"velocity": 0.33
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 22,
+								"velocity": 0.83
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 22,
+								"velocity": 0.33
+							},
+							{
+								"drum": "snare",
+								"duration": 1,
+								"pitch": 38,
+								"step": 24,
+								"velocity": 0.65
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 26,
+								"velocity": 0.33
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 32,
+								"velocity": 0.83
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 34,
+								"velocity": 0.33
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 38,
+								"velocity": 0.83
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 38,
+								"velocity": 0.33
+							},
+							{
+								"drum": "snare",
+								"duration": 1,
+								"pitch": 38,
+								"step": 40,
+								"velocity": 0.65
+							},
+							{
+								"drum": "hat",
+								"duration": 0.6,
+								"pitch": 42,
+								"step": 42,
+								"velocity": 0.33
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 48,
+								"velocity": 0.86
+							},
+							{
+								"drum": "hat",
+								"duration": 0.5,
+								"pitch": 42,
+								"step": 48,
+								"velocity": 0.3
+							},
+							{
+								"drum": "hat",
+								"duration": 0.5,
+								"pitch": 42,
+								"step": 50,
+								"velocity": 0.3
+							},
+							{
+								"drum": "snare",
+								"duration": 0.65,
+								"pitch": 38,
+								"step": 52,
+								"velocity": 0.35
+							},
+							{
+								"drum": "hat",
+								"duration": 0.5,
+								"pitch": 42,
+								"step": 52,
+								"velocity": 0.3
+							},
+							{
+								"drum": "snare",
+								"duration": 0.65,
+								"pitch": 38,
+								"step": 54,
+								"velocity": 0.42
+							},
+							{
+								"drum": "hat",
+								"duration": 0.5,
+								"pitch": 42,
+								"step": 54,
+								"velocity": 0.3
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 56,
+								"velocity": 0.72
+							},
+							{
+								"drum": "snare",
+								"duration": 0.65,
+								"pitch": 38,
+								"step": 56,
+								"velocity": 0.49
+							},
+							{
+								"drum": "snare",
+								"duration": 0.65,
+								"pitch": 38,
+								"step": 57,
+								"velocity": 0.56
+							},
+							{
+								"drum": "snare",
+								"duration": 0.65,
+								"pitch": 38,
+								"step": 58,
+								"velocity": 0.63
+							},
+							{
+								"drum": "snare",
+								"duration": 0.65,
+								"pitch": 38,
+								"step": 59,
+								"velocity": 0.7
+							},
+							{
+								"drum": "tom",
+								"duration": 0.9,
+								"pitch": 45,
+								"step": 60,
+								"velocity": 0.56
+							},
+							{
+								"drum": "tom",
+								"duration": 0.9,
+								"pitch": 45,
+								"step": 61,
+								"velocity": 0.64
+							},
+							{
+								"drum": "tom",
+								"duration": 0.9,
+								"pitch": 45,
+								"step": 62,
+								"velocity": 0.72
+							},
+							{
+								"drum": "tom",
+								"duration": 0.9,
+								"pitch": 45,
+								"step": 63,
+								"velocity": 0.8
+							}
+						],
+						"resolved_segment": 2,
+						"resolved_source": {
+							"card_id": "phrase-4",
+							"end": 0,
+							"instrument": "drums",
+							"part": "full",
+							"partner": "",
+							"pattern": 3,
+							"phrase_key": "drums-fill",
+							"role": "drums",
+							"segment": 2,
+							"song_id": "canon-in-d",
+							"start": 0,
+							"version": 2
+						},
+						"resolved_version": 2,
+						"role": "drums",
+						"song_id": "canon-in-d",
+						"tail_partner": ""
+					},
+					{
+						"active": true,
+						"card_id": "phrase-8",
+						"effects": [],
+						"instrument": "bass",
+						"pattern": 3,
+						"phrase_key": "bass-answer",
+						"phrase_part": "lead",
+						"phrase_rules_version": 2,
+						"resolved_notes": [
+							{
+								"drum": "",
+								"duration": 2.6,
+								"pitch": 52,
+								"step": 4,
+								"velocity": 0.68
+							},
+							{
+								"drum": "",
+								"duration": 1.5,
+								"pitch": 59,
+								"step": 9,
+								"velocity": 0.68
+							},
+							{
+								"drum": "",
+								"duration": 3,
+								"pitch": 45,
+								"step": 12,
+								"velocity": 0.68
+							},
+							{
+								"drum": "",
+								"duration": 2.6,
+								"pitch": 45,
+								"step": 20,
+								"velocity": 0.68
+							},
+							{
+								"drum": "",
+								"duration": 1.5,
+								"pitch": 55,
+								"step": 25,
+								"velocity": 0.68
+							},
+							{
+								"drum": "",
+								"duration": 3,
+								"pitch": 49,
+								"step": 28,
+								"velocity": 0.68
+							},
+							{
+								"drum": "",
+								"duration": 2.6,
+								"pitch": 52,
+								"step": 36,
+								"velocity": 0.68
+							},
+							{
+								"drum": "",
+								"duration": 1.5,
+								"pitch": 59,
+								"step": 41,
+								"velocity": 0.68
+							},
+							{
+								"drum": "",
+								"duration": 3,
+								"pitch": 45,
+								"step": 44,
+								"velocity": 0.68
+							}
+						],
+						"resolved_segment": 2,
+						"resolved_source": {
+							"card_id": "phrase-8",
+							"end": 64,
+							"instrument": "bass",
+							"part": "lead",
+							"partner": "phrase-5",
+							"pattern": 3,
+							"phrase_key": "bass-answer",
+							"role": "bass",
+							"segment": 2,
+							"song_id": "canon-in-d",
+							"start": 48,
+							"version": 2
+						},
+						"resolved_version": 2,
+						"role": "bass",
+						"song_id": "canon-in-d",
+						"tail_partner": "phrase-5"
+					},
+					{
+						"active": true,
+						"card_id": "phrase-5",
+						"effects": [],
+						"instrument": "bass",
+						"pattern": 0,
+						"phrase_key": "bass-roots",
+						"phrase_part": "tail",
+						"phrase_rules_version": 2,
+						"resolved_notes": [
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 48,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 38,
+								"step": 52,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 56,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 60,
+								"velocity": 0.79
+							}
+						],
+						"resolved_segment": 2,
+						"resolved_source": {
+							"card_id": "phrase-5",
+							"end": 64,
+							"instrument": "bass",
+							"part": "tail",
+							"partner": "phrase-8",
+							"pattern": 0,
+							"phrase_key": "bass-roots",
+							"role": "bass",
+							"segment": 2,
+							"song_id": "canon-in-d",
+							"start": 48,
+							"version": 2
+						},
+						"resolved_version": 2,
+						"role": "bass",
+						"song_id": "canon-in-d",
+						"tail_partner": "phrase-8"
+					}
+				]
+			},
+			{
+				"active_count": 1,
+				"base": 0,
+				"bonuses": [],
+				"commission_id": "sustain",
+				"criteria": [
+					{
+						"description": "收束：每个主要拍点平均0.25至1.1次起音",
+						"fit": 1,
+						"id": "density",
+						"met": true,
+						"name": "起音疏密",
+						"relation": "range",
+						"target": [
+							0.25,
+							1.1
+						],
+						"value": 1
+					},
+					{
+						"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+						"fit": 1,
+						"id": "sustain",
+						"met": true,
+						"name": "长音支撑",
+						"relation": "min",
+						"target": 0.6,
+						"value": 1
+					}
+				],
+				"events": [],
+				"fulfillment": 100,
+				"met": true,
+				"metrics": {
+					"active_count": 1,
+					"coverage_ratio": 0.925000134855509,
+					"non_drum_duration": 59.2,
+					"offpulse_ratio": 0,
+					"onset_density": 1,
+					"pulse_count": 16,
+					"sustain_ratio": 1
+				},
+				"phase_name": "收束",
+				"score": 1,
+				"segment": 3,
+				"session_rules_version": 2,
+				"session_state": {
+					"budget_before": 2,
+					"commission_id": "sustain",
+					"exchange_used": false,
+					"focus_instrument": "bass",
+					"purchases": [
+						{
+							"after_segment": 1,
+							"id": "capacity",
+							"price": 10
+						},
+						{
+							"after_segment": 2,
+							"id": "focus_bass",
+							"price": 8
+						}
+					],
+					"rules_version": 2
+				},
+				"slot_count": 3,
+				"song_id": "canon-in-d",
+				"specialization": "",
+				"tracks": [
+					{
+						"active": true,
+						"card_id": "",
+						"effects": [],
+						"instrument": "keys",
+						"pattern": 0,
+						"phrase_key": "",
+						"role": "melody",
+						"song_id": "canon-in-d"
+					},
+					{
+						"active": true,
+						"card_id": "phrase-5",
+						"effects": [],
+						"instrument": "bass",
+						"pattern": 0,
+						"phrase_key": "bass-roots",
+						"phrase_part": "full",
+						"phrase_rules_version": 2,
+						"resolved_notes": [
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 50,
+								"step": 0,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 4,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 47,
+								"step": 8,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 42,
+								"step": 12,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 16,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 38,
+								"step": 20,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 24,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 28,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 50,
+								"step": 32,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 36,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 47,
+								"step": 40,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 42,
+								"step": 44,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 48,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 38,
+								"step": 52,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 56,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 60,
+								"velocity": 0.79
+							}
+						],
+						"resolved_segment": 3,
+						"resolved_source": {
+							"card_id": "phrase-5",
+							"end": 0,
+							"instrument": "bass",
+							"part": "full",
+							"partner": "",
+							"pattern": 0,
+							"phrase_key": "bass-roots",
+							"role": "bass",
+							"segment": 3,
+							"song_id": "canon-in-d",
+							"start": 0,
+							"version": 2
+						},
+						"resolved_version": 2,
+						"role": "bass",
+						"song_id": "canon-in-d",
+						"tail_partner": ""
+					},
+					{
+						"active": false,
+						"card_id": "",
+						"effects": [],
+						"instrument": "keys",
+						"pattern": 0,
+						"phrase_key": "",
+						"phrase_part": "full",
+						"phrase_rules_version": 2,
+						"role": "keys",
+						"song_id": "canon-in-d",
+						"tail_partner": ""
+					},
+					{
+						"active": false,
+						"card_id": "",
+						"effects": [],
+						"instrument": "keys",
+						"pattern": 0,
+						"phrase_key": "",
+						"phrase_part": "full",
+						"phrase_rules_version": 2,
+						"role": "keys",
+						"song_id": "canon-in-d",
+						"tail_partner": ""
+					}
+				]
+			},
+			{
+				"active_count": 2,
+				"base": 0,
+				"bonuses": [],
+				"commission_id": "sustain",
+				"criteria": [
+					{
+						"description": "展开：每个主要拍点平均1.5至2.5次起音",
+						"fit": 1,
+						"id": "density",
+						"met": true,
+						"name": "起音疏密",
+						"relation": "range",
+						"target": [
+							1.5,
+							2.5
+						],
+						"value": 2.125
+					},
+					{
+						"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+						"fit": 1,
+						"id": "sustain",
+						"met": true,
+						"name": "长音支撑",
+						"relation": "min",
+						"target": 0.6,
+						"value": 1
+					}
+				],
+				"events": [],
+				"fulfillment": 100,
+				"met": true,
+				"metrics": {
+					"active_count": 2,
+					"coverage_ratio": 0.925000134855509,
+					"non_drum_duration": 59.2,
+					"offpulse_ratio": 0.0588235294117647,
+					"onset_density": 2.125,
+					"pulse_count": 16,
+					"sustain_ratio": 1
+				},
+				"phase_name": "展开",
+				"score": 1,
+				"segment": 4,
+				"session_rules_version": 2,
+				"session_state": {
+					"budget_before": 6,
+					"commission_id": "sustain",
+					"exchange_used": true,
+					"focus_instrument": "bass",
+					"purchases": [
+						{
+							"after_segment": 1,
+							"id": "capacity",
+							"price": 10
+						},
+						{
+							"after_segment": 2,
+							"id": "focus_bass",
+							"price": 8
+						}
+					],
+					"rules_version": 2
+				},
+				"slot_count": 3,
+				"song_id": "canon-in-d",
+				"specialization": "",
+				"tracks": [
+					{
+						"active": true,
+						"card_id": "",
+						"effects": [],
+						"instrument": "keys",
+						"pattern": 0,
+						"phrase_key": "",
+						"role": "melody",
+						"song_id": "canon-in-d"
+					},
+					{
+						"active": true,
+						"card_id": "phrase-5",
+						"effects": [],
+						"instrument": "bass",
+						"pattern": 0,
+						"phrase_key": "bass-roots",
+						"phrase_part": "full",
+						"phrase_rules_version": 2,
+						"resolved_notes": [
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 50,
+								"step": 0,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 4,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 47,
+								"step": 8,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 42,
+								"step": 12,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 16,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 38,
+								"step": 20,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 24,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 28,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 50,
+								"step": 32,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 36,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 47,
+								"step": 40,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 42,
+								"step": 44,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 48,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 38,
+								"step": 52,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 56,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 60,
+								"velocity": 0.79
+							}
+						],
+						"resolved_segment": 4,
+						"resolved_source": {
+							"card_id": "phrase-5",
+							"end": 0,
+							"instrument": "bass",
+							"part": "full",
+							"partner": "",
+							"pattern": 0,
+							"phrase_key": "bass-roots",
+							"role": "bass",
+							"segment": 4,
+							"song_id": "canon-in-d",
+							"start": 0,
+							"version": 2
+						},
+						"resolved_version": 2,
+						"role": "bass",
+						"song_id": "canon-in-d",
+						"tail_partner": ""
+					},
+					{
+						"active": true,
+						"card_id": "phrase-3",
+						"effects": [],
+						"instrument": "drums",
+						"pattern": 2,
+						"phrase_key": "drums-half",
+						"phrase_part": "full",
+						"phrase_rules_version": 2,
+						"resolved_notes": [
+							{
+								"drum": "kick",
+								"duration": 2,
+								"pitch": 36,
+								"step": 0,
+								"velocity": 0.91
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 0,
+								"velocity": 0.3
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 4,
+								"velocity": 0.3
+							},
+							{
+								"drum": "snare",
+								"duration": 1.5,
+								"pitch": 38,
+								"step": 8,
+								"velocity": 0.75
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 8,
+								"velocity": 0.3
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 12,
+								"velocity": 0.3
+							},
+							{
+								"drum": "kick",
+								"duration": 2,
+								"pitch": 36,
+								"step": 16,
+								"velocity": 0.91
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 16,
+								"velocity": 0.3
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 20,
+								"velocity": 0.3
+							},
+							{
+								"drum": "snare",
+								"duration": 1.5,
+								"pitch": 38,
+								"step": 24,
+								"velocity": 0.75
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 24,
+								"velocity": 0.3
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 28,
+								"velocity": 0.3
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 30,
+								"velocity": 0.6
+							},
+							{
+								"drum": "kick",
+								"duration": 2,
+								"pitch": 36,
+								"step": 32,
+								"velocity": 0.91
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 32,
+								"velocity": 0.3
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 36,
+								"velocity": 0.3
+							},
+							{
+								"drum": "snare",
+								"duration": 1.5,
+								"pitch": 38,
+								"step": 40,
+								"velocity": 0.75
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 40,
+								"velocity": 0.3
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 44,
+								"velocity": 0.3
+							},
+							{
+								"drum": "kick",
+								"duration": 2,
+								"pitch": 36,
+								"step": 48,
+								"velocity": 0.91
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 48,
+								"velocity": 0.3
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 52,
+								"velocity": 0.3
+							},
+							{
+								"drum": "snare",
+								"duration": 1.5,
+								"pitch": 38,
+								"step": 56,
+								"velocity": 0.75
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 56,
+								"velocity": 0.3
+							},
+							{
+								"drum": "hat",
+								"duration": 0.8,
+								"pitch": 42,
+								"step": 60,
+								"velocity": 0.3
+							},
+							{
+								"drum": "kick",
+								"duration": 1.5,
+								"pitch": 36,
+								"step": 62,
+								"velocity": 0.6
+							}
+						],
+						"resolved_segment": 4,
+						"resolved_source": {
+							"card_id": "phrase-3",
+							"end": 0,
+							"instrument": "drums",
+							"part": "full",
+							"partner": "",
+							"pattern": 2,
+							"phrase_key": "drums-half",
+							"role": "drums",
+							"segment": 4,
+							"song_id": "canon-in-d",
+							"start": 0,
+							"version": 2
+						},
+						"resolved_version": 2,
+						"role": "drums",
+						"song_id": "canon-in-d",
+						"tail_partner": ""
+					},
+					{
+						"active": false,
+						"card_id": "",
+						"effects": [],
+						"instrument": "keys",
+						"pattern": 0,
+						"phrase_key": "",
+						"phrase_part": "full",
+						"phrase_rules_version": 2,
+						"role": "keys",
+						"song_id": "canon-in-d",
+						"tail_partner": ""
+					}
+				]
+			},
+			{
+				"active_count": 1,
+				"base": 0,
+				"bonuses": [],
+				"commission_id": "sustain",
+				"criteria": [
+					{
+						"description": "收束：每个主要拍点平均0.25至1.1次起音",
+						"fit": 1,
+						"id": "density",
+						"met": true,
+						"name": "起音疏密",
+						"relation": "range",
+						"target": [
+							0.25,
+							1.1
+						],
+						"value": 1
+					},
+					{
+						"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+						"fit": 1,
+						"id": "sustain",
+						"met": true,
+						"name": "长音支撑",
+						"relation": "min",
+						"target": 0.6,
+						"value": 1
+					}
+				],
+				"events": [],
+				"fulfillment": 100,
+				"met": true,
+				"metrics": {
+					"active_count": 1,
+					"coverage_ratio": 0.925000134855509,
+					"non_drum_duration": 59.2,
+					"offpulse_ratio": 0,
+					"onset_density": 1,
+					"pulse_count": 16,
+					"sustain_ratio": 1
+				},
+				"phase_name": "收束",
+				"score": 1,
+				"segment": 5,
+				"session_rules_version": 2,
+				"session_state": {
+					"budget_before": 10,
+					"commission_id": "sustain",
+					"exchange_used": true,
+					"focus_instrument": "bass",
+					"purchases": [
+						{
+							"after_segment": 1,
+							"id": "capacity",
+							"price": 10
+						},
+						{
+							"after_segment": 2,
+							"id": "focus_bass",
+							"price": 8
+						}
+					],
+					"rules_version": 2
+				},
+				"slot_count": 3,
+				"song_id": "canon-in-d",
+				"specialization": "",
+				"tracks": [
+					{
+						"active": true,
+						"card_id": "",
+						"effects": [],
+						"instrument": "keys",
+						"pattern": 0,
+						"phrase_key": "",
+						"role": "melody",
+						"song_id": "canon-in-d"
+					},
+					{
+						"active": true,
+						"card_id": "phrase-5",
+						"effects": [],
+						"instrument": "bass",
+						"pattern": 0,
+						"phrase_key": "bass-roots",
+						"phrase_part": "full",
+						"phrase_rules_version": 2,
+						"resolved_notes": [
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 50,
+								"step": 0,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 4,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 47,
+								"step": 8,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 42,
+								"step": 12,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 16,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 38,
+								"step": 20,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 24,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 28,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 50,
+								"step": 32,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 36,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 47,
+								"step": 40,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 42,
+								"step": 44,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 48,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 38,
+								"step": 52,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 43,
+								"step": 56,
+								"velocity": 0.79
+							},
+							{
+								"drum": "",
+								"duration": 3.7,
+								"pitch": 45,
+								"step": 60,
+								"velocity": 0.79
+							}
+						],
+						"resolved_segment": 5,
+						"resolved_source": {
+							"card_id": "phrase-5",
+							"end": 0,
+							"instrument": "bass",
+							"part": "full",
+							"partner": "",
+							"pattern": 0,
+							"phrase_key": "bass-roots",
+							"role": "bass",
+							"segment": 5,
+							"song_id": "canon-in-d",
+							"start": 0,
+							"version": 2
+						},
+						"resolved_version": 2,
+						"role": "bass",
+						"song_id": "canon-in-d",
+						"tail_partner": ""
+					},
+					{
+						"active": false,
+						"card_id": "",
+						"effects": [],
+						"instrument": "keys",
+						"pattern": 0,
+						"phrase_key": "",
+						"phrase_part": "full",
+						"phrase_rules_version": 2,
+						"role": "keys",
+						"song_id": "canon-in-d",
+						"tail_partner": ""
+					},
+					{
+						"active": false,
+						"card_id": "",
+						"effects": [],
+						"instrument": "keys",
+						"pattern": 0,
+						"phrase_key": "",
+						"phrase_part": "full",
+						"phrase_rules_version": 2,
+						"role": "keys",
+						"song_id": "canon-in-d",
+						"tail_partner": ""
+					}
+				]
+			}
+		],
+		"next_id": 9,
+		"owned_instruments": [
+			"drums",
+			"bass"
+		],
+		"q": 3,
+		"rng_state": 3717358822,
+		"score": 4,
+		"seed": 1025,
+		"segment": 5,
+		"session": {
+			"commission_id": "sustain",
+			"events": [
+				{
+					"card_id": "phrase-1",
+					"op": "play",
+					"replace_row": -1
+				},
+				{
+					"card_id": "phrase-3",
+					"op": "tail"
+				},
+				{
+					"op": "record"
+				},
+				{
+					"id": "capacity",
+					"op": "grow"
+				},
+				{
+					"card_id": "phrase-4",
+					"op": "play",
+					"replace_row": -1
+				},
+				{
+					"card_id": "phrase-8",
+					"op": "play",
+					"replace_row": -1
+				},
+				{
+					"card_id": "phrase-5",
+					"op": "tail"
+				},
+				{
+					"op": "record"
+				},
+				{
+					"id": "focus_bass",
+					"op": "grow"
+				},
+				{
+					"card_id": "phrase-5",
+					"op": "play",
+					"replace_row": -1
+				},
+				{
+					"op": "record"
+				},
+				{
+					"id": "continue",
+					"op": "grow"
+				},
+				{
+					"card_id": "phrase-7",
+					"incoming_key": "bass-roots",
+					"instrument": "bass",
+					"op": "exchange"
+				},
+				{
+					"card_id": "phrase-5",
+					"op": "play",
+					"replace_row": -1
+				},
+				{
+					"card_id": "phrase-3",
+					"op": "play",
+					"replace_row": -1
+				},
+				{
+					"op": "record"
+				},
+				{
+					"id": "continue",
+					"op": "grow"
+				},
+				{
+					"card_id": "phrase-2",
+					"incoming_key": "bass-roots",
+					"instrument": "bass",
+					"op": "exchange"
+				},
+				{
+					"card_id": "phrase-5",
+					"op": "play",
+					"replace_row": -1
+				},
+				{
+					"op": "record"
+				}
+			],
+			"exchange_used": true,
+			"focus_instrument": "bass",
+			"purchases": [
+				{
+					"after_segment": 1,
+					"id": "capacity",
+					"price": 10
+				},
+				{
+					"after_segment": 2,
+					"id": "focus_bass",
+					"price": 8
+				}
+			],
+			"rules_version": 2
+		},
+		"song_id": "canon-in-d",
+		"specialization": "",
+		"target": 4,
+		"tracks": [
+			{
+				"active": true,
+				"card_id": "",
+				"effects": [],
+				"instrument": "keys",
+				"pattern": 0,
+				"phrase_key": "",
+				"role": "melody",
+				"song_id": "canon-in-d"
+			},
+			{
+				"active": true,
+				"card_id": "phrase-5",
+				"effects": [],
+				"instrument": "bass",
+				"pattern": 0,
+				"phrase_key": "bass-roots",
+				"phrase_part": "full",
+				"phrase_rules_version": 2,
+				"resolved_notes": [
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 50,
+						"step": 0,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 45,
+						"step": 4,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 47,
+						"step": 8,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 42,
+						"step": 12,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 43,
+						"step": 16,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 38,
+						"step": 20,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 43,
+						"step": 24,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 45,
+						"step": 28,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 50,
+						"step": 32,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 45,
+						"step": 36,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 47,
+						"step": 40,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 42,
+						"step": 44,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 43,
+						"step": 48,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 38,
+						"step": 52,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 43,
+						"step": 56,
+						"velocity": 0.79
+					},
+					{
+						"drum": "",
+						"duration": 3.7,
+						"pitch": 45,
+						"step": 60,
+						"velocity": 0.79
+					}
+				],
+				"resolved_segment": 5,
+				"resolved_source": {
+					"card_id": "phrase-5",
+					"end": 0,
+					"instrument": "bass",
+					"part": "full",
+					"partner": "",
+					"pattern": 0,
+					"phrase_key": "bass-roots",
+					"role": "bass",
+					"segment": 5,
+					"song_id": "canon-in-d",
+					"start": 0,
+					"version": 2
+				},
+				"resolved_version": 2,
+				"role": "bass",
+				"song_id": "canon-in-d",
+				"tail_partner": ""
+			},
+			{
+				"active": false,
+				"card_id": "",
+				"effects": [],
+				"instrument": "keys",
+				"pattern": 0,
+				"phrase_key": "",
+				"phrase_part": "full",
+				"phrase_rules_version": 2,
+				"role": "keys",
+				"song_id": "canon-in-d",
+				"tail_partner": ""
+			},
+			{
+				"active": false,
+				"card_id": "",
+				"effects": [],
+				"instrument": "keys",
+				"pattern": 0,
+				"phrase_key": "",
+				"phrase_part": "full",
+				"phrase_rules_version": 2,
+				"role": "keys",
+				"song_id": "canon-in-d",
+				"tail_partner": ""
+			}
+		],
+		"upgrades": {},
+		"version": 3
+	},
+	"final_score": 4,
+	"initial_save": {
+		"awaiting_growth": false,
+		"coins": 12,
+		"deck": [
+			{
+				"desc": "在段落尾部集中加入连奏，强调收尾和衔接。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-4",
+				"instrument": "drums",
+				"key": "drums-fill",
+				"level": 0,
+				"name": "雨棚过门",
+				"pattern": 3,
+				"rarity": "普通",
+				"role": "drums",
+				"tags": [
+					"过门",
+					"展开"
+				]
+			},
+			{
+				"desc": "在主要拍点之间加入细碎击打，让节奏更活跃。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-2",
+				"instrument": "drums",
+				"key": "drums-sync",
+				"level": 0,
+				"name": "错落夜行",
+				"pattern": 1,
+				"rarity": "普通",
+				"role": "drums",
+				"tags": [
+					"切分",
+					"推动"
+				]
+			},
+			{
+				"desc": "把和声音拆成较密的短音，增加低频的运动感。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-6",
+				"instrument": "bass",
+				"key": "bass-walking",
+				"level": 0,
+				"name": "街灯漫步",
+				"pattern": 1,
+				"rarity": "普通",
+				"role": "bass",
+				"tags": [
+					"行进",
+					"展开"
+				]
+			}
+		],
+		"demo_mode": false,
+		"discard": [],
+		"ended": false,
+		"hand": [
+			{
+				"desc": "把短促低音放在主要脉冲之间，形成弹性的反拍。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-7",
+				"instrument": "bass",
+				"key": "bass-offbeat",
+				"level": 0,
+				"name": "反拍低音",
+				"pattern": 2,
+				"rarity": "普通",
+				"role": "bass",
+				"tags": [
+					"反拍",
+					"切分"
+				]
+			},
+			{
+				"desc": "以较长的低音支撑当前和声；起音数量和持续时间随歌曲变化。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-5",
+				"instrument": "bass",
+				"key": "bass-roots",
+				"level": 0,
+				"name": "低音地基",
+				"pattern": 0,
+				"rarity": "普通",
+				"role": "bass",
+				"tags": [
+					"长音",
+					"稳拍"
+				]
+			},
+			{
+				"desc": "较规律地强调主要拍点，建立清晰的节奏参照；具体节拍随唱片变化。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-1",
+				"instrument": "drums",
+				"key": "drums-steady",
+				"level": 0,
+				"name": "雨滴稳拍",
+				"pattern": 0,
+				"rarity": "普通",
+				"role": "drums",
+				"tags": [
+					"稳拍",
+					"重音"
+				]
+			},
+			{
+				"desc": "用间隔较开的击打营造呼吸感，留下更宽的节奏空间。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-3",
+				"instrument": "drums",
+				"key": "drums-half",
+				"level": 0,
+				"name": "疏拍呼吸",
+				"pattern": 2,
+				"rarity": "普通",
+				"role": "drums",
+				"tags": [
+					"半拍",
+					"留白"
+				]
+			},
+			{
+				"desc": "用错开的短句增加低音变化，与当前旋律形成不同的交织关系。",
+				"discard": false,
+				"held": false,
+				"id": "phrase-8",
+				"instrument": "bass",
+				"key": "bass-answer",
+				"level": 0,
+				"name": "低声短句",
+				"pattern": 3,
+				"rarity": "普通",
+				"role": "bass",
+				"tags": [
+					"回应",
+					"留白"
+				]
+			}
+		],
+		"hand_limit": 5,
+		"history": [],
+		"next_id": 9,
+		"owned_instruments": [
+			"drums",
+			"bass"
+		],
+		"q": 2,
+		"rng_state": 672952722,
+		"score": 0,
+		"seed": 1025,
+		"segment": 1,
+		"session": {
+			"commission_id": "sustain",
+			"events": [],
+			"exchange_used": false,
+			"focus_instrument": "",
+			"purchases": [],
+			"rules_version": 2
+		},
+		"song_id": "canon-in-d",
+		"specialization": "",
+		"target": 4,
+		"tracks": [
+			{
+				"active": true,
+				"card_id": "",
+				"effects": [],
+				"instrument": "keys",
+				"pattern": 0,
+				"phrase_key": "",
+				"role": "melody",
+				"song_id": "canon-in-d"
+			},
+			{
+				"active": false,
+				"card_id": "",
+				"effects": [],
+				"instrument": "keys",
+				"pattern": 0,
+				"phrase_key": "",
+				"phrase_part": "full",
+				"phrase_rules_version": 2,
+				"role": "keys",
+				"song_id": "canon-in-d",
+				"tail_partner": ""
+			},
+			{
+				"active": false,
+				"card_id": "",
+				"effects": [],
+				"instrument": "keys",
+				"pattern": 0,
+				"phrase_key": "",
+				"phrase_part": "full",
+				"phrase_rules_version": 2,
+				"role": "keys",
+				"song_id": "canon-in-d",
+				"tail_partner": ""
+			}
+		],
+		"upgrades": {},
+		"version": 3
+	},
+	"parts": [
+		{
+			"actions": [
+				{
+					"key": "drums-steady",
+					"op": "play"
+				},
+				{
+					"key": "drums-half",
+					"op": "tail"
+				}
+			],
+			"coins_before_record": 12,
+			"exchange": {},
+			"growth_after": "capacity",
+			"hand_after_exchange": [
+				"bass-offbeat",
+				"bass-roots",
+				"drums-steady",
+				"drums-half",
+				"bass-answer"
+			],
+			"hand_before": [
+				"bass-offbeat",
+				"bass-roots",
+				"drums-steady",
+				"drums-half",
+				"bass-answer"
+			],
+			"part": 1,
+			"preview": {
+				"active_count": 1,
+				"base": 0,
+				"bonuses": [],
+				"commission_id": "sustain",
+				"criteria": [
+					{
+						"description": "收束：每个主要拍点平均0.25至1.1次起音",
+						"fit": 0.606896551724138,
+						"id": "density",
+						"met": false,
+						"name": "起音疏密",
+						"relation": "range",
+						"target": [
+							0.25,
+							1.1
+						],
+						"value": 1.8125
+					},
+					{
+						"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+						"fit": 0.0,
+						"id": "sustain",
+						"met": false,
+						"name": "长音支撑",
+						"relation": "min",
+						"target": 0.6,
+						"value": 0.0
+					}
+				],
+				"events": [],
+				"fulfillment": 0,
+				"met": false,
+				"metrics": {
+					"active_count": 1,
+					"coverage_ratio": 0.449999913573265,
+					"non_drum_duration": 0.0,
+					"offpulse_ratio": 0.448275862068966,
+					"onset_density": 1.8125,
+					"pulse_count": 16.0,
+					"sustain_ratio": 0.0
+				},
+				"phase_name": "收束",
+				"score": 0,
+				"session_rules_version": 2
+			},
+			"q": 2,
+			"tail_count": 1,
+			"two_slot_best": {
+				"actions": [
+					{
+						"key": "bass-roots",
+						"op": "play"
+					}
+				],
+				"keys": [
+					"bass-roots"
+				],
+				"preview": {
+					"active_count": 1,
+					"base": 0,
+					"bonuses": [],
+					"commission_id": "sustain",
+					"criteria": [
+						{
+							"description": "收束：每个主要拍点平均0.25至1.1次起音",
+							"fit": 1.0,
+							"id": "density",
+							"met": true,
+							"name": "起音疏密",
+							"relation": "range",
+							"target": [
+								0.25,
+								1.1
+							],
+							"value": 1.0
+						},
+						{
+							"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+							"fit": 1.0,
+							"id": "sustain",
+							"met": true,
+							"name": "长音支撑",
+							"relation": "min",
+							"target": 0.6,
+							"value": 1.0
+						}
+					],
+					"events": [],
+					"fulfillment": 100,
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"phase_name": "收束",
+					"score": 1,
+					"session_rules_version": 2
+				},
+				"tail_count": 0,
+				"utility": 10999
+			}
+		},
+		{
+			"actions": [
+				{
+					"key": "drums-fill",
+					"op": "play"
+				},
+				{
+					"key": "bass-answer",
+					"op": "play"
+				},
+				{
+					"key": "bass-roots",
+					"op": "tail"
+				}
+			],
+			"coins_before_record": 6,
+			"exchange": {},
+			"growth_after": "focus_bass",
+			"hand_after_exchange": [
+				"bass-offbeat",
+				"bass-roots",
+				"bass-answer",
+				"drums-fill",
+				"drums-sync"
+			],
+			"hand_before": [
+				"bass-offbeat",
+				"bass-roots",
+				"bass-answer",
+				"drums-fill",
+				"drums-sync"
+			],
+			"part": 2,
+			"preview": {
+				"active_count": 2,
+				"base": 0,
+				"bonuses": [],
+				"commission_id": "sustain",
+				"criteria": [
+					{
+						"description": "展开：每个主要拍点平均1.5至2.5次起音",
+						"fit": 1.0,
+						"id": "density",
+						"met": true,
+						"name": "起音疏密",
+						"relation": "range",
+						"target": [
+							1.5,
+							2.5
+						],
+						"value": 2.5
+					},
+					{
+						"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+						"fit": 1.0,
+						"id": "sustain",
+						"met": true,
+						"name": "长音支撑",
+						"relation": "min",
+						"target": 0.6,
+						"value": 0.659279778393352
+					}
+				],
+				"events": [],
+				"fulfillment": 100,
+				"met": true,
+				"metrics": {
+					"active_count": 2,
+					"coverage_ratio": 0.759375028312206,
+					"non_drum_duration": 36.1,
+					"offpulse_ratio": 0.5,
+					"onset_density": 2.5,
+					"pulse_count": 16.0,
+					"sustain_ratio": 0.659279778393352
+				},
+				"phase_name": "展开",
+				"score": 1,
+				"session_rules_version": 2
+			},
+			"q": 3,
+			"tail_count": 1,
+			"two_slot_best": {
+				"actions": [
+					{
+						"key": "bass-roots",
+						"op": "play"
+					},
+					{
+						"key": "drums-fill",
+						"op": "play"
+					}
+				],
+				"keys": [
+					"bass-roots",
+					"drums-fill"
+				],
+				"preview": {
+					"active_count": 2,
+					"base": 0,
+					"bonuses": [],
+					"commission_id": "sustain",
+					"criteria": [
+						{
+							"description": "展开：每个主要拍点平均1.5至2.5次起音",
+							"fit": 0.930232558139535,
+							"id": "density",
+							"met": false,
+							"name": "起音疏密",
+							"relation": "range",
+							"target": [
+								1.5,
+								2.5
+							],
+							"value": 2.6875
+						},
+						{
+							"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+							"fit": 1.0,
+							"id": "sustain",
+							"met": true,
+							"name": "长音支撑",
+							"relation": "min",
+							"target": 0.6,
+							"value": 1.0
+						}
+					],
+					"events": [],
+					"fulfillment": 93,
+					"met": false,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.928125146776438,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.395348837209302,
+						"onset_density": 2.6875,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"phase_name": "展开",
+					"score": 0,
+					"session_rules_version": 2
+				},
+				"tail_count": 0,
+				"utility": 928
+			}
+		},
+		{
+			"actions": [
+				{
+					"key": "bass-roots",
+					"op": "play"
+				}
+			],
+			"coins_before_record": 2,
+			"exchange": {},
+			"growth_after": "continue",
+			"hand_after_exchange": [
+				"bass-offbeat",
+				"drums-sync",
+				"bass-walking",
+				"drums-steady",
+				"bass-roots"
+			],
+			"hand_before": [
+				"bass-offbeat",
+				"drums-sync",
+				"bass-walking",
+				"drums-steady",
+				"bass-roots"
+			],
+			"part": 3,
+			"preview": {
+				"active_count": 1,
+				"base": 0,
+				"bonuses": [],
+				"commission_id": "sustain",
+				"criteria": [
+					{
+						"description": "收束：每个主要拍点平均0.25至1.1次起音",
+						"fit": 1.0,
+						"id": "density",
+						"met": true,
+						"name": "起音疏密",
+						"relation": "range",
+						"target": [
+							0.25,
+							1.1
+						],
+						"value": 1.0
+					},
+					{
+						"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+						"fit": 1.0,
+						"id": "sustain",
+						"met": true,
+						"name": "长音支撑",
+						"relation": "min",
+						"target": 0.6,
+						"value": 1.0
+					}
+				],
+				"events": [],
+				"fulfillment": 100,
+				"met": true,
+				"metrics": {
+					"active_count": 1,
+					"coverage_ratio": 0.925000134855509,
+					"non_drum_duration": 59.2,
+					"offpulse_ratio": 0.0,
+					"onset_density": 1.0,
+					"pulse_count": 16.0,
+					"sustain_ratio": 1.0
+				},
+				"phase_name": "收束",
+				"score": 1,
+				"session_rules_version": 2
+			},
+			"q": 3,
+			"tail_count": 0,
+			"two_slot_best": {
+				"actions": [
+					{
+						"key": "bass-roots",
+						"op": "play"
+					}
+				],
+				"keys": [
+					"bass-roots"
+				],
+				"preview": {
+					"active_count": 1,
+					"base": 0,
+					"bonuses": [],
+					"commission_id": "sustain",
+					"criteria": [
+						{
+							"description": "收束：每个主要拍点平均0.25至1.1次起音",
+							"fit": 1.0,
+							"id": "density",
+							"met": true,
+							"name": "起音疏密",
+							"relation": "range",
+							"target": [
+								0.25,
+								1.1
+							],
+							"value": 1.0
+						},
+						{
+							"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+							"fit": 1.0,
+							"id": "sustain",
+							"met": true,
+							"name": "长音支撑",
+							"relation": "min",
+							"target": 0.6,
+							"value": 1.0
+						}
+					],
+					"events": [],
+					"fulfillment": 100,
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"phase_name": "收束",
+					"score": 1,
+					"session_rules_version": 2
+				},
+				"tail_count": 0,
+				"utility": 10999
+			}
+		},
+		{
+			"actions": [
+				{
+					"key": "bass-roots",
+					"op": "play"
+				},
+				{
+					"key": "drums-half",
+					"op": "play"
+				}
+			],
+			"coins_before_record": 6,
+			"exchange": {
+				"card_id": "phrase-7",
+				"cost": 0,
+				"instrument": "bass",
+				"key": "bass-roots",
+				"outgoing_key": "bass-offbeat"
+			},
+			"growth_after": "continue",
+			"hand_after_exchange": [
+				"bass-roots",
+				"drums-sync",
+				"bass-walking",
+				"drums-steady",
+				"drums-half"
+			],
+			"hand_before": [
+				"bass-offbeat",
+				"drums-sync",
+				"bass-walking",
+				"drums-steady",
+				"drums-half"
+			],
+			"part": 4,
+			"preview": {
+				"active_count": 2,
+				"base": 0,
+				"bonuses": [],
+				"commission_id": "sustain",
+				"criteria": [
+					{
+						"description": "展开：每个主要拍点平均1.5至2.5次起音",
+						"fit": 1.0,
+						"id": "density",
+						"met": true,
+						"name": "起音疏密",
+						"relation": "range",
+						"target": [
+							1.5,
+							2.5
+						],
+						"value": 2.125
+					},
+					{
+						"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+						"fit": 1.0,
+						"id": "sustain",
+						"met": true,
+						"name": "长音支撑",
+						"relation": "min",
+						"target": 0.6,
+						"value": 1.0
+					}
+				],
+				"events": [],
+				"fulfillment": 100,
+				"met": true,
+				"metrics": {
+					"active_count": 2,
+					"coverage_ratio": 0.925000134855509,
+					"non_drum_duration": 59.2,
+					"offpulse_ratio": 0.0588235294117647,
+					"onset_density": 2.125,
+					"pulse_count": 16.0,
+					"sustain_ratio": 1.0
+				},
+				"phase_name": "展开",
+				"score": 1,
+				"session_rules_version": 2
+			},
+			"q": 3,
+			"tail_count": 0,
+			"two_slot_best": {
+				"actions": [
+					{
+						"key": "bass-roots",
+						"op": "play"
+					},
+					{
+						"key": "drums-half",
+						"op": "play"
+					}
+				],
+				"keys": [
+					"bass-roots",
+					"drums-half"
+				],
+				"preview": {
+					"active_count": 2,
+					"base": 0,
+					"bonuses": [],
+					"commission_id": "sustain",
+					"criteria": [
+						{
+							"description": "展开：每个主要拍点平均1.5至2.5次起音",
+							"fit": 1.0,
+							"id": "density",
+							"met": true,
+							"name": "起音疏密",
+							"relation": "range",
+							"target": [
+								1.5,
+								2.5
+							],
+							"value": 2.125
+						},
+						{
+							"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+							"fit": 1.0,
+							"id": "sustain",
+							"met": true,
+							"name": "长音支撑",
+							"relation": "min",
+							"target": 0.6,
+							"value": 1.0
+						}
+					],
+					"events": [],
+					"fulfillment": 100,
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0588235294117647,
+						"onset_density": 2.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"phase_name": "展开",
+					"score": 1,
+					"session_rules_version": 2
+				},
+				"tail_count": 0,
+				"utility": 10998
+			}
+		},
+		{
+			"actions": [
+				{
+					"key": "bass-roots",
+					"op": "play"
+				}
+			],
+			"coins_before_record": 10,
+			"exchange": {
+				"card_id": "phrase-2",
+				"cost": 0,
+				"instrument": "bass",
+				"key": "bass-roots",
+				"outgoing_key": "drums-sync"
+			},
+			"hand_after_exchange": [
+				"bass-roots",
+				"bass-walking",
+				"drums-steady",
+				"drums-fill",
+				"bass-answer"
+			],
+			"hand_before": [
+				"drums-sync",
+				"bass-walking",
+				"drums-steady",
+				"drums-fill",
+				"bass-answer"
+			],
+			"part": 5,
+			"preview": {
+				"active_count": 1,
+				"base": 0,
+				"bonuses": [],
+				"commission_id": "sustain",
+				"criteria": [
+					{
+						"description": "收束：每个主要拍点平均0.25至1.1次起音",
+						"fit": 1.0,
+						"id": "density",
+						"met": true,
+						"name": "起音疏密",
+						"relation": "range",
+						"target": [
+							0.25,
+							1.1
+						],
+						"value": 1.0
+					},
+					{
+						"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+						"fit": 1.0,
+						"id": "sustain",
+						"met": true,
+						"name": "长音支撑",
+						"relation": "min",
+						"target": 0.6,
+						"value": 1.0
+					}
+				],
+				"events": [],
+				"fulfillment": 100,
+				"met": true,
+				"metrics": {
+					"active_count": 1,
+					"coverage_ratio": 0.925000134855509,
+					"non_drum_duration": 59.2,
+					"offpulse_ratio": 0.0,
+					"onset_density": 1.0,
+					"pulse_count": 16.0,
+					"sustain_ratio": 1.0
+				},
+				"phase_name": "收束",
+				"score": 1,
+				"session_rules_version": 2
+			},
+			"q": 3,
+			"tail_count": 0,
+			"two_slot_best": {
+				"actions": [
+					{
+						"key": "bass-roots",
+						"op": "play"
+					}
+				],
+				"keys": [
+					"bass-roots"
+				],
+				"preview": {
+					"active_count": 1,
+					"base": 0,
+					"bonuses": [],
+					"commission_id": "sustain",
+					"criteria": [
+						{
+							"description": "收束：每个主要拍点平均0.25至1.1次起音",
+							"fit": 1.0,
+							"id": "density",
+							"met": true,
+							"name": "起音疏密",
+							"relation": "range",
+							"target": [
+								0.25,
+								1.1
+							],
+							"value": 1.0
+						},
+						{
+							"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+							"fit": 1.0,
+							"id": "sustain",
+							"met": true,
+							"name": "长音支撑",
+							"relation": "min",
+							"target": 0.6,
+							"value": 1.0
+						}
+					],
+					"events": [],
+					"fulfillment": 100,
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"phase_name": "收束",
+					"score": 1,
+					"session_rules_version": 2
+				},
+				"tail_count": 0,
+				"utility": 10999
+			}
+		}
+	],
+	"rules_revision": 2,
+	"scope": "Actual production rule2 public actions and JSON restores. Stage2 three-slot pair+other passes; exhaustive same-hand two-slot layouts fail. Not a global claim that two-slot strategy cannot change earlier choices or exchange to win.",
+	"seed": 1025,
+	"song": "canon-in-d",
+	"source_sha256": {
+		"arrangement_run.gd": "da410978b11773df4f46452739b9aa1b1569877c3ce195834737c7b5b8a46d80",
+		"music_score.gd": "950b57609e931e8e77316aa43f9b753000c77fbf36f91e9d22319c4bf105f7a9",
+		"phrase_resolver.gd": "ab5581c5eb3b714dbab198008e57f73cc821bfb52b2123e790cc29346d98cc39",
+		"session_rules_v2.gd": "2e4fcda98d797e13c6f284d245bcfc8998b692ae9fffcf5b2b6aea7e2d56a3a0"
+	}
+}

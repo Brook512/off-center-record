@@ -1,0 +1,6979 @@
+{
+	"aggregate": {
+		"groove/capacity_focus": {
+			"exchanges": 1,
+			"runs": 2,
+			"spent": 36,
+			"stamps": 9,
+			"wins": 2
+		},
+		"groove/capacity_only": {
+			"exchanges": 1,
+			"runs": 2,
+			"spent": 23,
+			"stamps": 10,
+			"wins": 2
+		},
+		"space/capacity_focus": {
+			"exchanges": 3,
+			"runs": 2,
+			"spent": 36,
+			"stamps": 10,
+			"wins": 2
+		},
+		"space/capacity_only": {
+			"exchanges": 0,
+			"runs": 2,
+			"spent": 20,
+			"stamps": 8,
+			"wins": 2
+		},
+		"sustain/capacity_focus": {
+			"exchanges": 6,
+			"runs": 2,
+			"spent": 36,
+			"stamps": 8,
+			"wins": 2
+		},
+		"sustain/capacity_only": {
+			"exchanges": 2,
+			"runs": 2,
+			"spent": 26,
+			"stamps": 4,
+			"wins": 0
+		}
+	},
+	"candidate_sustain_ceiling": 2.0,
+	"counterfactual_curve_not_production": false,
+	"counterfactual_ordinary_exchange_deck_only": false,
+	"counterfactual_variation_not_production": false,
+	"elapsed_ms": 64219,
+	"failures": [],
+	"policies": [
+		"capacity_only",
+		"capacity_focus"
+	],
+	"production_source_sha256": {
+		"res://core/arrangement_run.gd": "da410978b11773df4f46452739b9aa1b1569877c3ce195834737c7b5b8a46d80",
+		"res://core/music_score.gd": "950b57609e931e8e77316aa43f9b753000c77fbf36f91e9d22319c4bf105f7a9",
+		"res://core/phrase_resolver.gd": "ab5581c5eb3b714dbab198008e57f73cc821bfb52b2123e790cc29346d98cc39",
+		"res://core/session_rules.gd": "5a6626fd531b07bb789b7e8cbea14299d7dce84fa3a4bd634e7f2d99140ccb79"
+	},
+	"rows": [
+		{
+			"contract": "space",
+			"distinct_arrangements": 4,
+			"exchanges": 0,
+			"final_coins": 22,
+			"final_focus": "",
+			"parts": [
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 12,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half"
+					],
+					"hand_before": [
+						"bass-roots",
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half"
+					],
+					"keys": [
+						"bass-offbeat"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.337499842047691,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 1.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 1,
+					"q": 2,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.15次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.15
+								],
+								"value": 1.0
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "收束：伴奏音符覆盖时间不超过本段65%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.65,
+								"value": 0.337499842047691
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.337499842047691,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 1.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "drums-half",
+							"op": "play"
+						},
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"drums-half",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"drums-half",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.646874956786633,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.2,
+						"onset_density": 1.875,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 2,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.25次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.25
+								],
+								"value": 1.875
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 2.0
+							},
+							{
+								"description": "展开：伴奏音符覆盖时间不超过本段80%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.8,
+								"value": 0.646874956786633
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.646874956786633,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.2,
+							"onset_density": 1.875,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						},
+						{
+							"key": "bass-walking",
+							"op": "tail"
+						}
+					],
+					"coins_before_record": 10,
+					"exchange": {},
+					"fulfillment": 72,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-walking"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-walking"
+					],
+					"keys": [
+						"bass-roots",
+						"bass-walking"
+					],
+					"met": false,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.906250182539225,
+						"non_drum_duration": 58.0,
+						"offpulse_ratio": 0.2,
+						"onset_density": 1.25,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.76551724137931
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 3,
+					"q": 3,
+					"score": 0,
+					"tail_count": 1,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.15次起音",
+								"fit": 0.92,
+								"id": "density",
+								"met": false,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.15
+								],
+								"value": 1.25
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "收束：伴奏音符覆盖时间不超过本段65%",
+								"fit": 0.717241234841756,
+								"id": "coverage",
+								"met": false,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.65,
+								"value": 0.906250182539225
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 72,
+						"met": false,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.906250182539225,
+							"non_drum_duration": 58.0,
+							"offpulse_ratio": 0.2,
+							"onset_density": 1.25,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.76551724137931
+						},
+						"phase_name": "收束",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-answer",
+							"op": "play"
+						},
+						{
+							"key": "drums-fill",
+							"op": "play"
+						},
+						{
+							"key": "drums-steady",
+							"op": "tail"
+						}
+					],
+					"coins_before_record": 14,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-answer",
+						"bass-offbeat"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-answer",
+						"bass-offbeat"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-fill",
+						"drums-steady"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.685937397181988,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.485714285714286,
+						"onset_density": 2.1875,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 4,
+					"q": 3,
+					"score": 1,
+					"tail_count": 1,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.25次起音",
+								"fit": 0.923076923076923,
+								"id": "density",
+								"met": false,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.25
+								],
+								"value": 2.4375
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 2.0
+							},
+							{
+								"description": "展开：伴奏音符覆盖时间不超过本段80%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.8,
+								"value": 0.710156314074993
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 92,
+						"met": false,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.710156314074993,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.538461538461538,
+							"onset_density": 2.4375,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "展开",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 18,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"drums-sync",
+						"bass-offbeat",
+						"bass-walking",
+						"drums-half",
+						"bass-roots"
+					],
+					"hand_before": [
+						"drums-sync",
+						"bass-offbeat",
+						"bass-walking",
+						"drums-half",
+						"bass-roots"
+					],
+					"keys": [
+						"bass-offbeat"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.337499842047691,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 1.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 5,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.15次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.15
+								],
+								"value": 1.0
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "收束：伴奏音符覆盖时间不超过本段65%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.65,
+								"value": 0.337499842047691
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.337499842047691,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 1.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				}
+			],
+			"policy": "capacity_only",
+			"production_stamps": 4,
+			"purchases": [
+				{
+					"after_part": 1,
+					"cost": 10,
+					"id": "capacity"
+				},
+				{
+					"after_part": 2,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 3,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 4,
+					"cost": 0,
+					"id": "continue"
+				}
+			],
+			"seed": 1024,
+			"song": "canon-in-d",
+			"spent": 10,
+			"stamps": 4,
+			"won": true
+		},
+		{
+			"contract": "space",
+			"distinct_arrangements": 5,
+			"exchanges": 0,
+			"final_coins": 22,
+			"final_focus": "",
+			"parts": [
+				{
+					"actions": [
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 12,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-answer"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.443749956786633,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.333333333333333,
+						"onset_density": 0.75,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 1,
+					"q": 2,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.15次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.15
+								],
+								"value": 0.75
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "收束：伴奏音符覆盖时间不超过本段65%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.65,
+								"value": 0.443749956786633
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.443749956786633,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.333333333333333,
+							"onset_density": 0.75,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"drums-fill"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"drums-fill"
+					],
+					"keys": [
+						"bass-offbeat",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.660937294363976,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 0.529411764705882,
+						"onset_density": 2.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 2,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.25次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.25
+								],
+								"value": 2.125
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 2.0
+							},
+							{
+								"description": "展开：伴奏音符覆盖时间不超过本段80%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.8,
+								"value": 0.660937294363976
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.660937294363976,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 0.529411764705882,
+							"onset_density": 2.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						},
+						{
+							"key": "bass-walking",
+							"op": "tail"
+						}
+					],
+					"coins_before_record": 10,
+					"exchange": {},
+					"fulfillment": 72,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-walking"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-walking"
+					],
+					"keys": [
+						"bass-roots",
+						"bass-walking"
+					],
+					"met": false,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.906250182539225,
+						"non_drum_duration": 58.0,
+						"offpulse_ratio": 0.2,
+						"onset_density": 1.25,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.76551724137931
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 3,
+					"q": 3,
+					"score": 0,
+					"tail_count": 1,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.15次起音",
+								"fit": 0.92,
+								"id": "density",
+								"met": false,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.15
+								],
+								"value": 1.25
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "收束：伴奏音符覆盖时间不超过本段65%",
+								"fit": 0.717241234841756,
+								"id": "coverage",
+								"met": false,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.65,
+								"value": 0.906250182539225
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 72,
+						"met": false,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.906250182539225,
+							"non_drum_duration": 58.0,
+							"offpulse_ratio": 0.2,
+							"onset_density": 1.25,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.76551724137931
+						},
+						"phase_name": "收束",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-answer",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 14,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-answer",
+						"drums-half"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-answer",
+						"drums-half"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.646874956786633,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.2,
+						"onset_density": 1.875,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 4,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.25次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.25
+								],
+								"value": 1.875
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 2.0
+							},
+							{
+								"description": "展开：伴奏音符覆盖时间不超过本段80%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.8,
+								"value": 0.646874956786633
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.646874956786633,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.2,
+							"onset_density": 1.875,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 18,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-offbeat",
+						"bass-walking"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-offbeat",
+						"bass-walking"
+					],
+					"keys": [
+						"bass-offbeat"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.337499842047691,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 1.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 5,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.15次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.15
+								],
+								"value": 1.0
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "收束：伴奏音符覆盖时间不超过本段65%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.65,
+								"value": 0.337499842047691
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.337499842047691,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 1.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				}
+			],
+			"policy": "capacity_only",
+			"production_stamps": 4,
+			"purchases": [
+				{
+					"after_part": 1,
+					"cost": 10,
+					"id": "capacity"
+				},
+				{
+					"after_part": 2,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 3,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 4,
+					"cost": 0,
+					"id": "continue"
+				}
+			],
+			"seed": 1025,
+			"song": "canon-in-d",
+			"spent": 10,
+			"stamps": 4,
+			"won": true
+		},
+		{
+			"contract": "space",
+			"distinct_arrangements": 3,
+			"exchanges": 2,
+			"final_coins": 14,
+			"final_focus": "bass",
+			"parts": [
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 12,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half"
+					],
+					"hand_before": [
+						"bass-roots",
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half"
+					],
+					"keys": [
+						"bass-offbeat"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.337499842047691,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 1.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 1,
+					"q": 2,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.15次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.15
+								],
+								"value": 1.0
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "收束：伴奏音符覆盖时间不超过本段65%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.65,
+								"value": 0.337499842047691
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.337499842047691,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 1.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "drums-half",
+							"op": "play"
+						},
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"drums-half",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"drums-half",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.646874956786633,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.2,
+						"onset_density": 1.875,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 2,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.25次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.25
+								],
+								"value": 1.875
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 2.0
+							},
+							{
+								"description": "展开：伴奏音符覆盖时间不超过本段80%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.8,
+								"value": 0.646874956786633
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.646874956786633,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.2,
+							"onset_density": 1.875,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 2,
+					"exchange": {
+						"card_id": "phrase-5",
+						"instrument": "bass",
+						"key": "bass-offbeat",
+						"outgoing_key": "bass-roots"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-walking"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-walking"
+					],
+					"keys": [
+						"bass-offbeat"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.337499842047691,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 1.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 3,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.15次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.15
+								],
+								"value": 1.0
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "收束：伴奏音符覆盖时间不超过本段65%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.65,
+								"value": 0.337499842047691
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.337499842047691,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 1.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-walking",
+							"op": "play"
+						},
+						{
+							"key": "bass-answer",
+							"op": "tail"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-walking",
+						"bass-answer"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-walking",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-answer",
+						"bass-walking"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.748437650501728,
+						"non_drum_duration": 47.9,
+						"offpulse_ratio": 0.481481481481481,
+						"onset_density": 1.6875,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0626304801670146
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 4,
+					"q": 3,
+					"score": 1,
+					"tail_count": 1,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.25次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.25
+								],
+								"value": 1.6875
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "展开：伴奏音符覆盖时间不超过本段80%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.8,
+								"value": 0.748437650501728
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.748437650501728,
+							"non_drum_duration": 47.9,
+							"offpulse_ratio": 0.481481481481481,
+							"onset_density": 1.6875,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0626304801670146
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 10,
+					"exchange": {
+						"card_id": "phrase-1",
+						"instrument": "bass",
+						"key": "bass-offbeat",
+						"outgoing_key": "drums-steady"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"drums-fill",
+						"drums-sync",
+						"bass-roots",
+						"drums-half"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-roots",
+						"drums-half"
+					],
+					"keys": [
+						"bass-offbeat"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.337499842047691,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 1.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 5,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.15次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.15
+								],
+								"value": 1.0
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "收束：伴奏音符覆盖时间不超过本段65%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.65,
+								"value": 0.337499842047691
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.337499842047691,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 1.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				}
+			],
+			"policy": "capacity_focus",
+			"production_stamps": 5,
+			"purchases": [
+				{
+					"after_part": 1,
+					"cost": 10,
+					"id": "capacity"
+				},
+				{
+					"after_part": 2,
+					"cost": 8,
+					"id": "focus_bass"
+				},
+				{
+					"after_part": 3,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 4,
+					"cost": 0,
+					"id": "continue"
+				}
+			],
+			"seed": 1024,
+			"song": "canon-in-d",
+			"spent": 18,
+			"stamps": 5,
+			"won": true
+		},
+		{
+			"contract": "space",
+			"distinct_arrangements": 3,
+			"exchanges": 1,
+			"final_coins": 14,
+			"final_focus": "bass",
+			"parts": [
+				{
+					"actions": [
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 12,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-answer"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.443749956786633,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.333333333333333,
+						"onset_density": 0.75,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 1,
+					"q": 2,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.15次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.15
+								],
+								"value": 0.75
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "收束：伴奏音符覆盖时间不超过本段65%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.65,
+								"value": 0.443749956786633
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.443749956786633,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.333333333333333,
+							"onset_density": 0.75,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"drums-fill"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"drums-fill"
+					],
+					"keys": [
+						"bass-offbeat",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.660937294363976,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 0.529411764705882,
+						"onset_density": 2.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 2,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.25次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.25
+								],
+								"value": 2.125
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 2.0
+							},
+							{
+								"description": "展开：伴奏音符覆盖时间不超过本段80%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.8,
+								"value": 0.660937294363976
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.660937294363976,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 0.529411764705882,
+							"onset_density": 2.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 2,
+					"exchange": {
+						"card_id": "phrase-5",
+						"instrument": "bass",
+						"key": "bass-answer",
+						"outgoing_key": "bass-roots"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-answer",
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-walking"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-walking"
+					],
+					"keys": [
+						"bass-answer"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.443749956786633,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.333333333333333,
+						"onset_density": 0.75,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 3,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.15次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.15
+								],
+								"value": 0.75
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "收束：伴奏音符覆盖时间不超过本段65%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.65,
+								"value": 0.443749956786633
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.443749956786633,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.333333333333333,
+							"onset_density": 0.75,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-walking",
+							"op": "play"
+						},
+						{
+							"key": "bass-offbeat",
+							"op": "tail"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-walking",
+						"bass-offbeat"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-walking",
+						"bass-offbeat"
+					],
+					"keys": [
+						"bass-offbeat",
+						"bass-walking"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.721875078976154,
+						"non_drum_duration": 46.2,
+						"offpulse_ratio": 0.571428571428571,
+						"onset_density": 1.75,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 4,
+					"q": 3,
+					"score": 1,
+					"tail_count": 1,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.25次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.25
+								],
+								"value": 1.75
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "展开：伴奏音符覆盖时间不超过本段80%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.8,
+								"value": 0.721875078976154
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.721875078976154,
+							"non_drum_duration": 46.2,
+							"offpulse_ratio": 0.571428571428571,
+							"onset_density": 1.75,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 10,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-roots",
+						"bass-answer"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-fill",
+						"drums-sync",
+						"bass-roots",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-answer"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.443749956786633,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.333333333333333,
+						"onset_density": 0.75,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 5,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "space",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.15次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.15
+								],
+								"value": 0.75
+							},
+							{
+								"description": "使用一至两件伴奏乐器",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "range",
+								"target": [
+									1,
+									2
+								],
+								"value": 1.0
+							},
+							{
+								"description": "收束：伴奏音符覆盖时间不超过本段65%",
+								"fit": 1.0,
+								"id": "coverage",
+								"met": true,
+								"name": "留白空间",
+								"relation": "max",
+								"target": 0.65,
+								"value": 0.443749956786633
+							},
+							{
+								"description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+								"fit": 1.0,
+								"id": "tonal_voices",
+								"met": true,
+								"name": "有音高声部",
+								"relation": "min",
+								"target": 1.0,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.443749956786633,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.333333333333333,
+							"onset_density": 0.75,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				}
+			],
+			"policy": "capacity_focus",
+			"production_stamps": 5,
+			"purchases": [
+				{
+					"after_part": 1,
+					"cost": 10,
+					"id": "capacity"
+				},
+				{
+					"after_part": 2,
+					"cost": 8,
+					"id": "focus_bass"
+				},
+				{
+					"after_part": 3,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 4,
+					"cost": 0,
+					"id": "continue"
+				}
+			],
+			"seed": 1025,
+			"song": "canon-in-d",
+			"spent": 18,
+			"stamps": 5,
+			"won": true
+		},
+		{
+			"contract": "groove",
+			"distinct_arrangements": 5,
+			"exchanges": 0,
+			"final_coins": 22,
+			"final_focus": "",
+			"parts": [
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 12,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half"
+					],
+					"hand_before": [
+						"bass-roots",
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half"
+					],
+					"keys": [
+						"bass-offbeat",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.660937294363976,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 0.529411764705882,
+						"onset_density": 2.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 1,
+					"q": 2,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.125
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.529411764705882
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.660937294363976,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 0.529411764705882,
+							"onset_density": 2.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-answer",
+							"op": "play"
+						},
+						{
+							"key": "drums-sync",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"bass-answer",
+						"drums-sync"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"bass-answer",
+						"drums-sync"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-sync"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.765624992549419,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.571428571428571,
+						"onset_density": 3.5,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 2,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均2.6至4次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									2.6,
+									4.0
+								],
+								"value": 3.5
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.571428571428571
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.765624992549419,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.571428571428571,
+							"onset_density": 3.5,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "drums-fill",
+							"op": "play"
+						},
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 10,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"bass-walking",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"bass-walking",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-fill"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.710156314074993,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.538461538461538,
+						"onset_density": 2.4375,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 3,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.4375
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.538461538461538
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.710156314074993,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.538461538461538,
+							"onset_density": 2.4375,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-walking",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 14,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"bass-walking",
+						"bass-offbeat",
+						"drums-half"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"bass-walking",
+						"bass-offbeat",
+						"drums-half"
+					],
+					"keys": [
+						"bass-walking",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.868750233203173,
+						"non_drum_duration": 54.4,
+						"offpulse_ratio": 0.36,
+						"onset_density": 3.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 4,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均2.6至4次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									2.6,
+									4.0
+								],
+								"value": 3.125
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.36
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.868750233203173,
+							"non_drum_duration": 54.4,
+							"offpulse_ratio": 0.36,
+							"onset_density": 3.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						},
+						{
+							"key": "drums-fill",
+							"op": "play"
+						},
+						{
+							"key": "drums-steady",
+							"op": "tail"
+						}
+					],
+					"coins_before_record": 18,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"bass-offbeat",
+						"drums-sync",
+						"drums-fill"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"bass-offbeat",
+						"drums-sync",
+						"drums-fill"
+					],
+					"keys": [
+						"bass-offbeat",
+						"drums-fill",
+						"drums-steady"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.539843611419201,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 0.743589743589744,
+						"onset_density": 2.4375,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 5,
+					"q": 3,
+					"score": 1,
+					"tail_count": 1,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均1.5至2.5次起音",
+								"fit": 0.930232558139535,
+								"id": "density",
+								"met": false,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.6875
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.767441860465116
+							}
+						],
+						"events": [],
+						"fulfillment": 93,
+						"met": false,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.562500052154064,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 0.767441860465116,
+							"onset_density": 2.6875,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				}
+			],
+			"policy": "capacity_only",
+			"production_stamps": 5,
+			"purchases": [
+				{
+					"after_part": 1,
+					"cost": 10,
+					"id": "capacity"
+				},
+				{
+					"after_part": 2,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 3,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 4,
+					"cost": 0,
+					"id": "continue"
+				}
+			],
+			"seed": 1024,
+			"song": "canon-in-d",
+			"spent": 10,
+			"stamps": 5,
+			"won": true
+		},
+		{
+			"contract": "groove",
+			"distinct_arrangements": 4,
+			"exchanges": 1,
+			"final_coins": 19,
+			"final_focus": "",
+			"parts": [
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 12,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-offbeat",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.660937294363976,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 0.529411764705882,
+						"onset_density": 2.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 1,
+					"q": 2,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.125
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.529411764705882
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.660937294363976,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 0.529411764705882,
+							"onset_density": 2.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-answer",
+							"op": "play"
+						},
+						{
+							"key": "drums-sync",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"bass-answer",
+						"drums-fill",
+						"drums-sync"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"bass-answer",
+						"drums-fill",
+						"drums-sync"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-sync"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.765624992549419,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.571428571428571,
+						"onset_density": 3.5,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 2,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均2.6至4次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									2.6,
+									4.0
+								],
+								"value": 3.5
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.571428571428571
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.765624992549419,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.571428571428571,
+							"onset_density": 3.5,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 7,
+					"exchange": {
+						"card_id": "phrase-5",
+						"instrument": "bass",
+						"key": "bass-offbeat",
+						"outgoing_key": "bass-roots"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"bass-walking",
+						"drums-half"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"bass-walking",
+						"drums-half"
+					],
+					"keys": [
+						"bass-offbeat",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.660937294363976,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 0.529411764705882,
+						"onset_density": 2.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 3,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.125
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.529411764705882
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.660937294363976,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 0.529411764705882,
+							"onset_density": 2.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						},
+						{
+							"key": "drums-sync",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 11,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"drums-steady",
+						"drums-fill",
+						"bass-walking",
+						"bass-roots",
+						"drums-sync"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-fill",
+						"bass-walking",
+						"bass-roots",
+						"drums-sync"
+					],
+					"keys": [
+						"bass-roots",
+						"drums-sync"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.943750102072954,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.466666666666667,
+						"onset_density": 3.75,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 4,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均2.6至4次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									2.6,
+									4.0
+								],
+								"value": 3.75
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.466666666666667
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.943750102072954,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.466666666666667,
+							"onset_density": 3.75,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "drums-fill",
+							"op": "play"
+						},
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 15,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"drums-steady",
+						"drums-fill",
+						"bass-walking",
+						"bass-answer",
+						"bass-offbeat"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-fill",
+						"bass-walking",
+						"bass-answer",
+						"bass-offbeat"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-fill"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.710156314074993,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.538461538461538,
+						"onset_density": 2.4375,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 5,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.4375
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.538461538461538
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.710156314074993,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.538461538461538,
+							"onset_density": 2.4375,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				}
+			],
+			"policy": "capacity_only",
+			"production_stamps": 5,
+			"purchases": [
+				{
+					"after_part": 1,
+					"cost": 10,
+					"id": "capacity"
+				},
+				{
+					"after_part": 2,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 3,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 4,
+					"cost": 0,
+					"id": "continue"
+				}
+			],
+			"seed": 1025,
+			"song": "canon-in-d",
+			"spent": 13,
+			"stamps": 5,
+			"won": true
+		},
+		{
+			"contract": "groove",
+			"distinct_arrangements": 5,
+			"exchanges": 0,
+			"final_coins": 14,
+			"final_focus": "drums",
+			"parts": [
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 12,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half"
+					],
+					"hand_before": [
+						"bass-roots",
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half"
+					],
+					"keys": [
+						"bass-offbeat",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.660937294363976,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 0.529411764705882,
+						"onset_density": 2.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 1,
+					"q": 2,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.125
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.529411764705882
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.660937294363976,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 0.529411764705882,
+							"onset_density": 2.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-answer",
+							"op": "play"
+						},
+						{
+							"key": "drums-sync",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"bass-answer",
+						"drums-sync"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"bass-answer",
+						"drums-sync"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-sync"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.765624992549419,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.571428571428571,
+						"onset_density": 3.5,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 2,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均2.6至4次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									2.6,
+									4.0
+								],
+								"value": 3.5
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.571428571428571
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.765624992549419,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.571428571428571,
+							"onset_density": 3.5,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "drums-fill",
+							"op": "play"
+						},
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 2,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"bass-walking",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"bass-walking",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-fill"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.710156314074993,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.538461538461538,
+						"onset_density": 2.4375,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 3,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.4375
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.538461538461538
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.710156314074993,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.538461538461538,
+							"onset_density": 2.4375,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-walking",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"bass-walking",
+						"bass-offbeat",
+						"drums-half"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"bass-walking",
+						"bass-offbeat",
+						"drums-half"
+					],
+					"keys": [
+						"bass-walking",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.868750233203173,
+						"non_drum_duration": 54.4,
+						"offpulse_ratio": 0.36,
+						"onset_density": 3.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 4,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均2.6至4次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									2.6,
+									4.0
+								],
+								"value": 3.125
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.36
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.868750233203173,
+							"non_drum_duration": 54.4,
+							"offpulse_ratio": 0.36,
+							"onset_density": 3.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						},
+						{
+							"key": "drums-fill",
+							"op": "play"
+						},
+						{
+							"key": "drums-steady",
+							"op": "tail"
+						}
+					],
+					"coins_before_record": 10,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"bass-offbeat",
+						"drums-sync",
+						"drums-fill"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"bass-offbeat",
+						"drums-sync",
+						"drums-fill"
+					],
+					"keys": [
+						"bass-offbeat",
+						"drums-fill",
+						"drums-steady"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.539843611419201,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 0.743589743589744,
+						"onset_density": 2.4375,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 5,
+					"q": 3,
+					"score": 1,
+					"tail_count": 1,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均1.5至2.5次起音",
+								"fit": 0.930232558139535,
+								"id": "density",
+								"met": false,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.6875
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.767441860465116
+							}
+						],
+						"events": [],
+						"fulfillment": 93,
+						"met": false,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.562500052154064,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 0.767441860465116,
+							"onset_density": 2.6875,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				}
+			],
+			"policy": "capacity_focus",
+			"production_stamps": 5,
+			"purchases": [
+				{
+					"after_part": 1,
+					"cost": 10,
+					"id": "capacity"
+				},
+				{
+					"after_part": 2,
+					"cost": 8,
+					"id": "focus_drums"
+				},
+				{
+					"after_part": 3,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 4,
+					"cost": 0,
+					"id": "continue"
+				}
+			],
+			"seed": 1024,
+			"song": "canon-in-d",
+			"spent": 18,
+			"stamps": 5,
+			"won": true
+		},
+		{
+			"contract": "groove",
+			"distinct_arrangements": 5,
+			"exchanges": 1,
+			"final_coins": 14,
+			"final_focus": "drums",
+			"parts": [
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 12,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-offbeat",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.660937294363976,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 0.529411764705882,
+						"onset_density": 2.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 1,
+					"q": 2,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.125
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.529411764705882
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.660937294363976,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 0.529411764705882,
+							"onset_density": 2.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-answer",
+							"op": "play"
+						},
+						{
+							"key": "drums-sync",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"bass-answer",
+						"drums-fill",
+						"drums-sync"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"bass-answer",
+						"drums-fill",
+						"drums-sync"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-sync"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.765624992549419,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.571428571428571,
+						"onset_density": 3.5,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 2,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均2.6至4次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									2.6,
+									4.0
+								],
+								"value": 3.5
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.571428571428571
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.765624992549419,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.571428571428571,
+							"onset_density": 3.5,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						},
+						{
+							"key": "drums-fill",
+							"op": "play"
+						},
+						{
+							"key": "drums-steady",
+							"op": "tail"
+						}
+					],
+					"coins_before_record": 2,
+					"exchange": {},
+					"fulfillment": 95,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"bass-walking",
+						"drums-half"
+					],
+					"hand_before": [
+						"bass-roots",
+						"drums-steady",
+						"drums-fill",
+						"bass-walking",
+						"drums-half"
+					],
+					"keys": [
+						"bass-roots",
+						"drums-fill",
+						"drums-steady"
+					],
+					"met": false,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.333333333333333,
+						"onset_density": 2.4375,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 3,
+					"q": 3,
+					"score": 0,
+					"tail_count": 1,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均1.5至2.5次起音",
+								"fit": 0.930232558139535,
+								"id": "density",
+								"met": false,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.6875
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.395348837209302
+							}
+						],
+						"events": [],
+						"fulfillment": 93,
+						"met": false,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.928125146776438,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.395348837209302,
+							"onset_density": 2.6875,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "收束",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						},
+						{
+							"key": "drums-sync",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-walking",
+						"drums-half",
+						"bass-offbeat",
+						"drums-sync",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-walking",
+						"drums-half",
+						"bass-offbeat",
+						"drums-sync",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-offbeat",
+						"drums-sync"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.65625,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 0.733333333333333,
+						"onset_density": 3.75,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 4,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均2.6至4次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									2.6,
+									4.0
+								],
+								"value": 3.75
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.733333333333333
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.65625,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 0.733333333333333,
+							"onset_density": 3.75,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "drums-fill",
+							"op": "play"
+						},
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 10,
+					"exchange": {
+						"card_id": "phrase-6",
+						"instrument": "drums",
+						"key": "drums-fill",
+						"outgoing_key": "bass-walking"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"drums-fill",
+						"drums-half",
+						"bass-answer",
+						"drums-steady",
+						"bass-roots"
+					],
+					"hand_before": [
+						"bass-walking",
+						"drums-half",
+						"bass-answer",
+						"drums-steady",
+						"bass-roots"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-fill"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.710156314074993,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.538461538461538,
+						"onset_density": 2.4375,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 5,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "groove",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.4375
+							},
+							{
+								"description": "至少两件伴奏乐器互相配合",
+								"fit": 1.0,
+								"id": "voices",
+								"met": true,
+								"name": "伴奏数量",
+								"relation": "min",
+								"target": 2,
+								"value": 2.0
+							},
+							{
+								"description": "至少35%的起音落在主要拍点之间",
+								"fit": 1.0,
+								"id": "offpulse",
+								"met": true,
+								"name": "错拍起音",
+								"relation": "min",
+								"target": 0.35,
+								"value": 0.538461538461538
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.710156314074993,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.538461538461538,
+							"onset_density": 2.4375,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				}
+			],
+			"policy": "capacity_focus",
+			"production_stamps": 4,
+			"purchases": [
+				{
+					"after_part": 1,
+					"cost": 10,
+					"id": "capacity"
+				},
+				{
+					"after_part": 2,
+					"cost": 8,
+					"id": "focus_drums"
+				},
+				{
+					"after_part": 3,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 4,
+					"cost": 0,
+					"id": "continue"
+				}
+			],
+			"seed": 1025,
+			"song": "canon-in-d",
+			"spent": 18,
+			"stamps": 4,
+			"won": true
+		},
+		{
+			"contract": "sustain",
+			"distinct_arrangements": 5,
+			"exchanges": 1,
+			"final_coins": 19,
+			"final_focus": "",
+			"parts": [
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 12,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half"
+					],
+					"hand_before": [
+						"bass-roots",
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half"
+					],
+					"keys": [
+						"bass-roots"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 1,
+					"q": 2,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.1次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.1
+								],
+								"value": 1.0
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 1.0,
+								"id": "sustain",
+								"met": true,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.925000134855509,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "drums-fill",
+							"op": "play"
+						},
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 70,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-fill"
+					],
+					"met": false,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.710156314074993,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.538461538461538,
+						"onset_density": 2.4375,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 2,
+					"q": 3,
+					"score": 0,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.4375
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 0.704225352112676,
+								"id": "sustain",
+								"met": false,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 0.422535211267606
+							}
+						],
+						"events": [],
+						"fulfillment": 70,
+						"met": false,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.710156314074993,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.538461538461538,
+							"onset_density": 2.4375,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "展开",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 10,
+					"exchange": {},
+					"fulfillment": 0,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-half",
+						"drums-sync",
+						"bass-walking"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-half",
+						"drums-sync",
+						"bass-walking"
+					],
+					"keys": [
+						"bass-offbeat"
+					],
+					"met": false,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.337499842047691,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 1.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 3,
+					"q": 3,
+					"score": 0,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.1次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.1
+								],
+								"value": 1.0
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 0.0,
+								"id": "sustain",
+								"met": false,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 0.0
+							}
+						],
+						"events": [],
+						"fulfillment": 0,
+						"met": false,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.337499842047691,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 1.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 11,
+					"exchange": {
+						"card_id": "phrase-1",
+						"instrument": "bass",
+						"key": "bass-roots",
+						"outgoing_key": "drums-steady"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-half",
+						"drums-sync",
+						"bass-walking",
+						"bass-answer"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-half",
+						"drums-sync",
+						"bass-walking",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-roots",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0588235294117647,
+						"onset_density": 2.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 4,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.125
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 1.0,
+								"id": "sustain",
+								"met": true,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.925000134855509,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.0588235294117647,
+							"onset_density": 2.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 15,
+					"exchange": {},
+					"fulfillment": 70,
+					"hand_after_exchange": [
+						"drums-sync",
+						"bass-walking",
+						"bass-answer",
+						"drums-steady",
+						"drums-fill"
+					],
+					"hand_before": [
+						"drums-sync",
+						"bass-walking",
+						"bass-answer",
+						"drums-steady",
+						"drums-fill"
+					],
+					"keys": [
+						"bass-answer"
+					],
+					"met": false,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.443749956786633,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.333333333333333,
+						"onset_density": 0.75,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 5,
+					"q": 3,
+					"score": 0,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.1次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.1
+								],
+								"value": 0.75
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 0.704225352112676,
+								"id": "sustain",
+								"met": false,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 0.422535211267606
+							}
+						],
+						"events": [],
+						"fulfillment": 70,
+						"met": false,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.443749956786633,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.333333333333333,
+							"onset_density": 0.75,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "收束",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				}
+			],
+			"policy": "capacity_only",
+			"production_stamps": 2,
+			"purchases": [
+				{
+					"after_part": 1,
+					"cost": 10,
+					"id": "capacity"
+				},
+				{
+					"after_part": 2,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 3,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 4,
+					"cost": 0,
+					"id": "continue"
+				}
+			],
+			"seed": 1024,
+			"song": "canon-in-d",
+			"spent": 13,
+			"stamps": 2,
+			"won": false
+		},
+		{
+			"contract": "sustain",
+			"distinct_arrangements": 5,
+			"exchanges": 1,
+			"final_coins": 19,
+			"final_focus": "",
+			"parts": [
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 12,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-roots"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 1,
+					"q": 2,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.1次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.1
+								],
+								"value": 1.0
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 1.0,
+								"id": "sustain",
+								"met": true,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.925000134855509,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "drums-fill",
+							"op": "play"
+						},
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 70,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-half",
+						"bass-answer",
+						"drums-fill"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-half",
+						"bass-answer",
+						"drums-fill"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-fill"
+					],
+					"met": false,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.710156314074993,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.538461538461538,
+						"onset_density": 2.4375,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 2,
+					"q": 3,
+					"score": 0,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.4375
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 0.704225352112676,
+								"id": "sustain",
+								"met": false,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 0.422535211267606
+							}
+						],
+						"events": [],
+						"fulfillment": 70,
+						"met": false,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.710156314074993,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.538461538461538,
+							"onset_density": 2.4375,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "展开",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-offbeat",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 10,
+					"exchange": {},
+					"fulfillment": 0,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-half",
+						"drums-sync",
+						"bass-walking"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-half",
+						"drums-sync",
+						"bass-walking"
+					],
+					"keys": [
+						"bass-offbeat"
+					],
+					"met": false,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.337499842047691,
+						"non_drum_duration": 21.6,
+						"offpulse_ratio": 1.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 3,
+					"q": 3,
+					"score": 0,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.1次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.1
+								],
+								"value": 1.0
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 0.0,
+								"id": "sustain",
+								"met": false,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 0.0
+							}
+						],
+						"events": [],
+						"fulfillment": 0,
+						"met": false,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.337499842047691,
+							"non_drum_duration": 21.6,
+							"offpulse_ratio": 1.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.0
+						},
+						"phase_name": "收束",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 11,
+					"exchange": {
+						"card_id": "phrase-1",
+						"instrument": "bass",
+						"key": "bass-roots",
+						"outgoing_key": "drums-steady"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-half",
+						"drums-sync",
+						"bass-walking",
+						"bass-answer"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-half",
+						"drums-sync",
+						"bass-walking",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-roots",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0588235294117647,
+						"onset_density": 2.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 4,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.125
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 1.0,
+								"id": "sustain",
+								"met": true,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.925000134855509,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.0588235294117647,
+							"onset_density": 2.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 15,
+					"exchange": {},
+					"fulfillment": 70,
+					"hand_after_exchange": [
+						"drums-sync",
+						"bass-walking",
+						"bass-answer",
+						"drums-steady",
+						"bass-offbeat"
+					],
+					"hand_before": [
+						"drums-sync",
+						"bass-walking",
+						"bass-answer",
+						"drums-steady",
+						"bass-offbeat"
+					],
+					"keys": [
+						"bass-answer"
+					],
+					"met": false,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.443749956786633,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.333333333333333,
+						"onset_density": 0.75,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 5,
+					"q": 3,
+					"score": 0,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.1次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.1
+								],
+								"value": 0.75
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 0.704225352112676,
+								"id": "sustain",
+								"met": false,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 0.422535211267606
+							}
+						],
+						"events": [],
+						"fulfillment": 70,
+						"met": false,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.443749956786633,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.333333333333333,
+							"onset_density": 0.75,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "收束",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				}
+			],
+			"policy": "capacity_only",
+			"production_stamps": 2,
+			"purchases": [
+				{
+					"after_part": 1,
+					"cost": 10,
+					"id": "capacity"
+				},
+				{
+					"after_part": 2,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 3,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 4,
+					"cost": 0,
+					"id": "continue"
+				}
+			],
+			"seed": 1025,
+			"song": "canon-in-d",
+			"spent": 13,
+			"stamps": 2,
+			"won": false
+		},
+		{
+			"contract": "sustain",
+			"distinct_arrangements": 3,
+			"exchanges": 3,
+			"final_coins": 14,
+			"final_focus": "bass",
+			"parts": [
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 12,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half"
+					],
+					"hand_before": [
+						"bass-roots",
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half"
+					],
+					"keys": [
+						"bass-roots"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 1,
+					"q": 2,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.1次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.1
+								],
+								"value": 1.0
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 1.0,
+								"id": "sustain",
+								"met": true,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.925000134855509,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "drums-fill",
+							"op": "play"
+						},
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 70,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-fill",
+						"drums-half",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-fill"
+					],
+					"met": false,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.710156314074993,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.538461538461538,
+						"onset_density": 2.4375,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 2,
+					"q": 3,
+					"score": 0,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.4375
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 0.704225352112676,
+								"id": "sustain",
+								"met": false,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 0.422535211267606
+							}
+						],
+						"events": [],
+						"fulfillment": 70,
+						"met": false,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.710156314074993,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.538461538461538,
+							"onset_density": 2.4375,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "展开",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 2,
+					"exchange": {
+						"card_id": "phrase-7",
+						"instrument": "bass",
+						"key": "bass-roots",
+						"outgoing_key": "bass-offbeat"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"drums-sync",
+						"bass-walking"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-half",
+						"drums-sync",
+						"bass-walking"
+					],
+					"keys": [
+						"bass-roots"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 3,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.1次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.1
+								],
+								"value": 1.0
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 1.0,
+								"id": "sustain",
+								"met": true,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.925000134855509,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {
+						"card_id": "phrase-1",
+						"instrument": "bass",
+						"key": "bass-roots",
+						"outgoing_key": "drums-steady"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-half",
+						"drums-sync",
+						"bass-walking",
+						"bass-answer"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-half",
+						"drums-sync",
+						"bass-walking",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-roots",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0588235294117647,
+						"onset_density": 2.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 4,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.125
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 1.0,
+								"id": "sustain",
+								"met": true,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.925000134855509,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.0588235294117647,
+							"onset_density": 2.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 10,
+					"exchange": {
+						"card_id": "phrase-2",
+						"instrument": "bass",
+						"key": "bass-roots",
+						"outgoing_key": "drums-sync"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"bass-walking",
+						"bass-answer",
+						"bass-offbeat",
+						"drums-fill"
+					],
+					"hand_before": [
+						"drums-sync",
+						"bass-walking",
+						"bass-answer",
+						"bass-offbeat",
+						"drums-fill"
+					],
+					"keys": [
+						"bass-roots"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 5,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.1次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.1
+								],
+								"value": 1.0
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 1.0,
+								"id": "sustain",
+								"met": true,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.925000134855509,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				}
+			],
+			"policy": "capacity_focus",
+			"production_stamps": 4,
+			"purchases": [
+				{
+					"after_part": 1,
+					"cost": 10,
+					"id": "capacity"
+				},
+				{
+					"after_part": 2,
+					"cost": 8,
+					"id": "focus_bass"
+				},
+				{
+					"after_part": 3,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 4,
+					"cost": 0,
+					"id": "continue"
+				}
+			],
+			"seed": 1024,
+			"song": "canon-in-d",
+			"spent": 18,
+			"stamps": 4,
+			"won": true
+		},
+		{
+			"contract": "sustain",
+			"distinct_arrangements": 3,
+			"exchanges": 3,
+			"final_coins": 14,
+			"final_focus": "bass",
+			"parts": [
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 12,
+					"exchange": {},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"bass-answer"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-roots"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 1,
+					"q": 2,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.1次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.1
+								],
+								"value": 1.0
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 1.0,
+								"id": "sustain",
+								"met": true,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.925000134855509,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "drums-fill",
+							"op": "play"
+						},
+						{
+							"key": "bass-answer",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {},
+					"fulfillment": 70,
+					"hand_after_exchange": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-half",
+						"bass-answer",
+						"drums-fill"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-half",
+						"bass-answer",
+						"drums-fill"
+					],
+					"keys": [
+						"bass-answer",
+						"drums-fill"
+					],
+					"met": false,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.710156314074993,
+						"non_drum_duration": 28.4,
+						"offpulse_ratio": 0.538461538461538,
+						"onset_density": 2.4375,
+						"pulse_count": 16.0,
+						"sustain_ratio": 0.422535211267606
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 2,
+					"q": 3,
+					"score": 0,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.4375
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 0.704225352112676,
+								"id": "sustain",
+								"met": false,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 0.422535211267606
+							}
+						],
+						"events": [],
+						"fulfillment": 70,
+						"met": false,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.710156314074993,
+							"non_drum_duration": 28.4,
+							"offpulse_ratio": 0.538461538461538,
+							"onset_density": 2.4375,
+							"pulse_count": 16.0,
+							"sustain_ratio": 0.422535211267606
+						},
+						"phase_name": "展开",
+						"score": 0,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 2,
+					"exchange": {
+						"card_id": "phrase-7",
+						"instrument": "bass",
+						"key": "bass-roots",
+						"outgoing_key": "bass-offbeat"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-steady",
+						"drums-half",
+						"drums-sync",
+						"bass-walking"
+					],
+					"hand_before": [
+						"bass-offbeat",
+						"drums-steady",
+						"drums-half",
+						"drums-sync",
+						"bass-walking"
+					],
+					"keys": [
+						"bass-roots"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 3,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.1次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.1
+								],
+								"value": 1.0
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 1.0,
+								"id": "sustain",
+								"met": true,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.925000134855509,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						},
+						{
+							"key": "drums-half",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 6,
+					"exchange": {
+						"card_id": "phrase-1",
+						"instrument": "bass",
+						"key": "bass-roots",
+						"outgoing_key": "drums-steady"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"drums-half",
+						"drums-sync",
+						"bass-walking",
+						"bass-answer"
+					],
+					"hand_before": [
+						"drums-steady",
+						"drums-half",
+						"drums-sync",
+						"bass-walking",
+						"bass-answer"
+					],
+					"keys": [
+						"bass-roots",
+						"drums-half"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 2,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0588235294117647,
+						"onset_density": 2.125,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 4,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 2,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "展开：每个主要拍点平均1.5至2.5次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									1.5,
+									2.5
+								],
+								"value": 2.125
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 1.0,
+								"id": "sustain",
+								"met": true,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 2,
+							"coverage_ratio": 0.925000134855509,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.0588235294117647,
+							"onset_density": 2.125,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "展开",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				},
+				{
+					"actions": [
+						{
+							"key": "bass-roots",
+							"op": "play"
+						}
+					],
+					"coins_before_record": 10,
+					"exchange": {
+						"card_id": "phrase-2",
+						"instrument": "bass",
+						"key": "bass-roots",
+						"outgoing_key": "drums-sync"
+					},
+					"fulfillment": 100,
+					"hand_after_exchange": [
+						"bass-roots",
+						"bass-walking",
+						"bass-answer",
+						"bass-offbeat",
+						"drums-steady"
+					],
+					"hand_before": [
+						"drums-sync",
+						"bass-walking",
+						"bass-answer",
+						"bass-offbeat",
+						"drums-steady"
+					],
+					"keys": [
+						"bass-roots"
+					],
+					"met": true,
+					"metrics": {
+						"active_count": 1,
+						"coverage_ratio": 0.925000134855509,
+						"non_drum_duration": 59.2,
+						"offpulse_ratio": 0.0,
+						"onset_density": 1.0,
+						"pulse_count": 16.0,
+						"sustain_ratio": 1.0
+					},
+					"owned": [
+						"drums",
+						"bass"
+					],
+					"part": 5,
+					"q": 3,
+					"score": 1,
+					"tail_count": 0,
+					"two_slot_best": {
+						"active_count": 1,
+						"base": 0,
+						"bonuses": [],
+						"commission_id": "sustain",
+						"criteria": [
+							{
+								"description": "收束：每个主要拍点平均0.25至1.1次起音",
+								"fit": 1.0,
+								"id": "density",
+								"met": true,
+								"name": "起音疏密",
+								"relation": "range",
+								"target": [
+									0.25,
+									1.1
+								],
+								"value": 1.0
+							},
+							{
+								"description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+								"fit": 1.0,
+								"id": "sustain",
+								"met": true,
+								"name": "长音支撑",
+								"relation": "min",
+								"target": 0.6,
+								"value": 1.0
+							}
+						],
+						"events": [],
+						"fulfillment": 100,
+						"met": true,
+						"metrics": {
+							"active_count": 1,
+							"coverage_ratio": 0.925000134855509,
+							"non_drum_duration": 59.2,
+							"offpulse_ratio": 0.0,
+							"onset_density": 1.0,
+							"pulse_count": 16.0,
+							"sustain_ratio": 1.0
+						},
+						"phase_name": "收束",
+						"score": 1,
+						"session_rules_version": 2
+					}
+				}
+			],
+			"policy": "capacity_focus",
+			"production_stamps": 4,
+			"purchases": [
+				{
+					"after_part": 1,
+					"cost": 10,
+					"id": "capacity"
+				},
+				{
+					"after_part": 2,
+					"cost": 8,
+					"id": "focus_bass"
+				},
+				{
+					"after_part": 3,
+					"cost": 0,
+					"id": "continue"
+				},
+				{
+					"after_part": 4,
+					"cost": 0,
+					"id": "continue"
+				}
+			],
+			"seed": 1025,
+			"song": "canon-in-d",
+			"spent": 18,
+			"stamps": 4,
+			"won": true
+		}
+	],
+	"rules_revision": 2,
+	"scope": "Real production ArrangementRun v3 transitions and JSON restores; bounded informed policies, not global optimum, UI, audio or real-player evidence.",
+	"seeds_per_song_contract_policy": 2,
+	"tails_enabled": true
+}

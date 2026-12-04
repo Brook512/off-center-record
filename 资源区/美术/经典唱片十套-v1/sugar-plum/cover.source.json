@@ -1,0 +1,12 @@
+{
+  "slug": "sugar-plum",
+  "asset": "cover",
+  "mode": "builtin-image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a23b91-99df-75d1-b806-0a55e2ce62ec\\exec-25f6aa14-1317-4d75-9851-1d2d94757afd.png",
+  "bytes": 3045044,
+  "height": 1254,
+  "width": 1254,
+  "upscaled": false,
+  "reference": "../canon-in-d/cover.png",
+  "visual_review": "passed: paper sugar crystal and coherent miniature music box, no typography"
+}

@@ -1,0 +1,10 @@
+{
+  "file": "album-snow.png",
+  "source": "D:/CodexData/home/generated_images/01a230e6-9983-7852-a132-5bb487b8ebd2/exec-01851a8e-7a50-436b-9736-e61fe09df262.png",
+  "tool": "built-in image_gen",
+  "requestedNativeResolution": "2048x2048",
+  "actualWidth": 1254,
+  "actualHeight": 1254,
+  "upscaled": false,
+  "prompt": "album-snow.prompt.txt"
+}

@@ -1,0 +1,4562 @@
+{
+  "schema": "rainy-night/rule-simulation/v1",
+  "date": "2026-12-03",
+  "evidenceType": "代码规则模拟，非玩家游玩，非音频听感评测",
+  "buildVersion": "rainy-playtest-1.0.0",
+  "songId": "rain-night-walk",
+  "sourceHashes": {
+    "game.js": "629479b450cfd02bc55745ca956b3a030cdf3ffcae90facbabc985b895f19897",
+    "content.js": "f70d7bc00bfad8bc85eea12be11c9c637faeac1d1d15e0cd0b92e711ce395dcc",
+    "score.js": "8631c437c2ce22aed607a8a5bbc0f175ef15e5448578b7c8e4faa39b403afc35"
+  },
+  "assumptions": {
+    "seeds": {
+      "first": 1,
+      "last": 250
+    },
+    "growthPriority": [
+      "keys",
+      "capacity",
+      "space"
+    ],
+    "holdOrDiscardUsed": false,
+    "audioListening": false,
+    "greedyLookahead": "immediate section score only; no cross-section planning"
+  },
+  "interpretation": "填轨优先策略无需试听、比较即时评分或理解搭配即可在此样本中大多达标；反映900分基础门槛较宽松，不证明真人胜率或音乐好听。",
+  "results": [
+    {
+      "policy": "deterministic-combination",
+      "runCount": 250,
+      "wins": 28,
+      "winRate": 0.112,
+      "mean": 842,
+      "min": 710,
+      "max": 957,
+      "runs": [
+        {
+          "seed": 1,
+          "score": 774,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 2,
+          "score": 891,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 3,
+          "score": 803,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 4,
+          "score": 751,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 5,
+          "score": 821,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 6,
+          "score": 882,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 7,
+          "score": 884,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 8,
+          "score": 922,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 9,
+          "score": 846,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 10,
+          "score": 895,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 11,
+          "score": 860,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 12,
+          "score": 846,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 13,
+          "score": 868,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 14,
+          "score": 836,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 15,
+          "score": 813,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 16,
+          "score": 790,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 17,
+          "score": 850,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 18,
+          "score": 885,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 19,
+          "score": 850,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 20,
+          "score": 758,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 21,
+          "score": 856,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 22,
+          "score": 844,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 23,
+          "score": 804,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 24,
+          "score": 850,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 25,
+          "score": 811,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 26,
+          "score": 830,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 27,
+          "score": 929,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 28,
+          "score": 774,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 29,
+          "score": 860,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 30,
+          "score": 799,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 31,
+          "score": 819,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 32,
+          "score": 826,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 33,
+          "score": 777,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 34,
+          "score": 748,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 35,
+          "score": 866,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 36,
+          "score": 847,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 37,
+          "score": 832,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 38,
+          "score": 776,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 39,
+          "score": 955,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 40,
+          "score": 876,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 41,
+          "score": 861,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 42,
+          "score": 780,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 43,
+          "score": 810,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 44,
+          "score": 821,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 45,
+          "score": 942,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 46,
+          "score": 787,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 47,
+          "score": 798,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 48,
+          "score": 855,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 49,
+          "score": 879,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 50,
+          "score": 809,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 51,
+          "score": 870,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 52,
+          "score": 830,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 53,
+          "score": 879,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 54,
+          "score": 837,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 55,
+          "score": 816,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 56,
+          "score": 820,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 57,
+          "score": 892,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 58,
+          "score": 866,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 59,
+          "score": 797,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 60,
+          "score": 803,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 61,
+          "score": 856,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 62,
+          "score": 786,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 63,
+          "score": 843,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 64,
+          "score": 827,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 65,
+          "score": 855,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 66,
+          "score": 915,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 67,
+          "score": 840,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 68,
+          "score": 833,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 69,
+          "score": 841,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 70,
+          "score": 852,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 71,
+          "score": 857,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 72,
+          "score": 903,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 73,
+          "score": 934,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 74,
+          "score": 811,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 75,
+          "score": 843,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 76,
+          "score": 885,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 77,
+          "score": 806,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 78,
+          "score": 878,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 79,
+          "score": 817,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 80,
+          "score": 810,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 81,
+          "score": 823,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 82,
+          "score": 925,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 83,
+          "score": 825,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 84,
+          "score": 819,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 85,
+          "score": 831,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 86,
+          "score": 829,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 87,
+          "score": 845,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 88,
+          "score": 789,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 89,
+          "score": 794,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 90,
+          "score": 896,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 91,
+          "score": 847,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 92,
+          "score": 827,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 93,
+          "score": 922,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 94,
+          "score": 765,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 95,
+          "score": 807,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 96,
+          "score": 864,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 97,
+          "score": 781,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 98,
+          "score": 878,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 99,
+          "score": 779,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 100,
+          "score": 866,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 101,
+          "score": 857,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 102,
+          "score": 840,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 103,
+          "score": 867,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 104,
+          "score": 866,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 105,
+          "score": 829,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 106,
+          "score": 902,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 107,
+          "score": 825,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 108,
+          "score": 910,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 109,
+          "score": 893,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 110,
+          "score": 749,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 111,
+          "score": 851,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 112,
+          "score": 957,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 113,
+          "score": 787,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 114,
+          "score": 879,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 115,
+          "score": 918,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 116,
+          "score": 830,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 117,
+          "score": 833,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 118,
+          "score": 710,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 119,
+          "score": 816,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 120,
+          "score": 799,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 121,
+          "score": 884,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 122,
+          "score": 746,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 123,
+          "score": 785,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 124,
+          "score": 823,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 125,
+          "score": 908,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 126,
+          "score": 741,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 127,
+          "score": 887,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 128,
+          "score": 907,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 129,
+          "score": 847,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 130,
+          "score": 932,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 131,
+          "score": 803,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 132,
+          "score": 778,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 133,
+          "score": 849,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 134,
+          "score": 854,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 135,
+          "score": 815,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 136,
+          "score": 812,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 137,
+          "score": 879,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 138,
+          "score": 864,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 139,
+          "score": 856,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 140,
+          "score": 841,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 141,
+          "score": 863,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 142,
+          "score": 852,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 143,
+          "score": 882,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 144,
+          "score": 781,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 145,
+          "score": 755,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 146,
+          "score": 818,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 147,
+          "score": 867,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 148,
+          "score": 855,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 149,
+          "score": 909,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 150,
+          "score": 885,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 151,
+          "score": 912,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 152,
+          "score": 800,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 153,
+          "score": 835,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 154,
+          "score": 891,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 155,
+          "score": 814,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 156,
+          "score": 854,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 157,
+          "score": 890,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 158,
+          "score": 781,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 159,
+          "score": 898,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 160,
+          "score": 853,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 161,
+          "score": 833,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 162,
+          "score": 822,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 163,
+          "score": 852,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 164,
+          "score": 840,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 165,
+          "score": 840,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 166,
+          "score": 846,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 167,
+          "score": 820,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 168,
+          "score": 864,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 169,
+          "score": 784,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 170,
+          "score": 840,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 171,
+          "score": 809,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 172,
+          "score": 890,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 173,
+          "score": 792,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 174,
+          "score": 783,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 175,
+          "score": 859,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 176,
+          "score": 850,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 177,
+          "score": 864,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 178,
+          "score": 881,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 179,
+          "score": 803,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 180,
+          "score": 807,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 181,
+          "score": 792,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 182,
+          "score": 860,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 183,
+          "score": 806,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 184,
+          "score": 803,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 185,
+          "score": 875,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 186,
+          "score": 863,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 187,
+          "score": 836,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 188,
+          "score": 856,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 189,
+          "score": 923,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 190,
+          "score": 784,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 191,
+          "score": 846,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 192,
+          "score": 809,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 193,
+          "score": 833,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 194,
+          "score": 882,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 195,
+          "score": 899,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 196,
+          "score": 840,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 197,
+          "score": 890,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 198,
+          "score": 842,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 199,
+          "score": 844,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 200,
+          "score": 855,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 201,
+          "score": 873,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 202,
+          "score": 805,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 203,
+          "score": 821,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 204,
+          "score": 866,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 205,
+          "score": 819,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 206,
+          "score": 869,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 207,
+          "score": 806,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 208,
+          "score": 864,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 209,
+          "score": 753,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 210,
+          "score": 869,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 211,
+          "score": 828,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 212,
+          "score": 749,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 213,
+          "score": 765,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 214,
+          "score": 872,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 215,
+          "score": 921,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 216,
+          "score": 885,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 217,
+          "score": 810,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 218,
+          "score": 845,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 219,
+          "score": 927,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 220,
+          "score": 744,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 221,
+          "score": 911,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 222,
+          "score": 914,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 223,
+          "score": 897,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 224,
+          "score": 822,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 225,
+          "score": 833,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 226,
+          "score": 795,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 227,
+          "score": 821,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 228,
+          "score": 798,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 229,
+          "score": 894,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 230,
+          "score": 714,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 231,
+          "score": 938,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 232,
+          "score": 888,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 233,
+          "score": 838,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 234,
+          "score": 934,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 235,
+          "score": 830,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 236,
+          "score": 896,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 237,
+          "score": 865,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 238,
+          "score": 933,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 239,
+          "score": 733,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 240,
+          "score": 869,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 241,
+          "score": 801,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 242,
+          "score": 804,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 243,
+          "score": 854,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 244,
+          "score": 870,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 245,
+          "score": 830,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 246,
+          "score": 765,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 247,
+          "score": 913,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 248,
+          "score": 857,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 249,
+          "score": 943,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 250,
+          "score": 791,
+          "target": 900,
+          "won": false
+        }
+      ]
+    },
+    {
+      "policy": "fill-first",
+      "runCount": 250,
+      "wins": 245,
+      "winRate": 0.98,
+      "mean": 951,
+      "min": 873,
+      "max": 1014,
+      "runs": [
+        {
+          "seed": 1,
+          "score": 941,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 2,
+          "score": 951,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 3,
+          "score": 939,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 4,
+          "score": 961,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 5,
+          "score": 928,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 6,
+          "score": 919,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 7,
+          "score": 950,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 8,
+          "score": 919,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 9,
+          "score": 981,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 10,
+          "score": 1014,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 11,
+          "score": 947,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 12,
+          "score": 971,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 13,
+          "score": 959,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 14,
+          "score": 956,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 15,
+          "score": 969,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 16,
+          "score": 946,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 17,
+          "score": 959,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 18,
+          "score": 933,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 19,
+          "score": 969,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 20,
+          "score": 926,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 21,
+          "score": 920,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 22,
+          "score": 948,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 23,
+          "score": 942,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 24,
+          "score": 985,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 25,
+          "score": 946,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 26,
+          "score": 902,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 27,
+          "score": 907,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 28,
+          "score": 961,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 29,
+          "score": 938,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 30,
+          "score": 976,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 31,
+          "score": 901,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 32,
+          "score": 941,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 33,
+          "score": 930,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 34,
+          "score": 941,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 35,
+          "score": 957,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 36,
+          "score": 981,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 37,
+          "score": 974,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 38,
+          "score": 1003,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 39,
+          "score": 978,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 40,
+          "score": 969,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 41,
+          "score": 941,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 42,
+          "score": 962,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 43,
+          "score": 968,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 44,
+          "score": 903,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 45,
+          "score": 984,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 46,
+          "score": 903,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 47,
+          "score": 908,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 48,
+          "score": 954,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 49,
+          "score": 941,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 50,
+          "score": 940,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 51,
+          "score": 973,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 52,
+          "score": 975,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 53,
+          "score": 909,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 54,
+          "score": 988,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 55,
+          "score": 938,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 56,
+          "score": 983,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 57,
+          "score": 952,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 58,
+          "score": 943,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 59,
+          "score": 953,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 60,
+          "score": 940,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 61,
+          "score": 892,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 62,
+          "score": 956,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 63,
+          "score": 952,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 64,
+          "score": 944,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 65,
+          "score": 956,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 66,
+          "score": 930,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 67,
+          "score": 934,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 68,
+          "score": 923,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 69,
+          "score": 945,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 70,
+          "score": 967,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 71,
+          "score": 951,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 72,
+          "score": 959,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 73,
+          "score": 925,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 74,
+          "score": 934,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 75,
+          "score": 912,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 76,
+          "score": 960,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 77,
+          "score": 956,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 78,
+          "score": 944,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 79,
+          "score": 946,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 80,
+          "score": 911,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 81,
+          "score": 919,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 82,
+          "score": 955,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 83,
+          "score": 905,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 84,
+          "score": 934,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 85,
+          "score": 971,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 86,
+          "score": 956,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 87,
+          "score": 961,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 88,
+          "score": 948,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 89,
+          "score": 965,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 90,
+          "score": 904,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 91,
+          "score": 952,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 92,
+          "score": 979,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 93,
+          "score": 963,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 94,
+          "score": 986,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 95,
+          "score": 942,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 96,
+          "score": 938,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 97,
+          "score": 962,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 98,
+          "score": 939,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 99,
+          "score": 938,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 100,
+          "score": 985,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 101,
+          "score": 951,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 102,
+          "score": 950,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 103,
+          "score": 941,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 104,
+          "score": 980,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 105,
+          "score": 988,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 106,
+          "score": 937,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 107,
+          "score": 939,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 108,
+          "score": 954,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 109,
+          "score": 930,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 110,
+          "score": 966,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 111,
+          "score": 992,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 112,
+          "score": 974,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 113,
+          "score": 963,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 114,
+          "score": 959,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 115,
+          "score": 997,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 116,
+          "score": 941,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 117,
+          "score": 981,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 118,
+          "score": 957,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 119,
+          "score": 963,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 120,
+          "score": 955,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 121,
+          "score": 971,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 122,
+          "score": 905,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 123,
+          "score": 964,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 124,
+          "score": 932,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 125,
+          "score": 995,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 126,
+          "score": 898,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 127,
+          "score": 970,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 128,
+          "score": 970,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 129,
+          "score": 945,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 130,
+          "score": 994,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 131,
+          "score": 958,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 132,
+          "score": 953,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 133,
+          "score": 959,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 134,
+          "score": 946,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 135,
+          "score": 957,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 136,
+          "score": 941,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 137,
+          "score": 931,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 138,
+          "score": 928,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 139,
+          "score": 994,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 140,
+          "score": 977,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 141,
+          "score": 966,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 142,
+          "score": 927,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 143,
+          "score": 907,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 144,
+          "score": 934,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 145,
+          "score": 939,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 146,
+          "score": 990,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 147,
+          "score": 978,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 148,
+          "score": 958,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 149,
+          "score": 960,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 150,
+          "score": 927,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 151,
+          "score": 933,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 152,
+          "score": 908,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 153,
+          "score": 931,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 154,
+          "score": 939,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 155,
+          "score": 982,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 156,
+          "score": 962,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 157,
+          "score": 908,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 158,
+          "score": 975,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 159,
+          "score": 980,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 160,
+          "score": 972,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 161,
+          "score": 941,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 162,
+          "score": 977,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 163,
+          "score": 997,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 164,
+          "score": 921,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 165,
+          "score": 955,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 166,
+          "score": 932,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 167,
+          "score": 873,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 168,
+          "score": 963,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 169,
+          "score": 978,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 170,
+          "score": 951,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 171,
+          "score": 950,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 172,
+          "score": 962,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 173,
+          "score": 951,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 174,
+          "score": 979,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 175,
+          "score": 915,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 176,
+          "score": 983,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 177,
+          "score": 942,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 178,
+          "score": 964,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 179,
+          "score": 944,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 180,
+          "score": 919,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 181,
+          "score": 984,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 182,
+          "score": 950,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 183,
+          "score": 937,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 184,
+          "score": 964,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 185,
+          "score": 947,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 186,
+          "score": 914,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 187,
+          "score": 926,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 188,
+          "score": 881,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 189,
+          "score": 962,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 190,
+          "score": 960,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 191,
+          "score": 914,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 192,
+          "score": 948,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 193,
+          "score": 926,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 194,
+          "score": 917,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 195,
+          "score": 946,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 196,
+          "score": 1001,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 197,
+          "score": 936,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 198,
+          "score": 1000,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 199,
+          "score": 941,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 200,
+          "score": 951,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 201,
+          "score": 978,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 202,
+          "score": 960,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 203,
+          "score": 963,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 204,
+          "score": 941,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 205,
+          "score": 963,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 206,
+          "score": 934,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 207,
+          "score": 950,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 208,
+          "score": 963,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 209,
+          "score": 964,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 210,
+          "score": 904,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 211,
+          "score": 979,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 212,
+          "score": 944,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 213,
+          "score": 997,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 214,
+          "score": 959,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 215,
+          "score": 997,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 216,
+          "score": 967,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 217,
+          "score": 966,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 218,
+          "score": 1001,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 219,
+          "score": 950,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 220,
+          "score": 933,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 221,
+          "score": 920,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 222,
+          "score": 962,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 223,
+          "score": 956,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 224,
+          "score": 962,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 225,
+          "score": 989,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 226,
+          "score": 962,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 227,
+          "score": 983,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 228,
+          "score": 1003,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 229,
+          "score": 937,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 230,
+          "score": 909,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 231,
+          "score": 1011,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 232,
+          "score": 931,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 233,
+          "score": 943,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 234,
+          "score": 961,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 235,
+          "score": 908,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 236,
+          "score": 928,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 237,
+          "score": 959,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 238,
+          "score": 980,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 239,
+          "score": 881,
+          "target": 900,
+          "won": false
+        },
+        {
+          "seed": 240,
+          "score": 955,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 241,
+          "score": 906,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 242,
+          "score": 939,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 243,
+          "score": 973,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 244,
+          "score": 917,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 245,
+          "score": 956,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 246,
+          "score": 937,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 247,
+          "score": 956,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 248,
+          "score": 994,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 249,
+          "score": 943,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 250,
+          "score": 991,
+          "target": 900,
+          "won": true
+        }
+      ]
+    },
+    {
+      "policy": "greedy-immediate",
+      "runCount": 250,
+      "wins": 250,
+      "winRate": 1,
+      "mean": 985,
+      "min": 914,
+      "max": 1044,
+      "runs": [
+        {
+          "seed": 1,
+          "score": 953,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 2,
+          "score": 955,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 3,
+          "score": 993,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 4,
+          "score": 984,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 5,
+          "score": 953,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 6,
+          "score": 999,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 7,
+          "score": 973,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 8,
+          "score": 988,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 9,
+          "score": 1034,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 10,
+          "score": 1014,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 11,
+          "score": 1001,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 12,
+          "score": 985,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 13,
+          "score": 992,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 14,
+          "score": 996,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 15,
+          "score": 958,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 16,
+          "score": 996,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 17,
+          "score": 989,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 18,
+          "score": 1028,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 19,
+          "score": 992,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 20,
+          "score": 987,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 21,
+          "score": 967,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 22,
+          "score": 998,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 23,
+          "score": 961,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 24,
+          "score": 1004,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 25,
+          "score": 1000,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 26,
+          "score": 977,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 27,
+          "score": 984,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 28,
+          "score": 999,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 29,
+          "score": 983,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 30,
+          "score": 1005,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 31,
+          "score": 973,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 32,
+          "score": 957,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 33,
+          "score": 985,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 34,
+          "score": 983,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 35,
+          "score": 991,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 36,
+          "score": 996,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 37,
+          "score": 987,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 38,
+          "score": 992,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 39,
+          "score": 990,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 40,
+          "score": 993,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 41,
+          "score": 993,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 42,
+          "score": 985,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 43,
+          "score": 967,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 44,
+          "score": 1032,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 45,
+          "score": 989,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 46,
+          "score": 969,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 47,
+          "score": 967,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 48,
+          "score": 1009,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 49,
+          "score": 957,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 50,
+          "score": 1003,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 51,
+          "score": 1004,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 52,
+          "score": 1038,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 53,
+          "score": 979,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 54,
+          "score": 986,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 55,
+          "score": 986,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 56,
+          "score": 969,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 57,
+          "score": 990,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 58,
+          "score": 933,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 59,
+          "score": 989,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 60,
+          "score": 996,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 61,
+          "score": 958,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 62,
+          "score": 991,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 63,
+          "score": 971,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 64,
+          "score": 991,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 65,
+          "score": 978,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 66,
+          "score": 1009,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 67,
+          "score": 981,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 68,
+          "score": 1023,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 69,
+          "score": 1013,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 70,
+          "score": 977,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 71,
+          "score": 984,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 72,
+          "score": 988,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 73,
+          "score": 1002,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 74,
+          "score": 970,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 75,
+          "score": 1001,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 76,
+          "score": 967,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 77,
+          "score": 967,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 78,
+          "score": 1020,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 79,
+          "score": 1004,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 80,
+          "score": 989,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 81,
+          "score": 1034,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 82,
+          "score": 970,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 83,
+          "score": 988,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 84,
+          "score": 983,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 85,
+          "score": 1021,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 86,
+          "score": 991,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 87,
+          "score": 990,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 88,
+          "score": 981,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 89,
+          "score": 980,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 90,
+          "score": 986,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 91,
+          "score": 973,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 92,
+          "score": 960,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 93,
+          "score": 970,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 94,
+          "score": 989,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 95,
+          "score": 971,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 96,
+          "score": 994,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 97,
+          "score": 963,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 98,
+          "score": 974,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 99,
+          "score": 974,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 100,
+          "score": 990,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 101,
+          "score": 993,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 102,
+          "score": 962,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 103,
+          "score": 974,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 104,
+          "score": 998,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 105,
+          "score": 995,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 106,
+          "score": 983,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 107,
+          "score": 947,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 108,
+          "score": 979,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 109,
+          "score": 999,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 110,
+          "score": 1019,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 111,
+          "score": 997,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 112,
+          "score": 997,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 113,
+          "score": 984,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 114,
+          "score": 925,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 115,
+          "score": 1014,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 116,
+          "score": 991,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 117,
+          "score": 987,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 118,
+          "score": 977,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 119,
+          "score": 954,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 120,
+          "score": 988,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 121,
+          "score": 983,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 122,
+          "score": 960,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 123,
+          "score": 941,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 124,
+          "score": 1029,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 125,
+          "score": 978,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 126,
+          "score": 974,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 127,
+          "score": 1005,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 128,
+          "score": 955,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 129,
+          "score": 930,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 130,
+          "score": 1008,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 131,
+          "score": 970,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 132,
+          "score": 987,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 133,
+          "score": 959,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 134,
+          "score": 954,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 135,
+          "score": 979,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 136,
+          "score": 1036,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 137,
+          "score": 962,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 138,
+          "score": 1008,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 139,
+          "score": 976,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 140,
+          "score": 988,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 141,
+          "score": 1005,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 142,
+          "score": 987,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 143,
+          "score": 988,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 144,
+          "score": 965,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 145,
+          "score": 988,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 146,
+          "score": 1008,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 147,
+          "score": 1002,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 148,
+          "score": 1000,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 149,
+          "score": 996,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 150,
+          "score": 976,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 151,
+          "score": 999,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 152,
+          "score": 1044,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 153,
+          "score": 961,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 154,
+          "score": 1004,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 155,
+          "score": 1012,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 156,
+          "score": 985,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 157,
+          "score": 970,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 158,
+          "score": 994,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 159,
+          "score": 1004,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 160,
+          "score": 1004,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 161,
+          "score": 995,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 162,
+          "score": 998,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 163,
+          "score": 993,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 164,
+          "score": 960,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 165,
+          "score": 971,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 166,
+          "score": 989,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 167,
+          "score": 953,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 168,
+          "score": 957,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 169,
+          "score": 996,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 170,
+          "score": 1019,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 171,
+          "score": 966,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 172,
+          "score": 973,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 173,
+          "score": 986,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 174,
+          "score": 1005,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 175,
+          "score": 1013,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 176,
+          "score": 972,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 177,
+          "score": 969,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 178,
+          "score": 1013,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 179,
+          "score": 974,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 180,
+          "score": 977,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 181,
+          "score": 1022,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 182,
+          "score": 961,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 183,
+          "score": 938,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 184,
+          "score": 1009,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 185,
+          "score": 1004,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 186,
+          "score": 979,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 187,
+          "score": 990,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 188,
+          "score": 914,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 189,
+          "score": 971,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 190,
+          "score": 989,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 191,
+          "score": 973,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 192,
+          "score": 992,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 193,
+          "score": 1001,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 194,
+          "score": 957,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 195,
+          "score": 971,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 196,
+          "score": 975,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 197,
+          "score": 969,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 198,
+          "score": 1011,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 199,
+          "score": 998,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 200,
+          "score": 956,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 201,
+          "score": 996,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 202,
+          "score": 954,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 203,
+          "score": 1001,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 204,
+          "score": 978,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 205,
+          "score": 971,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 206,
+          "score": 968,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 207,
+          "score": 974,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 208,
+          "score": 972,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 209,
+          "score": 958,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 210,
+          "score": 999,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 211,
+          "score": 966,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 212,
+          "score": 1010,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 213,
+          "score": 1006,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 214,
+          "score": 1002,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 215,
+          "score": 991,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 216,
+          "score": 993,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 217,
+          "score": 976,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 218,
+          "score": 969,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 219,
+          "score": 1016,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 220,
+          "score": 961,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 221,
+          "score": 951,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 222,
+          "score": 956,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 223,
+          "score": 959,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 224,
+          "score": 1019,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 225,
+          "score": 994,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 226,
+          "score": 971,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 227,
+          "score": 972,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 228,
+          "score": 1013,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 229,
+          "score": 947,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 230,
+          "score": 980,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 231,
+          "score": 955,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 232,
+          "score": 967,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 233,
+          "score": 991,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 234,
+          "score": 975,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 235,
+          "score": 1030,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 236,
+          "score": 979,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 237,
+          "score": 954,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 238,
+          "score": 1012,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 239,
+          "score": 926,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 240,
+          "score": 1002,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 241,
+          "score": 1007,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 242,
+          "score": 983,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 243,
+          "score": 995,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 244,
+          "score": 991,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 245,
+          "score": 986,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 246,
+          "score": 1004,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 247,
+          "score": 1002,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 248,
+          "score": 977,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 249,
+          "score": 955,
+          "target": 900,
+          "won": true
+        },
+        {
+          "seed": 250,
+          "score": 973,
+          "target": 900,
+          "won": true
+        }
+      ]
+    }
+  ]
+}

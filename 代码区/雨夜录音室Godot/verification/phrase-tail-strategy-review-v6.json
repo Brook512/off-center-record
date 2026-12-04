@@ -1,0 +1,5858 @@
+{
+  "scope": "Production chosen actions and per-part JSON restore, with read-only candidate evaluation. Local witnesses compare all legal two-slot layouts of exactly the same post-exchange hand. Whole-run same seeds diverge in later hands because selected cards are consumed; neither comparison certifies global optimum or human fun.",
+  "enabled_runs": 396,
+  "disabled_runs": 132,
+  "supplemental_focus_only_runs": 66,
+  "total_runs": 594,
+  "failures": [],
+  "source_changed_after_run": [],
+  "enabled_aggregate": {
+    "groove/capacity_focus": {
+      "exchanges": 4,
+      "runs": 22,
+      "spent": 396,
+      "stamps": 109,
+      "wins": 22
+    },
+    "groove/capacity_only": {
+      "exchanges": 4,
+      "runs": 22,
+      "spent": 232,
+      "stamps": 110,
+      "wins": 22
+    },
+    "groove/cash_fit": {
+      "exchanges": 16,
+      "runs": 22,
+      "spent": 48,
+      "stamps": 110,
+      "wins": 22
+    },
+    "groove/focus_fit": {
+      "exchanges": 3,
+      "runs": 22,
+      "spent": 440,
+      "stamps": 103,
+      "wins": 22
+    },
+    "groove/keys_only": {
+      "exchanges": 13,
+      "runs": 22,
+      "spent": 303,
+      "stamps": 110,
+      "wins": 22
+    },
+    "groove/wide_fit": {
+      "exchanges": 0,
+      "runs": 22,
+      "spent": 484,
+      "stamps": 100,
+      "wins": 22
+    },
+    "space/capacity_focus": {
+      "exchanges": 50,
+      "runs": 22,
+      "spent": 399,
+      "stamps": 110,
+      "wins": 22
+    },
+    "space/capacity_only": {
+      "exchanges": 28,
+      "runs": 22,
+      "spent": 304,
+      "stamps": 88,
+      "wins": 22
+    },
+    "space/cash_fit": {
+      "exchanges": 30,
+      "runs": 22,
+      "spent": 90,
+      "stamps": 88,
+      "wins": 22
+    },
+    "space/focus_fit": {
+      "exchanges": 51,
+      "runs": 22,
+      "spent": 446,
+      "stamps": 109,
+      "wins": 22
+    },
+    "space/keys_only": {
+      "exchanges": 32,
+      "runs": 22,
+      "spent": 360,
+      "stamps": 90,
+      "wins": 22
+    },
+    "space/wide_fit": {
+      "exchanges": 10,
+      "runs": 22,
+      "spent": 514,
+      "stamps": 79,
+      "wins": 12
+    },
+    "sustain/capacity_focus": {
+      "exchanges": 63,
+      "runs": 22,
+      "spent": 402,
+      "stamps": 88,
+      "wins": 22
+    },
+    "sustain/capacity_only": {
+      "exchanges": 23,
+      "runs": 22,
+      "spent": 289,
+      "stamps": 48,
+      "wins": 2
+    },
+    "sustain/cash_fit": {
+      "exchanges": 24,
+      "runs": 22,
+      "spent": 72,
+      "stamps": 48,
+      "wins": 2
+    },
+    "sustain/focus_fit": {
+      "exchanges": 78,
+      "runs": 22,
+      "spent": 443,
+      "stamps": 110,
+      "wins": 22
+    },
+    "sustain/keys_only": {
+      "exchanges": 24,
+      "runs": 22,
+      "spent": 336,
+      "stamps": 46,
+      "wins": 0
+    },
+    "sustain/wide_fit": {
+      "exchanges": 22,
+      "runs": 22,
+      "spent": 550,
+      "stamps": 45,
+      "wins": 0
+    }
+  },
+  "disabled_aggregate": {
+    "groove/capacity_focus": {
+      "exchanges": 6,
+      "runs": 22,
+      "spent": 402,
+      "stamps": 97,
+      "wins": 22
+    },
+    "groove/capacity_only": {
+      "exchanges": 16,
+      "runs": 22,
+      "spent": 268,
+      "stamps": 110,
+      "wins": 22
+    },
+    "space/capacity_focus": {
+      "exchanges": 54,
+      "runs": 22,
+      "spent": 408,
+      "stamps": 110,
+      "wins": 22
+    },
+    "space/capacity_only": {
+      "exchanges": 20,
+      "runs": 22,
+      "spent": 280,
+      "stamps": 70,
+      "wins": 4
+    },
+    "sustain/capacity_focus": {
+      "exchanges": 64,
+      "runs": 22,
+      "spent": 405,
+      "stamps": 88,
+      "wins": 22
+    },
+    "sustain/capacity_only": {
+      "exchanges": 24,
+      "runs": 22,
+      "spent": 292,
+      "stamps": 48,
+      "wins": 2
+    }
+  },
+  "supplemental_focus_only_aggregate": {
+    "groove/focus_only": {
+      "exchanges": 16,
+      "runs": 22,
+      "spent": 215,
+      "stamps": 110,
+      "wins": 22
+    },
+    "space/focus_only": {
+      "exchanges": 52,
+      "runs": 22,
+      "spent": 182,
+      "stamps": 110,
+      "wins": 22
+    },
+    "sustain/focus_only": {
+      "exchanges": 87,
+      "runs": 22,
+      "spent": 179,
+      "stamps": 109,
+      "wins": 22
+    }
+  },
+  "matched_route_changes": {
+    "space/capacity_only": {
+      "runs": 22,
+      "stamps_delta": 18,
+      "wins_gained": 18,
+      "wins_lost": 0,
+      "stamp_better": 18,
+      "stamp_worse": 0,
+      "stamp_equal": 4
+    },
+    "space/capacity_focus": {
+      "runs": 22,
+      "stamps_delta": 0,
+      "wins_gained": 0,
+      "wins_lost": 0,
+      "stamp_better": 0,
+      "stamp_worse": 0,
+      "stamp_equal": 22
+    },
+    "groove/capacity_only": {
+      "runs": 22,
+      "stamps_delta": 0,
+      "wins_gained": 0,
+      "wins_lost": 0,
+      "stamp_better": 0,
+      "stamp_worse": 0,
+      "stamp_equal": 22
+    },
+    "groove/capacity_focus": {
+      "runs": 22,
+      "stamps_delta": 12,
+      "wins_gained": 0,
+      "wins_lost": 0,
+      "stamp_better": 12,
+      "stamp_worse": 0,
+      "stamp_equal": 10
+    },
+    "sustain/capacity_only": {
+      "runs": 22,
+      "stamps_delta": 0,
+      "wins_gained": 0,
+      "wins_lost": 0,
+      "stamp_better": 0,
+      "stamp_worse": 0,
+      "stamp_equal": 22
+    },
+    "sustain/capacity_focus": {
+      "runs": 22,
+      "stamps_delta": 0,
+      "wins_gained": 0,
+      "wins_lost": 0,
+      "stamp_better": 0,
+      "stamp_worse": 0,
+      "stamp_equal": 22
+    }
+  },
+  "tail_uses_by_policy_instrument": {
+    "capacity_only/drums": 6,
+    "capacity_focus/drums": 9,
+    "focus_fit/keys": 1,
+    "capacity_only/bass": 34,
+    "capacity_focus/bass": 16,
+    "cash_fit/bass": 20,
+    "keys_only/bass": 18,
+    "wide_fit/bass": 19,
+    "wide_fit/keys": 1,
+    "focus_fit/bass": 8,
+    "keys_only/keys": 5
+  },
+  "actual_slot_voice_usage": {
+    "1_slots_1_voices": 1057,
+    "2_slots_2_voices": 786,
+    "3_slots_2_voices": 43,
+    "2_slots_1_voices": 94
+  },
+  "local_capacity_witness_count": 42,
+  "local_capacity_roles": {
+    "drums": 14,
+    "bass": 28
+  },
+  "local_capacity_songs": [
+    "blue-danube",
+    "canon-in-d",
+    "clair-de-lune",
+    "fur-elise",
+    "nocturne-op9-2",
+    "rain-night-walk",
+    "sugar-plum",
+    "the-entertainer",
+    "turkish-march"
+  ],
+  "local_capacity_witnesses": [
+    {
+      "song": "rain-night-walk",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 4,
+      "actions": [
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "play"
+        },
+        {
+          "key": "drums-steady",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-fill",
+        "drums-sync",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.685937397181988,
+        "non_drum_duration": 28.4,
+        "offpulse_ratio": 0.485714285714286,
+        "onset_density": 2.1875,
+        "pulse_count": 16.0,
+        "sustain_ratio": 0.422535211267606
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "space",
+        "criteria": [
+          {
+            "description": "展开：每个主要拍点平均1.5至2.25次起音",
+            "fit": 0.923076923076923,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.25
+            ],
+            "value": 2.4375
+          },
+          {
+            "description": "使用一至两件伴奏乐器",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "range",
+            "target": [
+              1,
+              2
+            ],
+            "value": 2.0
+          },
+          {
+            "description": "展开：伴奏音符覆盖时间不超过本段80%",
+            "fit": 1.0,
+            "id": "coverage",
+            "met": true,
+            "name": "留白空间",
+            "relation": "max",
+            "target": 0.8,
+            "value": 0.710156314074993
+          },
+          {
+            "description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+            "fit": 1.0,
+            "id": "tonal_voices",
+            "met": true,
+            "name": "有音高声部",
+            "relation": "min",
+            "target": 1.0,
+            "value": 1.0
+          }
+        ],
+        "events": [],
+        "fulfillment": 92,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.710156314074993,
+          "non_drum_duration": 28.4,
+          "offpulse_ratio": 0.538461538461538,
+          "onset_density": 2.4375,
+          "pulse_count": 16.0,
+          "sustain_ratio": 0.422535211267606
+        },
+        "phase_name": "展开",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 4,
+      "actions": [
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "play"
+        },
+        {
+          "key": "drums-steady",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "drums-fill",
+        "drums-sync",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.685937397181988,
+        "non_drum_duration": 28.4,
+        "offpulse_ratio": 0.485714285714286,
+        "onset_density": 2.1875,
+        "pulse_count": 16.0,
+        "sustain_ratio": 0.422535211267606
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "space",
+        "criteria": [
+          {
+            "description": "展开：每个主要拍点平均1.5至2.25次起音",
+            "fit": 0.923076923076923,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.25
+            ],
+            "value": 2.4375
+          },
+          {
+            "description": "使用一至两件伴奏乐器",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "range",
+            "target": [
+              1,
+              2
+            ],
+            "value": 2.0
+          },
+          {
+            "description": "展开：伴奏音符覆盖时间不超过本段80%",
+            "fit": 1.0,
+            "id": "coverage",
+            "met": true,
+            "name": "留白空间",
+            "relation": "max",
+            "target": 0.8,
+            "value": 0.710156314074993
+          },
+          {
+            "description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+            "fit": 1.0,
+            "id": "tonal_voices",
+            "met": true,
+            "name": "有音高声部",
+            "relation": "min",
+            "target": 1.0,
+            "value": 1.0
+          }
+        ],
+        "events": [],
+        "fulfillment": 92,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.710156314074993,
+          "non_drum_duration": 28.4,
+          "offpulse_ratio": 0.538461538461538,
+          "onset_density": 2.4375,
+          "pulse_count": 16.0,
+          "sustain_ratio": 0.422535211267606
+        },
+        "phase_name": "展开",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "part": 4,
+      "actions": [
+        {
+          "key": "bass-walking",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "play"
+        },
+        {
+          "key": "drums-steady",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "drums-fill",
+        "drums-sync",
+        "bass-offbeat",
+        "bass-walking"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.834374886006117,
+        "non_drum_duration": 52.8,
+        "offpulse_ratio": 0.333333333333333,
+        "onset_density": 2.4375,
+        "pulse_count": 16.0,
+        "sustain_ratio": 1.0
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "sustain",
+        "criteria": [
+          {
+            "description": "展开：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.930232558139535,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.6875
+          },
+          {
+            "description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+            "fit": 1.0,
+            "id": "sustain",
+            "met": true,
+            "name": "长音支撑",
+            "relation": "min",
+            "target": 0.6,
+            "value": 1.0
+          }
+        ],
+        "events": [],
+        "fulfillment": 93,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.849218707531691,
+          "non_drum_duration": 52.8,
+          "offpulse_ratio": 0.395348837209302,
+          "onset_density": 2.6875,
+          "pulse_count": 16.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "展开",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "part": 4,
+      "actions": [
+        {
+          "key": "bass-walking",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "play"
+        },
+        {
+          "key": "drums-steady",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "drums-fill",
+        "drums-sync",
+        "bass-offbeat",
+        "bass-walking"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.834374886006117,
+        "non_drum_duration": 52.8,
+        "offpulse_ratio": 0.333333333333333,
+        "onset_density": 2.4375,
+        "pulse_count": 16.0,
+        "sustain_ratio": 1.0
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "sustain",
+        "criteria": [
+          {
+            "description": "展开：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.930232558139535,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.6875
+          },
+          {
+            "description": "非打击音符中，至少60%的总时值来自长度不少于四分之三主要拍的音符",
+            "fit": 1.0,
+            "id": "sustain",
+            "met": true,
+            "name": "长音支撑",
+            "relation": "min",
+            "target": 0.6,
+            "value": 1.0
+          }
+        ],
+        "events": [],
+        "fulfillment": 93,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.849218707531691,
+          "non_drum_duration": 52.8,
+          "offpulse_ratio": 0.395348837209302,
+          "onset_density": 2.6875,
+          "pulse_count": 16.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "展开",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 4,
+      "actions": [
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "play"
+        },
+        {
+          "key": "drums-steady",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "drums-fill",
+        "drums-sync",
+        "bass-answer",
+        "bass-offbeat"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.685937397181988,
+        "non_drum_duration": 28.4,
+        "offpulse_ratio": 0.485714285714286,
+        "onset_density": 2.1875,
+        "pulse_count": 16.0,
+        "sustain_ratio": 0.422535211267606
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "space",
+        "criteria": [
+          {
+            "description": "展开：每个主要拍点平均1.5至2.25次起音",
+            "fit": 0.923076923076923,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.25
+            ],
+            "value": 2.4375
+          },
+          {
+            "description": "使用一至两件伴奏乐器",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "range",
+            "target": [
+              1,
+              2
+            ],
+            "value": 2.0
+          },
+          {
+            "description": "展开：伴奏音符覆盖时间不超过本段80%",
+            "fit": 1.0,
+            "id": "coverage",
+            "met": true,
+            "name": "留白空间",
+            "relation": "max",
+            "target": 0.8,
+            "value": 0.710156314074993
+          },
+          {
+            "description": "至少接入一件有音高的伴奏乐器；鼓组不计入",
+            "fit": 1.0,
+            "id": "tonal_voices",
+            "met": true,
+            "name": "有音高声部",
+            "relation": "min",
+            "target": 1.0,
+            "value": 1.0
+          }
+        ],
+        "events": [],
+        "fulfillment": 92,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.710156314074993,
+          "non_drum_duration": 28.4,
+          "offpulse_ratio": 0.538461538461538,
+          "onset_density": 2.4375,
+          "pulse_count": 16.0,
+          "sustain_ratio": 0.422535211267606
+        },
+        "phase_name": "展开",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 5,
+      "actions": [
+        {
+          "key": "bass-offbeat",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "play"
+        },
+        {
+          "key": "drums-steady",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "bass-offbeat",
+        "drums-sync",
+        "drums-fill"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.539843611419201,
+        "non_drum_duration": 21.6,
+        "offpulse_ratio": 0.743589743589744,
+        "onset_density": 2.4375,
+        "pulse_count": 16.0,
+        "sustain_ratio": 0.0
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.930232558139535,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.6875
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.767441860465116
+          }
+        ],
+        "events": [],
+        "fulfillment": 93,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.562500052154064,
+          "non_drum_duration": 21.6,
+          "offpulse_ratio": 0.767441860465116,
+          "onset_density": 2.6875,
+          "pulse_count": 16.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 5,
+      "actions": [
+        {
+          "key": "bass-offbeat",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "play"
+        },
+        {
+          "key": "drums-steady",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "bass-offbeat",
+        "drums-sync",
+        "drums-fill"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.539843611419201,
+        "non_drum_duration": 21.6,
+        "offpulse_ratio": 0.743589743589744,
+        "onset_density": 2.4375,
+        "pulse_count": 16.0,
+        "sustain_ratio": 0.0
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.930232558139535,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.6875
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.767441860465116
+          }
+        ],
+        "events": [],
+        "fulfillment": 93,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.562500052154064,
+          "non_drum_duration": 21.6,
+          "offpulse_ratio": 0.767441860465116,
+          "onset_density": 2.6875,
+          "pulse_count": 16.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "fur-elise",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-half",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.772499899069468,
+        "non_drum_duration": 14.4,
+        "offpulse_ratio": 0.758620689655172,
+        "onset_density": 2.41666666666667,
+        "pulse_count": 12.0,
+        "sustain_ratio": 0.375
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.875
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.730000038941701,
+          "non_drum_duration": 12.0,
+          "offpulse_ratio": 0.875,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 12.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "fur-elise",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 5,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-walking",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "bass-walking",
+        "drums-fill",
+        "bass-roots",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.874999975164731,
+        "non_drum_duration": 20.52,
+        "offpulse_ratio": 0.448275862068966,
+        "onset_density": 2.41666666666667,
+        "pulse_count": 12.0,
+        "sustain_ratio": 0.263157894736842
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.5
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.866666768987974,
+          "non_drum_duration": 20.16,
+          "offpulse_ratio": 0.5,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 12.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "fur-elise",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-walking",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-sync",
+        "bass-walking",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.874999975164731,
+        "non_drum_duration": 20.52,
+        "offpulse_ratio": 0.448275862068966,
+        "onset_density": 2.41666666666667,
+        "pulse_count": 12.0,
+        "sustain_ratio": 0.263157894736842
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.375
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.899999916553497,
+          "non_drum_duration": 21.6,
+          "offpulse_ratio": 0.375,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 12.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "fur-elise",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-half",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.772499899069468,
+        "non_drum_duration": 14.4,
+        "offpulse_ratio": 0.758620689655172,
+        "onset_density": 2.41666666666667,
+        "pulse_count": 12.0,
+        "sustain_ratio": 0.375
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.875
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.730000038941701,
+          "non_drum_duration": 12.0,
+          "offpulse_ratio": 0.875,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 12.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "fur-elise",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 5,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-walking",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "bass-walking",
+        "drums-fill",
+        "bass-roots",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.874999975164731,
+        "non_drum_duration": 20.52,
+        "offpulse_ratio": 0.448275862068966,
+        "onset_density": 2.41666666666667,
+        "pulse_count": 12.0,
+        "sustain_ratio": 0.263157894736842
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.5
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.866666768987974,
+          "non_drum_duration": 20.16,
+          "offpulse_ratio": 0.5,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 12.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "fur-elise",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-walking",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-sync",
+        "bass-walking",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.874999975164731,
+        "non_drum_duration": 20.52,
+        "offpulse_ratio": 0.448275862068966,
+        "onset_density": 2.41666666666667,
+        "pulse_count": 12.0,
+        "sustain_ratio": 0.263157894736842
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.375
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.899999916553497,
+          "non_drum_duration": 21.6,
+          "offpulse_ratio": 0.375,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 12.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "turkish-march",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-half",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.849375039339066,
+        "non_drum_duration": 25.6,
+        "offpulse_ratio": 0.444444444444444,
+        "onset_density": 2.25,
+        "pulse_count": 8.0,
+        "sustain_ratio": 0.84375
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.833333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.697499990463257,
+          "non_drum_duration": 16.0,
+          "offpulse_ratio": 0.833333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "turkish-march",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 5,
+      "actions": [
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "bass-walking",
+        "drums-fill",
+        "bass-roots",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.900000065565109,
+        "non_drum_duration": 28.8,
+        "offpulse_ratio": 0.35,
+        "onset_density": 2.5,
+        "pulse_count": 8.0,
+        "sustain_ratio": 1.0
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.5
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.840000104159117,
+          "non_drum_duration": 26.88,
+          "offpulse_ratio": 0.5,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "turkish-march",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-half",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.849375039339066,
+        "non_drum_duration": 25.6,
+        "offpulse_ratio": 0.444444444444444,
+        "onset_density": 2.25,
+        "pulse_count": 8.0,
+        "sustain_ratio": 0.84375
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.833333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.697499990463257,
+          "non_drum_duration": 16.0,
+          "offpulse_ratio": 0.833333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "turkish-march",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 5,
+      "actions": [
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "bass-walking",
+        "drums-fill",
+        "bass-roots",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.900000065565109,
+        "non_drum_duration": 28.8,
+        "offpulse_ratio": 0.35,
+        "onset_density": 2.5,
+        "pulse_count": 8.0,
+        "sustain_ratio": 1.0
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.5
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.840000104159117,
+          "non_drum_duration": 26.88,
+          "offpulse_ratio": 0.5,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "turkish-march",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "part": 3,
+      "actions": [
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-fill",
+        "drums-sync",
+        "bass-walking",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.900000065565109,
+        "non_drum_duration": 28.8,
+        "offpulse_ratio": 0.35,
+        "onset_density": 2.5,
+        "pulse_count": 8.0,
+        "sustain_ratio": 1.0
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 0.952380952380952,
+            "id": "offpulse",
+            "met": false,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.333333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.900000065565109,
+          "non_drum_duration": 28.8,
+          "offpulse_ratio": 0.333333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-steady",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-fill",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.766666705409686,
+        "non_drum_duration": 25.2,
+        "offpulse_ratio": 0.4,
+        "onset_density": 2.5,
+        "pulse_count": 6.0,
+        "sustain_ratio": 0.642857142857143
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 0.952380952380952,
+            "id": "offpulse",
+            "met": false,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.333333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.900000002649095,
+          "non_drum_duration": 32.4,
+          "offpulse_ratio": 0.333333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 6.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 5,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "bass-walking",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-fill",
+        "bass-walking",
+        "drums-half",
+        "bass-roots",
+        "drums-steady"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.870000057750278,
+        "non_drum_duration": 31.32,
+        "offpulse_ratio": 0.384615384615385,
+        "onset_density": 2.16666666666667,
+        "pulse_count": 6.0,
+        "sustain_ratio": 0.517241379310345
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.5
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.840000126096937,
+          "non_drum_duration": 30.24,
+          "offpulse_ratio": 0.5,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 6.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "bass-walking",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-fill",
+        "bass-walking",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.870000057750278,
+        "non_drum_duration": 31.32,
+        "offpulse_ratio": 0.384615384615385,
+        "onset_density": 2.16666666666667,
+        "pulse_count": 6.0,
+        "sustain_ratio": 0.517241379310345
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.5
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.840000126096937,
+          "non_drum_duration": 30.24,
+          "offpulse_ratio": 0.5,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 6.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "part": 5,
+      "actions": [
+        {
+          "key": "drums-steady",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "drums-fill",
+        "bass-answer",
+        "bass-walking",
+        "bass-roots"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.766666705409686,
+        "non_drum_duration": 25.2,
+        "offpulse_ratio": 0.4,
+        "onset_density": 2.5,
+        "pulse_count": 6.0,
+        "sustain_ratio": 0.642857142857143
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 0.952380952380952,
+            "id": "offpulse",
+            "met": false,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.333333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.900000002649095,
+          "non_drum_duration": 32.4,
+          "offpulse_ratio": 0.333333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 6.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-steady",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-fill",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.766666705409686,
+        "non_drum_duration": 25.2,
+        "offpulse_ratio": 0.4,
+        "onset_density": 2.5,
+        "pulse_count": 6.0,
+        "sustain_ratio": 0.642857142857143
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 0.952380952380952,
+            "id": "offpulse",
+            "met": false,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.333333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.900000002649095,
+          "non_drum_duration": 32.4,
+          "offpulse_ratio": 0.333333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 6.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 5,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "bass-walking",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-fill",
+        "bass-walking",
+        "drums-half",
+        "bass-roots",
+        "drums-steady"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.870000057750278,
+        "non_drum_duration": 31.32,
+        "offpulse_ratio": 0.384615384615385,
+        "onset_density": 2.16666666666667,
+        "pulse_count": 6.0,
+        "sustain_ratio": 0.517241379310345
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.5
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.840000126096937,
+          "non_drum_duration": 30.24,
+          "offpulse_ratio": 0.5,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 6.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "bass-walking",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-fill",
+        "bass-walking",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.870000057750278,
+        "non_drum_duration": 31.32,
+        "offpulse_ratio": 0.384615384615385,
+        "onset_density": 2.16666666666667,
+        "pulse_count": 6.0,
+        "sustain_ratio": 0.517241379310345
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.5
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.840000126096937,
+          "non_drum_duration": 30.24,
+          "offpulse_ratio": 0.5,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 6.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "part": 5,
+      "actions": [
+        {
+          "key": "drums-steady",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "drums-fill",
+        "bass-answer",
+        "bass-walking",
+        "bass-roots"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.766666705409686,
+        "non_drum_duration": 25.2,
+        "offpulse_ratio": 0.4,
+        "onset_density": 2.5,
+        "pulse_count": 6.0,
+        "sustain_ratio": 0.642857142857143
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 0.952380952380952,
+            "id": "offpulse",
+            "met": false,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.333333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.900000002649095,
+          "non_drum_duration": 32.4,
+          "offpulse_ratio": 0.333333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 6.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-half",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.849375039339066,
+        "non_drum_duration": 25.6,
+        "offpulse_ratio": 0.444444444444444,
+        "onset_density": 2.25,
+        "pulse_count": 8.0,
+        "sustain_ratio": 0.84375
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.833333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.697499990463257,
+          "non_drum_duration": 16.0,
+          "offpulse_ratio": 0.833333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 5,
+      "actions": [
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "bass-walking",
+        "drums-fill",
+        "bass-roots",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.900000065565109,
+        "non_drum_duration": 28.8,
+        "offpulse_ratio": 0.35,
+        "onset_density": 2.5,
+        "pulse_count": 8.0,
+        "sustain_ratio": 1.0
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.5
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.840000104159117,
+          "non_drum_duration": 26.88,
+          "offpulse_ratio": 0.5,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-half",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.849375039339066,
+        "non_drum_duration": 25.6,
+        "offpulse_ratio": 0.444444444444444,
+        "onset_density": 2.25,
+        "pulse_count": 8.0,
+        "sustain_ratio": 0.84375
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.833333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.697499990463257,
+          "non_drum_duration": 16.0,
+          "offpulse_ratio": 0.833333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 5,
+      "actions": [
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "bass-walking",
+        "drums-fill",
+        "bass-roots",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.900000065565109,
+        "non_drum_duration": 28.8,
+        "offpulse_ratio": 0.35,
+        "onset_density": 2.5,
+        "pulse_count": 8.0,
+        "sustain_ratio": 1.0
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.5
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.840000104159117,
+          "non_drum_duration": 26.88,
+          "offpulse_ratio": 0.5,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "part": 3,
+      "actions": [
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-fill",
+        "drums-sync",
+        "bass-walking",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.900000065565109,
+        "non_drum_duration": 28.8,
+        "offpulse_ratio": 0.35,
+        "onset_density": 2.5,
+        "pulse_count": 8.0,
+        "sustain_ratio": 1.0
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 0.952380952380952,
+            "id": "offpulse",
+            "met": false,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.333333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.900000065565109,
+          "non_drum_duration": 28.8,
+          "offpulse_ratio": 0.333333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-steady",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-fill",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.766666751354933,
+        "non_drum_duration": 33.6,
+        "offpulse_ratio": 0.4,
+        "onset_density": 2.5,
+        "pulse_count": 8.0,
+        "sustain_ratio": 0.642857142857143
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 0.952380952380952,
+            "id": "offpulse",
+            "met": false,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.333333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.900000065565109,
+          "non_drum_duration": 43.2,
+          "offpulse_ratio": 0.333333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-steady",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-fill",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.766666751354933,
+        "non_drum_duration": 33.6,
+        "offpulse_ratio": 0.4,
+        "onset_density": 2.5,
+        "pulse_count": 8.0,
+        "sustain_ratio": 0.642857142857143
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 0.952380952380952,
+            "id": "offpulse",
+            "met": false,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.333333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.900000065565109,
+          "non_drum_duration": 43.2,
+          "offpulse_ratio": 0.333333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "blue-danube",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-half",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.698749939600627,
+        "non_drum_duration": 28.8,
+        "offpulse_ratio": 0.758620689655172,
+        "onset_density": 2.41666666666667,
+        "pulse_count": 12.0,
+        "sustain_ratio": 0.375
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.875
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.631666739781698,
+          "non_drum_duration": 24.0,
+          "offpulse_ratio": 0.875,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 12.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "blue-danube",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 5,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-walking",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "bass-walking",
+        "drums-fill",
+        "bass-roots",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.854999986787637,
+        "non_drum_duration": 41.04,
+        "offpulse_ratio": 0.448275862068966,
+        "onset_density": 2.41666666666667,
+        "pulse_count": 12.0,
+        "sustain_ratio": 0.263157894736842
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.5
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.840000120302041,
+          "non_drum_duration": 40.32,
+          "offpulse_ratio": 0.5,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 12.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "blue-danube",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-walking",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-sync",
+        "bass-walking",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.854999986787637,
+        "non_drum_duration": 41.04,
+        "offpulse_ratio": 0.448275862068966,
+        "onset_density": 2.41666666666667,
+        "pulse_count": 12.0,
+        "sustain_ratio": 0.263157894736842
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.375
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.899999916553497,
+          "non_drum_duration": 43.2,
+          "offpulse_ratio": 0.375,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 12.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "blue-danube",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-half",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.698749939600627,
+        "non_drum_duration": 28.8,
+        "offpulse_ratio": 0.758620689655172,
+        "onset_density": 2.41666666666667,
+        "pulse_count": 12.0,
+        "sustain_ratio": 0.375
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.875
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.631666739781698,
+          "non_drum_duration": 24.0,
+          "offpulse_ratio": 0.875,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 12.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "blue-danube",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 5,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-walking",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "drums-steady",
+        "bass-walking",
+        "drums-fill",
+        "bass-roots",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.854999986787637,
+        "non_drum_duration": 41.04,
+        "offpulse_ratio": 0.448275862068966,
+        "onset_density": 2.41666666666667,
+        "pulse_count": 12.0,
+        "sustain_ratio": 0.263157894736842
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.5
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.840000120302041,
+          "non_drum_duration": 40.32,
+          "offpulse_ratio": 0.5,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 12.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "blue-danube",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-walking",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-sync",
+        "bass-walking",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.854999986787637,
+        "non_drum_duration": 41.04,
+        "offpulse_ratio": 0.448275862068966,
+        "onset_density": 2.41666666666667,
+        "pulse_count": 12.0,
+        "sustain_ratio": 0.263157894736842
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.9375,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 2.66666666666667
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.375
+          }
+        ],
+        "events": [],
+        "fulfillment": 94,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.899999916553497,
+          "non_drum_duration": 43.2,
+          "offpulse_ratio": 0.375,
+          "onset_density": 2.66666666666667,
+          "pulse_count": 12.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-half",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.849375039339066,
+        "non_drum_duration": 25.6,
+        "offpulse_ratio": 0.444444444444444,
+        "onset_density": 2.25,
+        "pulse_count": 8.0,
+        "sustain_ratio": 0.84375
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.833333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.697499990463257,
+          "non_drum_duration": 16.0,
+          "offpulse_ratio": 0.833333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "part": 3,
+      "actions": [
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "bass-answer",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-steady",
+        "drums-half",
+        "bass-walking",
+        "bass-answer"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.849375039339066,
+        "non_drum_duration": 25.6,
+        "offpulse_ratio": 0.444444444444444,
+        "onset_density": 2.25,
+        "pulse_count": 8.0,
+        "sustain_ratio": 0.84375
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 1.0,
+            "id": "offpulse",
+            "met": true,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.833333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.697499990463257,
+          "non_drum_duration": 16.0,
+          "offpulse_ratio": 0.833333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 0.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "part": 3,
+      "actions": [
+        {
+          "key": "bass-roots",
+          "op": "play"
+        },
+        {
+          "key": "drums-half",
+          "op": "play"
+        },
+        {
+          "key": "drums-fill",
+          "op": "tail"
+        }
+      ],
+      "hand": [
+        "bass-roots",
+        "drums-fill",
+        "drums-sync",
+        "bass-walking",
+        "drums-half"
+      ],
+      "metrics": {
+        "active_count": 2,
+        "coverage_ratio": 0.900000065565109,
+        "non_drum_duration": 28.8,
+        "offpulse_ratio": 0.35,
+        "onset_density": 2.5,
+        "pulse_count": 8.0,
+        "sustain_ratio": 1.0
+      },
+      "two_slot_best": {
+        "active_count": 2,
+        "base": 0,
+        "bonuses": [],
+        "commission_id": "groove",
+        "criteria": [
+          {
+            "description": "收束：每个主要拍点平均1.5至2.5次起音",
+            "fit": 0.833333333333333,
+            "id": "density",
+            "met": false,
+            "name": "起音疏密",
+            "relation": "range",
+            "target": [
+              1.5,
+              2.5
+            ],
+            "value": 3.0
+          },
+          {
+            "description": "至少两件伴奏乐器互相配合",
+            "fit": 1.0,
+            "id": "voices",
+            "met": true,
+            "name": "伴奏数量",
+            "relation": "min",
+            "target": 2,
+            "value": 2.0
+          },
+          {
+            "description": "至少35%的起音落在主要拍点之间",
+            "fit": 0.952380952380952,
+            "id": "offpulse",
+            "met": false,
+            "name": "错拍起音",
+            "relation": "min",
+            "target": 0.35,
+            "value": 0.333333333333333
+          }
+        ],
+        "events": [],
+        "fulfillment": 83,
+        "met": false,
+        "metrics": {
+          "active_count": 2,
+          "coverage_ratio": 0.900000065565109,
+          "non_drum_duration": 28.8,
+          "offpulse_ratio": 0.333333333333333,
+          "onset_density": 3.0,
+          "pulse_count": 8.0,
+          "sustain_ratio": 1.0
+        },
+        "phase_name": "收束",
+        "score": 0,
+        "session_rules_version": 2
+      },
+      "tail_count": 1
+    }
+  ],
+  "groups_without_observed_win": [],
+  "matched_rows": [
+    {
+      "song": "rain-night-walk",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 21
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 21,
+      "spent_without": 21
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 10
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 10
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 16,
+      "spent_without": 16
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 13,
+      "spent_without": 16
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 21,
+      "spent_without": 21
+    },
+    {
+      "song": "rain-night-walk",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 21,
+      "spent_without": 24
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 21
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 21
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "canon-in-d",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "fur-elise",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 16,
+      "spent_without": 13
+    },
+    {
+      "song": "fur-elise",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "fur-elise",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "fur-elise",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "fur-elise",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "fur-elise",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "fur-elise",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "fur-elise",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "fur-elise",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "fur-elise",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "fur-elise",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "fur-elise",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "turkish-march",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 16,
+      "spent_without": 13
+    },
+    {
+      "song": "turkish-march",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "turkish-march",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "turkish-march",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "turkish-march",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "turkish-march",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "turkish-march",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "turkish-march",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "turkish-march",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "turkish-march",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "turkish-march",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "turkish-march",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 16,
+      "spent_without": 13
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 16
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 21
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 21
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "clair-de-lune",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 16,
+      "spent_without": 13
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "the-entertainer",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 16,
+      "spent_without": 13
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 10
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "nocturne-op9-2",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "spring",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 16,
+      "spent_without": 13
+    },
+    {
+      "song": "spring",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "spring",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "spring",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "spring",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 10
+    },
+    {
+      "song": "spring",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 10
+    },
+    {
+      "song": "spring",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "spring",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "spring",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "spring",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "spring",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "spring",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "blue-danube",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 16,
+      "spent_without": 13
+    },
+    {
+      "song": "blue-danube",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "blue-danube",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "blue-danube",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "blue-danube",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "blue-danube",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "blue-danube",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "blue-danube",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "blue-danube",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "blue-danube",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "blue-danube",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "blue-danube",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "the-swan",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 16,
+      "spent_without": 13
+    },
+    {
+      "song": "the-swan",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "the-swan",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "the-swan",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "the-swan",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 10
+    },
+    {
+      "song": "the-swan",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 10
+    },
+    {
+      "song": "the-swan",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "the-swan",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "the-swan",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "the-swan",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "the-swan",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "the-swan",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 16,
+      "spent_without": 10
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "space",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 3,
+      "won_with": true,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 10
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "space",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 10,
+      "spent_without": 13
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "groove",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 5,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 5,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "groove",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 5,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1024,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "sustain",
+      "policy": "capacity_only",
+      "seed": 1025,
+      "stamps_with": 2,
+      "stamps_without": 2,
+      "won_with": false,
+      "won_without": false,
+      "spent_with": 13,
+      "spent_without": 13
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1024,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    },
+    {
+      "song": "sugar-plum",
+      "contract": "sustain",
+      "policy": "capacity_focus",
+      "seed": 1025,
+      "stamps_with": 4,
+      "stamps_without": 4,
+      "won_with": true,
+      "won_without": true,
+      "spent_with": 18,
+      "spent_without": 18
+    }
+  ],
+  "conclusion": "Rule2 creates audible structural choices and strictly useful local third-slot arrangements. It does not complete economic balance: focus_only clears all three commissions at lower aggregate spend than capacity_focus; three distinct simultaneous instruments were never selected by these greedy policies.",
+  "limits": [
+    "Only seeds 1024 and 1025; greedy policies are not optimal strategies or human win rates",
+    "Third-slot local proofs do not establish optimal initial purchasing decisions",
+    "Main 396-run usage counts exclude the separate 66 focus_only diagnostic",
+    "Next focus opportunity-cost or independent timbre goals need a new rules revision; do not change published rule2"
+  ]
+}

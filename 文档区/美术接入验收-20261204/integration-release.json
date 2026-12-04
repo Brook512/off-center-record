@@ -1,0 +1,105 @@
+{
+  "version": "0.7.0-art-integration",
+  "independent_qa_status": "PASS",
+  "github_gate": "OPEN",
+  "acceptance_source": "qa-plan.json",
+  "package": {
+    "product": "Rainy Night Records",
+    "version": "0.7.0-art-integration",
+    "engine": "4.7.2.stable.mono.official.ed1daf0bf",
+    "preset": "Windows Desktop",
+    "built_utc": "2026-12-04T02:45:05.7919458Z",
+    "executable": "RainyNightRecords.exe",
+    "bytes": 341116880,
+    "sha256": "A23D543D70B5F5D91E035FDED1B53100B689564855C2A5E4D6B3A1612A003E90",
+    "embedded_pck": true,
+    "resource_audit": "passed",
+    "signed": false
+  },
+  "source_runtime_sha256": "7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224",
+  "rendered_suites": {
+    "pages": {
+      "captures": 27,
+      "checks": 184,
+      "failures": 0,
+      "report": "../../代码区/雨夜录音室Godot/verification/pck-art-package-round04-pages.json"
+    },
+    "supplemental": {
+      "captures": 18,
+      "checks": 168,
+      "failures": 0,
+      "report": "../../代码区/雨夜录音室Godot/verification/pck-art-package-round04-supplemental.json"
+    },
+    "themes": {
+      "captures": 88,
+      "checks": 219,
+      "failures": 0,
+      "report": "../../代码区/雨夜录音室Godot/verification/pck-art-package-round04-themes.json"
+    }
+  },
+  "regression": {
+    "phrase_resolver": {
+      "passed": 18434,
+      "failed": 0
+    },
+    "commission_run": {
+      "passed": 12971,
+      "failed": 0
+    },
+    "ui_feedback": {
+      "passed": 67,
+      "failed": 0,
+      "note": "First headless run had an exit-only ObjectDB warning; diagnostic rerun passed without it. Exported-PCK and actual EXE runs were clean."
+    },
+    "web": {
+      "passed": 164,
+      "failed": 0
+    },
+    "environment_size_and_clock": {
+      "passed": 121,
+      "failed": 0
+    }
+  },
+  "actual_executable_launch": {
+    "package_sha256_before": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90",
+    "method": "actual exported Windows executable; native Godot viewport capture",
+    "visual_acceptance": "requires independent review",
+    "human_listening": false,
+    "exit_code": 0,
+    "screenshot_sha256": "5b2babf35efc064bf1f4353f2ac81f91532e32192b2c3d78a7639e43c464684a",
+    "screenshot": "actual-exe-studio.png",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "errors": [],
+    "status": "LAUNCH_AND_CAPTURE_PASSED",
+    "qa_files_restored": true,
+    "player_files_unchanged": true,
+    "package_sha256_after": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90"
+  },
+  "assets": {
+    "ui_manifest_png": 97,
+    "album_environments": 11,
+    "image_sources": "built-in image_gen originals retained in resource area",
+    "rain_light_motion": "runtime material/shader and bounded physical animation",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "limitations": [
+    "Independent AI visual/state QA, not a human listening review or external player study.",
+    "Development playtest; Steam product acceptance is separate."
+  ],
+  "capture_count": 133,
+  "archive_sha256": "a14485dcd885e4a3666016e7f6061aa8be3b2c6d8d7d2dd8da3d53764cccb508",
+  "checks_count": 571,
+  "narrow_delta_proof": "../../代码区/雨夜录音室Godot/verification/art-integration-20261204/source-delta/delta-proof.json",
+  "final_acceptance": "final-acceptance.json",
+  "required_acceptance_checks": {
+    "passed": 27,
+    "total": 27
+  },
+  "historical_reviews": "Prior FAIL reports retained as history; final approval is bound to the explicit executable and runtime hashes."
+}

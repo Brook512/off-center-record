@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-04",
+  "new_generated_png": 84,
+  "reused_cover_png": 11,
+  "reused_fonts": 3,
+  "source_byte_exact_matches": 84,
+  "transparent_new_sprites": 81,
+  "opaque_scene_layers": 3,
+  "all_manifest_hashes_match": true,
+  "missing_local_links": [],
+  "bindings_files_exist": true,
+  "raw_images_modified": false,
+  "runtime_or_animation_acceptance": false,
+  "note": "RGBA check accepts <=2/255 corner residue and >=16 alpha visible bounds; see per-file notes. Browser gallery not yet UI-tested.",
+  "archive_file": "D:\\casual\\off-center-record\\资源区\\美术\\Godot独立UI素材-v1-20261204.zip",
+  "archive_bytes": 161361368,
+  "archive_entries": 121,
+  "archive_sha256": "313af0308f61fee80a2df07cd5f0f641e0f4517083befa73852decd600edc519"
+}

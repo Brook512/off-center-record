@@ -1,0 +1,7 @@
+.godot/
+builds/
+verification/*.log
+*.tmp
+__pycache__/
+*.pyc
+verification/*qa-file-backup.json

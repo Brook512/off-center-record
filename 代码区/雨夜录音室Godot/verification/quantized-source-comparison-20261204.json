@@ -1,0 +1,56 @@
+{
+  "kind": "source-scene-qa-only",
+  "at": "2026-12-04T03:16:26.1063598+08:00",
+  "results": [
+    {
+      "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\quantized-keepalive-wasapi60-20261204.log",
+      "checks": 211,
+      "failures": 0,
+      "environment": "QUANTIZED ENVIRONMENT: engine=4.7.2-stable (official) display=headless audio=WASAPI fps=60 master=0",
+      "errors": []
+    },
+    {
+      "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\quantized-keepalive-dummy240-20261204.log",
+      "checks": 211,
+      "failures": 0,
+      "environment": "QUANTIZED ENVIRONMENT: engine=4.7.2-stable (official) display=headless audio=Dummy fps=240 master=0",
+      "errors": []
+    },
+    {
+      "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\quantized-native-release-source-20261204.log",
+      "checks": 407,
+      "failures": 0,
+      "environment": [
+        "NATIVE ENVIRONMENT: engine=4.7.2-stable (official) display=headless audio=Dummy fps=240 master=0"
+      ],
+      "errors": [],
+      "natural_playback": [
+        "NATURAL CANON: 56.864 seconds, sections=[0, 1, 2, 3, 4], max_frame=24 ms, build=1316 ms, chunk=2 ms"
+      ]
+    },
+    {
+      "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\quantized-legacy-integration-source-20261204.log",
+      "checks": 89,
+      "failures": 0,
+      "environment": [],
+      "errors": [],
+      "natural_playback": []
+    },
+    {
+      "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\quantized-legacy-input-source-20261204.log",
+      "checks": 18,
+      "failures": 0,
+      "environment": [],
+      "errors": [],
+      "natural_playback": []
+    }
+  ],
+  "source_sha256": {
+    "audio/studio_audio.gd": "626C72416C113A2C5A18BA7EF334CBE4A938E13E99F0042D7837FC2DEC09B90F",
+    "ui/studio_ui.gd": "CC615F4AE082C2451E4914A0450A88FE903C1EA249AAF3A8385D6CF6A878A85B",
+    "tests/quantized_interaction_runner.gd": "AEEF153EF9B98657481B2E5802397F8F115350D9774B2B85A1EC03E88739DF67",
+    "tests/native_release_runner.gd": "55162C9106033600C45976EA37791506E1E1C68603F298F7E5F3DBDE04950A39",
+    "ui/studio.gd": "AE6C71B1B6595DFD6E7BB23FDEE32FDFE80E35D4B0B86FE77E9673AF6ED54B0E"
+  },
+  "limitations": "Muted audio; no listening evaluation. Final production EXE remains to be tested against its own SHA256."
+}

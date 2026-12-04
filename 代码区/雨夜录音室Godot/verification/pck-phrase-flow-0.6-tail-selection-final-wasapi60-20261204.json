@@ -1,0 +1,46 @@
+{
+  "suite": "phrase-flow",
+  "started": "2026-12-04T06:40:08.4915108+08:00",
+  "finished": "2026-12-04T06:40:45.6175599+08:00",
+  "package": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+  "package_sha256_before": "0F7ECEAB7C430698E86D8FB8239BE884E0686EF00E39FB7445C1247FBC7C8ACE",
+  "package_sha256_after": "0F7ECEAB7C430698E86D8FB8239BE884E0686EF00E39FB7445C1247FBC7C8ACE",
+  "expected_sha256": "0F7ECEAB7C430698E86D8FB8239BE884E0686EF00E39FB7445C1247FBC7C8ACE",
+  "package_bytes": 208881496,
+  "engine": "D:\\Desktop\\Godot_v4.7.2-stable_mono_win64\\Godot_v4.7.2-stable_mono_win64_console.exe",
+  "arguments": [
+    "--display-driver",
+    "headless",
+    "--audio-driver",
+    "WASAPI",
+    "--verbose",
+    "--main-pack",
+    "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+    "--scene",
+    "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-qa-harness/0.6-tail-selection-final-wasapi60-20261204/phrase-flow/phrase_flow_runner.tscn",
+    "--",
+    "--qa",
+    "--qa-production-fps"
+  ],
+  "external_scene": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\exported-qa-harness\\0.6-tail-selection-final-wasapi60-20261204\\phrase-flow\\phrase_flow_runner.tscn",
+  "test_source_sha256": {
+    "integration_runner.gd": "8C2E230AB98BE1FAB7EFE6AC22D4287614868F01A45119B4F1C0E5C64A928DD4",
+    "input_pipeline_runner.gd": "E5A54CB98044A8E3F63161767C9DB002F4669BB8E7FE5493356C6E4052964375",
+    "native_release_runner.gd": "4E59C48C9E2C19548BE2604107FFFAC38D3009ADE4D9F1EB195CD7AF1A00859A",
+    "quantized_interaction_runner.gd": "B16D1DDE91D15B20AB0322242A11180BAF1BB596226BC13F2DFF965DAC836694",
+    "session_flow_runner.gd": "5FB3014C092746E7639370FE05D79A6AED91444185674F7861CBC4E7FD1ACDB4",
+    "phrase_flow_runner.gd": "7A0FDC4BB85880ADA7F763C5334158A8590EF0A3F761EB951EDACB4F5A534640"
+  },
+  "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-phrase-flow-0.6-tail-selection-final-wasapi60-20261204.log",
+  "exit_code": 0,
+  "checks": 383,
+  "failures": 0,
+  "error_lines": [],
+  "natural_playback": [],
+  "requested_audio_driver": "WASAPI",
+  "requested_fps": 60,
+  "environment_lines": [
+    "PHRASE ENVIRONMENT: real viewport input; rule 2; headless 60fps; muted; isolated saves"
+  ],
+  "scope": "Production EXE PCK resources and real autoloads/scenes; external test harness; headless display and --qa with isolated saves. Master audio is muted; this does not certify visual quality or listening quality."
+}

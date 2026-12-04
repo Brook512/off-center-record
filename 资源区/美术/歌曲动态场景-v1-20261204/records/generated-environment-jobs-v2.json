@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "clair-de-lune",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-4daedeae-a0b3-4c00-8a8e-bbc2c74d5f52.png",
+    "prompt": "Edit target attached: a clean 3:1 native panoramic game backdrop, preserve exact 2172x724 dimensions, paper collage style and silver-blue window. CRITICAL COMPOSITION REVISION: raise the real lake horizon so it lies only ONE QUARTER of the way down the image (about y180), and fill the lower THREE QUARTERS of every window with quiet blue lake water. Look down across a large lake from an upper-floor cabin. Keep just a NARROW sky band with low hills along its lower edge. Reposition the small static moon to x1850,y70 so it is visible after side crop. Water must be plainly visible at x1750..1980,y220..290. Keep window bars straight and fixed. No rain, stars, glow or new decorations. No desk or UI. Not a different mountain at the halfway line: lower mountain horizon must be at top quarter."
+  },
+  {
+    "slug": "spring",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-6208099e-469f-49f6-ae5b-2eba2d84c097.png",
+    "prompt": "Use case: stylized-concept. Production game background layer. Create a brand-new ultra-wide EXACT 3:1 panorama, ideally 2172x724 or higher, native detail, opaque edge-to-edge. Handmade cut-paper collage and gouache, tactile fibers, soft uneven cut edges and very subtle relief shadows; matches the attached reference's medium and palette. This is a clean upper-room/backdrop layer only, NO desk, NO floor foreground, NO UI, NO screens/devices, NO cards, NO text, NO logos. Near-frontal straight architectural perspective. Entire layer will display 1:1 pixel scale inside a 1920x1080 game, cropped by 126px at left/right, with an independent desk beginning at y700. Main UI later covers x395..1560 y150..800; left rack x20..365 y220..820; right recorder x1580..1900 y300..680; title/status top center. Theme identity must be readable on top edges and at right x1600..1900 y150..290. Center is quiet. No baked rainfall, glow, shafts, sparkles, particles. Keep all environmental light constant, not theatrical.\nTheme: bright spring greenhouse. Light sage-green straight peaked greenhouse frame, warm ivory daylight, pale green hills and tiny white blossoms in garden OUTSIDE. NO foreground leaves/vines/flowers: top left and right corners must be clean blank cream sky/frame for separately composited leaf clusters. Subtle open transom vents at upper outer corners justify breeze. Main geometric roof rhythm still easily seen in top 140 pixels. No animals, no flying petals. Honey wood sill at very bottom, nothing placed on it."
+  },
+  {
+    "slug": "nocturne-op9-2",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-af189874-8ec5-44fb-a0ff-4683b5121820.png",
+    "prompt": "Edit attached 2172x724 3:1 scene without changing style or palette. Raise distant shoreline plus the horizontal window transom together to y180, within the TOP QUARTER. Narrow the sky. The dim windows and buildings remain wholly ABOVE the transom. Dark river begins immediately BELOW y195, and actual dim amber window reflections sit at y215..280 in the right pane x1700..2000, plainly visible above a future recorder at y300. Keep far banks horizontal and coherent, as a view from an elevated riverside room. Do not change curtains, lamp, vertical window bars, size or textures. No UI, floor, rain, particles or glow."
+  },
+  {
+    "slug": "blue-danube",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-1f3933a4-8abc-4e3d-ad7d-2010cbbfd39e.png",
+    "prompt": "Production upper-room game backdrop ONLY, opaque edge-to-edge, exact ultra-wide 3:1 aspect ratio, ideally native 2172x724 or more. Handmade cut-paper and gouache with tactile fibers, shallow paper relief, same medium and palette as reference. Near-frontal straight architecture, no desk or foreground floor (independent desk will cover bottom edge), no UI, text, icons, equipment, cards or logos. First and last126px may be cropped in game. Main devices cover center and sides below y300; identity must show in top140px and far right x1740..2020 y170..290. No baked rain, glow, rays, particles, cinematic bloom. Window/building structure remains fixed. Use realistic structural joints and constant subdued lighting. Clean background under future animated foreground objects.\nTheme: elegant blue-gold riverside room at dusk, distinctive three delicate nested golden shallow arches across top and static teal drapes only at far edges. Elevated broad Danube view with remote city on far bank confined to TOP QUARTER of panorama; blue river fills LOWER THREE QUARTERS. River bend from upper center into foreground, with clear quiet water at image x1770..2010,y210..290 visible above game recorder. Near bank does not cover that patch. Pale dusk sky narrow top band. Not moonlight. No ornaments that move; all curtains tied. No text or people. Flowing direction follows river perspective, no baked wave streaks."
+  },
+  {
+    "slug": "canon-in-d",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-76a71ae9-13d2-497a-bc10-ed5c40968e7d.png",
+    "prompt": "Production upper-room game backdrop ONLY, opaque edge-to-edge, exact ultra-wide 3:1 aspect ratio, ideally native 2172x724 or more. Handmade cut-paper and gouache with tactile fibers, shallow paper relief, same medium and palette as reference. Near-frontal straight architecture, no desk or foreground floor (independent desk will cover bottom edge), no UI, text, icons, equipment, cards or logos. First and last126px may be cropped in game. Main devices cover center and sides below y300; identity must show in top140px and far right x1740..2020 y170..290. No baked rain, glow, rays, particles, cinematic bloom. Window/building structure remains fixed. Use realistic structural joints and constant subdued lighting. Clean background under future animated foreground objects.\nTheme: quiet golden dusk garden colonnade, warm honey-gold archway and sage gardens, receding repeated arches and cypress, clean open courtyard view. Keep recognizable three broad arches across top, matching reference. Remove ALL foreground jasmine branches/leaves/flowers from TOP corners; these are separate moving sprites. Keep calm dark green backing at outer top corners behind future jasmine. Small distant white flower shrubs in garden may remain. No lamp, no rain, no glow. Empty low sill only."
+  },
+  {
+    "slug": "fur-elise",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-bd9e1f7f-cc97-4ad6-b896-3199c73b4825.png",
+    "prompt": "Production upper-room game backdrop ONLY, opaque edge-to-edge, exact ultra-wide 3:1 aspect ratio, ideally native 2172x724 or more. Handmade cut-paper and gouache with tactile fibers, shallow paper relief, same medium and palette as reference. Near-frontal straight architecture, no desk or foreground floor (independent desk will cover bottom edge), no UI, text, icons, equipment, cards or logos. First and last126px may be cropped in game. Main devices cover center and sides below y300; identity must show in top140px and far right x1740..2020 y170..290. No baked rain, glow, rays, particles, cinematic bloom. Window/building structure remains fixed. Use realistic structural joints and constant subdued lighting. Clean background under future animated foreground objects.\nTheme: intimate old attic writing-room view, dusty mauve and warm ivory, autumn roofs low outside, thin dark wood rectangular window. One small left casement is visibly cracked open near the upper left (brass hinge, narrow gap) to justify curtain movement. REMOVE the whole left curtain from scene (separate moving sprite later). Keep a fixed right curtain draped at far edge only and fixed cream lampshade at x300,y70, NO glow. No loose leaves in top left; exterior autumn trees stay distant. Blank upper left behind curtain for clean compositing."
+  },
+  {
+    "slug": "turkish-march",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-e26226d7-0ec7-4944-91e8-e0dafc82c93d.png",
+    "prompt": "Production upper-room game backdrop ONLY, opaque edge-to-edge, exact ultra-wide 3:1 aspect ratio, ideally native 2172x724 or more. Handmade cut-paper and gouache with tactile fibers, shallow paper relief, same medium and palette as reference. Near-frontal straight architecture, no desk or foreground floor (independent desk will cover bottom edge), no UI, text, icons, equipment, cards or logos. First and last126px may be cropped in game. Main devices cover center and sides below y300; identity must show in top140px and far right x1740..2020 y170..290. No baked rain, glow, rays, particles, cinematic bloom. Window/building structure remains fixed. Use realistic structural joints and constant subdued lighting. Clean background under future animated foreground objects.\nTheme: bright day Mediterranean-style arcade workshop, terracotta tiled roof across very top, teal and ochre geometric paper tile frieze, three cream plaster arches, terracotta rooftops in outer views. Preserve reference but REMOVE whole right hanging blind including roll and straps (we add entire isolated blind later); leave the top-right clean architecture. Remove foreground top flowers; distant garden plants can stay. No military or religious symbols, no actual flags. Gentle daylight."
+  },
+  {
+    "slug": "the-swan",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-00037b07-344d-4557-8798-d721310862f3.png",
+    "prompt": "Production upper-room game backdrop ONLY, opaque edge-to-edge, exact ultra-wide 3:1 aspect ratio, ideally native 2172x724 or more. Handmade cut-paper and gouache with tactile fibers, shallow paper relief, same medium and palette as reference. Near-frontal straight architecture, no desk or foreground floor (independent desk will cover bottom edge), no UI, text, icons, equipment, cards or logos. First and last126px may be cropped in game. Main devices cover center and sides below y300; identity must show in top140px and far right x1740..2020 y170..290. No baked rain, glow, rays, particles, cinematic bloom. Window/building structure remains fixed. Use realistic structural joints and constant subdued lighting. Clean background under future animated foreground objects.\nTheme: dawn half-open wooden lakeside pavilion, pale ivory columns at very far outer edges and a thin ivory crossbeam across top. Dusty rose dawn sky, distant grey-sage mountains and still lake; small distant swan may remain left below horizon as static environmental detail. REMOVE ALL sheer draped fabric from upper edge; we add independent floating free corners later fixed at beam. No reeds in foreground. No closed glass walls. Very soft even natural light, not orange."
+  },
+  {
+    "slug": "sugar-plum",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-4d0b76fe-00de-487a-8ae8-28d2ae2769a3.png",
+    "prompt": "Production upper-room game backdrop ONLY, opaque edge-to-edge, exact ultra-wide 3:1 aspect ratio, ideally native 2172x724 or more. Handmade cut-paper and gouache with tactile fibers, shallow paper relief, same medium and palette as reference. Near-frontal straight architecture, no desk or foreground floor (independent desk will cover bottom edge), no UI, text, icons, equipment, cards or logos. First and last126px may be cropped in game. Main devices cover center and sides below y300; identity must show in top140px and far right x1740..2020 y170..290. No baked rain, glow, rays, particles, cinematic bloom. Window/building structure remains fixed. Use realistic structural joints and constant subdued lighting. Clean background under future animated foreground objects.\nTheme: midnight paper toy theater workshop, violet-purple scalloped paper valance across top, creamy shallow triple arched frame, tiny toy castle rooftops near bottom sides. Preserve reference bow at top center and small static sugar crystals at far top corners. REMOVE all dangling paper stars and their strings from scene entirely (independent hanging star sprite will be added). Deep blue purple center, calm low contrast. No glow, no glitter, no particles."
+  },
+  {
+    "slug": "the-entertainer",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-eb165dda-b2be-4e7b-95bb-1ba8e460d421.png",
+    "prompt": "Production upper-room game backdrop ONLY, opaque edge-to-edge, exact ultra-wide 3:1 aspect ratio, ideally native 2172x724 or more. Handmade cut-paper and gouache with tactile fibers, shallow paper relief, same medium and palette as reference. Near-frontal straight architecture, no desk or foreground floor (independent desk will cover bottom edge), no UI, text, icons, equipment, cards or logos. First and last126px may be cropped in game. Main devices cover center and sides below y300; identity must show in top140px and far right x1740..2020 y170..290. No baked rain, glow, rays, particles, cinematic bloom. Window/building structure remains fixed. Use realistic structural joints and constant subdued lighting. Clean background under future animated foreground objects.\nTheme: vintage cheerful street-corner cafe, muted turquoise shop surround, copper-brick street buildings at far sides, decorative brass structural brackets at upper corners, caramel wood. NO front striped awning fabric at all: remove the canopy fabric to leave a clean dark-teal backing behind the independent striped awning sprite that will cover the TOP EDGE later. Keep fixed top mounting crossbar and brackets, no canopy fringe at any part. No lettering or signage, no flower pots across foreground. Warm afternoon daylight."
+  },
+  {
+    "slug": "rain-night-walk",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-939a9792-9423-44e9-8980-5958e77ff1a8.png",
+    "prompt": "Production upper-room game backdrop ONLY, opaque edge-to-edge, exact ultra-wide 3:1 aspect ratio, ideally native 2172x724 or more. Handmade cut-paper and gouache with tactile fibers, shallow paper relief, same medium and palette as reference. Near-frontal straight architecture, no desk or foreground floor (independent desk will cover bottom edge), no UI, text, icons, equipment, cards or logos. First and last126px may be cropped in game. Main devices cover center and sides below y300; identity must show in top140px and far right x1740..2020 y170..290. No baked rain, glow, rays, particles, cinematic bloom. Window/building structure remains fixed. Use realistic structural joints and constant subdued lighting. Clean background under future animated foreground objects.\nTheme: rainy night recording studio BEFORE rain shader is applied. Broad dark walnut rectangular window grid, deep ink blue distant city skyline at lower edge, a few warm amber window dots. Fixed copper lampshade near upper left with modest warm diffuse surface, no halo or light cone. Tiny sparse purple hydrangea and leaves at far outer upper corners may remain STATIC, avoid pink flowering branches. The window areas stay clear, absolutely NO rain strokes or droplets baked into image. Dark cobalt atmospheric paper sky, straight real window joints, no neon. Desk absent."
+  },
+  {
+    "slug": "canon-in-d",
+    "kind": "motion",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-ca8ab8b2-3e3b-408f-9290-f9feed9e48ad.png",
+    "prompt": "Production transparent game sprite, genuine alpha background. Landscape 2:1 composition. Complete subject, no baked background, no text, no ground shadow, no glow. One isolated loose jasmine branch spray hanging from the TOP LEFT corner toward the lower right, muted sage-green leaves, 3 small warm white jasmine flowers, slender natural connected woody stem. Branch origin clearly at top left, complete tips, comfortable transparent padding. Shape is roughly horizontal triangular corner cluster, width twice height. No vase, no arch, no background, no particles. Warm golden-dusk diffuse shading, handmade cut-paper fibers, matches the reference garden."
+  },
+  {
+    "slug": "spring",
+    "kind": "motion",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-b7a7a596-bf7b-4f20-b9ad-20eb1c06a82b.png",
+    "prompt": "Edit this sprite to remove ALL the pale cream backing, haze, white glow and green/yellow fringe. Output genuine transparent background in every gap BETWEEN leaves and stems as well as outside the silhouette. Only actual green paper leaves, thin stems and white flower petals may remain visible; white petals must stay solid. Do not leave any connected paper backdrop connecting the leaves. Preserve arrangement and 2:1 dimensions. This will overlay a dark blue checkerboard for QA; any white fog would fail. No cast shadow or glow."
+  },
+  {
+    "slug": "fur-elise",
+    "kind": "motion",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-85eabdc2-c675-4ac0-9a0d-34e873666e8c.png",
+    "prompt": "Generate a single independent upper-left dusty rose curtain corner for a tactile cut-paper/gouache game. Genuine transparent background, portrait 3:4 canvas. Object is a draped fabric corner attached at TOP LEFT with folds cascading down LEFT side and a loose free curved edge trailing right, overall width300 height400 at display. Same matte dusty mauve-rose fabric as reference, paper fibers, softly lit. Include narrow sewn upper hem as physical attachment, no curtain rod, no rings, no room, no lamps, no white backing, no haze, no ground shadow. All space around and inside folded outline genuinely alpha. Complete sprite with small transparent margin; not a full curtain pair."
+  },
+  {
+    "slug": "sugar-plum",
+    "kind": "motion",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-913da96e-a4df-4551-a250-392b119eb90a.png",
+    "prompt": "One independent hanging five-point folded paper star, lavender purple with pale pink facets, suspended from a fine visible cream string attached to a small brass pin at top. Portrait 3:4 canvas, true alpha background. Star at lower half, string vertical through upper half, clear physical attachment. Tactile matte cut-paper fibers matching reference toy theater, no glow, no white fog, no sparkles, no lettering, no background, no shadows outside the object. Complete small pin and star, padding all around. Neutral hanging pose. It will rotate gently around TOP pin in game."
+  },
+  {
+    "slug": "turkish-march",
+    "kind": "motion",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-b890d5d5-f821-4da6-8b3d-cd67c2f51f9f.png",
+    "prompt": "One independent rolled cream fabric window blind with a wooden dowel across its TOP, two teal mounting straps looped above dowel, short unrolled warm cream cloth hanging below with a scalloped free edge. Landscape 2:1 true alpha sprite. Structure matches the small right-top blind of reference paper arcade. The dowel and straps are fixed; scalloped bottom is free to sway gently. Handmade paper relief, matte fibers, subtle ochre shading, no text, no background, no wall, no glow, no cast shadow outside silhouette. All parts intact and centered with transparent padding."
+  },
+  {
+    "slug": "the-swan",
+    "kind": "motion",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-edeb8e1d-922a-4267-be5e-2a1f979a0ff6.png",
+    "prompt": "Production game sprite: one delicate ivory sheer fabric corner, hanging from an attached horizontal TOP hem and gathering at the LEFT upper corner, loose bottom edge curls softly down and to the right. Wide 2:1 canvas, genuine alpha transparency. Soft cream translucent paper textile with fine fibers and a few natural folds, warm-grey edges, subtle blush dawn lighting. This is only one small canopy corner for an open lakeside pavilion, not a full tent or curtain pair. Absolutely no background, no white cloud or haze outside the fabric, no pole, no ring, no cast shadow, no glow, no text. Complete isolated silhouette with transparent padding. Match reference pale pavilion fabric."
+  },
+  {
+    "slug": "the-entertainer",
+    "kind": "motion",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-efab7ca4-3023-4b2d-8a21-ed230be57179.png",
+    "prompt": "Production transparent game sprite, exact ultra-wide 3:1 canvas at native2172x724 or higher. One long SLENDER scalloped awning FRONT FRINGE only, an almost flat horizontal ribbon about 2100 pixels wide by 180 pixels tall centered vertically with large empty transparent margins above and below. Repeating coral-orange, warm ivory, muted turquoise stripes; upper edge straight with a sewn attachment hem, bottom scalloped. Handmade matte paper-cloth fibers, soft relief, front-on no perspective. Do NOT include canopy roof plane, brackets, frame, wall, flowers or background. This slim ribbon will run across the screen top with only its lower free fringe moving. Real alpha everywhere outside ribbon, no cast shadow or glow. No text."
+  }
+]

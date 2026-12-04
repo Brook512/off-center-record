@@ -1,0 +1,22 @@
+{
+  "downloads": {
+    "source-lys.zip": "https://www.mutopiaproject.org/ftp/VivaldiA/O8/spring/spring-lys.zip",
+    "source-mids.zip": "https://www.mutopiaproject.org/ftp/VivaldiA/O8/spring/spring-mids.zip"
+  },
+  "credit": "Anonymous (Mutopia Project), as explicitly stated in source spring-header.ly",
+  "license": "CC-BY-SA-3.0",
+  "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=301",
+  "notes": [
+    "The first movement spring-score.mid is used, not the Largo or Presto MIDI also in the archive.",
+    "Complete solo violin track 1 supplies melody; source violin II, viola and cello tracks provide pitch pools."
+  ],
+  "checked_utc_date": "2026-12-04",
+  "recorded_performances_used": false,
+  "commercial_release_gate": "Review target-market composition/edition rights and preserve attribution/license bundle before release.",
+  "official_legal_references": [
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://rightsstatements.org/page/NoC-US/1.0/"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "file": "icon-records.png",
+  "generator": "built-in image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a230f2-0098-7860-9434-ad62559540b1\\exec-9fa945de-092f-48a3-a9f4-1de8e458ab62.png",
+  "reference": "D:/casual/off-center-record/美术参考/主菜单五风格-2026-12-02/03-pixel-record-shop.png",
+  "width": 1254,
+  "height": 1254,
+  "transparent_background": true,
+  "cornerAlpha": 0,
+  "alphaThreshold": 16,
+  "subjectBBoxPx": [
+    136,
+    136,
+    1118,
+    1117
+  ],
+  "subjectBBoxNormalized": [
+    0.108453,
+    0.108453,
+    0.891547,
+    0.89075
+  ],
+  "subjectOccupancyWidth": 0.783094,
+  "notes": [
+    "Warm-gold vinyl sleeve stack glyph with front disc; generated stack shows four sleeve outline layers rather than requested three.",
+    "Genuine alpha exterior measured; independent single asset, no atlas.",
+    "Pixel-stair outlines; slight restrained face shading retained by generator.",
+    "No project checkout files modified."
+  ]
+}

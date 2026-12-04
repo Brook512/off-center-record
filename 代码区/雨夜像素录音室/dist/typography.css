@@ -1,0 +1,73 @@
+/* Three self-hosted OFL families; originals and rebuild sources live in art-source/fonts. */
+@font-face{
+  font-family:'Rainy Paper Title';font-style:normal;font-weight:500;font-display:swap;
+  src:url('./assets/fonts/rainy-paper-title-500.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Rainy UI Sans';font-style:normal;font-weight:400 700;font-display:swap;
+  src:url('./assets/fonts/rainy-ui-sans.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Rainy Meter';font-style:normal;font-weight:600;font-display:swap;
+  src:url('./assets/fonts/rainy-meter-600.woff2') format('woff2');
+}
+:root{
+  --font-ui:'Rainy UI Sans',system-ui,sans-serif;
+  --font-title:'Rainy Paper Title',var(--font-ui);
+  --font-number:'Rainy Meter',var(--font-ui);
+}
+html{font-synthesis:none}
+body,button,input,select,textarea{font-family:var(--font-ui)}
+body{font-weight:400;font-kerning:normal}
+button{font-weight:600}
+
+/* Paper labels share one real Medium weight, including the shop entrance. */
+#stage :is(h1,h2,h3,.shop-sign,.shop-entry>span,.wall-selection>strong,
+  .card-name,.phrase-name,.reward-name,.objective-title,.device-name){
+  font-family:var(--font-title)!important;font-weight:500!important;font-style:normal;
+}
+#stage.paper-workbench .brand h1{letter-spacing:3px}
+#stage.paper-workbench :is(.card-name,.phrase-name,.reward-name){letter-spacing:1px;line-height:1.25}
+#stage.paper-workbench .objective-title{letter-spacing:2px}
+#stage .shop-home .shop-title{font-size:102px;letter-spacing:9px}
+#stage .shop-entry>span{font-size:43px;letter-spacing:5px}
+#stage .shop-wall .wall-title{letter-spacing:8px}
+
+/* Labels and explanation copy use the same readable sans; no synthetic bold. */
+#stage :is(.segment-step,.growth-caption,.growth-instruction,.growth-confirm,
+  .growth-receive,.phrase-descriptor,.phrase-listener-label,.specialization-chip,
+  .card-actions,.object-button,.equipment-note,.growth-description,
+  .score-change-details,.ensemble-bonus,.help-details,.feedback-tip){
+  font-family:var(--font-ui);font-style:normal;
+}
+#stage.paper-workbench #guide-message{font-weight:500;font-size:18px;line-height:1.5;padding-right:9px}
+#stage.paper-workbench .growth-description{font-weight:400;line-height:1.5}
+#stage .equipment-note,#stage .help-details{line-height:1.6}
+#stage .phrase-audition span{font-size:14px;font-weight:500}
+
+/* Instrument readouts: lining, tabular numbers; stable width while scores animate. */
+#stage :is(#score,#target,#estimate,#segment,#capacity,#deck-count,#discard-count,
+  #hand-count,#combo-count,#tape-segment,#volume-readout,.tempo,.tempo b,.paper-unit,
+  .segment-name,.segment-name>span,.capacity strong,.capacity strong i,.target-label,
+  .timeline-ruler b,.score-change-total,.growth-progress>span,.growth-value,
+  .result-data>strong,.result-data>strong>small,.result-bars b,.result-total,
+  .history-item b,.journey-pips>span,.song-facts,.reward-equation,.journal-stats b,
+  .journal-reels article>b,.ensemble-bonus>b,.sound-slider output,.tutorial-index,
+  .tutorial-bottom>span,.settings-tools input[type=number],.replace-object>span,
+  .empty-object>b,.journal-reels article>span,.journal-reels article>small){
+  font-family:var(--font-number)!important;font-weight:600!important;font-style:normal!important;
+  font-variant-numeric:lining-nums tabular-nums;letter-spacing:.03em;
+}
+#stage.paper-workbench .score-change-total{font-size:29px}
+#stage.paper-workbench .capacity{gap:12px}
+#stage.paper-workbench .capacity strong i{font-size:.8em}
+#stage.paper-workbench .tempo .paper-unit{font-size:18px;letter-spacing:.04em}
+#stage.paper-workbench .timeline-ruler b{font-size:25px}
+#stage.paper-workbench #score{font-size:46px}
+#stage.paper-workbench #target{font-size:31px}
+#stage .result-data>strong{font-size:78px;line-height:1.1}
+#stage .result-data>strong>small{font-size:32px}
+#stage :is(.eyebrow,.recorder-brand,.port-caption,.cassette-label,.level-unit>span,
+  .volume-unit>span:last-child,.effect-pedal small){font-family:var(--font-number);font-weight:600}
+.texture-editor :is(h2,h3){font-family:var(--font-title);font-weight:500}
+.texture-layer__range output{font-family:var(--font-number);font-weight:600;font-variant-numeric:lining-nums tabular-nums}

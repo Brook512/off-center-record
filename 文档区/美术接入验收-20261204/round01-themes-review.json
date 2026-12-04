@@ -1,0 +1,1151 @@
+{
+  "schema": "rainy-night/independent-environment-visual-qa/v1",
+  "date": "2026-12-04",
+  "reviewer": "Independent QA agent /root/dedicated_visual_qa/independent_theme_qa",
+  "implementation_authorship": false,
+  "verdict": "FAIL",
+  "github_gate": "CLOSED",
+  "scope": "11 themes in actual native1920x1080 full three-lane studio UI; no GUI run or implementation mutation by reviewer",
+  "capture_source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes",
+  "capture_build_sha256": "0d840e38b229867803ad6a1085246af40b56e71041270fc13378fa3ef41092b9",
+  "manifest_sha256": "b63d81c8f952a5fa94a402a4fce501b7c9622672bf8da164f761dc27024de2f3",
+  "actual_images_viewed": [
+    {
+      "id": "theme-rain-night-walk-00",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-rain-night-walk-00.png",
+      "sha256": "e6aaa0dba06a7f49b2831afc46d2cf217907c308e41c5720c18ed3ac6c6ebb71",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-rain-night-walk-15",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-rain-night-walk-15.png",
+      "sha256": "9e96b03bed1969eb1f2c4a3cc906291b5094500080b0c480741d6b2684360e56",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-canon-in-d-00",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-canon-in-d-00.png",
+      "sha256": "9cc3fbee42a55be1435b4f32062b6af572b67121f78dcf4c1267b6e11c0b6e18",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-canon-in-d-15",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-canon-in-d-15.png",
+      "sha256": "47866b432597245cea21b186920cc13174e699d5c230e530166cb872cb0afa4a",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-fur-elise-00",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-fur-elise-00.png",
+      "sha256": "9d3f9a5f9a8ded99401613a7f6ad5eaa5f1173290e497b8c778163b993223e5c",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-fur-elise-15",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-fur-elise-15.png",
+      "sha256": "4a9161e06a19a55ccdfa736afbaec7ed76cb9a114d604c00ffcdafda6529d639",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-turkish-march-00",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-turkish-march-00.png",
+      "sha256": "7ada9e4261ee321d2a2872a347267d4f73597436762ed370fe1c6fe3a7dbcada",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-turkish-march-15",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-turkish-march-15.png",
+      "sha256": "273aef32530a925ef0046556352f1b4d1680c77fbaceae4b89ca18753ae4cd75",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-sugar-plum-00",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-sugar-plum-00.png",
+      "sha256": "59b5550de1a266e81da4e4257f0deaf7352459cf39e108e65f60e45fbc9305b1",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-sugar-plum-15",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-sugar-plum-15.png",
+      "sha256": "984025ec167bc6ac900b71e27aa3392fe874ae8058beffc4a1ce99c862915979",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-nocturne-op9-2-00",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-nocturne-op9-2-00.png",
+      "sha256": "aeb3f45d2965da2247f31a85f2aa75dd391a44d4c890c6baf16a15936f32e688",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-nocturne-op9-2-15",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-nocturne-op9-2-15.png",
+      "sha256": "ff7a4710a1c3b9e5e16eb65f6ca2a83ac7a1ef0b4db4041a04ed78862d31304c",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-clair-de-lune-00",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-clair-de-lune-00.png",
+      "sha256": "56663bfda5e3e3968f4b8d719193cf4dac9f59716193be7dfa8a904bec3cae1a",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-clair-de-lune-15",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-clair-de-lune-15.png",
+      "sha256": "187f7f73bdfe492709de7cc59661212c47eefa4863c53b93b87369405bcda0cb",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-spring-00",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-spring-00.png",
+      "sha256": "d9ea890b08de96f90a7788e679e562192763016aa3c0d798b4ff1d80376e7c3d",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-spring-15",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-spring-15.png",
+      "sha256": "6bb3cd486e6b0bb414da4fc8ea2e93acb09506aa7b483790bf1850e359b340b3",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-the-swan-00",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-the-swan-00.png",
+      "sha256": "145cddc8563487e22ca7951d075ed72caa11078d5a8fa14b6ad451e7cc0a1aff",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-the-swan-15",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-the-swan-15.png",
+      "sha256": "d1ae400d9ddf062ca8c9ff5d378c6ea84aade83f469747718fabb2c88b9fb137",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-blue-danube-00",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-blue-danube-00.png",
+      "sha256": "2888b4c6176fafa0255849f3f334209b86913e61057e33dd660e8924f5ab6efd",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-blue-danube-15",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-blue-danube-15.png",
+      "sha256": "567a54426cbfe944ad4445a0d0954b8d7c9cd24d2965cf67ac3e8ee972f57449",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-the-entertainer-00",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-the-entertainer-00.png",
+      "sha256": "2c4547eb1734e81171df8fa7800b71c8b498e9df781018d68fd688f8406826c8",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-the-entertainer-15",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-the-entertainer-15.png",
+      "sha256": "f43bcd36a5b0dfa9bedf36690a351195c83aa9d77e0d2429e5d08602a30e45f6",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-clair-de-lune-paused-a",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-clair-de-lune-paused-a.png",
+      "sha256": "b16cb3557fe2c71860770d1ece5e3b9bf88b63a35736fdb09203c80a420cce4b",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    },
+    {
+      "id": "theme-clair-de-lune-reduced-a",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-themes\\theme-clair-de-lune-reduced-a.png",
+      "sha256": "be31ffb833d9e6db2520ab8264058f1f9621b1de5d843eebc50651ed9a01775e",
+      "matches_capture_manifest": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "method": "Actual view_image full frame; not inferred from file existence"
+    }
+  ],
+  "visual_review_count": 24,
+  "numeric_only_evidence_notice": "All88 original PNGs read to compare pairs; only the24 listed images were actually visually inspected. No evidence image was edited or synthesized. Numeric pixel comparisons support localization/stability only.",
+  "references_read": [
+    "资源区/美术/歌曲动态场景-v1-20261204/motion-profiles.json",
+    "资源区/美术/歌曲动态场景-v1-20261204/reviews/art-review.json",
+    "资源区/美术/歌曲动态场景-v1-20261204/reviews/design-review.json",
+    "资源区/美术/歌曲动态场景-v1-20261204/reviews/ta-audit.json"
+  ],
+  "positive_findings": [
+    "All11 actual views use distinct space/weather identities rather than uniform rain-room recoloring.",
+    "Three water scenes now retain visible meaningful water beside full UI, with changes localized away from moon/mountains/window structures.",
+    "No global particle confetti, beat flashes or environment reward flashes were visible.",
+    "Original inspected PNGs are1920x1080. Source manifests describe separate native2172x724 upper and desk plates, not interpolation of old1672x941 draft.",
+    "Every theme pause pair and reduced-motion pair is pixel identical over1second."
+  ],
+  "issues": [
+    {
+      "id": "ENV-R01-01",
+      "severity": "P1",
+      "status": "FAIL",
+      "title": "Transparent ambient layers retain full source dimensions instead of configured display dimensions",
+      "affected": [
+        "canon-in-d",
+        "fur-elise",
+        "turkish-march",
+        "sugar-plum",
+        "spring",
+        "the-swan"
+      ],
+      "evidence": "Actual full-frame visual inspection plus capture-time visible_controls confirms oversized images; runtime source read only corroborates intended dimensions.",
+      "rectangles": [
+        {
+          "song_id": "canon-in-d",
+          "rect_xywh": [
+            0,
+            0,
+            780,
+            226
+          ],
+          "finding": "Upper-left jasmine becomes giant close-up leaves across the header; right copy also reaches below recorder. Expected small corner clusters."
+        },
+        {
+          "song_id": "fur-elise",
+          "rect_xywh": [
+            0,
+            0,
+            760,
+            1080
+          ],
+          "finding": "Curtain reaches across entire upper wall and to screen bottom; approved left upper curtain corner should remain about148x232 visible."
+        },
+        {
+          "song_id": "turkish-march",
+          "rect_xywh": [
+            1550,
+            674,
+            370,
+            216
+          ],
+          "finding": "The only moving cloth fragment appears beside/below pedals; intended upper-right blind is not recognizable at [1600,112,290,159]."
+        },
+        {
+          "song_id": "sugar-plum",
+          "rect_xywh": [
+            1735,
+            75,
+            90,
+            200
+          ],
+          "finding": "No visible anchored paper star in approved window; giant motion texture extends offscreen right. Only12 pixels differ by1 between t0/t15, not a visible star."
+        },
+        {
+          "song_id": "spring",
+          "rect_xywh": [
+            0,
+            0,
+            710,
+            300
+          ],
+          "finding": "Top-left vine/leaves are oversized; second instance reaches right recorder/pedal gap instead of remaining top corner."
+        },
+        {
+          "song_id": "the-swan",
+          "rect_xywh": [
+            0,
+            0,
+            1920,
+            220
+          ],
+          "finding": "Gauze spans almost entire ceiling and down sides instead of two short anchored corner folds."
+        }
+      ],
+      "capture_geometry_examples": [
+        {
+          "song": "turkish-march",
+          "name": "Ambient_blind",
+          "actual_rect": [
+            1545.583,
+            95.653,
+            1774,
+            887
+          ],
+          "expected_size_approx": [
+            397.27,
+            198.63
+          ]
+        },
+        {
+          "song": "fur-elise",
+          "name": "Ambient_curtain",
+          "actual_rect": [
+            -7.117,
+            -10.57,
+            1086,
+            1448
+          ],
+          "expected_size_approx": [
+            198.18,
+            264.25
+          ]
+        },
+        {
+          "song": "sugar-plum",
+          "name": "Ambient_star",
+          "actual_rect": [
+            1695.483,
+            60.928,
+            1086,
+            1448
+          ],
+          "expected_size_approx": [
+            170.28,
+            227.04
+          ]
+        }
+      ],
+      "requested_fix": "Ensure TextureRect display size is not constrained by cached native texture minimum size; verify actual get_rect size after ready equals calculated dimensions. Restore approved anchors and placement; recapture all affected themes after correction. No change to full-size native far/desk plates is required."
+    },
+    {
+      "id": "ENV-R01-02",
+      "severity": "P1",
+      "status": "FAIL",
+      "title": "Header values and feedback lose contrast against light or patterned theme backgrounds",
+      "affected": [
+        "canon-in-d",
+        "fur-elise",
+        "turkish-march",
+        "spring",
+        "the-swan",
+        "the-entertainer"
+      ],
+      "rectangles": [
+        {
+          "song_id": "spring",
+          "rect_xywh": [
+            1045,
+            28,
+            485,
+            78
+          ],
+          "finding": "BPM value is nearly invisible against ivory sky; pale track capacity and coin value also blend into background."
+        },
+        {
+          "song_id": "the-entertainer",
+          "rect_xywh": [
+            1045,
+            35,
+            485,
+            62
+          ],
+          "finding": "Awning support rail crosses BPM/capacity/coin value through the text baseline."
+        },
+        {
+          "song_id": "fur-elise",
+          "rect_xywh": [
+            1045,
+            28,
+            485,
+            78
+          ],
+          "finding": "Cream72 and gold2 over pale pink glass have insufficient stable contrast."
+        },
+        {
+          "song_id": "the-swan",
+          "rect_xywh": [
+            1045,
+            28,
+            485,
+            78
+          ],
+          "finding": "Cream70, pale3/3 and gold2 over ivory gauze are hard to read."
+        },
+        {
+          "song_id": "turkish-march",
+          "rect_xywh": [
+            1700,
+            615,
+            100,
+            32
+          ],
+          "finding": "Recorder feedback can blend into cream/green architecture below the recorder."
+        }
+      ],
+      "requested_fix": "Give actual BPM/capacity/currency values and actionable recorder feedback a consistent compact material label or contrast backing, preserving icon-first layout. Do not darken all eleven environments or remove their identities."
+    }
+  ],
+  "themes": [
+    {
+      "song_id": "rain-night-walk",
+      "overall": "PASS_WITHIN_STILL_AND_STATE_EVIDENCE",
+      "theme_identity": "PASS_DISTINCT_SPACE",
+      "geometry_and_locality": "PASS_VISIBLE_STILL_EVIDENCE",
+      "information_contrast": "PASS_VISIBLE_STILL_EVIDENCE",
+      "pause_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "reduced_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "continuity_and_transition": "TIME_SAMPLED_ONLY_NO_VIDEO_OBSERVATION; clock assertions reviewed separately",
+      "observations": "Cold city rain window is distinct. Read-only difference is330px within small window areas; no rain on desk/equipment. Sparse rain is visually subtle and needs continuity observation, not a density increase by default.",
+      "read_only_pixel_comparison": {
+        "song": "rain-night-walk",
+        "00_15": {
+          "changed_pixels": 330,
+          "max_channel_difference": 21,
+          "mean_abs_difference": 0.00124,
+          "bbox_xywh": [
+            226,
+            76,
+            1648,
+            205
+          ]
+        },
+        "paused": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "reduced": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "15_pause": {
+          "changed_pixels": 2073594,
+          "max_channel_difference": 255,
+          "mean_abs_difference": 51.94184,
+          "bbox_xywh": [
+            0,
+            0,
+            1920,
+            1080
+          ]
+        },
+        "motion_rects": []
+      }
+    },
+    {
+      "song_id": "canon-in-d",
+      "overall": "FAIL",
+      "theme_identity": "PASS_DISTINCT_SPACE",
+      "geometry_and_locality": "FAIL_ENV-R01-01",
+      "information_contrast": "FAIL_ENV-R01-02",
+      "pause_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "reduced_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "continuity_and_transition": "TIME_SAMPLED_ONLY_NO_VIDEO_OBSERVATION; clock assertions reviewed separately",
+      "observations": "Honey-gold garden arch identity survives, but giant jasmine violates approved corner composition and cannot be accepted.",
+      "read_only_pixel_comparison": {
+        "song": "canon-in-d",
+        "00_15": {
+          "changed_pixels": 107846,
+          "max_channel_difference": 183,
+          "mean_abs_difference": 0.626094,
+          "bbox_xywh": [
+            0,
+            0,
+            1920,
+            862
+          ]
+        },
+        "paused": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "reduced": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "15_pause": {
+          "changed_pixels": 2073592,
+          "max_channel_difference": 254,
+          "mean_abs_difference": 57.758766,
+          "bbox_xywh": [
+            0,
+            0,
+            1920,
+            1080
+          ]
+        },
+        "motion_rects": [
+          {
+            "name": "Ambient_jasmine_left",
+            "rect": [
+              0.0,
+              -10.0,
+              1774.0,
+              887.0
+            ]
+          },
+          {
+            "name": "Ambient_jasmine_right",
+            "rect": [
+              1509.59106445313,
+              -13.1748399734497,
+              1773.99987792969,
+              887.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "song_id": "fur-elise",
+      "overall": "FAIL",
+      "theme_identity": "PASS_DISTINCT_SPACE",
+      "geometry_and_locality": "FAIL_ENV-R01-01",
+      "information_contrast": "FAIL_ENV-R01-02",
+      "pause_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "reduced_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "continuity_and_transition": "TIME_SAMPLED_ONLY_NO_VIDEO_OBSERVATION; clock assertions reviewed separately",
+      "observations": "Pink attic/roof view and curtain identity are distinct, but curtain scale and header contrast fail.",
+      "read_only_pixel_comparison": {
+        "song": "fur-elise",
+        "00_15": {
+          "changed_pixels": 42483,
+          "max_channel_difference": 135,
+          "mean_abs_difference": 0.225814,
+          "bbox_xywh": [
+            23,
+            171,
+            1028,
+            909
+          ]
+        },
+        "paused": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "reduced": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "15_pause": {
+          "changed_pixels": 2073594,
+          "max_channel_difference": 254,
+          "mean_abs_difference": 60.804918,
+          "bbox_xywh": [
+            0,
+            0,
+            1920,
+            1080
+          ]
+        },
+        "motion_rects": [
+          {
+            "name": "Ambient_curtain",
+            "rect": [
+              -7.11713933944702,
+              -10.5696668624878,
+              1086.0,
+              1448.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "song_id": "turkish-march",
+      "overall": "FAIL",
+      "theme_identity": "PASS_DISTINCT_SPACE",
+      "geometry_and_locality": "FAIL_ENV-R01-01",
+      "information_contrast": "FAIL_ENV-R01-02",
+      "pause_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "reduced_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "continuity_and_transition": "TIME_SAMPLED_ONLY_NO_VIDEO_OBSERVATION; clock assertions reviewed separately",
+      "observations": "Terracotta roof and geometric facade are distinct; expected blind is offscreen/occluded due source-size bug, with moving fragment at desk edge.",
+      "read_only_pixel_comparison": {
+        "song": "turkish-march",
+        "00_15": {
+          "changed_pixels": 13421,
+          "max_channel_difference": 164,
+          "mean_abs_difference": 0.048365,
+          "bbox_xywh": [
+            1553,
+            674,
+            367,
+            216
+          ]
+        },
+        "paused": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "reduced": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "15_pause": {
+          "changed_pixels": 2073594,
+          "max_channel_difference": 254,
+          "mean_abs_difference": 61.78883,
+          "bbox_xywh": [
+            0,
+            0,
+            1920,
+            1080
+          ]
+        },
+        "motion_rects": [
+          {
+            "name": "Ambient_blind",
+            "rect": [
+              1545.5830078125,
+              95.6525115966797,
+              1774.0,
+              887.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "song_id": "sugar-plum",
+      "overall": "FAIL",
+      "theme_identity": "PASS_DISTINCT_SPACE",
+      "geometry_and_locality": "FAIL_ENV-R01-01",
+      "information_contrast": "PASS_VISIBLE_STILL_EVIDENCE",
+      "pause_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "reduced_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "continuity_and_transition": "TIME_SAMPLED_ONLY_NO_VIDEO_OBSERVATION; clock assertions reviewed separately",
+      "observations": "Purple folded-paper theatre is distinct; no identifiable anchored star appears in actual viewport.",
+      "read_only_pixel_comparison": {
+        "song": "sugar-plum",
+        "00_15": {
+          "changed_pixels": 12,
+          "max_channel_difference": 1,
+          "mean_abs_difference": 2e-06,
+          "bbox_xywh": [
+            1689,
+            254,
+            195,
+            765
+          ]
+        },
+        "paused": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "reduced": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "15_pause": {
+          "changed_pixels": 2073593,
+          "max_channel_difference": 254,
+          "mean_abs_difference": 55.076817,
+          "bbox_xywh": [
+            0,
+            0,
+            1920,
+            1080
+          ]
+        },
+        "motion_rects": [
+          {
+            "name": "Ambient_star",
+            "rect": [
+              1695.4833984375,
+              60.9279174804688,
+              1085.99987792969,
+              1447.99987792969
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "song_id": "nocturne-op9-2",
+      "overall": "PASS_WITHIN_STILL_AND_STATE_EVIDENCE",
+      "theme_identity": "PASS_DISTINCT_SPACE",
+      "geometry_and_locality": "PASS_VISIBLE_STILL_EVIDENCE",
+      "information_contrast": "PASS_VISIBLE_STILL_EVIDENCE",
+      "pause_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "reduced_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "continuity_and_transition": "TIME_SAMPLED_ONLY_NO_VIDEO_OBSERVATION; clock assertions reviewed separately",
+      "observations": "Wine-red curtain, dark riverside and warm existing-window reflections are distinct. Actual visible water at right approximately[1615,218,244,70]; changes stay in water, not gold window arch.",
+      "read_only_pixel_comparison": {
+        "song": "nocturne-op9-2",
+        "00_15": {
+          "changed_pixels": 13949,
+          "max_channel_difference": 58,
+          "mean_abs_difference": 0.011958,
+          "bbox_xywh": [
+            1615,
+            218,
+            244,
+            70
+          ]
+        },
+        "paused": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "reduced": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "15_pause": {
+          "changed_pixels": 2073568,
+          "max_channel_difference": 254,
+          "mean_abs_difference": 48.98206,
+          "bbox_xywh": [
+            0,
+            0,
+            1920,
+            1080
+          ]
+        },
+        "motion_rects": []
+      }
+    },
+    {
+      "song_id": "clair-de-lune",
+      "overall": "PASS_WITHIN_STILL_AND_STATE_EVIDENCE",
+      "theme_identity": "PASS_DISTINCT_SPACE",
+      "geometry_and_locality": "PASS_VISIBLE_STILL_EVIDENCE",
+      "information_contrast": "PASS_VISIBLE_STILL_EVIDENCE",
+      "pause_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "reduced_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "continuity_and_transition": "TIME_SAMPLED_ONLY_NO_VIDEO_OBSERVATION; clock assertions reviewed separately",
+      "observations": "Silver lake and fixed moon remain distinct. Right water visible over recorder; diff bounds[1555,209,365,84] represent separated water patches, excluding vertical mullion. Very subtle amplitude appropriate.",
+      "read_only_pixel_comparison": {
+        "song": "clair-de-lune",
+        "00_15": {
+          "changed_pixels": 12257,
+          "max_channel_difference": 5,
+          "mean_abs_difference": 0.003563,
+          "bbox_xywh": [
+            1555,
+            209,
+            365,
+            84
+          ]
+        },
+        "paused": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "reduced": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "15_pause": {
+          "changed_pixels": 2073594,
+          "max_channel_difference": 254,
+          "mean_abs_difference": 54.368723,
+          "bbox_xywh": [
+            0,
+            0,
+            1920,
+            1080
+          ]
+        },
+        "motion_rects": []
+      }
+    },
+    {
+      "song_id": "spring",
+      "overall": "FAIL",
+      "theme_identity": "PASS_DISTINCT_SPACE",
+      "geometry_and_locality": "FAIL_ENV-R01-01",
+      "information_contrast": "FAIL_ENV-R01-02",
+      "pause_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "reduced_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "continuity_and_transition": "TIME_SAMPLED_ONLY_NO_VIDEO_OBSERVATION; clock assertions reviewed separately",
+      "observations": "Greenhouse structure is distinct; giant vines and nearly invisible BPM fail.",
+      "read_only_pixel_comparison": {
+        "song": "spring",
+        "00_15": {
+          "changed_pixels": 75802,
+          "max_channel_difference": 179,
+          "mean_abs_difference": 0.20207,
+          "bbox_xywh": [
+            6,
+            0,
+            1914,
+            879
+          ]
+        },
+        "paused": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "reduced": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "15_pause": {
+          "changed_pixels": 2073594,
+          "max_channel_difference": 254,
+          "mean_abs_difference": 66.981324,
+          "bbox_xywh": [
+            0,
+            0,
+            1920,
+            1080
+          ]
+        },
+        "motion_rects": [
+          {
+            "name": "Ambient_vine_left",
+            "rect": [
+              -2.98563289642334,
+              -5.1883659362793,
+              1773.99987792969,
+              886.999938964844
+            ]
+          },
+          {
+            "name": "Ambient_vine_right",
+            "rect": [
+              1542.09753417969,
+              -9.24547004699707,
+              1774.0,
+              886.999938964844
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "song_id": "the-swan",
+      "overall": "FAIL",
+      "theme_identity": "PASS_DISTINCT_SPACE",
+      "geometry_and_locality": "FAIL_ENV-R01-01",
+      "information_contrast": "FAIL_ENV-R01-02",
+      "pause_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "reduced_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "continuity_and_transition": "TIME_SAMPLED_ONLY_NO_VIDEO_OBSERVATION; clock assertions reviewed separately",
+      "observations": "Dawn lake identity distinct, but full-width giant gauze and weak header contrast fail.",
+      "read_only_pixel_comparison": {
+        "song": "the-swan",
+        "00_15": {
+          "changed_pixels": 85903,
+          "max_channel_difference": 41,
+          "mean_abs_difference": 0.041128,
+          "bbox_xywh": [
+            10,
+            55,
+            1910,
+            756
+          ]
+        },
+        "paused": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "reduced": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "15_pause": {
+          "changed_pixels": 2073594,
+          "max_channel_difference": 254,
+          "mean_abs_difference": 66.527714,
+          "bbox_xywh": [
+            0,
+            0,
+            1920,
+            1080
+          ]
+        },
+        "motion_rects": [
+          {
+            "name": "Ambient_gauze_left",
+            "rect": [
+              -8.49024105072021,
+              -3.70838117599487,
+              1774.0,
+              887.0
+            ]
+          },
+          {
+            "name": "Ambient_gauze_right",
+            "rect": [
+              1541.509765625,
+              -3.70838117599487,
+              1774.0,
+              887.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "song_id": "blue-danube",
+      "overall": "PASS_WITHIN_STILL_AND_STATE_EVIDENCE",
+      "theme_identity": "PASS_DISTINCT_SPACE",
+      "geometry_and_locality": "PASS_VISIBLE_STILL_EVIDENCE",
+      "information_contrast": "PASS_VISIBLE_STILL_EVIDENCE",
+      "pause_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "reduced_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "continuity_and_transition": "TIME_SAMPLED_ONLY_NO_VIDEO_OBSERVATION; clock assertions reviewed separately",
+      "observations": "Blue-gold river room has visible current below right crossbar. Diff bounds[1561,253,359,42] consist of separate patches around vertical mullion. At least one patch comfortably exceeds64px width and about42px height.",
+      "read_only_pixel_comparison": {
+        "song": "blue-danube",
+        "00_15": {
+          "changed_pixels": 10382,
+          "max_channel_difference": 24,
+          "mean_abs_difference": 0.005964,
+          "bbox_xywh": [
+            1561,
+            253,
+            359,
+            42
+          ]
+        },
+        "paused": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "reduced": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "15_pause": {
+          "changed_pixels": 2073593,
+          "max_channel_difference": 254,
+          "mean_abs_difference": 55.86132,
+          "bbox_xywh": [
+            0,
+            0,
+            1920,
+            1080
+          ]
+        },
+        "motion_rects": []
+      }
+    },
+    {
+      "song_id": "the-entertainer",
+      "overall": "FAIL",
+      "theme_identity": "PASS_DISTINCT_SPACE",
+      "geometry_and_locality": "PASS_VISIBLE_STILL_EVIDENCE",
+      "information_contrast": "FAIL_ENV-R01-02",
+      "pause_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "reduced_pair_stability": "PASS_PIXEL_IDENTICAL",
+      "continuity_and_transition": "TIME_SAMPLED_ONLY_NO_VIDEO_OBSERVATION; clock assertions reviewed separately",
+      "observations": "Street-cafe awning is visible, attached and correctly sized; change stays in horizontal fabric band[0,63,1920,119]. Support rail remains fixed, but crossing header values fails legibility.",
+      "read_only_pixel_comparison": {
+        "song": "the-entertainer",
+        "00_15": {
+          "changed_pixels": 116891,
+          "max_channel_difference": 139,
+          "mean_abs_difference": 0.36822,
+          "bbox_xywh": [
+            0,
+            63,
+            1920,
+            119
+          ]
+        },
+        "paused": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "reduced": {
+          "changed_pixels": 0,
+          "max_channel_difference": 0,
+          "mean_abs_difference": 0.0,
+          "bbox_xywh": null
+        },
+        "15_pause": {
+          "changed_pixels": 2073594,
+          "max_channel_difference": 255,
+          "mean_abs_difference": 57.841701,
+          "bbox_xywh": [
+            0,
+            0,
+            1920,
+            1080
+          ]
+        },
+        "motion_rects": [
+          {
+            "name": "Ambient_awning",
+            "rect": [
+              -127.0,
+              -250.0,
+              2172.0,
+              724.0
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "retest_required": [
+    "Recapture six affected motion-layer themes after fixing actual display dimensions; verify anchors/free edges at fullUI resolution.",
+    "Recapture all light/busy header cases after stable contrast backing."
+  ],
+  "limits": [
+    "AI visual QA, not human player evaluation.",
+    "Muted capture; no auditory evaluation.",
+    "Runtime automated checks did not determine visual pass.",
+    "当前观察限于四个时间采样，无视频观感结论；不据此新增全11曲视频门槛。"
+  ],
+  "sampling_observation": {
+    "status": "OBSERVATION_LIMIT_ONLY_NOT_ADDITIONAL_GATE",
+    "text": "当前观察限于四个时间采样，无视频观感结论。实际逐曲查看t0/t15；未将缺视频判为FAIL或新增全11曲录屏门槛。",
+    "minimal_followup_if_transition_artifact_is_suspected": "仅对出现跳位嫌疑的代表物件，补同一环境时钟下暂停前/暂停后/恢复首帧，以及减弱切换前/结束帧；不需要重复全部11曲长录屏。"
+  },
+  "clock_code_audit": {
+    "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\tests\\album_environment_runner.gd",
+    "sha256_at_read": "21c761381c81adfd22339d20bed8e76437c2114526d4be9052e341480c0ec1ef",
+    "independent_read_only_review": true,
+    "independent_runtime_execution": false,
+    "checks_observed": [
+      "env._process(0.05) advances clock before pause",
+      "set_suspended(true) plus _process leaves ambient_time unchanged",
+      "live reduced_motion signal reaches environment; five0.05s ticks leave time fixed and strength0",
+      "re-enable advances only0.05, not catch-up",
+      "focus-out notification plus process leaves time fixed"
+    ],
+    "evidence_boundary": "Current file already contains post-round01 calibrated-size checks. No claim is made that current file hash was part of frozen round01 run, or that reviewer reran its tests. Actual round01 paused/reduced PNG pairs separately show rendered stability."
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "version": "0.4.0-classic-library",
+  "exe_sha256": "95df01f3d6db459eb1447014fa4c89943e84e2c9b0288e15468dada6906046f8",
+  "exe_bytes": 208834800,
+  "zip_bytes": 148812861,
+  "all_delivery_files_match_zip": true,
+  "ten_classic_credits_and_editable_data_verified": [
+    {
+      "song": "canon-in-d",
+      "credits": "ATTRIBUTION.txt",
+      "runtime_score_matches": true
+    },
+    {
+      "song": "fur-elise",
+      "credits": "CREDITS.txt",
+      "runtime_score_matches": true
+    },
+    {
+      "song": "turkish-march",
+      "credits": "CREDITS.txt",
+      "runtime_score_matches": true
+    },
+    {
+      "song": "clair-de-lune",
+      "credits": "CREDITS.txt",
+      "runtime_score_matches": true
+    },
+    {
+      "song": "the-entertainer",
+      "credits": "CREDITS.txt",
+      "runtime_score_matches": true
+    },
+    {
+      "song": "nocturne-op9-2",
+      "credits": "ATTRIBUTION.txt",
+      "runtime_score_matches": true
+    },
+    {
+      "song": "spring",
+      "credits": "ATTRIBUTION.txt",
+      "runtime_score_matches": true
+    },
+    {
+      "song": "blue-danube",
+      "credits": "ATTRIBUTION.txt",
+      "runtime_score_matches": true
+    },
+    {
+      "song": "the-swan",
+      "credits": "ATTRIBUTION.txt",
+      "runtime_score_matches": true
+    },
+    {
+      "song": "sugar-plum",
+      "credits": "ATTRIBUTION.txt",
+      "runtime_score_matches": true
+    }
+  ],
+  "screenshots": {
+    "native-v4-final-menu-1920x1080.jpg": {
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "7de34873648956db5f96d3a4b459656a3b9f9ff4cd56f67b72d01cfed1ad0ac9"
+    },
+    "native-v4-final-fur-elise-two-tracks-1920x1080.jpg": {
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "4fe16996f7ffcf69b75a73522a41a5ad49b3c4765f11f109b539318d8b935b1f"
+    },
+    "native-v4-final-three-instruments-1920x1080.jpg": {
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "5a5ee7515df2f864b3e4f2e2e9e9153d3b9721e99585345d94e32a9d78a19880"
+    },
+    "native-v4-final-result-1920x1080.jpg": {
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "abf53f82f9f4e87bc897ced64a5d3c1ecfca5bf8be134d1ce03615bcc737d883"
+    },
+    "native-v4-final-library-1920x1080.jpg": {
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "d3894841634bc94569ab9451bf2bce1c339c6a179558440c0264bf3a0bde71e1"
+    },
+    "native-v4-final-replay-1920x1080.jpg": {
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "043728f36899b26ab86ad7f453f0a5d9b2424184b6fd5c9e2d7032bb5b07fee3"
+    },
+    "native-v4-final-replay-finished-1920x1080.jpg": {
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "79352ba5a14d14a7e5b75eb971959a7c7059c771f5fe20e914d8db4003763ded"
+    }
+  },
+  "graphics": {
+    "executable_sha256": "95df01f3d6db459eb1447014fa4c89943e84e2c9b0288e15468dada6906046f8",
+    "capture_method": "actual_exported_window_via_windows_graphics_capture",
+    "screenshots": [
+      "native-v4-final-menu-1920x1080.jpg",
+      "native-v4-final-fur-elise-two-tracks-1920x1080.jpg",
+      "native-v4-final-three-instruments-1920x1080.jpg",
+      "native-v4-final-result-1920x1080.jpg",
+      "native-v4-final-library-1920x1080.jpg",
+      "native-v4-final-replay-1920x1080.jpg",
+      "native-v4-final-replay-finished-1920x1080.jpg"
+    ],
+    "native_window_pixels": [
+      1920,
+      1080
+    ],
+    "gpu": "AMD Radeon RX 6650 XT",
+    "renderer": "native OpenGL 3.3 compatibility; driver 26.6.1.260520",
+    "audio_driver": "WASAPI 48000Hz; QA master muted",
+    "human_listening_review": false,
+    "startup_mode": "exclusive fullscreen from custom user flag -- --qa --fullscreen",
+    "stored_fullscreen_before_and_after": false,
+    "cold_start_menu_and_all_eleven_covers_visible": true,
+    "manual_gui_flow": "Fur Elise: new game, drums/bass, five natural recordings, keys unlock, lane expansion, rest specialization, result 798/900, collection, natural full replay completed, normal Alt-F4 exit.",
+    "audio_shutdown_ok": true,
+    "error_lines": [],
+    "formal_user_files_unchanged": true,
+    "prior_qa_files_restored": true,
+    "windowed_status": "UNRESOLVED: WGC returned clear color while internal viewport rendered UI. Cannot yet distinguish player presentation from capture-chain issue. Exclusive fullscreen verified.",
+    "independent_device_or_min_spec_tested": false,
+    "source_backgrounds_native_hd": false,
+    "log": "native-v4-final-window.log"
+  },
+  "steam_install_tested": false,
+  "source_backgrounds_still_include_1672x941_drafts": true
+}

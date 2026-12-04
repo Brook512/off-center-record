@@ -1,0 +1,52 @@
+工作台可替换贴图系统
+
+入口：dist/textures.js 导出 async initTextures({ stage, button, notify })。
+index.html 需要独立加载 textures.css；stage 是游戏主容器，button 是打开贴图面板的按钮，notify 是可选的提示回调。
+返回控制方法 open()、close()、reset()、importConfig(config)、exportConfig()、flush()、destroy()。
+
+图层在 dist/skins/default.json 中声明，schema 固定为 rainy-workbench-skin/v1。
+room、metal、wood、card、cardback、deck-stack 设置 --tex-图层名 CSS 图片变量，另有 -size、-repeat、-opacity。
+完整生成设备层新增 module-drums、module-bass、module-keys、monitor、recorder、pedal-delay、pedal-reverb、paper-label，变量仍使用 --tex-图层名 及 -size/-repeat/-opacity。
+当前游玩画面使用 assets/paper-c-v1/ 的独立生成 PNG：六件 module-*.png、monitor.png、recorder.png、pedal-delay.png、pedal-reverb.png、paper-label.png。旧 reference-v2 素材仍保留，可通过明确导入使用。
+设备默认 stretch、opacity 1，图像承担完整外观，文字、按钮、状态灯、谱线与动画仍独立。room 为 paper-c-v1/scene-room.png；paper.foreground 为全画幅透明前景；paper.rack 为独立木架。卡面/卡背为 card-front.png / card-back.png，牌堆为 deck-stack.png。
+例如：background-image:var(--tex-metal); background-size:var(--tex-metal-size); background-repeat:var(--tex-metal-repeat)。
+如果需要只控制表面强度，应把图片放到独立的伪元素/表面层，并使用 opacity:var(--tex-metal-opacity)，不要改变整个设备的透明度。
+图标节点使用 img[data-texture="icon.drums"]，其他键为 icon.bass、icon.keys、icon.guitar、icon.synth、icon.percussion、icon.melody。对应纸艺目录独立 icon-*.png，默认 contain，不烘焙进设备、卡片或谱面。
+牌堆节点使用 img[data-texture="deck-stack"]，默认 assets/paper-c-v1/deck-stack.png，stretch、opacity 1；整体图像自带纸层厚度。cardback 只用于单张卡背，两个图层可独立替换。
+菜单共有6个独立图层：menu.turntable、menu.tray、menu.album-rain、menu.album-dawn、menu.album-neon、menu.vinyl-disc，默认均为 stretch、opacity 1。
+对应 assets/menus-v1/ 中的 turntable-menu-v1.png、menu-tray-v1.png、album-rain-v1.png、album-dawn-v1.png、album-neon-v1.png、vinyl-disc-v1.png；每层可单独上传替换。黑胶盘面使用 img[data-texture="menu.vinyl-disc"]，旋转动画仍独立控制。
+配置键与 img[data-texture] 保留点命名，例如 img[data-texture="menu.turntable"]。CSS 变量名由 layerVariablePrefix() 将点改为连字符：menu.tray 对应 --tex-menu-tray 及 --tex-menu-tray-size/-repeat/-opacity，menu.album-rain 对应 --tex-menu-album-rain。
+店铺与唱片墙新增14个独立图层，均来自 assets/shop-layers-v2/，默认 stretch、opacity 1、tileSize 256：
+shop.home-far、shop.home-mid、shop.home-near 分别对应 home-far.png、home-mid.png、home-near.png；用于主菜单远景、中景、近景。
+shop.wall-far、shop.wall-mid、shop.wall-near 分别对应 wall-far.png、wall-mid.png、wall-near.png；用于唱片墙远景、中景、近景。
+shop.records、shop.headphones、shop.settings、shop.help 分别对应 icon-records.png、icon-headphones.png、icon-settings.png、icon-help.png。
+shop.album-sea、shop.album-autumn、shop.album-snow 分别对应 album-sea.png、album-autumn.png、album-snow.png；shop.button 对应 button-round.png。
+绑定方式仍为 img[data-texture="shop.home-mid"] 或 --tex-shop-home-mid 系列变量，其他 shop.* 层同理。
+场景的远、中、近三层采用同一全画幅16:9构图坐标：远景是不透明环境底图，中景和近景使用真正透明背景。替换时三层尺寸与位置必须一致，保留完整透明留白，不要 trim、紧裁主体或用 cover 裁去画面；默认 stretch 将完整画幅对齐到同一场景框。
+PNG 负责建筑、花草、设备等固有材质与轮廓；动态雨丝、灯光、光晕和反射由 shader 渲染，不烘焙进这批场景 PNG。雨与灯光的独立开关属于应用设置，不属于 skin 配置，不随导入、导出或恢复贴图切换；调节图层 opacity 也不是关闭雨或灯光。
+MutationObserver 只监听动态子节点与 data-texture 属性，不会轮询或与 src 更新互相触发；重绘乐器、手牌和弹窗后仍会使用所选图标。
+
+每个图层包含 src、fit、opacity、tileSize。
+fit 可为 cover、contain、repeat、stretch；opacity 为 0–1；tileSize 为 64–2048。
+默认路径以 textures.js 所在目录为根解析。新增素材应存放在 assets 内，背景、表面、图标分别独立制作。
+当前共有48个图层，schema 保持 v1。新增 paper.foreground、paper.rack、paper.recorder-stand、paper.patchbay、module-guitar、module-synth、module-percussion、icon.melody。旧配置缺少的层自动补齐；明确导入的覆盖保留。恢复默认采用纸艺 C 整套素材，但主菜单/唱片墙仍使用原 shop.* 素材。
+本机旧皮肤会按精确路径升级原先内置的房间、设备、图标、卡牌等默认图至纸艺素材；自定义路径、上传图片和透明度等参数保留。最早 card-paper.png 无版本存档继续兼容升级。
+手动导入配置不执行内置素材替换。新写入 IndexedDB 的记录带 builtinAssetRevision:3，避免明确导入旧内置图后在刷新时被改写。内部标记不进入导出配置。
+更换贴图不改变 DOM 结构、点击区域、音符数据、音频或记录逻辑。
+
+编辑面板支持本地 PNG/JPEG/WebP/GIF/AVIF 图片上传，检查 MIME、实际文件头、浏览器解码结果与尺寸，拒绝 SVG 和伪装文件。
+单图最多8MB，整套内嵌素材最多32MB，图片不超过3200万像素。
+JSON 配置可使用本站位图路径或内嵌图片；不接受跨域 URL、脚本协议和带凭据的 URL。非默认本站文件在导入时读取并验证为位图，再嵌入配置。
+导出文件包含已上传图片，可在另一浏览器导入。
+
+本机使用 IndexedDB 独立保存，名称 rainy-workbench-skins；不会修改游戏存档或上传素材。
+修改即时应用，400ms 防抖并依序写入。关闭面板、页面转后台时会提交待保存变化。
+存储不可用或写入失败会明确提示；会话内仍可换图，用户应导出配置保存。
+未成功完成验证的导入不会部分替换现有皮肤。
+恢复默认还原整套配置；还原本层仅重置该图层。图片加载中若恢复默认，旧异步结果不会覆盖新状态。
+
+面板作为独立 modal 显示在游戏缩放画布之外，避免1080p画布缩小后编辑文字过小；有焦点约束、Esc关闭、焦点返回及减少动画适配。
+destroy() 会断开观察器、卸载事件、清理下载URL与计时器、关闭数据库。
+
+测试：node --test texture.test.mjs
+覆盖48层默认配置匹配、旧26层与40层迁移补齐、精确内置路径升级且保留自选图、菜单分层导入与序列化往返、雨灯应用设置隔离、导入不变性、危险地址/SVG/伪装格式拒绝、大小限额和变量映射。素材存在性、透明边缘和浏览器实际显示另作集成验收。

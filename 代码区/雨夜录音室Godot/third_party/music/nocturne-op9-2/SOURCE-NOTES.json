@@ -1,0 +1,22 @@
+{
+  "downloads": {
+    "source.ly": "https://www.mutopiaproject.org/ftp/ChopinFF/O9/chopin_nocturne_op9_n2/chopin_nocturne_op9_n2.ly",
+    "source.mid": "https://www.mutopiaproject.org/ftp/ChopinFF/O9/chopin_nocturne_op9_n2/chopin_nocturne_op9_n2.mid"
+  },
+  "credit": "Renato Biolcati Rinaldi",
+  "license": "CC-BY-SA-3.0",
+  "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590",
+  "notes": [
+    "Source LilyPond marks 12/8, partial eighth and eighth=132: quarter BPM is 66, not 132.",
+    "Pickup is bar 0; first complete bar is bar 1."
+  ],
+  "checked_utc_date": "2026-12-04",
+  "recorded_performances_used": false,
+  "commercial_release_gate": "Review target-market composition/edition rights and preserve attribution/license bundle before release.",
+  "official_legal_references": [
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://rightsstatements.org/page/NoC-US/1.0/"
+  ]
+}

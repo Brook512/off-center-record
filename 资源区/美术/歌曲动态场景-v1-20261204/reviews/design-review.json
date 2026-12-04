@@ -1,0 +1,362 @@
+{
+  "schema": "rainy-night/album-motion-design-review/v1",
+  "reviewed_on": "2026-12-04",
+  "reviewer": "AI 玩法策划 agent /root/album_motion_design_review",
+  "review_kind": "基于现有代码、曲库和美术 brief 的桌面设计评审，不是真人试玩或实机效果验收",
+  "scope": "11 个可玩唱片的环境动态语义、音乐时序和交互状态。未修改运行代码，未生成图片。",
+  "decision": "有条件通过：每张唱片一个有场景来源的低强度环境主动态；音乐事件动效允许留空。必须经主美可见性复核和 TA 分层装配验收后才可视作完成。",
+  "sources": [
+    {
+      "path": "代码区/雨夜录音室Godot/content/songs.json",
+      "evidence": "11 个新版可玩曲目、BPM、meter、pulse_steps、5 段及弱起 bar_map"
+    },
+    {
+      "path": "代码区/雨夜录音室Godot/core/song_catalog.gd",
+      "evidence": "steps 以四分音符的四分之一为单位；BPM 计四分音符；bar_map、pulse_steps 和弱起相互独立"
+    },
+    {
+      "path": "代码区/雨夜录音室Godot/audio/studio_audio.gd",
+      "evidence": "current_time、sequence_position、可听采样时钟、edit_applied 和 sequence_section_changed"
+    },
+    {
+      "path": "代码区/雨夜录音室Godot/ui/studio.gd",
+      "evidence": "逐曲 theme/rain 绑定；待生效轨道与实际声音区分；录制与回放状态"
+    },
+    {
+      "path": "代码区/雨夜录音室Godot/ui/studio_ui.gd",
+      "evidence": "theme_info 与独立 SceneBackground；reduced_motion 设置"
+    },
+    {
+      "path": "资源区/美术/经典唱片十套-v1/art-direction.json",
+      "evidence": "10 首经典曲目的独立空间、情绪、材质与 UI 遮挡区域"
+    }
+  ],
+  "observations": [
+    "当前实机已按唱片选择背景纹理；这次需要补充的是各主题的可信动态和分层资源，不应退回统一雨夜房间换色。",
+    "studio.gd 当前给通用 atmosphere shader 传递逐曲 rain 和 reduced_motion 参数，不能据此声称已经完成 11 套专属动态。",
+    "现有美术 brief 的若干泛化建议（慢呼吸灯光、浮尘、无来源花瓣、物件弹性）需要收窄为具体可解释对象。",
+    "音乐情绪描述是美术叙事假设；本轮未做完整听音，因此不把标题联想当作曲谱级别的情绪事实。",
+    "曲库中的正式显示名为《演艺人》《春》《雨夜行记》；《娱乐者》《四季·春》为美术 brief 别名，运行映射必须使用稳定 song_id。"
+  ],
+  "global_contract": {
+    "shared": [
+      "设备与布局",
+      "乐器颜色及牌型语义",
+      "音量/待接入/录制/存档等可操作状态语义"
+    ],
+    "unique": [
+      "环境空间",
+      "昼夜与天气",
+      "窗框或建筑轮廓",
+      "边缘主题物件",
+      "桌面材质色",
+      "唯一环境主动态的来源和运动方式"
+    ],
+    "ambient_budget": "每个场景默认 1 个主要环境动态系统；可见动态区域总面积初始控制在画面 12% 内。数值是待实机验证的设计上限，不是性能测量。",
+    "placement": "动态必须位于设备之后；仅环境材质和其遮罩内可动。不得覆盖音轨、数字、卡牌标题/预览、按钮热区和引导焦点。",
+    "amplitude_baseline": "以原生 1920×1080 装配稿衡量：边缘植物或布料峰值位移 2–5 px、转角约 0.3–0.8 度；水面 UV 变化约 0.5–1.5 px；常规周期 7–16 秒。按实际对象尺寸和可读性评审微调。",
+    "light": "保留材质漫反射和合理局部照明，不做整屏亮度呼吸。若局部反光有变化，必须对应水面或摆动晶面的反射来源，不把月亮、路灯或窗户当节拍灯。",
+    "audio": "环境动画默认无额外音效；已有雨声/环境声需可独立关闭并低于伴奏，不能新增啪嗒/叮当声掩盖玩家听牌。",
+    "music_optional": "不要求每首都加音乐联动；没有清楚的物理或交互意义时，music_event_effect=null 是通过项。真实 VU 表或扬声器振膜可作为统一设备反馈，不能伪装成场景奖励。"
+  },
+  "transport_contract": {
+    "environment_clock": "环境风、水、雨使用可暂停的独立缓慢时钟；天气不逐拍改变。场景初始化使用稳定 seed，重新渲染控件不重置风相位。",
+    "music_clock": "仅可听音频 current_time/sequence_position 可驱动音乐关联表现。禁止用 frame delta、TIME、系统时间、点击发生时间推导节拍或已接入状态。",
+    "meter": "读取 SongCatalog.bar_map(song_id, segment)、step_seconds 和 pulse_steps；不要把每段固定成 4 小节、每小节固定成 4 拍；完整小节和弱起必须分开。",
+    "pending_edit": "edit_queued 只显示排队/待接入语义。待生效期间环境维持原样，设备音乐表现依据 applied_tracks。注意 edit_applied 也会由 _commit_paused_edit 在停止状态发出，不能只听信号就播放音乐反馈；必须检查 audio.is_playing 且非 is_start_pending、按 revision 去重，并等待真实可听时钟确认。",
+    "starting": "is_start_pending、序列缓存准备期间不启动旋转唱片/振膜/节拍联动；已显示的慢环境可维持，但不得给出已听到伴奏的信号。",
+    "stopped": "停止试听后音乐联动归静；环境保留低速连续状态以表示场所仍在，不把音频停止表现为暴雨停止或太阳熄灭。",
+    "paused_modal": "暂停或设置模态出现时保持当前静态 pose 并冻结受控环境时钟和音乐联动，只保留必要的模态交互；不能通过 shader TIME*motion 在 motion 置 0 时跳回初始相位。恢复从保留时钟继续，不跳跃、不补播错过事件。",
+    "song_change": "取消旧场景事件和计时订阅；预载下一主题后做 180–300 ms 材质淡换。不得混入前曲雨/花瓣/倒影。减弱动态时直接切换或极短淡换。",
+    "section_change": "场景身份保持；不每段换天色、不用天气浓度表示合同完成度。若需要段落提示，使用现有五段进度器，不让背景替代规则反馈。",
+    "preview": "仅用户已启动试听后允许音乐联动；悬浮卡牌不改变环境。预览预计分数不得触发胜利/印章/保存效果。",
+    "record": "run.submit 成功且存档成功后的 UI 反馈与环境动画分离。已经录下和合同达标分别表达；当前 1.2 秒刻录表现并非整段实时捕获时钟，不得用它驱动环境乐段进度。",
+    "replay": "允许按照真实回放时间重现纯装饰或设备音乐表现；不可再次发奖、加印章或触发一次性结算反馈。序列切段用 sequence_section_changed，结束用 sequence_finished。",
+    "reduced_motion": "实时将环境位移、水面扰动、雨条移动和可选音乐装饰置静；静态 pose 可用独立插值回到已设计的中性态，不能直接用 motion=0 乘 TIME 导致跳相位。保留静态主题、信息颜色、焦点外框和录制状态。不能只把速度变慢而仍持续闪烁。",
+    "background_focus": "窗口失焦时停止新的装饰事件；按项目音频设置处理声音。回来后对齐当前状态，不累计并爆发旧事件。",
+    "legacy": "before_rain 等旧存档不自动获得新版五段/接尾/合同效果；缺 profile 应回退静态背景，不回退全屏雨。"
+  },
+  "songs": [
+    {
+      "song_id": "rain-night-walk",
+      "title": "雨夜行记",
+      "meter": [
+        4,
+        4
+      ],
+      "quarter_bpm": 120,
+      "pulse_steps": 4,
+      "first_pickup": false,
+      "scene_identity": "城市雨夜录音室，窗外冷色街巷与室内暖木材质",
+      "ambient": {
+        "effect": "窗外细雨与同一系统的玻璃短流痕",
+        "meaning": "建立窗内安静创作、窗外下雨的空间关系",
+        "source": "窗外天气和玻璃表面",
+        "placement": "实际玻璃/室外遮罩，设备后方",
+        "limit": "低密度，室内无雨线；不按鼓点增减雨量"
+      },
+      "music_event_effect": null,
+      "rhythm_note": "4/4 不能成为全曲库固定模板；环境雨独立于拍点。",
+      "decision": "设计通过，待窗区遮罩验收"
+    },
+    {
+      "song_id": "canon-in-d",
+      "title": "D大调卡农",
+      "meter": [
+        4,
+        4
+      ],
+      "quarter_bpm": 84,
+      "pulse_steps": 4,
+      "first_pickup": false,
+      "scene_identity": "蜂蜜金暮色花园回廊，重复拱框与茉莉",
+      "ambient": {
+        "effect": "外沿茉莉叶簇被缓风依次带动",
+        "meaning": "在稳定重复的建筑节奏旁表现温柔生长与陪伴",
+        "source": "庭院微风",
+        "placement": "顶部外侧与两边可见叶簇",
+        "limit": "相邻簇轻微相位差、一个缓慢系统；不随加牌生长花朵"
+      },
+      "music_event_effect": null,
+      "rhythm_note": "不把每次添伴奏当作关卡推进；层次感由旋律和真实编配体现。",
+      "decision": "设计通过；否决原可选细雨和无源暖光呼吸"
+    },
+    {
+      "song_id": "fur-elise",
+      "title": "致爱丽丝",
+      "meter": [
+        3,
+        8
+      ],
+      "quarter_bpm": 72,
+      "pulse_steps": 2,
+      "first_pickup": true,
+      "scene_identity": "旧宅阁楼秋日书写角、灰粉屋顶与米色帘",
+      "ambient": {
+        "effect": "窗帘自由边缓慢收放",
+        "meaning": "维持私密、留白、欲言又止的室内氛围",
+        "source": "微开窗缝的风；若底图无开窗需补合理缝隙或改为窗外叶影",
+        "placement": "左上帘边，不动帘杆与固定点",
+        "limit": "峰值 2–3 px，周期约 12 秒；不掉落无来源花瓣"
+      },
+      "music_event_effect": null,
+      "rhythm_note": "首段 2 steps 弱起 + 4 个 6 steps 完整小节；后段各 24 steps。禁止按四拍点亮背景。",
+      "decision": "有条件通过，须确认风源与布帘固定结构"
+    },
+    {
+      "song_id": "turkish-march",
+      "title": "土耳其进行曲",
+      "meter": [
+        2,
+        4
+      ],
+      "quarter_bpm": 120,
+      "pulse_steps": 4,
+      "first_pickup": true,
+      "scene_identity": "日间明亮拱廊、红陶屋檐与几何花砖",
+      "ambient": {
+        "effect": "图中真实右上卷帘自由下缘轻动",
+        "meaning": "让明快空间有生活感，保留几何秩序",
+        "source": "庭院空气流动",
+        "placement": "右上 x0.80–0.98/y0.08–0.20 的卷帘自由下缘；卷轴与挂带固定",
+        "limit": "角度低于 0.6 度，禁整卷帘弹跳、军事旗帜或国旗"
+      },
+      "music_event_effect": null,
+      "rhythm_note": "首段有 4 steps 弱起；2/4 的两拍不能被四拍通用脉冲覆盖。",
+      "decision": "同意主美图面评审：采用现有卷帘，不新增无源纸带，待透明分层与满配验收"
+    },
+    {
+      "song_id": "sugar-plum",
+      "title": "糖梅仙子之舞",
+      "meter": [
+        2,
+        4
+      ],
+      "quarter_bpm": 80,
+      "pulse_steps": 4,
+      "first_pickup": false,
+      "scene_identity": "午夜纸艺玩具工坊、蓝紫屋顶与小糖晶",
+      "ambient": {
+        "effect": "有吊线和固定点的小纸星摆件轻缓摆动",
+        "meaning": "用可理解的玩具结构表达轻盈和神秘",
+        "source": "纸艺悬挂摆件的惯性",
+        "placement": "顶部外侧；无吊点则先补独立资产，不移动画在墙上的星形",
+        "limit": "单个或一组固定系统，不满屏星屑；反光只在其晶面内极弱变化"
+      },
+      "music_event_effect": null,
+      "rhythm_note": "不以每个高音触发星爆；当前没有已审阅的音符标注 cue 表。",
+      "decision": "有条件通过；否决无来源晶尘和紫色闪烁"
+    },
+    {
+      "song_id": "nocturne-op9-2",
+      "title": "降E大调夜曲",
+      "meter": [
+        12,
+        8
+      ],
+      "quarter_bpm": 66,
+      "pulse_steps": 6,
+      "first_pickup": true,
+      "scene_identity": "临河咖啡馆二层深夜、酒红帘与紫色河岸",
+      "ambient": {
+        "effect": "窗外河面既有灯影的轻微横向破碎",
+        "meaning": "表现远处夜河，与近处稳定暖灯形成静谧层次",
+        "source": "真实河面波动折射既有灯影",
+        "placement": "可见河面遮罩，不能让建筑本体抖动",
+        "limit": "0.5–1 px 扰动，无雨、无光尘、无灯罩呼吸"
+      },
+      "music_event_effect": null,
+      "rhythm_note": "12/8 pulse_steps=6；首段 2 steps 弱起加 2 个完整小节。不可固定四个八分音符为脉冲。",
+      "decision": "动态方向通过；水面可见性需修改后复审，不视为可直接接入",
+      "visibility_condition": "实际水面主要在y约0.61–0.74，中央屏幕和侧设备会遮住。须在1920×1080满配UI叠加下确认至少一块约64×40 px可见水域并避开UI；不足仅重排侧边远景，不缩小主UI、不整体抬高河道破坏透视；替代动态须另审且不能默认加第二套。"
+    },
+    {
+      "song_id": "clair-de-lune",
+      "title": "月光",
+      "meter": [
+        9,
+        8
+      ],
+      "quarter_bpm": 60,
+      "pulse_steps": 6,
+      "first_pickup": false,
+      "scene_identity": "湖畔宽窗、银月、低山与大块天空留白",
+      "ambient": {
+        "effect": "静湖上两三条低对比长水纹缓慢舒展",
+        "meaning": "保留近乎静止的遥远感，用细微水动证明空间有生命",
+        "source": "湖面微风",
+        "placement": "湖面局部，不改月轮和山体",
+        "limit": "约 0.5 px 扰动，周期 12–16 秒；不额外加月光束或星粉"
+      },
+      "music_event_effect": null,
+      "rhythm_note": "9/8 三个附点四分脉冲；不是三拍四分音符。无需绑定水纹到拍点。",
+      "decision": "动态方向通过；水面可见性需修改后复审，不视为可直接接入",
+      "visibility_condition": "实际水面主要在y约0.61–0.74，中央屏幕和侧设备会遮住。须在1920×1080满配UI叠加下确认至少一块约64×40 px可见水域并避开UI；不足仅重排侧边远景，不缩小主UI、不整体抬高河道破坏透视；替代动态须另审且不能默认加第二套。"
+    },
+    {
+      "song_id": "spring",
+      "title": "春",
+      "art_alias": "四季·春",
+      "meter": [
+        4,
+        4
+      ],
+      "quarter_bpm": 115,
+      "pulse_steps": 4,
+      "first_pickup": false,
+      "scene_identity": "明亮温室、浅绿窗框、远丘和白花",
+      "ambient": {
+        "effect": "顶部藤叶由一阵微风轻柔传递",
+        "meaning": "用新叶的自然弹性表现清新、明朗和生命感",
+        "source": "温室通风口",
+        "placement": "顶部边缘藤叶，主枝固定",
+        "limit": "叶簇错相但不逐拍跳；不默认撒花瓣；无鸟叫音效盖住音乐"
+      },
+      "music_event_effect": null,
+      "rhythm_note": "主题情绪不等于更高得分；禁止编配不达标时把植物变蔫。",
+      "decision": "设计通过，通风/固定点由主美校验"
+    },
+    {
+      "song_id": "the-swan",
+      "title": "天鹅",
+      "meter": [
+        6,
+        4
+      ],
+      "quarter_bpm": 70,
+      "pulse_steps": 4,
+      "first_pickup": false,
+      "scene_identity": "无雨黎明半开放湖亭，顶部薄纱、灰粉天空和平静湖面",
+      "ambient": {
+        "effect": "顶部两侧薄纱自由角缓慢轻拂",
+        "meaning": "用半开放湖亭微风吹动柔软薄纱表现优雅和脆弱，水面保持静定",
+        "source": "半开放凉亭的真实湖风",
+        "placement": "顶部左右角 x<0.20 或 x>0.80，y<0.13；支柱和悬挂固定点静止，避开状态栏",
+        "limit": "自由下缘2–3 px，局部布纹变形≤1 px，周期11–16秒；需透明纱角与去纱干净底板。芦苇和小天鹅被设备遮挡，不作主动态"
+      },
+      "music_event_effect": null,
+      "rhythm_note": "6/4 每完整小节 24 steps，每段仅 2 小节；不能按天鹅印象误设 3/4。",
+      "decision": "同意主美图面评审修订：顶部薄纱角设计通过，风源成立，无音乐联动，不抢UI，待分层及满配可读性验收"
+    },
+    {
+      "song_id": "blue-danube",
+      "title": "蓝色多瑙河",
+      "meter": [
+        3,
+        4
+      ],
+      "quarter_bpm": 150,
+      "pulse_steps": 4,
+      "first_pickup": true,
+      "scene_identity": "蓝金日暮临河工作间、三联拱与深青帘",
+      "ambient": {
+        "effect": "河面低对比弧形水纹沿河道缓缓移动",
+        "meaning": "让河流方向和舒展曲线延续圆舞曲空间意象",
+        "source": "河流缓流",
+        "placement": "河面遮罩，桥和岸线静止",
+        "limit": "定向缓流而非整张背景旋转；波纹幅度低于 1.5 px"
+      },
+      "music_event_effect": null,
+      "rhythm_note": "首段 4 steps 弱起；完整 3/4 小节 12 steps。不得用屏幕摇摆模拟三拍。",
+      "decision": "动态方向通过；水面可见性需修改后复审，不视为可直接接入",
+      "visibility_condition": "实际水面主要在y约0.61–0.74，中央屏幕和侧设备会遮住。须在1920×1080满配UI叠加下确认至少一块约64×40 px可见水域并避开UI；不足仅重排侧边远景，不缩小主UI、不整体抬高河道破坏透视；替代动态须另审且不能默认加第二套。"
+    },
+    {
+      "song_id": "the-entertainer",
+      "title": "演艺人",
+      "art_alias": "娱乐者",
+      "meter": [
+        2,
+        4
+      ],
+      "quarter_bpm": 72,
+      "pulse_steps": 4,
+      "first_pickup": false,
+      "scene_identity": "复古街角咖啡馆、条纹遮阳篷、暖棕砖楼",
+      "ambient": {
+        "effect": "条纹遮阳篷自由边轻轻翻动",
+        "meaning": "建立松弛、有生活气息的街角，幽默来自构图节奏而非无故乱跳",
+        "source": "街巷微风",
+        "placement": "上缘篷布，框架静止",
+        "limit": "只动下摆，禁灯杆/桌面/设备跟着切分音跳"
+      },
+      "music_event_effect": null,
+      "rhythm_note": "切分应由真实音符预览和音频表达；现阶段没有足够的音乐 cue 证据授权物件逐音弹跳。",
+      "decision": "设计通过；否决泛化物件弹性动画"
+    }
+  ],
+  "shared_meaningful_audio_feedback": {
+    "status": "可在设备交互改良时实现，非本轮必须新增背景特效",
+    "allowed": "实际扬声器振膜或 VU 表读取已输出音频的平滑包络，作为声源在工作的反馈；只选一种以保持预算。",
+    "timing": "遵循音频输出延迟和 applied_tracks；预备/暂停/无声时归静，静音后不伪造振动。",
+    "reduced_motion": "改为静态播放状态灯，不让低动态偏好失去信息。",
+    "forbidden": "用随机正弦或预计分数假装实际音量；通过背景开花/变亮告诉玩家好牌或坏牌。"
+  },
+  "approved": [
+    "11 个独立场景身份，保留共同的可学习操作布局。",
+    "每曲一个有材质和物理来源的轻环境动态。",
+    "宁可只做一个自然动作，也不为数量叠加没有用途的粒子。",
+    "静态主题即可完整辨认歌曲场所，关闭动态不损失玩法信息。"
+  ],
+  "must_change_before_integration": [
+    "将旧 brief 的可选雨、泛光尘、灯光呼吸和任意弹性运动替换为本轮主美/策划合并后的明确对象。",
+    "对实际图片中不存在、被 UI 遮住或未拆层的动态对象补资源；不得对整张背景拉扯来模拟局部动画。",
+    "每曲建立 environment mask、固定轴心、motion profile 与静态回退；使用 song_id 映射，避免中文别名导致错图。",
+    "TA 已确认当前 atmosphere 使用 TIME 且 reduced_motion 只在 _ready 初始化读取；装配需改为受控时钟与实时设置通知，当前代码不能视为通过暂停/减弱动态验收。"
+  ],
+  "rejected": [
+    "统一房间换色再统一飘粒子的 11 套伪主题。",
+    "每拍整屏闪白、镜头推拉、UI 抖动或窗户/太阳/月亮呼吸。",
+    "环境雨、植物或灯光随预计得分增减，导致玩家误以为是规则提示。",
+    "待接入时已表现为新伴奏在发声；重复回放奖励/存档特效。",
+    "把 scene-draft 直接放大后称为原生 1920×1080 已验收资产。"
+  ],
+  "runtime_acceptance_required": [
+    "11 曲逐一使用最终设备/卡牌叠加后的原生 1920×1080 静帧和至少 15 秒短录屏验收，确认可见且不抢音轨。",
+    "同曲静态/动态 A-B 观察：关闭动态仍可识别环境；动态提高空间可信度，没有造成新的规则误读。",
+    "爱丽丝/夜曲等弱起曲与月光/天鹅等非4/4曲验证时钟；反复试听接入无提前表现。",
+    "暂停、恢复、换曲、完整回放、最小化恢复、实时开关减弱动态，各状态无残留/突发/追赶播放。",
+    "由真实玩家完成选牌、替换、录制和回放；记录注意力干扰与可读性反馈，本轮 AI 桌面评审不能代替该步骤。"
+  ],
+  "art_review_reconciliation": "2026-12-04已读取art-review.json并同意最终方案：天鹅改顶部薄纱角；土耳其采用真实卷帘；三水景先改可见性；爱丽丝风源和糖梅吊点仍为必要条件；全部11曲音乐/事件环境动效为null。最终幅度及位置以主美图面记录为准，须在实际UI叠加中复核。"
+}

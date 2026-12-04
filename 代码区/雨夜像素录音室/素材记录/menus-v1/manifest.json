@@ -1,0 +1,271 @@
+{
+  "generator": "built-in image_gen",
+  "callCount": 2,
+  "transparent_background": true,
+  "references": [
+    "D:/casual/off-center-record/代码区/雨夜像素录音室/dist/assets/reference-v2/recorder-v2.png",
+    "D:/casual/off-center-record/代码区/雨夜像素录音室/dist/assets/reference-v2/reverb-pedal-v2.png"
+  ],
+  "coordinateConvention": "All normalized coordinates relative to complete PNG canvas. Rectangles left/top/right/bottom. Bboxes and dimensions exact alpha scans; semantic regions visually estimated and need integration overlay QA.",
+  "assets": {
+    "turntable-menu-v1.png": {
+      "width": 1536,
+      "height": 1024,
+      "sourcePath": "D:\\CodexData\\home\\generated_images\\01a230f2-0098-7860-9434-ad62559540b1\\exec-c5aee087-9306-4a7a-867c-acb22bea0cf0.png",
+      "subjectBBoxPx": [
+        15,
+        22,
+        1514,
+        1024
+      ],
+      "alphaThreshold": 16,
+      "transparentPixelCountAtThreshold": 399315,
+      "pointsPx": {
+        "discCenter": [
+          609,
+          366
+        ],
+        "spindleBase": [
+          609,
+          362
+        ],
+        "buttonCenter": [
+          1152,
+          672
+        ],
+        "speedKnobCenter": [
+          914,
+          662
+        ],
+        "tonearmPivot": [
+          1233,
+          218
+        ],
+        "stylusTip": [
+          969,
+          546
+        ]
+      },
+      "rectsPx": {
+        "discEllipse": [
+          185,
+          91,
+          1034,
+          643
+        ],
+        "button": [
+          997,
+          599,
+          1317,
+          748
+        ],
+        "buttonTextSafe": [
+          1055,
+          635,
+          1256,
+          700
+        ]
+      },
+      "polygonsPx": {
+        "buttonFace": [
+          [
+            1026,
+            606
+          ],
+          [
+            1305,
+            618
+          ],
+          [
+            1285,
+            728
+          ],
+          [
+            1008,
+            716
+          ]
+        ]
+      },
+      "notes": [
+        "Circular disc projects to ellipse; use discEllipse geometry for animated overlay, not full device rotation.",
+        "Tonearm stays fixed on right; physical orange button is blank.",
+        "Lower-right rubber foot touches lower canvas edge; avoid further cropping."
+      ],
+      "subjectBBoxNormalized": [
+        0.00977,
+        0.02148,
+        0.98568,
+        1
+      ],
+      "pointsNormalized": {
+        "discCenter": [
+          0.39648,
+          0.35742
+        ],
+        "spindleBase": [
+          0.39648,
+          0.35352
+        ],
+        "buttonCenter": [
+          0.75,
+          0.65625
+        ],
+        "speedKnobCenter": [
+          0.59505,
+          0.64648
+        ],
+        "tonearmPivot": [
+          0.80273,
+          0.21289
+        ],
+        "stylusTip": [
+          0.63086,
+          0.5332
+        ]
+      },
+      "rectsNormalized": {
+        "discEllipse": [
+          0.12044,
+          0.08887,
+          0.67318,
+          0.62793
+        ],
+        "button": [
+          0.64909,
+          0.58496,
+          0.85742,
+          0.73047
+        ],
+        "buttonTextSafe": [
+          0.68685,
+          0.62012,
+          0.81771,
+          0.68359
+        ]
+      },
+      "polygonsNormalized": {
+        "buttonFace": [
+          [
+            0.66797,
+            0.5918
+          ],
+          [
+            0.84961,
+            0.60352
+          ],
+          [
+            0.83659,
+            0.71094
+          ],
+          [
+            0.65625,
+            0.69922
+          ]
+        ]
+      }
+    },
+    "menu-tray-v1.png": {
+      "width": 1536,
+      "height": 1024,
+      "sourcePath": "D:\\CodexData\\home\\generated_images\\01a230f2-0098-7860-9434-ad62559540b1\\exec-37680dd9-e2c1-4007-85e0-fcc59de26dbc.png",
+      "subjectBBoxPx": [
+        25,
+        43,
+        1513,
+        988
+      ],
+      "alphaThreshold": 16,
+      "transparentPixelCountAtThreshold": 253099,
+      "pointsPx": {
+        "contentCenter": [
+          768,
+          464
+        ]
+      },
+      "rectsPx": {
+        "velvetWell": [
+          176,
+          173,
+          1375,
+          759
+        ],
+        "contentSafe": [
+          279,
+          272,
+          1264,
+          677
+        ]
+      },
+      "polygonsPx": {
+        "velvetWell": [
+          [
+            184,
+            178
+          ],
+          [
+            1354,
+            172
+          ],
+          [
+            1377,
+            750
+          ],
+          [
+            161,
+            759
+          ]
+        ]
+      },
+      "notes": [
+        "No physical buttons; all dynamic content should stay within contentSafe for clear corner ornaments.",
+        "Central well has opaque deep purple velvet; exterior alpha transparent."
+      ],
+      "subjectBBoxNormalized": [
+        0.01628,
+        0.04199,
+        0.98503,
+        0.96484
+      ],
+      "pointsNormalized": {
+        "contentCenter": [
+          0.5,
+          0.45313
+        ]
+      },
+      "rectsNormalized": {
+        "velvetWell": [
+          0.11458,
+          0.16895,
+          0.89518,
+          0.74121
+        ],
+        "contentSafe": [
+          0.18164,
+          0.26563,
+          0.82292,
+          0.66113
+        ]
+      },
+      "polygonsNormalized": {
+        "velvetWell": [
+          [
+            0.11979,
+            0.17383
+          ],
+          [
+            0.88151,
+            0.16797
+          ],
+          [
+            0.89648,
+            0.73242
+          ],
+          [
+            0.10482,
+            0.74121
+          ]
+        ]
+      }
+    }
+  }
+}

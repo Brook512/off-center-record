@@ -1,0 +1,291 @@
+{
+  "schema": "rainy-night/album-motion-ta-audit/v1",
+  "date": "2026-12-04",
+  "reviewer": "AI technical-art agent",
+  "review_scope": "只读本地网页与 Godot 代码、资源注册和图像元数据；未启动实机、未测 GPU、未听音验收；未修改运行代码",
+  "verdict": "conditional_design_approval_pending_art_and_design",
+  "summary": "逐曲场景绑定已经存在，逐曲动态系统尚未具备。保留 11 个主题空间；动态限定到场景实体与真实音乐状态，先补分层素材和遮罩。Godot独立UI素材包内 scenes 仅为原作/菜单基底，不能自动覆盖其他十曲环境。每曲可以仅有一项环境动态，不强制音乐联动。",
+  "findings": [
+    {
+      "id": "native-theme-binding",
+      "status": "implemented",
+      "evidence": [
+        "代码区/雨夜录音室Godot/ui/studio_ui.gd:21",
+        "代码区/雨夜录音室Godot/ui/studio_ui.gd:64",
+        "代码区/雨夜录音室Godot/content/paper_skin.json"
+      ],
+      "detail": "song_id/theme_id 已解析 scene/front/back/cover 独立素材。11 个主题场景路径各不相同；共享硬件没有要求共享环境。"
+    },
+    {
+      "id": "native-weather",
+      "status": "partly_implemented",
+      "evidence": [
+        "代码区/雨夜录音室Godot/content/paper_skin.json",
+        "代码区/雨夜录音室Godot/ui/studio.gd:59"
+      ],
+      "detail": "只有 rain-night-walk 的 rain 为 0.32；10 首经典为 0。不能报告为 Godot 全曲都在下雨。"
+    },
+    {
+      "id": "shared-glow",
+      "status": "must_change",
+      "evidence": [
+        "代码区/雨夜录音室Godot/shaders/paper_atmosphere.gdshader:14"
+      ],
+      "detail": "非 legacy 曲目均经过同一 shader；固定位置 (0.12,0.2) 和暖色 glow 不随 rain=0 消失，没有场景灯源、月光/昼光颜色或遮罩输入。月光、春、天鹅等不能继续共用无来源的暖晕。"
+    },
+    {
+      "id": "web-theme-weather",
+      "status": "gap",
+      "evidence": [
+        "代码区/雨夜像素录音室/dist/album-theme.js:6",
+        "代码区/雨夜像素录音室/dist/app.js:210",
+        "代码区/雨夜像素录音室/dist/app.js:275",
+        "代码区/雨夜像素录音室/dist/paper-atmosphere.js:55"
+      ],
+      "detail": "网页版 applyAlbumTheme 只设置图像/颜色 CSS 变量，PaperAtmosphere 接收全局 menuRain/menuLights，未接收逐曲天气，因此不同唱片背景默认仍共享雨光。网页主题 ID 与实际音源 songId 分离，不能沿用网页主题 ID 推断原生演奏节拍。"
+    },
+    {
+      "id": "scene-resolution",
+      "status": "production_gap",
+      "evidence": [
+        "代码区/雨夜录音室Godot/content/paper_skin.json",
+        "代码区/雨夜录音室Godot/ui/studio_ui.gd:64"
+      ],
+      "detail": "当前 11 张场景资源注册尺寸均 1672×941，再拉到 1920×1080；十经典注册明确 draft-below-native-1080p。不能视为原生 1080p 成品。后续新分层场景须在原生 1920×1080 或更高画布验收，禁止仅插值放大改标签。"
+    },
+    {
+      "id": "flat-scene",
+      "status": "asset_gap",
+      "detail": "现有逐曲 scene-draft 为合成底图，无可独立转轴的枝叶/窗帘/吊饰，也没有水面、窗外、灯源材质遮罩。局部 UV 波动可用遮罩做，但不能把包含窗框的整张图一起摇动。"
+    },
+    {
+      "id": "occlusion",
+      "status": "partly_implemented",
+      "evidence": [
+        "代码区/雨夜录音室Godot/ui/studio.gd:54",
+        "代码区/雨夜录音室Godot/ui/studio.gd:65",
+        "代码区/雨夜像素录音室/dist/paper-atmosphere.js:26"
+      ],
+      "detail": "氛围层位于背景之后、硬件之前，鼠标穿透，方向正确。Godot shader 仅有 x 边缘 rim，没有窗玻璃/室内/桌面/实体前后遮挡；会把雨放到部分室内边缘。须每主题 effect mask 与专属场景前景层。"
+    },
+    {
+      "id": "transport-clock",
+      "status": "usable",
+      "evidence": [
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:85",
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:117",
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:314"
+      ],
+      "detail": "audio.current_time 基于可听样本时钟，预览下扣除欠载空帧；Catalog.bar_map/bar_boundaries 支持弱起、不等长小节和拍号。应从这些值算音乐 phase，禁止 TIME/墙钟模拟音乐节拍。"
+    },
+    {
+      "id": "edit-event",
+      "status": "integration_caution",
+      "evidence": [
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:429",
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:436",
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:618"
+      ],
+      "detail": "edit_applied 既可因真实可听提交触发，也可在暂停提交触发。环境演奏效果必须加 is_playing && !is_start_pending、song/segment/context 检查、revision 去重；暂停提交只能更新静态状态。"
+    },
+    {
+      "id": "reduced-motion",
+      "status": "must_change",
+      "evidence": [
+        "代码区/雨夜录音室Godot/ui/studio.gd:60",
+        "代码区/雨夜录音室Godot/ui/studio_ui.gd:222"
+      ],
+      "detail": "Godot 只在 _ready 给氛围 material 赋 motion；设置切换没有更新该材质。motion=0 还保留冻结的雨线。framework/settings.gd 已有 setting_changed(section,key,value) 信号，可订阅并立即停动态、雨量置零、保留审核过的静态光色；重启不应积压补播。"
+    },
+    {
+      "id": "pause-and-context",
+      "status": "gap",
+      "evidence": [
+        "代码区/雨夜录音室Godot/shaders/paper_atmosphere.gdshader:7",
+        "代码区/雨夜录音室Godot/ui/studio.gd:475"
+      ],
+      "detail": "shader 使用 TIME，现有暂停只 stop audio 和弹窗，并未停止氛围时钟。建议独立可暂停 ambient_time + music_time；弹窗/失焦冻结或淡出，恢复继续环境相位但不补发事件。"
+    },
+    {
+      "id": "performance",
+      "status": "unmeasured",
+      "detail": "当前单 pass 很轻；新系统性能尚未实测。将目标限制为每场景 1 个常驻环境效果 + 最多 1 个低频音乐/事件效果，无屏幕采样、无多层模糊；给移动平台预留降级，但不得宣称已验证预算。"
+    }
+  ],
+  "proposed_layer_stack": [
+    {
+      "order": 0,
+      "id": "far",
+      "purpose": "逐曲远景、静态天空/山/街"
+    },
+    {
+      "order": 1,
+      "id": "far_fx",
+      "purpose": "局部水面/雨/云，以逐曲 mask 限定"
+    },
+    {
+      "order": 2,
+      "id": "room",
+      "purpose": "近景房体/窗框/桌面，遮挡室外动态"
+    },
+    {
+      "order": 3,
+      "id": "local_motion",
+      "purpose": "有独立转轴的主题枝叶/布/吊饰，不穿过 UI"
+    },
+    {
+      "order": 4,
+      "id": "material_light",
+      "purpose": "只在批准材质 mask 上的小幅光色变化；不覆盖数值与音符"
+    },
+    {
+      "order": 5,
+      "id": "shared_hardware_and_cards",
+      "purpose": "共享可交互设备/卡牌/屏幕，维持功能色"
+    },
+    {
+      "order": 6,
+      "id": "guidance_and_modal",
+      "purpose": "玩法反馈和引导优先于环境"
+    }
+  ],
+  "asset_requirements": {
+    "all_themes": [
+      "逐曲 far 和 near 干净底板，或足够分层的 1920×1080 合成；标注受 UI 遮挡的可见区域",
+      "masks/window-exterior.png 或等价多边形；没有窗/玻璃的主题不得强加窗口",
+      "masks/material-light.png：只有真实表面受光区；无需求则不配置",
+      "metadata.json：源尺寸、placement_px、pivot_px、z_order、generation_provenance、sha256"
+    ],
+    "transparent_needed": [
+      "树叶/枝条摆动：独立透明前景、根部转轴和其后干净底板",
+      "窗帘/遮阳棚摆动：挂点不动的透明布料及墙/天空底板",
+      "纸晶/风铃/吊牌：固定轴与运动件分离，静态原图对应位置不再重复绘制"
+    ],
+    "shader_only_possible": [
+      "在精确水面遮罩内 1–2 px 局部 UV 扰动，不扭曲岸线/建筑",
+      "玻璃/室外遮罩内低密度雨线，不叠到桌面",
+      "有来源的柔和材质色乘/低幅高光，关闭时图像仍完整"
+    ],
+    "forbidden_shortcuts": [
+      "整张背景做呼吸缩放/摆动",
+      "通用满屏粒子或随机金粉套用全部曲目",
+      "让雨、光晕、花瓣烘焙到不可替换的 UI 图片",
+      "靠放大 1672×941 原图冒充原生 1080p",
+      "给所有曲目换色后保留同一雨夜室内"
+    ]
+  },
+  "runtime_contract": {
+    "ambient_clock": "本地可暂停累计时间；不参与玩法；停止音乐可继续极弱环境，暂停/失焦/弹窗由状态策略冻结。",
+    "music_clock": "StudioAudio.current_time + SongCatalog.bar_map(song_id,segment)；用实际 section 边界与 time map。",
+    "event_gate": "is_playing && !is_start_pending && context matches；one-shot 按 song_id,run_id,segment,revision,event_id 去重；预览/回放不触发成就/奖励。",
+    "pause_policy": "停止音乐关联动态；弹窗/失焦冻结环境；恢复从当前 phase 继续，不追赶。",
+    "reduced_motion": "立即停摆动/雨/水波/粒子；保留逐曲静态构图和恒定受光。开关不要求重进场景。",
+    "switching": "按 song/theme 同步载入图层与 profile；资源就绪后短淡变，不先换底图后闪旧天气；无法解析则静态回退并记录缺项。",
+    "lifecycle": "场景离开取消 Tween/事件、断开 signal、释放临时材质；禁止后台积压。",
+    "legacy": "before_rain 旧录音静态回退；不借新主题为旧回放新增玩法反馈。"
+  },
+  "recommended_budgets": {
+    "status": "设计上限，未实测",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "ambient_effects_max": 1,
+    "music_or_event_effects_max": 1,
+    "full_screen_passes_max": 1,
+    "transparent_motion_nodes_max": 4,
+    "default_particles": 0,
+    "material_displacement_px_max": 2,
+    "occlusion": "效果区不得覆盖屏幕有效音符区、卡面读数、按钮和引导；优先裁剪局部 quad 而非整屏计算。",
+    "memory": "RGBA8 1920×1080约7.91MiB/层，3层约23.73MiB；11曲全缓存约261MiB(不含mipmap/UI)。只驻留当前主题与至多下一主题；实际纹理格式/平台后再测。",
+    "performance_acceptance": "目标机器原生1080p录60秒采样；比较动态开/关帧时与显存，连续切11主题确认无累计节点/材质。这里只提出验收方法。"
+  },
+  "profile_schema_example": {
+    "schema": "rainy-night/album-motion-profile/v1",
+    "theme_id": "clair-de-lune",
+    "song_id": "clair-de-lune",
+    "review_status": "pending_joint_review",
+    "review_ids": [
+      "art-review:clair-de-lune",
+      "design-review:clair-de-lune",
+      "ta-audit:v1"
+    ],
+    "native_canvas": [
+      1920,
+      1080
+    ],
+    "layers": [
+      {
+        "id": "far",
+        "path": "far.png",
+        "z_order": 0,
+        "placement_px": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "pivot_px": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "room",
+        "path": "near.png",
+        "z_order": 2,
+        "placement_px": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "pivot_px": [
+          0,
+          0
+        ]
+      }
+    ],
+    "ambient": {
+      "id": "lake_water",
+      "meaning": "维持静湖的远景生命感",
+      "kind": "masked_uv",
+      "target_layer": "far",
+      "mask": "masks/lake.png",
+      "clock": "ambient",
+      "amplitude_px": 1.2,
+      "period_seconds": 14
+    },
+    "event": null,
+    "light": {
+      "mode": "static_material_tint",
+      "color": "#B8B3D2",
+      "mask": "masks/moon_surface.png",
+      "gain": 0.035
+    },
+    "states": {
+      "preview": "ambient_only",
+      "playing": "ambient_plus_approved_event",
+      "paused": "static",
+      "modal": "static",
+      "unfocused": "static",
+      "replay": "read_only_visuals",
+      "reduced_motion": "static",
+      "missing_assets": "static_base"
+    },
+    "validation": {
+      "native_source_verified": false,
+      "mask_reviewed": false,
+      "in_game_1080p_reviewed": false,
+      "auditory_sync_reviewed": false
+    }
+  },
+  "acceptance_checks": [
+    "11主题逐个关闭所有UI或临时遮挡后核对空间/天气不重样；再开UI看边缘/上部仍能识别。",
+    "效果关闭静帧与开启静帧对照，不能改变重要玩法信息颜色/可读性。",
+    "停止、暂停、恢复、换曲、回放、快速连续改牌不重放多次场景事件。",
+    "3/8、9/8、12/8、6/4与弱起曲目音乐事件按真实bar_map校验，禁止固定四拍触发。",
+    "reduced_motion现场切换立即生效，恢复不补播旧事件。",
+    "1920×1080实际截图和录屏分别由美术/策划评审；该桌面审计不代替最终实机验收。"
+  ]
+}

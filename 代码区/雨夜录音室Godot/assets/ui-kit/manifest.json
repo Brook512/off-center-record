@@ -1,0 +1,2929 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "tool": "built-in image_gen",
+  "summary": {
+    "total_png": 97,
+    "new_generated_png": 86,
+    "reused_covers": 11,
+    "reused_fonts": 3,
+    "true_alpha_sprites": 81,
+    "opaque_scene_plates": 3,
+    "category_counts": {
+      "scenes": 7,
+      "decor": 9,
+      "devices": 14,
+      "components": 18,
+      "cards": 4,
+      "icons": 34,
+      "covers": 11
+    },
+    "failed_transparency_checks": [],
+    "runtime_integrated": true,
+    "native_fullscreen_background_claim": false,
+    "logical_canvas": [
+      1920,
+      1080
+    ],
+    "pixel_postprocessing": "none; original generated files copied byte-exact"
+  },
+  "assets": [
+    {
+      "id": "scenes.desk-foreground",
+      "path": "scenes/desk-foreground.png",
+      "category": "scenes",
+      "label": "场景分层 · desk-foreground",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.282625,
+      "alpha_lt16_fraction": 0.299625,
+      "visible_bbox_alpha16": [
+        0,
+        121,
+        2172,
+        640
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "4e9807aac551559c406804043fddfe49986d32d715e934eae4105c1e49bc156d",
+      "bytes": 2171028,
+      "status": "generated_pending_engine_assembly",
+      "notes": "独立2172宽桌面；可在1920画布缩小显示，不烘焙动态光照。",
+      "pixels_edited": false
+    },
+    {
+      "id": "scenes.far-city-left",
+      "path": "scenes/far-city-left.png",
+      "category": "scenes",
+      "label": "场景分层 · far-city-left",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "0033b3c658af981c3e9547fad402b2bee3d02052ca85a5ba34b8e09c678d882d",
+      "bytes": 2449663,
+      "status": "generated_pending_engine_assembly",
+      "notes": "1254方形城市分片；用于1920×1080画布左半，按高度缩小并裁剪显示，禁止整张放大铺满。",
+      "pixels_edited": false
+    },
+    {
+      "id": "scenes.far-city-right",
+      "path": "scenes/far-city-right.png",
+      "category": "scenes",
+      "label": "场景分层 · far-city-right",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "e7640147e960ee3b6c81bb687b1f0e665dbb6a80119670ea1130f36d9c776067",
+      "bytes": 2309626,
+      "status": "generated_pending_engine_assembly",
+      "notes": "城市分片右半；接缝应藏在店面或窗柱后，不是无缝平铺纹理。",
+      "pixels_edited": false
+    },
+    {
+      "id": "scenes.interior-backplate",
+      "path": "scenes/interior-backplate.png",
+      "category": "scenes",
+      "label": "场景分层 · interior-backplate",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "cff46fa4aa5f473e56961e76d5724fed2105062deb6de49712a060d6a7e07dc2",
+      "bytes": 2503234,
+      "status": "generated_pending_engine_assembly",
+      "notes": "方形室内分片；可并排或在门窗后裁切使用，不是1920宽整屏背景。",
+      "pixels_edited": false
+    },
+    {
+      "id": "scenes.record-rack",
+      "path": "scenes/record-rack.png",
+      "category": "scenes",
+      "label": "场景分层 · record-rack",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.208972,
+      "alpha_lt16_fraction": 0.258579,
+      "visible_bbox_alpha16": [
+        60,
+        81,
+        1386,
+        1035
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "bcb030304f4983f240acf7312408f90e475d0300364f395979d6a4b309683023",
+      "bytes": 2513605,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "scenes.store-facade",
+      "path": "scenes/store-facade.png",
+      "category": "scenes",
+      "label": "场景分层 · store-facade",
+      "width": 1635,
+      "height": 962,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.335174,
+      "alpha_lt16_fraction": 0.385395,
+      "visible_bbox_alpha16": [
+        11,
+        7,
+        1614,
+        953
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "451ba82df090ce089c8dde28c6f9ba7a0e05e4b875ad56e13909bc802c2f41cf",
+      "bytes": 2185093,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "scenes.window-wall",
+      "path": "scenes/window-wall.png",
+      "category": "scenes",
+      "label": "场景分层 · window-wall",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.462472,
+      "alpha_lt16_fraction": 0.529065,
+      "visible_bbox_alpha16": [
+        16,
+        0,
+        1659,
+        936
+      ],
+      "corners_alpha": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "32690eda1b87d4a63b429fcf435c833949f55c0a6f074a8a01b40f62c109a224",
+      "bytes": 1783917,
+      "status": "generated_pending_engine_assembly",
+      "notes": "窗格alpha镂空；雨层放在窗后/窗内遮罩，外部alpha不能直接全部当雨区。 四角有最多1/255的低alpha残留，需实际底色合成复核。",
+      "pixels_edited": false
+    },
+    {
+      "id": "decor.audio-jack-plug",
+      "path": "decor/audio-jack-plug.png",
+      "category": "decor",
+      "label": "装饰与结构 · audio-jack-plug",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.679968,
+      "alpha_lt16_fraction": 0.786998,
+      "visible_bbox_alpha16": [
+        239,
+        220,
+        1945,
+        528
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "9b73bacc3e4af93935c39a5a0e6b4b885348fdcf60065f3d80973f98ed295629",
+      "bytes": 984197,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "decor.coin-purse",
+      "path": "decor/coin-purse.png",
+      "category": "decor",
+      "label": "装饰与结构 · coin-purse",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.478695,
+      "alpha_lt16_fraction": 0.487306,
+      "visible_bbox_alpha16": [
+        169,
+        45,
+        1275,
+        1050
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "5eed6be007e236479f8b526fa6dd5dedfd0b72a19cf9585634aa67546d588eca",
+      "bytes": 1838627,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "decor.focus-stamp-tool",
+      "path": "decor/focus-stamp-tool.png",
+      "category": "decor",
+      "label": "装饰与结构 · focus-stamp-tool",
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.583233,
+      "alpha_lt16_fraction": 0.59122,
+      "visible_bbox_alpha16": [
+        200,
+        29,
+        870,
+        1421
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "2ef489542c6c826e0d6691e5e299daa8f2b6ca4734535e4868a3db57c7a4fa58",
+      "bytes": 1428393,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "decor.hanging-medallion",
+      "path": "decor/hanging-medallion.png",
+      "category": "decor",
+      "label": "装饰与结构 · hanging-medallion",
+      "width": 1122,
+      "height": 1402,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.550903,
+      "alpha_lt16_fraction": 0.569036,
+      "visible_bbox_alpha16": [
+        160,
+        0,
+        950,
+        1348
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "e02fdd29fe7eec93285df3601cbb6904cfae7b15cfd97f576f517d198013d82b",
+      "bytes": 1468439,
+      "status": "generated_pending_engine_assembly",
+      "notes": "链条上端在画布边缘继续连接；需要布局固定点，不是完整独立悬浮链条。",
+      "pixels_edited": false
+    },
+    {
+      "id": "decor.hydrangea-corner",
+      "path": "decor/hydrangea-corner.png",
+      "category": "decor",
+      "label": "装饰与结构 · hydrangea-corner",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.473179,
+      "alpha_lt16_fraction": 0.496553,
+      "visible_bbox_alpha16": [
+        24,
+        4,
+        1240,
+        1250
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "14a6e8cea2f97c3b90239f27143e7a2aab5a46921428870fac39f1cdd67146df",
+      "bytes": 2206834,
+      "status": "generated_pending_engine_assembly",
+      "notes": "修订为无雾植物枝；在画布边缘使用，可见边界接近图片边缘。",
+      "pixels_edited": false
+    },
+    {
+      "id": "decor.lamp-unlit",
+      "path": "decor/lamp-unlit.png",
+      "category": "decor",
+      "label": "装饰与结构 · lamp-unlit",
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.726559,
+      "alpha_lt16_fraction": 0.737739,
+      "visible_bbox_alpha16": [
+        112,
+        55,
+        970,
+        1391
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "170d2e7e247e160f9317eeb066342c736f4bca446a1ce37b720b45ed182418f3",
+      "bytes": 1017277,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "decor.phase-strip",
+      "path": "decor/phase-strip.png",
+      "category": "decor",
+      "label": "装饰与结构 · phase-strip",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.488067,
+      "alpha_lt16_fraction": 0.501684,
+      "visible_bbox_alpha16": [
+        21,
+        168,
+        2148,
+        558
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "27b8e2fdfad0d4adc5337ce94b7ef22dc332a312f665ec2a23cd91e372dd8635",
+      "bytes": 1825560,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "decor.speaker-cabinet",
+      "path": "decor/speaker-cabinet.png",
+      "category": "decor",
+      "label": "装饰与结构 · speaker-cabinet",
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.265881,
+      "alpha_lt16_fraction": 0.280596,
+      "visible_bbox_alpha16": [
+        78,
+        109,
+        1008,
+        1376
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "e05780624d73131b95619dbf88b0a3f03908cfe4c54f394f0d4410491374ca63",
+      "bytes": 2434591,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "decor.stamp-seal",
+      "path": "decor/stamp-seal.png",
+      "category": "decor",
+      "label": "装饰与结构 · stamp-seal",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.454691,
+      "alpha_lt16_fraction": 0.463411,
+      "visible_bbox_alpha16": [
+        100,
+        86,
+        1143,
+        1175
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "d3317a3957ca1a662cde270bc55702389932d88db25906c27693b045092aaec4",
+      "bytes": 1930998,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.bass-module",
+      "path": "devices/bass-module.png",
+      "category": "devices",
+      "label": "设备 · bass-module",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.437126,
+      "alpha_lt16_fraction": 0.445372,
+      "visible_bbox_alpha16": [
+        143,
+        145,
+        1626,
+        744
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "42d00aed906af4b6f4679e21a733cd3f3a291f9a52b76ea73a2936c7185685cb",
+      "bytes": 1853301,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.drum-module",
+      "path": "devices/drum-module.png",
+      "category": "devices",
+      "label": "设备 · drum-module",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.342123,
+      "alpha_lt16_fraction": 0.355752,
+      "visible_bbox_alpha16": [
+        124,
+        113,
+        1652,
+        781
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "353b057b19cfc020348e6483cef78795e2fe7014234859348b3298b86c243930",
+      "bytes": 2169901,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.keys-module",
+      "path": "devices/keys-module.png",
+      "category": "devices",
+      "label": "设备 · keys-module",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.341849,
+      "alpha_lt16_fraction": 0.366501,
+      "visible_bbox_alpha16": [
+        117,
+        123,
+        1656,
+        776
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "2aa0434383c0846656bb503b1fb343156a89969b8dc84f29c82849fff56ba03f",
+      "bytes": 2279128,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.patchbay-three",
+      "path": "devices/patchbay-three.png",
+      "category": "devices",
+      "label": "设备 · patchbay-three",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.644104,
+      "alpha_lt16_fraction": 0.652382,
+      "visible_bbox_alpha16": [
+        294,
+        93,
+        721,
+        1391
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "dfe4424842c59b4a56a736cc124e377af15e64fa51076dc45d0045cad588928c",
+      "bytes": 1744038,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.pedal-teal",
+      "path": "devices/pedal-teal.png",
+      "category": "devices",
+      "label": "设备 · pedal-teal",
+      "width": 1312,
+      "height": 1199,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.479318,
+      "alpha_lt16_fraction": 0.489025,
+      "visible_bbox_alpha16": [
+        202,
+        84,
+        1077,
+        1114
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "42cdb142cd24636fb49b358d24f50b8366159776ae071eefd0dd853a91fcf866",
+      "bytes": 1886599,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.pedal-violet",
+      "path": "devices/pedal-violet.png",
+      "category": "devices",
+      "label": "设备 · pedal-violet",
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.461562,
+      "alpha_lt16_fraction": 0.471346,
+      "visible_bbox_alpha16": [
+        144,
+        104,
+        1012,
+        1176
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "adb79f4efee69d02d02f56c50ea03b1f769d63f855d2c865c810d25d8964e763",
+      "bytes": 1847860,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.rack-three-slot",
+      "path": "devices/rack-three-slot.png",
+      "category": "devices",
+      "label": "设备 · rack-three-slot",
+      "width": 845,
+      "height": 1860,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.250718,
+      "alpha_lt16_fraction": 0.262272,
+      "visible_bbox_alpha16": [
+        29,
+        146,
+        810,
+        1671
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "6b3e37b73f0c33ed1bd97a69018d847b75c907ae641d0a0598ecbaeba2d8308c",
+      "bytes": 2274708,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.record-disc",
+      "path": "devices/record-disc.png",
+      "category": "devices",
+      "label": "设备 · record-disc",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.340759,
+      "alpha_lt16_fraction": 0.34685,
+      "visible_bbox_alpha16": [
+        49,
+        58,
+        1195,
+        1207
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "f7526571aaf32d47a3e104e8ccaa6904c028445cf2e3db91bcd4aa1f027ddbf6",
+      "bytes": 2257096,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.recorder-body",
+      "path": "devices/recorder-body.png",
+      "category": "devices",
+      "label": "设备 · recorder-body",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.37133,
+      "alpha_lt16_fraction": 0.377933,
+      "visible_bbox_alpha16": [
+        130,
+        113,
+        1124,
+        1138
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "94fedff446a051dc5e487f2ab95fc3bc004e0da2a372302c6787b1edda7d2c98",
+      "bytes": 2044927,
+      "status": "generated_pending_engine_assembly",
+      "notes": "卷轴和录制/停止键分件；UV初始位置见devices-generation.json，需引擎内校准。",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.tape-reel",
+      "path": "devices/tape-reel.png",
+      "category": "devices",
+      "label": "设备 · tape-reel",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.392328,
+      "alpha_lt16_fraction": 0.39778,
+      "visible_bbox_alpha16": [
+        84,
+        67,
+        1166,
+        1194
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "62aa8d7ed9c2fd2de3e45834b749a5cc919912983f6c0bcd13b955ba0303102c",
+      "bytes": 2287416,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.tonearm-moving",
+      "path": "devices/tonearm-moving.png",
+      "category": "devices",
+      "label": "设备 · tonearm-moving",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.919701,
+      "alpha_lt16_fraction": 0.924959,
+      "visible_bbox_alpha16": [
+        106,
+        255,
+        1371,
+        963
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "b22be4c16289e7e285369cd10f7398e2c87bd23536a2ba4f76c13b0318e8cf71",
+      "bytes": 1148267,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.tonearm-pivot",
+      "path": "devices/tonearm-pivot.png",
+      "category": "devices",
+      "label": "设备 · tonearm-pivot",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.492694,
+      "alpha_lt16_fraction": 0.49685,
+      "visible_bbox_alpha16": [
+        115,
+        112,
+        1114,
+        1131
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "e5ef157fcc1a8b216932fb916efb786f167880606a823f06eaecd4b8abfa3e08",
+      "bytes": 1816748,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.tonearm",
+      "path": "devices/tonearm.png",
+      "category": "devices",
+      "label": "设备 · tonearm",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.866051,
+      "alpha_lt16_fraction": 0.874,
+      "visible_bbox_alpha16": [
+        120,
+        140,
+        1416,
+        905
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "6f580daf4820e975fbd885d1b1e4c3460af17ec147a038f850b35d5fe725bb41",
+      "bytes": 1394021,
+      "status": "static_reference",
+      "notes": "静态装配参照；动画改用tonearm-moving与tonearm-pivot。",
+      "pixels_edited": false
+    },
+    {
+      "id": "devices.turntable-base",
+      "path": "devices/turntable-base.png",
+      "category": "devices",
+      "label": "设备 · turntable-base",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.392714,
+      "alpha_lt16_fraction": 0.401025,
+      "visible_bbox_alpha16": [
+        66,
+        133,
+        1471,
+        907
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "642dbfd5b9644bc377a5b3cf4fde4a3ee32015850bdb40950de954dc9477bf98",
+      "bytes": 2378442,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.button-rect-base",
+      "path": "components/button-rect-base.png",
+      "category": "components",
+      "label": "面板与控件 · button-rect-base",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.362706,
+      "alpha_lt16_fraction": 0.368761,
+      "visible_bbox_alpha16": [
+        101,
+        112,
+        2070,
+        630
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "8d6f2faac0bf3718f4f3238e27d71fe2f8fa07afde65d0743c3d3d700825b046",
+      "bytes": 2084450,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.button-round-base",
+      "path": "components/button-round-base.png",
+      "category": "components",
+      "label": "面板与控件 · button-round-base",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.534002,
+      "alpha_lt16_fraction": 0.53894,
+      "visible_bbox_alpha16": [
+        146,
+        130,
+        1089,
+        1116
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "33f16dde6c34c69993f26a5ab91d19e966e3607a3353d8ee6802ee6532387bee",
+      "bytes": 1546205,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.deck-tray",
+      "path": "components/deck-tray.png",
+      "category": "components",
+      "label": "面板与控件 · deck-tray",
+      "width": 1402,
+      "height": 1122,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.515348,
+      "alpha_lt16_fraction": 0.524617,
+      "visible_bbox_alpha16": [
+        124,
+        209,
+        1278,
+        910
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "c7aa7a3fedf3993babfb58517948da257bdefc22a66f4f909145bd4e670aeb58",
+      "bytes": 1576963,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.drum-pad",
+      "path": "components/drum-pad.png",
+      "category": "components",
+      "label": "面板与控件 · drum-pad",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.57476,
+      "alpha_lt16_fraction": 0.582215,
+      "visible_bbox_alpha16": [
+        218,
+        211,
+        1031,
+        1043
+      ],
+      "corners_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "4687a170d2d844d021ac3929cfd03bed15d7dd515042f96658eef426a5a72a4d",
+      "bytes": 1276793,
+      "status": "generated_pending_engine_assembly",
+      "notes": " 四角有最多1/255的低alpha残留，需实际底色合成复核。",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.felt-tray",
+      "path": "components/felt-tray.png",
+      "category": "components",
+      "label": "面板与控件 · felt-tray",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.228789,
+      "alpha_lt16_fraction": 0.244184,
+      "visible_bbox_alpha16": [
+        70,
+        73,
+        1603,
+        857
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "60532ffaacaaffef3d19313e8643d428ec3edd76988baddfc0d65aca4abaed38",
+      "bytes": 2436389,
+      "status": "generated_pending_engine_assembly",
+      "notes": " 四角有最多1/255的低alpha残留，需实际底色合成复核。",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.guide-book",
+      "path": "components/guide-book.png",
+      "category": "components",
+      "label": "面板与控件 · guide-book",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.304835,
+      "alpha_lt16_fraction": 0.312532,
+      "visible_bbox_alpha16": [
+        76,
+        105,
+        1463,
+        913
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "f2c8ec2f694dc11f33e57fd2f1ce332f4f0732589c412e396a09e19354b82092",
+      "bytes": 2383153,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.knob-rotor",
+      "path": "components/knob-rotor.png",
+      "category": "components",
+      "label": "面板与控件 · knob-rotor",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.541485,
+      "alpha_lt16_fraction": 0.547704,
+      "visible_bbox_alpha16": [
+        154,
+        134,
+        1088,
+        1120
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "0a3b47a21b3ec53dc0c444ae64b111af71170e32d41924d09e84330acb7bb995",
+      "bytes": 1451549,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.led-lens",
+      "path": "components/led-lens.png",
+      "category": "components",
+      "label": "面板与控件 · led-lens",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.784229,
+      "alpha_lt16_fraction": 0.788947,
+      "visible_bbox_alpha16": [
+        299,
+        287,
+        942,
+        949
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "0aaa8f40d8eed4fddf77d6c68f8505dae05fd2702a9a5c3b3556e0c90079863e",
+      "bytes": 735095,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.monitor-frame",
+      "path": "components/monitor-frame.png",
+      "category": "components",
+      "label": "面板与控件 · monitor-frame",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.727082,
+      "alpha_lt16_fraction": 0.765414,
+      "visible_bbox_alpha16": [
+        61,
+        59,
+        1614,
+        883
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "bcf6fbb9e421a5cb79e50e2ec6f108f1d95455f8daa6f06efb18d22c09cc77e9",
+      "bytes": 886665,
+      "status": "generated_pending_engine_assembly",
+      "notes": "中央透明开口，显示器玻璃与音符由独立shader层生成。",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.paper-label",
+      "path": "components/paper-label.png",
+      "category": "components",
+      "label": "面板与控件 · paper-label",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.487858,
+      "alpha_lt16_fraction": 0.49317,
+      "visible_bbox_alpha16": [
+        74,
+        150,
+        2099,
+        570
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "8fdefa6f049fafb33c026d72e7383d04e6026596c4b5307aa5add48380c979c4",
+      "bytes": 1674023,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.paper-note",
+      "path": "components/paper-note.png",
+      "category": "components",
+      "label": "面板与控件 · paper-note",
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.261631,
+      "alpha_lt16_fraction": 0.275359,
+      "visible_bbox_alpha16": [
+        70,
+        43,
+        1014,
+        1394
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "7938ef46d578aac5d35fc44e3db5cb945a6d555fdc358c4453b5affd983bd89a",
+      "bytes": 2359571,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.pedal-footswitch",
+      "path": "components/pedal-footswitch.png",
+      "category": "components",
+      "label": "面板与控件 · pedal-footswitch",
+      "width": 1312,
+      "height": 1199,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.755988,
+      "alpha_lt16_fraction": 0.760846,
+      "visible_bbox_alpha16": [
+        352,
+        197,
+        943,
+        1008
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "022eef63cc0080e443223fcd0333a4658d4dd0b9d2ab1d604cac871dda1d9fa1",
+      "bytes": 934010,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.record-cap",
+      "path": "components/record-cap.png",
+      "category": "components",
+      "label": "面板与控件 · record-cap",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.631554,
+      "alpha_lt16_fraction": 0.636055,
+      "visible_bbox_alpha16": [
+        202,
+        190,
+        1042,
+        1063
+      ],
+      "corners_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "4631a7e56b9aa5f46c7ff23311c736f2acdd2a4f71557a72240a1b60119115c0",
+      "bytes": 1186444,
+      "status": "generated_pending_engine_assembly",
+      "notes": " 四角有最多1/255的低alpha残留，需实际底色合成复核。",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.stop-cap",
+      "path": "components/stop-cap.png",
+      "category": "components",
+      "label": "面板与控件 · stop-cap",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.604353,
+      "alpha_lt16_fraction": 0.618371,
+      "visible_bbox_alpha16": [
+        230,
+        227,
+        1006,
+        1037
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "1e04f465c0b34df8ebefd5c808fabe35dfed197b9615b5d196342a299354aa04",
+      "bytes": 1225078,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.toggle-base",
+      "path": "components/toggle-base.png",
+      "category": "components",
+      "label": "面板与控件 · toggle-base",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.524447,
+      "alpha_lt16_fraction": 0.529523,
+      "visible_bbox_alpha16": [
+        229,
+        144,
+        1940,
+        601
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "7be0aa7a5b2222cf7d6811d437b42fcab634bad5b64d6685346893935e9af853",
+      "bytes": 1485012,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.toggle-knob",
+      "path": "components/toggle-knob.png",
+      "category": "components",
+      "label": "面板与控件 · toggle-knob",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.645022,
+      "alpha_lt16_fraction": 0.649839,
+      "visible_bbox_alpha16": [
+        198,
+        202,
+        1030,
+        1055
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "814ea45ff600d3f973f965fa02ce9f49de5b628405448571d1960864e70ef791",
+      "bytes": 1223914,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.wood-sign",
+      "path": "components/wood-sign.png",
+      "category": "components",
+      "label": "面板与控件 · wood-sign",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.33519,
+      "alpha_lt16_fraction": 0.349982,
+      "visible_bbox_alpha16": [
+        75,
+        50,
+        2098,
+        658
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "64abfc278825ae7917b6a3803ac0eaaab26784d041e6b3a4ef240c98c687926a",
+      "bytes": 2063174,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "components.workshop-drawer",
+      "path": "components/workshop-drawer.png",
+      "category": "components",
+      "label": "面板与控件 · workshop-drawer",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.237675,
+      "alpha_lt16_fraction": 0.253694,
+      "visible_bbox_alpha16": [
+        27,
+        90,
+        1645,
+        858
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "5bf0fd6fef83f7932e692f87ef807ee191837e3f82b9f073549882abe98f8649",
+      "bytes": 2424478,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "cards.card-back",
+      "path": "cards/card-back.png",
+      "category": "cards",
+      "label": "卡牌 · card-back",
+      "width": 1122,
+      "height": 1402,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.339373,
+      "alpha_lt16_fraction": 0.351969,
+      "visible_bbox_alpha16": [
+        114,
+        113,
+        1005,
+        1264
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "92045c1f09b26ced1e82dda408257dc455587bc8ad9a060803555697d8e7e518",
+      "bytes": 2441050,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "cards.card-frame-bass",
+      "path": "cards/card-frame-bass.png",
+      "category": "cards",
+      "label": "卡牌 · card-frame-bass",
+      "width": 1122,
+      "height": 1402,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.343391,
+      "alpha_lt16_fraction": 0.362444,
+      "visible_bbox_alpha16": [
+        118,
+        131,
+        1004,
+        1278
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "359370616e8b523aef7f7b4780886a675d8a74ba5a94d79ff04680b372ba7e5c",
+      "bytes": 1935264,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "cards.card-frame-drums",
+      "path": "cards/card-frame-drums.png",
+      "category": "cards",
+      "label": "卡牌 · card-frame-drums",
+      "width": 1122,
+      "height": 1402,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.348593,
+      "alpha_lt16_fraction": 0.358181,
+      "visible_bbox_alpha16": [
+        116,
+        128,
+        1007,
+        1277
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "15a853295dc42b743f2784574ddf2725fb1a205249b65f13bef4022ac6abb32d",
+      "bytes": 1900884,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "cards.card-frame-keys",
+      "path": "cards/card-frame-keys.png",
+      "category": "cards",
+      "label": "卡牌 · card-frame-keys",
+      "width": 1122,
+      "height": 1402,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.34734,
+      "alpha_lt16_fraction": 0.359317,
+      "visible_bbox_alpha16": [
+        115,
+        129,
+        1006,
+        1277
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "1e4b30dec6e717627ab0acd5632132616dac5992076906c16a2138087724ea1d",
+      "bytes": 1855066,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-back",
+      "path": "icons/icon-back.png",
+      "category": "icons",
+      "label": "图标 · icon-back",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.727175,
+      "alpha_lt16_fraction": 0.736608,
+      "visible_bbox_alpha16": [
+        152,
+        216,
+        1068,
+        1075
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "920b710211f5f846c997a0f52b6dac831d8f96d365816c940f9a9f1c26b9617c",
+      "bytes": 895783,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-bass",
+      "path": "icons/icon-bass.png",
+      "category": "icons",
+      "label": "图标 · icon-bass",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.768917,
+      "alpha_lt16_fraction": 0.77738,
+      "visible_bbox_alpha16": [
+        57,
+        53,
+        1209,
+        1214
+      ],
+      "corners_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "027bcf762e5fbc83d26ebdc28705b3cb0858ca3c82ef0776d99f207754c2c1e3",
+      "bytes": 992889,
+      "status": "generated_pending_engine_assembly",
+      "notes": " 四角有最多1/255的低alpha残留，需实际底色合成复核。",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-bell",
+      "path": "icons/icon-bell.png",
+      "category": "icons",
+      "label": "图标 · icon-bell",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.694128,
+      "alpha_lt16_fraction": 0.702928,
+      "visible_bbox_alpha16": [
+        200,
+        140,
+        1048,
+        1144
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "a5ba6196126062d35a4ebe640e9ad74a8727c2189a2f7c56ef59430419de3a9c",
+      "bytes": 965466,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-clock",
+      "path": "icons/icon-clock.png",
+      "category": "icons",
+      "label": "图标 · icon-clock",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.741412,
+      "alpha_lt16_fraction": 0.777483,
+      "visible_bbox_alpha16": [
+        111,
+        117,
+        1125,
+        1157
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "f4055275b0f996af6d1315020eeb55e6b36510f89dcb2f7db1f8ee7497095cdd",
+      "bytes": 948317,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-coin",
+      "path": "icons/icon-coin.png",
+      "category": "icons",
+      "label": "图标 · icon-coin",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.534982,
+      "alpha_lt16_fraction": 0.541513,
+      "visible_bbox_alpha16": [
+        142,
+        145,
+        1095,
+        1117
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "e30e3f368badf5c744fceb19edfc6b34aa31424e8320c1024a6cfa45d609ebb9",
+      "bytes": 1711404,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-contract_groove-v2",
+      "path": "icons/icon-contract_groove-v2.png",
+      "category": "icons",
+      "label": "图标 · icon-contract_groove-v2",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.880705,
+      "alpha_lt16_fraction": 0.889797,
+      "visible_bbox_alpha16": [
+        88,
+        521,
+        1167,
+        802
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "b3a063110ae011653ace6bbcd92277b5f15a1f8d98c18e00acc9fd2d8be4888c",
+      "bytes": 414140,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-contract_space",
+      "path": "icons/icon-contract_space.png",
+      "category": "icons",
+      "label": "图标 · icon-contract_space",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.899242,
+      "alpha_lt16_fraction": 0.909355,
+      "visible_bbox_alpha16": [
+        117,
+        433,
+        1139,
+        859
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "d363cc029ee1a878013f322df54b82395e8caa4c46a22b0ce6fd13968cebac84",
+      "bytes": 363585,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-contract_sustain",
+      "path": "icons/icon-contract_sustain.png",
+      "category": "icons",
+      "label": "图标 · icon-contract_sustain",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.757851,
+      "alpha_lt16_fraction": 0.771637,
+      "visible_bbox_alpha16": [
+        80,
+        374,
+        1174,
+        967
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "95c895a534e61ff956f39c9b8eaaaea4354320dc9f569ad35440fda5f43d93b6",
+      "bytes": 911610,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-display",
+      "path": "icons/icon-display.png",
+      "category": "icons",
+      "label": "图标 · icon-display",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.730062,
+      "alpha_lt16_fraction": 0.77912,
+      "visible_bbox_alpha16": [
+        114,
+        209,
+        1136,
+        1084
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "e40b83044fcfe9063db13e1663244747327685245101f541afc70984df320270",
+      "bytes": 850313,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-drums",
+      "path": "icons/icon-drums.png",
+      "category": "icons",
+      "label": "图标 · icon-drums",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.635244,
+      "alpha_lt16_fraction": 0.694736,
+      "visible_bbox_alpha16": [
+        79,
+        173,
+        1162,
+        1096
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "d466e9c2d5a369b32631738ac7d39f5cee897f46ab97afa03eb0e0086525a4de",
+      "bytes": 1321732,
+      "status": "generated_pending_engine_assembly",
+      "notes": " 四角有最多1/255的低alpha残留，需实际底色合成复核。",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-exchange",
+      "path": "icons/icon-exchange.png",
+      "category": "icons",
+      "label": "图标 · icon-exchange",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.703199,
+      "alpha_lt16_fraction": 0.716322,
+      "visible_bbox_alpha16": [
+        234,
+        155,
+        973,
+        1132
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "b319c08141682ee2b31e6e6accbe2e1769e64e485f67bbd5fc5912c289f668f0",
+      "bytes": 1085762,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-guide",
+      "path": "icons/icon-guide.png",
+      "category": "icons",
+      "label": "图标 · icon-guide",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.551607,
+      "alpha_lt16_fraction": 0.559178,
+      "visible_bbox_alpha16": [
+        98,
+        281,
+        1151,
+        1011
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "198f5ed4d9c42c7eb43de86464a7d3308b163145746b27ad07e25575a58d04ab",
+      "bytes": 1449076,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-home",
+      "path": "icons/icon-home.png",
+      "category": "icons",
+      "label": "图标 · icon-home",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.673777,
+      "alpha_lt16_fraction": 0.685443,
+      "visible_bbox_alpha16": [
+        145,
+        216,
+        1105,
+        1051
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "155be3fd44114904e84925ef08fb0f39c4443904725d5d2460f1984c1952ef3d",
+      "bytes": 948876,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-keys",
+      "path": "icons/icon-keys.png",
+      "category": "icons",
+      "label": "图标 · icon-keys",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.576912,
+      "alpha_lt16_fraction": 0.581571,
+      "visible_bbox_alpha16": [
+        115,
+        286,
+        1137,
+        998
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "da2a4e4b5aa85558665f9a425f2d8e2f0124ac5314c04cea8d364cd5d654989f",
+      "bytes": 1358997,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-library",
+      "path": "icons/icon-library.png",
+      "category": "icons",
+      "label": "图标 · icon-library",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.553171,
+      "alpha_lt16_fraction": 0.563344,
+      "visible_bbox_alpha16": [
+        133,
+        168,
+        1072,
+        1101
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "f2d3cd34b080a6bf44b1c86a09a98c7050282413230d24ac252f537ae70f124c",
+      "bytes": 1522557,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-listen",
+      "path": "icons/icon-listen.png",
+      "category": "icons",
+      "label": "图标 · icon-listen",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.269054,
+      "alpha_lt16_fraction": 0.73993,
+      "visible_bbox_alpha16": [
+        112,
+        201,
+        1136,
+        1072
+      ],
+      "corners_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "a45c6731e7dadab3cf9585027ad612091db711c77aa4299d76f339428202e7dd",
+      "bytes": 1169763,
+      "status": "generated_pending_engine_assembly",
+      "notes": " 四角有最多1/255的低alpha残留，需实际底色合成复核。",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-lock",
+      "path": "icons/icon-lock.png",
+      "category": "icons",
+      "label": "图标 · icon-lock",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.460978,
+      "alpha_lt16_fraction": 0.647546,
+      "visible_bbox_alpha16": [
+        223,
+        139,
+        1020,
+        1126
+      ],
+      "corners_alpha": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "dbe145f520897f2be119b8a893d18164e871ae69c6a0a7a10bfa6a4dd5ea99bf",
+      "bytes": 1302641,
+      "status": "generated_pending_engine_assembly",
+      "notes": " 四角有最多1/255的低alpha残留，需实际底色合成复核。",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-metronome",
+      "path": "icons/icon-metronome.png",
+      "category": "icons",
+      "label": "图标 · icon-metronome",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.661156,
+      "alpha_lt16_fraction": 0.673067,
+      "visible_bbox_alpha16": [
+        223,
+        132,
+        1004,
+        1155
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "4e208c8b1e8976bf4884e8fa170e8a930ebe65f1f98dd6b304def7bc69abf102",
+      "bytes": 1117054,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-music",
+      "path": "icons/icon-music.png",
+      "category": "icons",
+      "label": "图标 · icon-music",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.772729,
+      "alpha_lt16_fraction": 0.783156,
+      "visible_bbox_alpha16": [
+        148,
+        186,
+        1070,
+        1083
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "2874950d3ea3c6c2118dbf9ad7c78e20a17030174df6e5750acb4dc02c97f073",
+      "bytes": 754109,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-pause",
+      "path": "icons/icon-pause.png",
+      "category": "icons",
+      "label": "图标 · icon-pause",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.695687,
+      "alpha_lt16_fraction": 0.716514,
+      "visible_bbox_alpha16": [
+        274,
+        215,
+        979,
+        1044
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "fcf21dffdb8fe357086a7c5f1e45393facea2b00363718dfca9fe87b60aaa120",
+      "bytes": 841532,
+      "status": "generated_pending_engine_assembly",
+      "notes": " 四角有最多1/255的低alpha残留，需实际底色合成复核。",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-play",
+      "path": "icons/icon-play.png",
+      "category": "icons",
+      "label": "图标 · icon-play",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.788838,
+      "alpha_lt16_fraction": 0.793539,
+      "visible_bbox_alpha16": [
+        279,
+        238,
+        975,
+        1040
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "466c4099a014ea7bf88eedbb93a4b10a07688e93e3d29e754b36ea762617b108",
+      "bytes": 623508,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-rain",
+      "path": "icons/icon-rain.png",
+      "category": "icons",
+      "label": "图标 · icon-rain",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.725886,
+      "alpha_lt16_fraction": 0.734215,
+      "visible_bbox_alpha16": [
+        182,
+        168,
+        1073,
+        1113
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "0512750dd6ec57e93bb687ca0979b6e66eb006ac8752b7c06257cec47869b9af",
+      "bytes": 850863,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-record",
+      "path": "icons/icon-record.png",
+      "category": "icons",
+      "label": "图标 · icon-record",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.516729,
+      "alpha_lt16_fraction": 0.52785,
+      "visible_bbox_alpha16": [
+        127,
+        144,
+        1102,
+        1125
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "11c84c114c197b46411e6c978aa43c5912ad68122d146d19d4407020110f1b7a",
+      "bytes": 1597224,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-reduced_motion",
+      "path": "icons/icon-reduced_motion.png",
+      "category": "icons",
+      "label": "图标 · icon-reduced_motion",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.71765,
+      "alpha_lt16_fraction": 0.727112,
+      "visible_bbox_alpha16": [
+        173,
+        137,
+        1103,
+        1145
+      ],
+      "corners_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "f12cc333391c38de21d275d3cbda6e72f90f140426542a4183326995019acf09",
+      "bytes": 891549,
+      "status": "generated_pending_engine_assembly",
+      "notes": " 四角有最多1/255的低alpha残留，需实际底色合成复核。",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-return_hand",
+      "path": "icons/icon-return_hand.png",
+      "category": "icons",
+      "label": "图标 · icon-return_hand",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.74578,
+      "alpha_lt16_fraction": 0.754927,
+      "visible_bbox_alpha16": [
+        236,
+        187,
+        1012,
+        1104
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "fc152f3fb2e3c218c245eccd0a90516f2ba1ada6fccfe235dfc3762dfbd4d740",
+      "bytes": 872909,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-save",
+      "path": "icons/icon-save.png",
+      "category": "icons",
+      "label": "图标 · icon-save",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.477261,
+      "alpha_lt16_fraction": 0.488366,
+      "visible_bbox_alpha16": [
+        167,
+        184,
+        1085,
+        1088
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "de9f6d84c418a12c33a72beaab82f1d36a5a0938b98135055ff6f54b97331a97",
+      "bytes": 1605860,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-settings",
+      "path": "icons/icon-settings.png",
+      "category": "icons",
+      "label": "图标 · icon-settings",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.622586,
+      "alpha_lt16_fraction": 0.636488,
+      "visible_bbox_alpha16": [
+        79,
+        91,
+        1174,
+        1162
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "7c405e7709ae99ceabcc0a9b61b5450c80898f7562a6e88b769ee77f65f198e8",
+      "bytes": 1260015,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-slots",
+      "path": "icons/icon-slots.png",
+      "category": "icons",
+      "label": "图标 · icon-slots",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.675013,
+      "alpha_lt16_fraction": 0.701593,
+      "visible_bbox_alpha16": [
+        155,
+        333,
+        1090,
+        972
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "e6ea7515d367059a63a39d22119ff3ffa344171b1c13588411f703d2e51c6a88",
+      "bytes": 981577,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-speaker",
+      "path": "icons/icon-speaker.png",
+      "category": "icons",
+      "label": "图标 · icon-speaker",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.692512,
+      "alpha_lt16_fraction": 0.729462,
+      "visible_bbox_alpha16": [
+        127,
+        257,
+        1124,
+        1044
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "b8c521bb4f619d270791563e6834cef49c49aef7473b6b9512afab111a917b63",
+      "bytes": 965097,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-stop",
+      "path": "icons/icon-stop.png",
+      "category": "icons",
+      "label": "图标 · icon-stop",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.539321,
+      "alpha_lt16_fraction": 0.554478,
+      "visible_bbox_alpha16": [
+        195,
+        216,
+        1043,
+        1070
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "17a42cec6042c744fd160c286e17db6e56ee49abfc24d1698ec313221deaaffe",
+      "bytes": 1170791,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-tail-v2",
+      "path": "icons/icon-tail-v2.png",
+      "category": "icons",
+      "label": "图标 · icon-tail-v2",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.7837,
+      "alpha_lt16_fraction": 0.792278,
+      "visible_bbox_alpha16": [
+        71,
+        368,
+        1181,
+        866
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "f237a3512abe3860788b045803fc54d8c434b0664de17aef3861f3b69fc8be3d",
+      "bytes": 700226,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-warning",
+      "path": "icons/icon-warning.png",
+      "category": "icons",
+      "label": "图标 · icon-warning",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.628083,
+      "alpha_lt16_fraction": 0.646678,
+      "visible_bbox_alpha16": [
+        115,
+        191,
+        1121,
+        1097
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": true,
+      "transparency_check": true,
+      "sha256": "b9c794d40cd86b55e343c0b219fe87dafc2777d6c5f0e472daca9ef77128a925",
+      "bytes": 1279016,
+      "status": "generated_pending_engine_assembly",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "covers.blue-danube",
+      "path": "covers/blue-danube.png",
+      "category": "covers",
+      "label": "已有唱片封面 · blue-danube",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "ae418e565ff028077ac0de7c033669de89044d94f9b512d4b935bbdf1fb76650",
+      "bytes": 2960817,
+      "status": "reused_existing_project_asset",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "covers.canon-in-d",
+      "path": "covers/canon-in-d.png",
+      "category": "covers",
+      "label": "已有唱片封面 · canon-in-d",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "e17729e19e9f54469a1eb05023cdfde29f7ffb8652e7ada049ed7cc7054c7139",
+      "bytes": 3294422,
+      "status": "reused_existing_project_asset",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "covers.clair-de-lune",
+      "path": "covers/clair-de-lune.png",
+      "category": "covers",
+      "label": "已有唱片封面 · clair-de-lune",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "29b0e72f017db0c37451e4ec294887f6fbb607af40d725ccd75d6097d0ac54d8",
+      "bytes": 2755138,
+      "status": "reused_existing_project_asset",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "covers.fur-elise",
+      "path": "covers/fur-elise.png",
+      "category": "covers",
+      "label": "已有唱片封面 · fur-elise",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "e2732079714ef1e402b51d283d4166792c02c4a3df57c3e83a0074995323b6da",
+      "bytes": 3153475,
+      "status": "reused_existing_project_asset",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "covers.nocturne-op9-2",
+      "path": "covers/nocturne-op9-2.png",
+      "category": "covers",
+      "label": "已有唱片封面 · nocturne-op9-2",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "6a3481fe6bfecacbc07d4d8b17b9e492928bf7624ad06ca8e4dd7686b341e9be",
+      "bytes": 2923336,
+      "status": "reused_existing_project_asset",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "covers.rain-night-walk",
+      "path": "covers/rain-night-walk.png",
+      "category": "covers",
+      "label": "已有唱片封面 · rain-night-walk",
+      "width": 1196,
+      "height": 1315,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.216797,
+      "alpha_lt16_fraction": 0.240057,
+      "visible_bbox_alpha16": [
+        96,
+        47,
+        1095,
+        1267
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "cfd5c27dacdac4ae58dc6bb91fe83adb378f576aafd6bea21c196c8a146da7a5",
+      "bytes": 2801949,
+      "status": "reused_existing_project_asset",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "covers.spring",
+      "path": "covers/spring.png",
+      "category": "covers",
+      "label": "已有唱片封面 · spring",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "743057b67ad86a051e80658c488d5b3a1abef930202be61a884853e29b4832c7",
+      "bytes": 2694385,
+      "status": "reused_existing_project_asset",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "covers.sugar-plum",
+      "path": "covers/sugar-plum.png",
+      "category": "covers",
+      "label": "已有唱片封面 · sugar-plum",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "baa6d2c49edbbdb6b1adeb32e79d5b34819de24baae6ad39e4c4cdc2addc2b9a",
+      "bytes": 3045044,
+      "status": "reused_existing_project_asset",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "covers.the-entertainer",
+      "path": "covers/the-entertainer.png",
+      "category": "covers",
+      "label": "已有唱片封面 · the-entertainer",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "7be3dcd73575c89893279560e37a6eb7a1c680a9fa9afad4c966ecdc12ebe878",
+      "bytes": 3014077,
+      "status": "reused_existing_project_asset",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "covers.the-swan",
+      "path": "covers/the-swan.png",
+      "category": "covers",
+      "label": "已有唱片封面 · the-swan",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "3877f03d90ef190e48530a128bada773ebedcff762ac63f88af704f1c2ddb66d",
+      "bytes": 2736500,
+      "status": "reused_existing_project_asset",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "covers.turkish-march",
+      "path": "covers/turkish-march.png",
+      "category": "covers",
+      "label": "已有唱片封面 · turkish-march",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "transparency_expected": false,
+      "transparency_check": true,
+      "sha256": "d13280afe71e5e41390f14509d7f0ae4e5af1a581eb7ec9a8c03c0d4933ac673",
+      "bytes": 3298308,
+      "status": "reused_existing_project_asset",
+      "notes": "",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-tail-v3",
+      "path": "icons/icon-tail-v3.png",
+      "category": "icons",
+      "width": 1254,
+      "height": 1254,
+      "visible_bbox_alpha16": [
+        124,
+        145,
+        1124,
+        1135
+      ],
+      "sha256": "f4f85a6677af7ebf22d41de0cb5cb2cbedd06c0e11867f21e775f5761255ca26",
+      "status": "qa_revision",
+      "pixels_edited": false
+    },
+    {
+      "id": "icons.icon-exit",
+      "path": "icons/icon-exit.png",
+      "category": "icons",
+      "width": 1254,
+      "height": 1254,
+      "visible_bbox_alpha16": [
+        167,
+        230,
+        1111,
+        1061
+      ],
+      "sha256": "1423a74ee9dc63e18b81dc2b9155571f2457dcd26eebe1a80e95af8cc4008a0c",
+      "status": "qa_revision",
+      "pixels_edited": false,
+      "source_path": "D:/CodexData/home/generated_images/01a230e6-9983-7852-a132-5bb487b8ebd2/exec-86ceb096-e7e0-4b0a-a777-956d8cfc833a.png",
+      "tool": "built-in image_gen",
+      "reference": "icons/icon-tail-v2.png",
+      "prompt": "Independent game UI exit icon, tactile ivory cut-paper face with narrow antique gold rim. ONE simple bold open doorway and one right-pointing arrow crossing out through the doorway. Conventional EXIT APPLICATION pictogram, distinct from return/undo. Thick shapes readable at 32px. No words, letters, numbers, button backing, scattered objects, glow or outside shadows. Genuine transparent background. Frontal 2.5D paper relief, ivory/gold only."
+    }
+  ],
+  "generation_records": [
+    "records/scenes-generation.json",
+    "records/devices-generation.json",
+    "records/components-generation.json",
+    "records/icons-generation.json",
+    "records/reused-assets.json"
+  ],
+  "notice": "本包为独立基础素材。运行时文字/数字/音符、雨光、悬浮按压等状态不烘焙为整屏图片，仍需Godot装配与校准。",
+  "runtime_addenda": [
+    "icon-tail-v3 replaces unreadable timeline detail at small scale"
+  ]
+}

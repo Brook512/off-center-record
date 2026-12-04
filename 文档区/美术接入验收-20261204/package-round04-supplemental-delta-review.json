@@ -1,0 +1,200 @@
+{
+  "schema": "rainy-night/independent-supplemental-delta-qa/v1",
+  "reviewer": "/root/dedicated_visual_qa/supplemental_ui_qa",
+  "reviewed_at": "2026-12-04T11:02:05.558877+08:00",
+  "verdict": "PASS_FOR_TARGETED_GROWTH_DELTA",
+  "resolved_issues": [
+    "SUPP-ART-01"
+  ],
+  "open_issues_in_this_scope": [],
+  "package_sha256": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90",
+  "source_runtime_sha256": "7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224",
+  "capture_manifest_sha256": "122a0817fa5363a7b6b17021a90acbe772abc01a10072dc781c8ce1b6ee06282",
+  "visual_evidence": {
+    "id": "supp-15-free-growth",
+    "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-15-free-growth.png",
+    "actual_view_image": true,
+    "verdict": "PASS",
+    "sha256": "aaf176644201990119526dc65a8926cdc9f7fb52727dd71a900a676efe84fd5c",
+    "matches_manifest": true,
+    "canvas": [
+      1920,
+      1080
+    ],
+    "observation": "Keyboard option contains an enlarged independent physical keyboard with four named phrase cards and distinct note patterns. Expansion option contains a three-port module and clear 2-to-3 lane diagram. Brief labels, saved section and advance consequence remain readable; no invented price is shown."
+  },
+  "additional_record_button_states": "package-round03-supplemental-review.json#additional_main_pages",
+  "inherited_unchanged_scope": [
+    {
+      "id": "supp-01-pause",
+      "original_visually_reviewed_sha256": "f436baf3c08bacee05f8d8d379f87be710ff1e9548af57e63e9d68762d41f00a",
+      "round04_capture_sha256": "e76643a0323c40945641d9c7d84dc10f3e5ac55bc329481e2118dd862153464c",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-02-draw-pile",
+      "original_visually_reviewed_sha256": "211d8058cd985aa6a777b5fd5519177e059cbdef8676a8b5f14cf8bec6b8ba46",
+      "round04_capture_sha256": "c399b3b575738b9a45c8b33c30eb9861c71d636668e5616e03e38e2a0172acec",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-03-empty-discard",
+      "original_visually_reviewed_sha256": "e93043d4c82b02dd1c0771e488e17c29ee5671db3e70c3922f944cfce7e20dc5",
+      "round04_capture_sha256": "22c356ab4032b649c6a61e2f91db35474f8d3a9e804ff3d2d385e2cec90365b5",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-04-commission-details",
+      "original_visually_reviewed_sha256": "eb05882f0e75f8a9beb2b04b2dae5b88702d6c2827f48efb9e895b50d3b4190f",
+      "round04_capture_sha256": "3b62f9fc3eed22887680fb8a00c03d11f0c1d95bdc880c258ff8dfee954a59b9",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-05-device-owned",
+      "original_visually_reviewed_sha256": "6a81b66b892d043e60d01f77728fe33041680aa6c38f2b60e653fb114626a323",
+      "round04_capture_sha256": "a164743303f1650e9db9402431f39578e462a19f697b57b5cecf0d1f8f4926e9",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-06-device-locked",
+      "original_visually_reviewed_sha256": "2cdd762fe9b1c2fba8cff04d4716fbb23db2de1c8296f13e5365975fdbad8a33",
+      "round04_capture_sha256": "899578a21675888d6737dfb0095c72b0743d1fdc7bd4432955d0723e7bf11a86",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-07-keyboard-focus",
+      "original_visually_reviewed_sha256": "c6f9b74ed6c33a8f28124747b322988c7bd455bd7be853fd1ad17b4299681e35",
+      "round04_capture_sha256": "cbd9827460065c5aeb64533567b400c50bf64157e8979ec89a1653627c57019b",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-08-used-discard",
+      "original_visually_reviewed_sha256": "f0f2c720a37b5832147403cd6e76a39ee9402942a2061d73ebb3e35cebdec006",
+      "round04_capture_sha256": "298183a4c8781e38b657bee92423e7a6c56b9a85241885935a597a0ba0c54aa7",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-09-device-unlocked",
+      "original_visually_reviewed_sha256": "c216e2135e504719d5132fc9f63334ada778c90202a76aa6b7280e1d13f8e8fe",
+      "round04_capture_sha256": "557cc8ff61d59d870ff21412227d6b4e10805b17740928aa8d7c1d933856d029",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-17-exchange-insufficient",
+      "original_visually_reviewed_sha256": "160a26419ebf8db4a67d5ee02807d6e1e614a48524b91e630939a63029575200",
+      "round04_capture_sha256": "8a8b5476e8b164bd05f3aa8fe4e6691325fd346c83bb04811741d815677c9783",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-10-manual",
+      "original_visually_reviewed_sha256": "4c8712d83ddf7a70d996c05488a60e54acb3731c380066a14dd820f163e335c4",
+      "round04_capture_sha256": "0ad11aca1dbb57b31d34438c33d20ed5f7ef3108488548aea21c1b838f98d145",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-11-credits",
+      "original_visually_reviewed_sha256": "3492c383008b54c9231f1f34a69a32465f8c0ad35dcced2f87f0e28633867660",
+      "round04_capture_sha256": "0b2152baa89b8b6896b89ec0b6e534ee4f49006b15e23862f7aae608f463ab88",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-12-overwrite-free",
+      "original_visually_reviewed_sha256": "b7211623735eb0d1d55a6bc0057c1cacdfa1e6c56cc802037639a4323498db1e",
+      "round04_capture_sha256": "797855d20b29ab420ded7650f83870c3fa5d8a581fa422ec21453d5464e7c41c",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-13-overwrite-session",
+      "original_visually_reviewed_sha256": "5ce5bea8fa29305876eadafe1a68d2e09c59e1695bcf9e67747904e7d7dbc6d7",
+      "round04_capture_sha256": "d79fb80d2c0135d869c79cc8d15b274545c1077ebf0140d4efc0d373aa8415e1",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-14-free-mode",
+      "original_visually_reviewed_sha256": "65fd9b86c3885b366a9984f60b604b2a500d604f4ad93d4b83492a3a0d69e4d7",
+      "round04_capture_sha256": "690e447cf920a1e826a0a1f6308cea41878a90258db8b337ec0bbe712dc073e6",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-16-legacy-four-replay",
+      "original_visually_reviewed_sha256": "f4cff6db0c286f047ec3e41b0bbb6e86377b2c721721388019ba4781b23c3a12",
+      "round04_capture_sha256": "596cf9d4738fb82d938591bec7a108a78deb26727a6a993b18a627c3dbbdf190",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    },
+    {
+      "id": "supp-18-exchange-specialized",
+      "original_visually_reviewed_sha256": "d61f7dbc15873f15be0831380be399f3ec25f9219c81679ac8ff328c226efb52",
+      "round04_capture_sha256": "6563de6f397264a8efe73acf702ddc1dd32daaa9bb8953f2a6114c0df3d1076b",
+      "same_png_bytes": false,
+      "actual_view_round04": false,
+      "prior_visual_verdict": "PASS",
+      "inheritance_basis": "Targeted growth-only implementation delta reported by primary QA; previous round03 page actually inspected. Frame hashes differ, so no claim of identical images or independent reinspection."
+    }
+  ],
+  "behavior_evidence": {
+    "log": "verification/pck-art-package-round04-supplemental.log",
+    "reported_checks": 168,
+    "reported_failures": 0,
+    "observed_assertions": [
+      "free growth starts with locked keyboard and two accompaniment lanes",
+      "mouse down does not activate: choose physical keyboard growth",
+      "holding the button does not mutate game state: choose physical keyboard growth",
+      "mouse release activates exactly once: choose physical keyboard growth",
+      "free keyboard growth release unlocks its pool and advances once without granting capacity"
+    ]
+  },
+  "limits": [
+    "Only the changed free-growth image was directly re-viewed in round04. Other 17 pages retain prior independent round03 visual verdicts under the primary QA growth-only change assessment.",
+    "All three record-button state screenshots were directly viewed from the round03 package; source/package identities are retained in the linked additional report.",
+    "This is an independent UI visual delta approval, not a complete game, audio, licensing or performance certification.",
+    "Final release/GitHub gate remains with primary QA and root."
+  ]
+}

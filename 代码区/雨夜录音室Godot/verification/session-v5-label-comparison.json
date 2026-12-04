@@ -1,0 +1,92 @@
+[
+  {
+    "screen": "details",
+    "name": "CommissionDescription",
+    "old_height": 1617.0,
+    "new_height": 70.0,
+    "old_first_glyph_global_y": 992.0,
+    "new_first_glyph_global_y": 218.0,
+    "new_min_height": 69.0
+  },
+  {
+    "screen": "details",
+    "name": "@Label@14",
+    "old_height": 765.0,
+    "new_height": 54.0,
+    "old_first_glyph_global_y": 767.0,
+    "new_first_glyph_global_y": 411.0,
+    "new_min_height": 29.0
+  },
+  {
+    "screen": "details",
+    "name": "@Label@17",
+    "old_height": 349.0,
+    "new_height": 54.0,
+    "old_first_glyph_global_y": 669.0,
+    "new_first_glyph_global_y": 521.0,
+    "new_min_height": 29.0
+  },
+  {
+    "screen": "details",
+    "name": "@Label@20",
+    "old_height": 637.0,
+    "new_height": 54.0,
+    "old_first_glyph_global_y": 923.0,
+    "new_first_glyph_global_y": 631.0,
+    "new_min_height": 29.0
+  },
+  {
+    "screen": "details",
+    "name": "@Label@23",
+    "old_height": 669.0,
+    "new_height": 54.0,
+    "old_first_glyph_global_y": 1049.0,
+    "new_first_glyph_global_y": 741.0,
+    "new_min_height": 29.0
+  },
+  {
+    "screen": "workshop",
+    "name": "GrowthDescription",
+    "old_height": 627.0,
+    "new_height": 77.0,
+    "old_first_glyph_global_y": 775.0,
+    "new_first_glyph_global_y": 500.0,
+    "new_min_height": 57.0
+  },
+  {
+    "screen": "workshop",
+    "name": "GrowthDescription",
+    "old_height": 807.0,
+    "new_height": 77.0,
+    "old_first_glyph_global_y": 865.0,
+    "new_first_glyph_global_y": 500.0,
+    "new_min_height": 57.0
+  },
+  {
+    "screen": "workshop",
+    "name": "GrowthDescription",
+    "old_height": 807.0,
+    "new_height": 77.0,
+    "old_first_glyph_global_y": 865.0,
+    "new_first_glyph_global_y": 500.0,
+    "new_min_height": 57.0
+  },
+  {
+    "screen": "workshop",
+    "name": "GrowthDescription",
+    "old_height": 807.0,
+    "new_height": 77.0,
+    "old_first_glyph_global_y": 1120.0,
+    "new_first_glyph_global_y": 755.0,
+    "new_min_height": 57.0
+  },
+  {
+    "screen": "workshop",
+    "name": "GrowthDescription",
+    "old_height": 447.0,
+    "new_height": 77.0,
+    "old_first_glyph_global_y": 940.0,
+    "new_first_glyph_global_y": 755.0,
+    "new_min_height": 57.0
+  }
+]

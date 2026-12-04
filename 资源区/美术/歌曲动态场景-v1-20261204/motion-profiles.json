@@ -1,0 +1,1873 @@
+{
+  "schema": "rainy-night/album-motion-design-profiles/v1",
+  "date": "2026-12-04",
+  "status": "joint_desktop_design_review_not_runtime_config",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "review_notice": "AI 主美 + AI 玩法策划 + AI TA 的设计桌面评审；不是已接入效果或真人验收。",
+  "supersedes": "经典唱片十套-v1/art-direction.json 的宽泛 runtimeEffects 建议；静态主题身份仍保留。",
+  "shared_kit_scope": "Godot独立UI素材-v1-20261204 的设备/控件可共用；雨夜环境层仅原作/菜单使用，不覆盖其他十曲。",
+  "interpretation": "selected_ambient 为最终逐物件方案，其幅度/位置优先于通用起始值；design_intent 解释策划目的。所有数值仍须满配实机复审。没有配置新素材路径不代表可用整图拉扯代替。",
+  "global_contract": {
+    "shared": [
+      "设备与布局",
+      "乐器颜色及牌型语义",
+      "音量/待接入/录制/存档等可操作状态语义"
+    ],
+    "unique": [
+      "环境空间",
+      "昼夜与天气",
+      "窗框或建筑轮廓",
+      "边缘主题物件",
+      "桌面材质色",
+      "唯一环境主动态的来源和运动方式"
+    ],
+    "ambient_budget": "每个场景默认 1 个主要环境动态系统；可见动态区域总面积初始控制在画面 12% 内。数值是待实机验证的设计上限，不是性能测量。",
+    "placement": "动态必须位于设备之后；仅环境材质和其遮罩内可动。不得覆盖音轨、数字、卡牌标题/预览、按钮热区和引导焦点。",
+    "amplitude_baseline": "以原生 1920×1080 装配稿衡量：边缘植物或布料峰值位移 2–5 px、转角约 0.3–0.8 度；水面 UV 变化约 0.5–1.5 px；常规周期 7–16 秒。按实际对象尺寸和可读性评审微调。",
+    "light": "保留材质漫反射和合理局部照明，不做整屏亮度呼吸。若局部反光有变化，必须对应水面或摆动晶面的反射来源，不把月亮、路灯或窗户当节拍灯。",
+    "audio": "环境动画默认无额外音效；已有雨声/环境声需可独立关闭并低于伴奏，不能新增啪嗒/叮当声掩盖玩家听牌。",
+    "music_optional": "不要求每首都加音乐联动；没有清楚的物理或交互意义时，music_event_effect=null 是通过项。真实 VU 表或扬声器振膜可作为统一设备反馈，不能伪装成场景奖励。"
+  },
+  "state_contract": {
+    "environment_clock": "环境风、水、雨使用可暂停的独立缓慢时钟；天气不逐拍改变。场景初始化使用稳定 seed，重新渲染控件不重置风相位。",
+    "music_clock": "仅可听音频 current_time/sequence_position 可驱动音乐关联表现。禁止用 frame delta、TIME、系统时间、点击发生时间推导节拍或已接入状态。",
+    "meter": "读取 SongCatalog.bar_map(song_id, segment)、step_seconds 和 pulse_steps；不要把每段固定成 4 小节、每小节固定成 4 拍；完整小节和弱起必须分开。",
+    "pending_edit": "edit_queued 只显示排队/待接入语义。待生效期间环境维持原样，设备音乐表现依据 applied_tracks。注意 edit_applied 也会由 _commit_paused_edit 在停止状态发出，不能只听信号就播放音乐反馈；必须检查 audio.is_playing 且非 is_start_pending、按 revision 去重，并等待真实可听时钟确认。",
+    "starting": "is_start_pending、序列缓存准备期间不启动旋转唱片/振膜/节拍联动；已显示的慢环境可维持，但不得给出已听到伴奏的信号。",
+    "stopped": "停止试听后音乐联动归静；环境保留低速连续状态以表示场所仍在，不把音频停止表现为暴雨停止或太阳熄灭。",
+    "paused_modal": "暂停或设置模态出现时保持当前静态 pose 并冻结受控环境时钟和音乐联动，只保留必要的模态交互；不能通过 shader TIME*motion 在 motion 置 0 时跳回初始相位。恢复从保留时钟继续，不跳跃、不补播错过事件。",
+    "song_change": "取消旧场景事件和计时订阅；预载下一主题后做 180–300 ms 材质淡换。不得混入前曲雨/花瓣/倒影。减弱动态时直接切换或极短淡换。",
+    "section_change": "场景身份保持；不每段换天色、不用天气浓度表示合同完成度。若需要段落提示，使用现有五段进度器，不让背景替代规则反馈。",
+    "preview": "仅用户已启动试听后允许音乐联动；悬浮卡牌不改变环境。预览预计分数不得触发胜利/印章/保存效果。",
+    "record": "run.submit 成功且存档成功后的 UI 反馈与环境动画分离。已经录下和合同达标分别表达；当前 1.2 秒刻录表现并非整段实时捕获时钟，不得用它驱动环境乐段进度。",
+    "replay": "允许按照真实回放时间重现纯装饰或设备音乐表现；不可再次发奖、加印章或触发一次性结算反馈。序列切段用 sequence_section_changed，结束用 sequence_finished。",
+    "reduced_motion": "实时将环境位移、水面扰动、雨条移动和可选音乐装饰置静；静态 pose 可用独立插值回到已设计的中性态，不能直接用 motion=0 乘 TIME 导致跳相位。保留静态主题、信息颜色、焦点外框和录制状态。不能只把速度变慢而仍持续闪烁。",
+    "background_focus": "窗口失焦时停止新的装饰事件；按项目音频设置处理声音。回来后对齐当前状态，不累计并爆发旧事件。",
+    "legacy": "before_rain 等旧存档不自动获得新版五段/接尾/合同效果；缺 profile 应回退静态背景，不回退全屏雨。"
+  },
+  "performance_budgets_unmeasured": {
+    "status": "设计上限，未实测",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "ambient_effects_max": 1,
+    "music_or_event_effects_max": 1,
+    "full_screen_passes_max": 1,
+    "transparent_motion_nodes_max": 4,
+    "default_particles": 0,
+    "material_displacement_px_max": 2,
+    "occlusion": "效果区不得覆盖屏幕有效音符区、卡面读数、按钮和引导；优先裁剪局部 quad 而非整屏计算。",
+    "memory": "RGBA8 1920×1080约7.91MiB/层，3层约23.73MiB；11曲全缓存约261MiB(不含mipmap/UI)。只驻留当前主题与至多下一主题；实际纹理格式/平台后再测。",
+    "performance_acceptance": "目标机器原生1080p录60秒采样；比较动态开/关帧时与显存，连续切11主题确认无累计节点/材质。这里只提出验收方法。"
+  },
+  "layer_order": [
+    {
+      "order": 0,
+      "id": "far",
+      "purpose": "逐曲远景、静态天空/山/街"
+    },
+    {
+      "order": 1,
+      "id": "far_fx",
+      "purpose": "局部水面/雨/云，以逐曲 mask 限定"
+    },
+    {
+      "order": 2,
+      "id": "room",
+      "purpose": "近景房体/窗框/桌面，遮挡室外动态"
+    },
+    {
+      "order": 3,
+      "id": "local_motion",
+      "purpose": "有独立转轴的主题枝叶/布/吊饰，不穿过 UI"
+    },
+    {
+      "order": 4,
+      "id": "material_light",
+      "purpose": "只在批准材质 mask 上的小幅光色变化；不覆盖数值与音符"
+    },
+    {
+      "order": 5,
+      "id": "shared_hardware_and_cards",
+      "purpose": "共享可交互设备/卡牌/屏幕，维持功能色"
+    },
+    {
+      "order": 6,
+      "id": "guidance_and_modal",
+      "purpose": "玩法反馈和引导优先于环境"
+    }
+  ],
+  "profiles": [
+    {
+      "song_id": "rain-night-walk",
+      "title": "雨夜行记",
+      "decision": "direction_accepted_subject_to_layers_and_anchors",
+      "scene_identity": "城市雨夜录音室，窗外冷色街巷与室内暖木材质",
+      "source_binding": {
+        "song_id": "rain-night-walk",
+        "title": "雨夜行记",
+        "meter": [
+          4,
+          4
+        ],
+        "quarter_bpm": 120,
+        "pulse_steps": null,
+        "current_rain_amount": 0.32,
+        "slots": {
+          "scene": {
+            "texture_id": "scene-room",
+            "godot_path": "res://assets/paper/scene-room.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/paper/scene-room.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "sha256": "ca1d843cfaa27ce330bb65ac5025dfd395b899e873d377954ce008ca70405705",
+            "file_exists": true,
+            "source_status": "existing_composition_draft"
+          },
+          "cover": {
+            "texture_id": "album-cover-rain-night-walk",
+            "godot_path": "res://assets/paper/card-back.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/paper/card-back.png",
+            "source_size": [
+              1196,
+              1315
+            ],
+            "region": [
+              96,
+              46,
+              999,
+              1221
+            ],
+            "sha256": "cfd5c27dacdac4ae58dc6bb91fe83adb378f576aafd6bea21c196c8a146da7a5",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "front": {
+            "texture_id": "card-front",
+            "godot_path": "res://assets/paper/card-front.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/paper/card-front.png",
+            "source_size": [
+              1199,
+              1312
+            ],
+            "region": [
+              46,
+              28,
+              1103,
+              1252
+            ],
+            "sha256": "0723ef4a0f7f054e03f99be59a85e941c294d8f66028a38d2b35d7bb8f097452",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "back": {
+            "texture_id": "card-back",
+            "godot_path": "res://assets/paper/card-back.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/paper/card-back.png",
+            "source_size": [
+              1196,
+              1315
+            ],
+            "region": [
+              96,
+              46,
+              999,
+              1221
+            ],
+            "sha256": "cfd5c27dacdac4ae58dc6bb91fe83adb378f576aafd6bea21c196c8a146da7a5",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          }
+        },
+        "native_fullscreen_requirement_met": false
+      },
+      "ambient_count": 1,
+      "selected_ambient": {
+        "name": "窗外细雨",
+        "meaning": "隔开湿冷城市与安静录音桌，建立原作独有天气",
+        "position": "实际窗玻璃外，优先顶部和两侧可见窗格；窗框、花叶、桌面、设备、UI排除",
+        "amplitude": "雨丝长6–16 px，宽1 px，速度90–140 px/s，斜度0–5°；可见区域同时约12–20条，alpha 0.06–0.12",
+        "period": "随机错相连续下降；无同屏闪变",
+        "required_assets": [
+          "窗外可见区域mask",
+          "窗框/室内物遮挡mask"
+        ]
+      },
+      "design_intent": {
+        "effect": "窗外细雨与同一系统的玻璃短流痕",
+        "meaning": "建立窗内安静创作、窗外下雨的空间关系",
+        "source": "窗外天气和玻璃表面",
+        "placement": "实际玻璃/室外遮罩，设备后方",
+        "limit": "低密度，室内无雨线；不按鼓点增减雨量"
+      },
+      "art_review": {
+        "id": "rain-night-walk",
+        "title": "雨夜行记",
+        "space": "城市夜间录音室；窗外细雨，室内静暖",
+        "verdict": "设计通过，待窗口遮罩与实机可读性验收",
+        "ambient": {
+          "name": "窗外细雨",
+          "meaning": "隔开湿冷城市与安静录音桌，建立原作独有天气",
+          "position": "实际窗玻璃外，优先顶部和两侧可见窗格；窗框、花叶、桌面、设备、UI排除",
+          "amplitude": "雨丝长6–16 px，宽1 px，速度90–140 px/s，斜度0–5°；可见区域同时约12–20条，alpha 0.06–0.12",
+          "period": "随机错相连续下降；无同屏闪变",
+          "required_assets": [
+            "窗外可见区域mask",
+            "窗框/室内物遮挡mask"
+          ]
+        },
+        "event_motion": null,
+        "forbidden": [
+          "雷闪",
+          "屏幕/卡面流水",
+          "窗灯跟分数变亮",
+          "同一雨shader复制到其余10曲"
+        ]
+      },
+      "music_event_effect": null,
+      "timing": {
+        "environment_clock": "pausable_ambient_clock_not_audio_beat",
+        "meter": [
+          4,
+          4
+        ],
+        "quarter_bpm": 120,
+        "pulse_steps": 4,
+        "first_pickup": false
+      },
+      "new_layer_asset_paths": [],
+      "new_layer_asset_status": "not_generated_in_this_review",
+      "validation": {
+        "ai_art_design_ta_desktop_review_complete": true,
+        "visible_effect_zone_final": false,
+        "native_source_composite_verified": false,
+        "motion_layers_and_masks_reviewed": false,
+        "pause_and_reduced_motion_tested": false,
+        "in_game_1080p_video_reviewed": false,
+        "runtime_approved": false
+      }
+    },
+    {
+      "song_id": "canon-in-d",
+      "title": "D大调卡农",
+      "decision": "direction_accepted_subject_to_layers_and_anchors",
+      "scene_identity": "蜂蜜金暮色花园回廊，重复拱框与茉莉",
+      "source_binding": {
+        "song_id": "canon-in-d",
+        "title": "D大调卡农",
+        "meter": [
+          4,
+          4
+        ],
+        "quarter_bpm": 84,
+        "pulse_steps": null,
+        "current_rain_amount": 0.0,
+        "slots": {
+          "scene": {
+            "texture_id": "canon-scene-draft",
+            "godot_path": "res://assets/paper/canon-scene-draft.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/paper/canon-scene-draft.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "sha256": "d6413b940c064cd6bff4a55e26d30f45b570aeb9944541f6052436b138f2e774",
+            "file_exists": true,
+            "source_status": "existing_composition_draft"
+          },
+          "cover": {
+            "texture_id": "album-cover-canon-in-d",
+            "godot_path": "res://assets/paper/canon-cover.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/paper/canon-cover.png",
+            "source_size": [
+              1254,
+              1254
+            ],
+            "region": [
+              0,
+              0,
+              1254,
+              1254
+            ],
+            "sha256": "e17729e19e9f54469a1eb05023cdfde29f7ffb8652e7ada049ed7cc7054c7139",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "front": {
+            "texture_id": "canon-front",
+            "godot_path": "res://assets/paper/canon-cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/paper/canon-cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              40,
+              21,
+              773,
+              902
+            ],
+            "sha256": "7885128e32d784a0556899e625087bdd4a885b8b0776f684b7cf7c61fdf14a00",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "back": {
+            "texture_id": "canon-back",
+            "godot_path": "res://assets/paper/canon-cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/paper/canon-cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              857,
+              24,
+              767,
+              899
+            ],
+            "sha256": "7885128e32d784a0556899e625087bdd4a885b8b0776f684b7cf7c61fdf14a00",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          }
+        },
+        "native_fullscreen_requirement_met": false
+      },
+      "ambient_count": 1,
+      "selected_ambient": {
+        "name": "边角茉莉枝叶轻摆",
+        "meaning": "以缓慢生长般的层次呼应安定与陪伴，保留重复拱廊的静定",
+        "position": "上左/上右叶簇，x<0.18或x>0.82，y<0.16；枝干根部固定",
+        "amplitude": "末端2–4 px，旋转±1.2°，每簇不同相位；白花本体最多1 px",
+        "period": "7–11 s",
+        "required_assets": [
+          "2组透明叶簇",
+          "叶簇清除后的背景底板",
+          "根部pivot与接触阴影"
+        ]
+      },
+      "design_intent": {
+        "effect": "外沿茉莉叶簇被缓风依次带动",
+        "meaning": "在稳定重复的建筑节奏旁表现温柔生长与陪伴",
+        "source": "庭院微风",
+        "placement": "顶部外侧与两边可见叶簇",
+        "limit": "相邻簇轻微相位差、一个缓慢系统；不随加牌生长花朵"
+      },
+      "art_review": {
+        "id": "canon-in-d",
+        "title": "D大调卡农",
+        "space": "晴朗黄昏园廊；蜂蜜色拱门与层层花园",
+        "verdict": "设计通过，待叶片与干净底板分层",
+        "ambient": {
+          "name": "边角茉莉枝叶轻摆",
+          "meaning": "以缓慢生长般的层次呼应安定与陪伴，保留重复拱廊的静定",
+          "position": "上左/上右叶簇，x<0.18或x>0.82，y<0.16；枝干根部固定",
+          "amplitude": "末端2–4 px，旋转±1.2°，每簇不同相位；白花本体最多1 px",
+          "period": "7–11 s",
+          "required_assets": [
+            "2组透明叶簇",
+            "叶簇清除后的背景底板",
+            "根部pivot与接触阴影"
+          ]
+        },
+        "event_motion": null,
+        "forbidden": [
+          "下雨",
+          "全场花瓣",
+          "拱门呼吸",
+          "金光随拍起伏"
+        ]
+      },
+      "music_event_effect": null,
+      "timing": {
+        "environment_clock": "pausable_ambient_clock_not_audio_beat",
+        "meter": [
+          4,
+          4
+        ],
+        "quarter_bpm": 84,
+        "pulse_steps": 4,
+        "first_pickup": false
+      },
+      "new_layer_asset_paths": [],
+      "new_layer_asset_status": "not_generated_in_this_review",
+      "validation": {
+        "ai_art_design_ta_desktop_review_complete": true,
+        "visible_effect_zone_final": false,
+        "native_source_composite_verified": false,
+        "motion_layers_and_masks_reviewed": false,
+        "pause_and_reduced_motion_tested": false,
+        "in_game_1080p_video_reviewed": false,
+        "runtime_approved": false
+      }
+    },
+    {
+      "song_id": "fur-elise",
+      "title": "致爱丽丝",
+      "decision": "direction_accepted_subject_to_layers_and_anchors",
+      "scene_identity": "旧宅阁楼秋日书写角、灰粉屋顶与米色帘",
+      "source_binding": {
+        "song_id": "fur-elise",
+        "title": "致爱丽丝",
+        "meter": [
+          3,
+          8
+        ],
+        "quarter_bpm": 72,
+        "pulse_steps": 2,
+        "current_rain_amount": 0.0,
+        "slots": {
+          "scene": {
+            "texture_id": "album-scene-fur-elise",
+            "godot_path": "res://assets/albums/fur-elise/scene-draft.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/fur-elise/scene-draft.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "sha256": "cb555cea2b81248be860eb4346e36a875e0482d07c298e306c539f8d182fe2bf",
+            "file_exists": true,
+            "source_status": "existing_composition_draft"
+          },
+          "cover": {
+            "texture_id": "album-cover-fur-elise",
+            "godot_path": "res://assets/albums/fur-elise/cover.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/fur-elise/cover.png",
+            "source_size": [
+              1254,
+              1254
+            ],
+            "region": [
+              0,
+              0,
+              1254,
+              1254
+            ],
+            "sha256": "e2732079714ef1e402b51d283d4166792c02c4a3df57c3e83a0074995323b6da",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "front": {
+            "texture_id": "album-front-fur-elise",
+            "godot_path": "res://assets/albums/fur-elise/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/fur-elise/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              62,
+              19,
+              758,
+              897
+            ],
+            "sha256": "fc27621f3c2b3131e511c75688485bbc6e7b08ef71b3471800f508fcc9b22152",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "back": {
+            "texture_id": "album-back-fur-elise",
+            "godot_path": "res://assets/albums/fur-elise/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/fur-elise/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              853,
+              24,
+              756,
+              892
+            ],
+            "sha256": "fc27621f3c2b3131e511c75688485bbc6e7b08ef71b3471800f508fcc9b22152",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          }
+        },
+        "native_fullscreen_requirement_met": false
+      },
+      "ambient_count": 1,
+      "selected_ambient": {
+        "name": "左上帘角轻拂",
+        "meaning": "亲密空间中的犹豫与停顿；以柔软布料给静止屋顶少量生命",
+        "position": "左上帘边x<0.13、y<0.20；吊灯与窗框固定",
+        "amplitude": "自由边2–4 px，旋转≤1°；不得整幅平移",
+        "period": "10–14 s，摆后有短停",
+        "required_assets": [
+          "透明左帘角",
+          "干净窗景底板",
+          "可见窗缝或半开窗细节"
+        ]
+      },
+      "design_intent": {
+        "effect": "窗帘自由边缓慢收放",
+        "meaning": "维持私密、留白、欲言又止的室内氛围",
+        "source": "微开窗缝的风；若底图无开窗需补合理缝隙或改为窗外叶影",
+        "placement": "左上帘边，不动帘杆与固定点",
+        "limit": "峰值 2–3 px，周期约 12 秒；不掉落无来源花瓣"
+      },
+      "art_review": {
+        "id": "fur-elise",
+        "title": "致爱丽丝",
+        "space": "秋日晚间前的旧阁楼；烟粉窗景、秋叶与近处帘角",
+        "verdict": "有条件通过：须在分层构图显示窗缝/合理微风源，避免密闭房间无因摆帘",
+        "ambient": {
+          "name": "左上帘角轻拂",
+          "meaning": "亲密空间中的犹豫与停顿；以柔软布料给静止屋顶少量生命",
+          "position": "左上帘边x<0.13、y<0.20；吊灯与窗框固定",
+          "amplitude": "自由边2–4 px，旋转≤1°；不得整幅平移",
+          "period": "10–14 s，摆后有短停",
+          "required_assets": [
+            "透明左帘角",
+            "干净窗景底板",
+            "可见窗缝或半开窗细节"
+          ]
+        },
+        "event_motion": null,
+        "forbidden": [
+          "空中情书/字符",
+          "落花循环",
+          "吊灯随旋律摆动",
+          "秋叶越过屏幕"
+        ]
+      },
+      "music_event_effect": null,
+      "timing": {
+        "environment_clock": "pausable_ambient_clock_not_audio_beat",
+        "meter": [
+          3,
+          8
+        ],
+        "quarter_bpm": 72,
+        "pulse_steps": 2,
+        "first_pickup": true
+      },
+      "new_layer_asset_paths": [],
+      "new_layer_asset_status": "not_generated_in_this_review",
+      "validation": {
+        "ai_art_design_ta_desktop_review_complete": true,
+        "visible_effect_zone_final": false,
+        "native_source_composite_verified": false,
+        "motion_layers_and_masks_reviewed": false,
+        "pause_and_reduced_motion_tested": false,
+        "in_game_1080p_video_reviewed": false,
+        "runtime_approved": false
+      }
+    },
+    {
+      "song_id": "turkish-march",
+      "title": "土耳其进行曲",
+      "decision": "direction_accepted_subject_to_layers_and_anchors",
+      "scene_identity": "日间明亮拱廊、红陶屋檐与几何花砖",
+      "source_binding": {
+        "song_id": "turkish-march",
+        "title": "土耳其进行曲",
+        "meter": [
+          2,
+          4
+        ],
+        "quarter_bpm": 120,
+        "pulse_steps": 4,
+        "current_rain_amount": 0.0,
+        "slots": {
+          "scene": {
+            "texture_id": "album-scene-turkish-march",
+            "godot_path": "res://assets/albums/turkish-march/scene-draft.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/turkish-march/scene-draft.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "sha256": "ad24cffde9d2e547f7591bffa738075a1e95159ea04c177491dac07832e02884",
+            "file_exists": true,
+            "source_status": "existing_composition_draft"
+          },
+          "cover": {
+            "texture_id": "album-cover-turkish-march",
+            "godot_path": "res://assets/albums/turkish-march/cover.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/turkish-march/cover.png",
+            "source_size": [
+              1254,
+              1254
+            ],
+            "region": [
+              0,
+              0,
+              1254,
+              1254
+            ],
+            "sha256": "d13280afe71e5e41390f14509d7f0ae4e5af1a581eb7ec9a8c03c0d4933ac673",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "front": {
+            "texture_id": "album-front-turkish-march",
+            "godot_path": "res://assets/albums/turkish-march/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/turkish-march/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              93,
+              29,
+              718,
+              887
+            ],
+            "sha256": "9861156ff4f17ed5e01b86abf97fd8f29e1c8fcb9532d548eaf7833e4e2d14e2",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "back": {
+            "texture_id": "album-back-turkish-march",
+            "godot_path": "res://assets/albums/turkish-march/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/turkish-march/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              869,
+              36,
+              712,
+              880
+            ],
+            "sha256": "9861156ff4f17ed5e01b86abf97fd8f29e1c8fcb9532d548eaf7833e4e2d14e2",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          }
+        },
+        "native_fullscreen_requirement_met": false
+      },
+      "ambient_count": 1,
+      "selected_ambient": {
+        "name": "卷帘下缘轻动",
+        "meaning": "日间开敞工坊的轻快空气感，不把进行曲直译为军事装饰",
+        "position": "右上卷帘自由下缘，x0.80–0.98/y0.08–0.20；卷轴与挂带固定",
+        "amplitude": "下缘2–3 px，轻微弧形变形≤1.5 px",
+        "period": "4–7 s，非每拍弹跳",
+        "required_assets": [
+          "卷帘自由下缘透明层",
+          "干净卷帘/墙面底板",
+          "顶端固定权重mask"
+        ]
+      },
+      "design_intent": {
+        "effect": "图中真实右上卷帘自由下缘轻动",
+        "meaning": "让明快空间有生活感，保留几何秩序",
+        "source": "庭院空气流动",
+        "placement": "右上 x0.80–0.98/y0.08–0.20 的卷帘自由下缘；卷轴与挂带固定",
+        "limit": "角度低于 0.6 度，禁整卷帘弹跳、军事旗帜或国旗"
+      },
+      "art_review": {
+        "id": "turkish-march",
+        "title": "土耳其进行曲",
+        "space": "晴天日间拱廊工坊；陶瓦、几何边饰与右上卷帘",
+        "verdict": "设计通过：采用图中真实卷帘，不新增无源纸带",
+        "ambient": {
+          "name": "卷帘下缘轻动",
+          "meaning": "日间开敞工坊的轻快空气感，不把进行曲直译为军事装饰",
+          "position": "右上卷帘自由下缘，x0.80–0.98/y0.08–0.20；卷轴与挂带固定",
+          "amplitude": "下缘2–3 px，轻微弧形变形≤1.5 px",
+          "period": "4–7 s，非每拍弹跳",
+          "required_assets": [
+            "卷帘自由下缘透明层",
+            "干净卷帘/墙面底板",
+            "顶端固定权重mask"
+          ]
+        },
+        "event_motion": null,
+        "forbidden": [
+          "卷帘持续开合",
+          "砖瓦跳动",
+          "军事旗帜",
+          "奔跑式快速云层",
+          "谱面节拍映射到环境"
+        ]
+      },
+      "music_event_effect": null,
+      "timing": {
+        "environment_clock": "pausable_ambient_clock_not_audio_beat",
+        "meter": [
+          2,
+          4
+        ],
+        "quarter_bpm": 120,
+        "pulse_steps": 4,
+        "first_pickup": true
+      },
+      "new_layer_asset_paths": [],
+      "new_layer_asset_status": "not_generated_in_this_review",
+      "validation": {
+        "ai_art_design_ta_desktop_review_complete": true,
+        "visible_effect_zone_final": false,
+        "native_source_composite_verified": false,
+        "motion_layers_and_masks_reviewed": false,
+        "pause_and_reduced_motion_tested": false,
+        "in_game_1080p_video_reviewed": false,
+        "runtime_approved": false
+      }
+    },
+    {
+      "song_id": "sugar-plum",
+      "title": "糖梅仙子之舞",
+      "decision": "direction_accepted_subject_to_layers_and_anchors",
+      "scene_identity": "午夜纸艺玩具工坊、蓝紫屋顶与小糖晶",
+      "source_binding": {
+        "song_id": "sugar-plum",
+        "title": "糖梅仙子之舞",
+        "meter": [
+          2,
+          4
+        ],
+        "quarter_bpm": 80,
+        "pulse_steps": 4,
+        "current_rain_amount": 0.0,
+        "slots": {
+          "scene": {
+            "texture_id": "album-scene-sugar-plum",
+            "godot_path": "res://assets/albums/sugar-plum/scene-draft.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/sugar-plum/scene-draft.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "sha256": "ac792d2a43b94dbcd975042cb588fa1f0d2d2f100f1bbcbf2eb16700dbc4483a",
+            "file_exists": true,
+            "source_status": "existing_composition_draft"
+          },
+          "cover": {
+            "texture_id": "album-cover-sugar-plum",
+            "godot_path": "res://assets/albums/sugar-plum/cover.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/sugar-plum/cover.png",
+            "source_size": [
+              1254,
+              1254
+            ],
+            "region": [
+              0,
+              0,
+              1254,
+              1254
+            ],
+            "sha256": "baa6d2c49edbbdb6b1adeb32e79d5b34819de24baae6ad39e4c4cdc2addc2b9a",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "front": {
+            "texture_id": "album-front-sugar-plum",
+            "godot_path": "res://assets/albums/sugar-plum/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/sugar-plum/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              57,
+              16,
+              761,
+              900
+            ],
+            "sha256": "00670b8b318bb8d244920c2967d102efe96204a43624988e0ca3b907161f8b1a",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "back": {
+            "texture_id": "album-back-sugar-plum",
+            "godot_path": "res://assets/albums/sugar-plum/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/sugar-plum/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              851,
+              23,
+              763,
+              892
+            ],
+            "sha256": "00670b8b318bb8d244920c2967d102efe96204a43624988e0ca3b907161f8b1a",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          }
+        },
+        "native_fullscreen_requirement_met": false
+      },
+      "ambient_count": 1,
+      "selected_ambient": {
+        "name": "有吊点的纸星轻摆",
+        "meaning": "用可理解的微型纸艺机关表现童话与轻盈，避免无源魔法粒子",
+        "position": "优先右上x0.86–0.96/y0.15–0.27；左星若被机架遮挡则保持静态",
+        "amplitude": "旋转±1.5°，尖端位移2–3 px；吊点固定",
+        "period": "8–12 s，缓慢衰减式摆动",
+        "required_assets": [
+          "透明纸星与吊线",
+          "明确悬挂固定点",
+          "无原星重影的干净底板"
+        ]
+      },
+      "design_intent": {
+        "effect": "有吊线和固定点的小纸星摆件轻缓摆动",
+        "meaning": "用可理解的玩具结构表达轻盈和神秘",
+        "source": "纸艺悬挂摆件的惯性",
+        "placement": "顶部外侧；无吊点则先补独立资产，不移动画在墙上的星形",
+        "limit": "单个或一组固定系统，不满屏星屑；反光只在其晶面内极弱变化"
+      },
+      "art_review": {
+        "id": "sugar-plum",
+        "title": "糖梅仙子之舞",
+        "space": "午夜纸艺玩具剧场；深紫拱窗、玩具屋、星形吊饰",
+        "verdict": "有条件通过：现图星形需补明确吊线和固定点；至少右上星形完整露在录音机上方",
+        "ambient": {
+          "name": "有吊点的纸星轻摆",
+          "meaning": "用可理解的微型纸艺机关表现童话与轻盈，避免无源魔法粒子",
+          "position": "优先右上x0.86–0.96/y0.15–0.27；左星若被机架遮挡则保持静态",
+          "amplitude": "旋转±1.5°，尖端位移2–3 px；吊点固定",
+          "period": "8–12 s，缓慢衰减式摆动",
+          "required_assets": [
+            "透明纸星与吊线",
+            "明确悬挂固定点",
+            "无原星重影的干净底板"
+          ]
+        },
+        "event_motion": null,
+        "forbidden": [
+          "水晶爆闪",
+          "无源光尘",
+          "全屏星星漂浮",
+          "玩具屋节拍弹跳",
+          "紫光持续闪烁"
+        ]
+      },
+      "music_event_effect": null,
+      "timing": {
+        "environment_clock": "pausable_ambient_clock_not_audio_beat",
+        "meter": [
+          2,
+          4
+        ],
+        "quarter_bpm": 80,
+        "pulse_steps": 4,
+        "first_pickup": false
+      },
+      "new_layer_asset_paths": [],
+      "new_layer_asset_status": "not_generated_in_this_review",
+      "validation": {
+        "ai_art_design_ta_desktop_review_complete": true,
+        "visible_effect_zone_final": false,
+        "native_source_composite_verified": false,
+        "motion_layers_and_masks_reviewed": false,
+        "pause_and_reduced_motion_tested": false,
+        "in_game_1080p_video_reviewed": false,
+        "runtime_approved": false
+      }
+    },
+    {
+      "song_id": "nocturne-op9-2",
+      "title": "降E大调夜曲",
+      "decision": "revise_visible_water_area_before_asset_production",
+      "scene_identity": "临河咖啡馆二层深夜、酒红帘与紫色河岸",
+      "source_binding": {
+        "song_id": "nocturne-op9-2",
+        "title": "降E大调夜曲",
+        "meter": [
+          12,
+          8
+        ],
+        "quarter_bpm": 66,
+        "pulse_steps": 6,
+        "current_rain_amount": 0.0,
+        "slots": {
+          "scene": {
+            "texture_id": "album-scene-nocturne-op9-2",
+            "godot_path": "res://assets/albums/nocturne-op9-2/scene-draft.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/nocturne-op9-2/scene-draft.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "sha256": "63ed83e011e81530faaa9506e9e44b5216eaa40ea0c6991a9dbd7a0ea70c8e3d",
+            "file_exists": true,
+            "source_status": "existing_composition_draft"
+          },
+          "cover": {
+            "texture_id": "album-cover-nocturne-op9-2",
+            "godot_path": "res://assets/albums/nocturne-op9-2/cover.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/nocturne-op9-2/cover.png",
+            "source_size": [
+              1254,
+              1254
+            ],
+            "region": [
+              0,
+              0,
+              1254,
+              1254
+            ],
+            "sha256": "6a3481fe6bfecacbc07d4d8b17b9e492928bf7624ad06ca8e4dd7686b341e9be",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "front": {
+            "texture_id": "album-front-nocturne-op9-2",
+            "godot_path": "res://assets/albums/nocturne-op9-2/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/nocturne-op9-2/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              57,
+              21,
+              753,
+              900
+            ],
+            "sha256": "836663fcba1b394b0976275b0ec5121ca5f2a577665a536a07d3d69e890f0f7f",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "back": {
+            "texture_id": "album-back-nocturne-op9-2",
+            "godot_path": "res://assets/albums/nocturne-op9-2/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/nocturne-op9-2/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              855,
+              25,
+              752,
+              895
+            ],
+            "sha256": "836663fcba1b394b0976275b0ec5121ca5f2a577665a536a07d3d69e890f0f7f",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          }
+        },
+        "native_fullscreen_requirement_met": false
+      },
+      "ambient_count": 1,
+      "selected_ambient": {
+        "name": "现有岸灯的低亮倒影轻扰",
+        "meaning": "远处真实灯与水之间的柔和关系支撑深夜独白；不增加新的热闹灯串",
+        "position": "仅河面且仅现有亮窗正下方；当前y0.61–0.74大部分被UI遮，须保留一块侧边可见水域",
+        "amplitude": "水平扰动0.4–1.2 px；倒影明暗差≤3%，无尖锐高光",
+        "period": "8–13 s，连续缓变",
+        "required_assets": [
+          "水面区域mask",
+          "窗框/岸线排除mask",
+          "真实灯倒影低亮度层"
+        ],
+        "visibility_revision": "先在满配UI叠加图确认至少一块约64×40 px水域；不满足则只重排小块侧边远景。备选为顶部吊灯流苏轻动，但需真实风源、透明层及单独复审，不能默认开双动态。"
+      },
+      "design_intent": {
+        "effect": "窗外河面既有灯影的轻微横向破碎",
+        "meaning": "表现远处夜河，与近处稳定暖灯形成静谧层次",
+        "source": "真实河面波动折射既有灯影",
+        "placement": "可见河面遮罩，不能让建筑本体抖动",
+        "limit": "0.5–1 px 扰动，无雨、无光尘、无灯罩呼吸"
+      },
+      "art_review": {
+        "id": "nocturne-op9-2",
+        "title": "降E大调夜曲",
+        "space": "深夜河畔咖啡馆；酒红帘、远处少量窗灯与深色河水",
+        "verdict": "动态方向通过；可见性需修改后复审",
+        "ambient": {
+          "name": "现有岸灯的低亮倒影轻扰",
+          "meaning": "远处真实灯与水之间的柔和关系支撑深夜独白；不增加新的热闹灯串",
+          "position": "仅河面且仅现有亮窗正下方；当前y0.61–0.74大部分被UI遮，须保留一块侧边可见水域",
+          "amplitude": "水平扰动0.4–1.2 px；倒影明暗差≤3%，无尖锐高光",
+          "period": "8–13 s，连续缓变",
+          "required_assets": [
+            "水面区域mask",
+            "窗框/岸线排除mask",
+            "真实灯倒影低亮度层"
+          ],
+          "visibility_revision": "先在满配UI叠加图确认至少一块约64×40 px水域；不满足则只重排小块侧边远景。备选为顶部吊灯流苏轻动，但需真实风源、透明层及单独复审，不能默认开双动态。"
+        },
+        "event_motion": null,
+        "forbidden": [
+          "整幅酒红呼吸",
+          "下雨",
+          "窗灯按乐句开关",
+          "光尘",
+          "把整条河提高到天空区域破坏透视"
+        ]
+      },
+      "music_event_effect": null,
+      "timing": {
+        "environment_clock": "pausable_ambient_clock_not_audio_beat",
+        "meter": [
+          12,
+          8
+        ],
+        "quarter_bpm": 66,
+        "pulse_steps": 6,
+        "first_pickup": true
+      },
+      "new_layer_asset_paths": [],
+      "new_layer_asset_status": "not_generated_in_this_review",
+      "validation": {
+        "ai_art_design_ta_desktop_review_complete": true,
+        "visible_effect_zone_final": false,
+        "native_source_composite_verified": false,
+        "motion_layers_and_masks_reviewed": false,
+        "pause_and_reduced_motion_tested": false,
+        "in_game_1080p_video_reviewed": false,
+        "runtime_approved": false
+      }
+    },
+    {
+      "song_id": "clair-de-lune",
+      "title": "月光",
+      "decision": "revise_visible_water_area_before_asset_production",
+      "scene_identity": "湖畔宽窗、银月、低山与大块天空留白",
+      "source_binding": {
+        "song_id": "clair-de-lune",
+        "title": "月光",
+        "meter": [
+          9,
+          8
+        ],
+        "quarter_bpm": 60,
+        "pulse_steps": 6,
+        "current_rain_amount": 0.0,
+        "slots": {
+          "scene": {
+            "texture_id": "album-scene-clair-de-lune",
+            "godot_path": "res://assets/albums/clair-de-lune/scene-draft.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/clair-de-lune/scene-draft.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "sha256": "1a3b0107c9cd97dc09606a1a7d441de7bb2267ac0bb7790dc54eada62d80cb23",
+            "file_exists": true,
+            "source_status": "existing_composition_draft"
+          },
+          "cover": {
+            "texture_id": "album-cover-clair-de-lune",
+            "godot_path": "res://assets/albums/clair-de-lune/cover.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/clair-de-lune/cover.png",
+            "source_size": [
+              1254,
+              1254
+            ],
+            "region": [
+              0,
+              0,
+              1254,
+              1254
+            ],
+            "sha256": "29b0e72f017db0c37451e4ec294887f6fbb607af40d725ccd75d6097d0ac54d8",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "front": {
+            "texture_id": "album-front-clair-de-lune",
+            "godot_path": "res://assets/albums/clair-de-lune/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/clair-de-lune/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              58,
+              12,
+              750,
+              921
+            ],
+            "sha256": "ef45eaff62da5d24126a6f99ed94c0dade149794b0f3b6813f248709f1573574",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "back": {
+            "texture_id": "album-back-clair-de-lune",
+            "godot_path": "res://assets/albums/clair-de-lune/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/clair-de-lune/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              863,
+              14,
+              751,
+              919
+            ],
+            "sha256": "ef45eaff62da5d24126a6f99ed94c0dade149794b0f3b6813f248709f1573574",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          }
+        },
+        "native_fullscreen_requirement_met": false
+      },
+      "ambient_count": 1,
+      "selected_ambient": {
+        "name": "极轻湖面细纹",
+        "meaning": "通过近乎静止的水纹保留空灵与距离，月亮和山脊提供稳定锚点",
+        "position": "只在真实湖面；当前y约0.64–0.74且UI高度遮挡，需要小块侧边湖水可见",
+        "amplitude": "水平偏移0.3–0.7 px，亮度差≤2%，不改山与窗框轮廓",
+        "period": "12–18 s",
+        "required_assets": [
+          "湖面mask",
+          "岸线与窗框排除mask"
+        ],
+        "visibility_revision": "先测满配可见水域，不为水波大改构图。若不足，可另提右上现有薄云低速横移的单层备选（≤0.6 px/s、不遮月）；此备选仍需独立图面复审。"
+      },
+      "design_intent": {
+        "effect": "静湖上两三条低对比长水纹缓慢舒展",
+        "meaning": "保留近乎静止的遥远感，用细微水动证明空间有生命",
+        "source": "湖面微风",
+        "placement": "湖面局部，不改月轮和山体",
+        "limit": "约 0.5 px 扰动，周期 12–16 秒；不额外加月光束或星粉"
+      },
+      "art_review": {
+        "id": "clair-de-lune",
+        "title": "月光",
+        "space": "无雨深夜湖畔小屋；银蓝静水、远山、右上恒定月亮",
+        "verdict": "动态方向通过；可见性需修改后复审",
+        "ambient": {
+          "name": "极轻湖面细纹",
+          "meaning": "通过近乎静止的水纹保留空灵与距离，月亮和山脊提供稳定锚点",
+          "position": "只在真实湖面；当前y约0.64–0.74且UI高度遮挡，需要小块侧边湖水可见",
+          "amplitude": "水平偏移0.3–0.7 px，亮度差≤2%，不改山与窗框轮廓",
+          "period": "12–18 s",
+          "required_assets": [
+            "湖面mask",
+            "岸线与窗框排除mask"
+          ],
+          "visibility_revision": "先测满配可见水域，不为水波大改构图。若不足，可另提右上现有薄云低速横移的单层备选（≤0.6 px/s、不遮月）；此备选仍需独立图面复审。"
+        },
+        "event_motion": null,
+        "forbidden": [
+          "月亮呼吸",
+          "月光柱扫屏",
+          "萤火虫",
+          "银色闪粉",
+          "暖橙色共享吊灯",
+          "伪造月亮倒影到无月照方位"
+        ]
+      },
+      "music_event_effect": null,
+      "timing": {
+        "environment_clock": "pausable_ambient_clock_not_audio_beat",
+        "meter": [
+          9,
+          8
+        ],
+        "quarter_bpm": 60,
+        "pulse_steps": 6,
+        "first_pickup": false
+      },
+      "new_layer_asset_paths": [],
+      "new_layer_asset_status": "not_generated_in_this_review",
+      "validation": {
+        "ai_art_design_ta_desktop_review_complete": true,
+        "visible_effect_zone_final": false,
+        "native_source_composite_verified": false,
+        "motion_layers_and_masks_reviewed": false,
+        "pause_and_reduced_motion_tested": false,
+        "in_game_1080p_video_reviewed": false,
+        "runtime_approved": false
+      }
+    },
+    {
+      "song_id": "spring",
+      "title": "春",
+      "decision": "direction_accepted_subject_to_layers_and_anchors",
+      "scene_identity": "明亮温室、浅绿窗框、远丘和白花",
+      "source_binding": {
+        "song_id": "spring",
+        "title": "春",
+        "meter": [
+          4,
+          4
+        ],
+        "quarter_bpm": 115,
+        "pulse_steps": 4,
+        "current_rain_amount": 0.0,
+        "slots": {
+          "scene": {
+            "texture_id": "album-scene-spring",
+            "godot_path": "res://assets/albums/spring/scene-draft.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/spring/scene-draft.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "sha256": "18c0096fc4bf4b0fb338e4c5063eaef52e6980348f98937e8079fb190c0c30f2",
+            "file_exists": true,
+            "source_status": "existing_composition_draft"
+          },
+          "cover": {
+            "texture_id": "album-cover-spring",
+            "godot_path": "res://assets/albums/spring/cover.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/spring/cover.png",
+            "source_size": [
+              1254,
+              1254
+            ],
+            "region": [
+              0,
+              0,
+              1254,
+              1254
+            ],
+            "sha256": "743057b67ad86a051e80658c488d5b3a1abef930202be61a884853e29b4832c7",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "front": {
+            "texture_id": "album-front-spring",
+            "godot_path": "res://assets/albums/spring/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/spring/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              54,
+              20,
+              761,
+              895
+            ],
+            "sha256": "1ddff23663835f27a099fd9fceb540efcb667f9a0fb75f2a2f25226b49a4c376",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "back": {
+            "texture_id": "album-back-spring",
+            "godot_path": "res://assets/albums/spring/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/spring/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              858,
+              20,
+              759,
+              895
+            ],
+            "sha256": "1ddff23663835f27a099fd9fceb540efcb667f9a0fb75f2a2f25226b49a4c376",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          }
+        },
+        "native_fullscreen_requirement_met": false
+      },
+      "ambient_count": 1,
+      "selected_ambient": {
+        "name": "顶部藤叶轻摇",
+        "meaning": "开放通风温室中的新生与活力；由自然风体现春而非全屏花瓣",
+        "position": "顶部两侧叶簇x<0.20或x>0.80，避开顶部状态栏；茎部固定",
+        "amplitude": "叶尖3–5 px，旋转≤1.8°；白花位移≤2 px",
+        "period": "5–8 s，各簇轻微错相",
+        "required_assets": [
+          "透明顶部藤叶组",
+          "去叶干净窗架底板",
+          "枝茎固定权重mask"
+        ]
+      },
+      "design_intent": {
+        "effect": "顶部藤叶由一阵微风轻柔传递",
+        "meaning": "用新叶的自然弹性表现清新、明朗和生命感",
+        "source": "温室通风口",
+        "placement": "顶部边缘藤叶，主枝固定",
+        "limit": "叶簇错相但不逐拍跳；不默认撒花瓣；无鸟叫音效盖住音乐"
+      },
+      "art_review": {
+        "id": "spring",
+        "title": "四季·春",
+        "space": "明亮春日温室；绿色尖顶窗框、上沿藤叶与白花",
+        "verdict": "设计通过，待顶部藤叶透明分层",
+        "ambient": {
+          "name": "顶部藤叶轻摇",
+          "meaning": "开放通风温室中的新生与活力；由自然风体现春而非全屏花瓣",
+          "position": "顶部两侧叶簇x<0.20或x>0.80，避开顶部状态栏；茎部固定",
+          "amplitude": "叶尖3–5 px，旋转≤1.8°；白花位移≤2 px",
+          "period": "5–8 s，各簇轻微错相",
+          "required_assets": [
+            "透明顶部藤叶组",
+            "去叶干净窗架底板",
+            "枝茎固定权重mask"
+          ]
+        },
+        "event_motion": null,
+        "forbidden": [
+          "花瓣雨",
+          "鸟反复横穿屏幕",
+          "几何窗框随风变形",
+          "高频叶影扫过卡面",
+          "日光随拍闪亮"
+        ]
+      },
+      "music_event_effect": null,
+      "timing": {
+        "environment_clock": "pausable_ambient_clock_not_audio_beat",
+        "meter": [
+          4,
+          4
+        ],
+        "quarter_bpm": 115,
+        "pulse_steps": 4,
+        "first_pickup": false
+      },
+      "new_layer_asset_paths": [],
+      "new_layer_asset_status": "not_generated_in_this_review",
+      "validation": {
+        "ai_art_design_ta_desktop_review_complete": true,
+        "visible_effect_zone_final": false,
+        "native_source_composite_verified": false,
+        "motion_layers_and_masks_reviewed": false,
+        "pause_and_reduced_motion_tested": false,
+        "in_game_1080p_video_reviewed": false,
+        "runtime_approved": false
+      }
+    },
+    {
+      "song_id": "the-swan",
+      "title": "天鹅",
+      "decision": "direction_accepted_subject_to_layers_and_anchors",
+      "scene_identity": "无雨黎明半开放湖亭，顶部薄纱、灰粉天空和平静湖面",
+      "source_binding": {
+        "song_id": "the-swan",
+        "title": "天鹅",
+        "meter": [
+          6,
+          4
+        ],
+        "quarter_bpm": 70,
+        "pulse_steps": 4,
+        "current_rain_amount": 0.0,
+        "slots": {
+          "scene": {
+            "texture_id": "album-scene-the-swan",
+            "godot_path": "res://assets/albums/the-swan/scene-draft.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/the-swan/scene-draft.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "sha256": "99a45987617ed3f10cca6c5691cbadf461b8facf672f7391b0b057e9dcccec92",
+            "file_exists": true,
+            "source_status": "existing_composition_draft"
+          },
+          "cover": {
+            "texture_id": "album-cover-the-swan",
+            "godot_path": "res://assets/albums/the-swan/cover.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/the-swan/cover.png",
+            "source_size": [
+              1254,
+              1254
+            ],
+            "region": [
+              0,
+              0,
+              1254,
+              1254
+            ],
+            "sha256": "3877f03d90ef190e48530a128bada773ebedcff762ac63f88af704f1c2ddb66d",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "front": {
+            "texture_id": "album-front-the-swan",
+            "godot_path": "res://assets/albums/the-swan/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/the-swan/cards.png",
+            "source_size": [
+              1671,
+              941
+            ],
+            "region": [
+              76,
+              27,
+              740,
+              878
+            ],
+            "sha256": "8dea2c583ebe5356c4889d0880fa60391d16c254f34ec0c3357768d8381a7543",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "back": {
+            "texture_id": "album-back-the-swan",
+            "godot_path": "res://assets/albums/the-swan/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/the-swan/cards.png",
+            "source_size": [
+              1671,
+              941
+            ],
+            "region": [
+              855,
+              30,
+              737,
+              876
+            ],
+            "sha256": "8dea2c583ebe5356c4889d0880fa60391d16c254f34ec0c3357768d8381a7543",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          }
+        },
+        "native_fullscreen_requirement_met": false
+      },
+      "ambient_count": 1,
+      "selected_ambient": {
+        "name": "顶部薄纱角慢拂",
+        "meaning": "半开放湖亭微风的柔软质感，呼应优雅与脆弱；水面保持静定",
+        "position": "顶部左右角x<0.20或x>0.80/y<0.13；支柱与纱布固定点不动",
+        "amplitude": "自由下缘2–3 px，布纹变形≤1 px",
+        "period": "11–16 s",
+        "required_assets": [
+          "透明薄纱左右角",
+          "去纱背景底板",
+          "支点与遮挡mask"
+        ],
+        "visibility_note": "现图左侧小天鹅与两侧芦苇大多落入设备遮挡范围；不得制作隐藏摆动充数，也不把天鹅移到中央谱面。"
+      },
+      "design_intent": {
+        "effect": "顶部两侧薄纱自由角缓慢轻拂",
+        "meaning": "用半开放湖亭微风吹动柔软薄纱表现优雅和脆弱，水面保持静定",
+        "source": "半开放凉亭的真实湖风",
+        "placement": "顶部左右角 x<0.20 或 x>0.80，y<0.13；支柱和悬挂固定点静止，避开状态栏",
+        "limit": "自由下缘2–3 px，局部布纹变形≤1 px，周期11–16秒；需透明纱角与去纱干净底板。芦苇和小天鹅被设备遮挡，不作主动态"
+      },
+      "art_review": {
+        "id": "the-swan",
+        "title": "天鹅",
+        "space": "无雨黎明半开放湖亭；薄纱上沿、灰粉天空与平静湖面",
+        "verdict": "设计通过：选顶部薄纱角；否决现布局以芦苇/小天鹅作唯一可见动态",
+        "ambient": {
+          "name": "顶部薄纱角慢拂",
+          "meaning": "半开放湖亭微风的柔软质感，呼应优雅与脆弱；水面保持静定",
+          "position": "顶部左右角x<0.20或x>0.80/y<0.13；支柱与纱布固定点不动",
+          "amplitude": "自由下缘2–3 px，布纹变形≤1 px",
+          "period": "11–16 s",
+          "required_assets": [
+            "透明薄纱左右角",
+            "去纱背景底板",
+            "支点与遮挡mask"
+          ],
+          "visibility_note": "现图左侧小天鹅与两侧芦苇大多落入设备遮挡范围；不得制作隐藏摆动充数，也不把天鹅移到中央谱面。"
+        },
+        "event_motion": null,
+        "forbidden": [
+          "羽毛飘满屏",
+          "天鹅横穿谱面",
+          "湖面大浪",
+          "全场泛粉光",
+          "被设备完全遮住的芦苇动态"
+        ]
+      },
+      "music_event_effect": null,
+      "timing": {
+        "environment_clock": "pausable_ambient_clock_not_audio_beat",
+        "meter": [
+          6,
+          4
+        ],
+        "quarter_bpm": 70,
+        "pulse_steps": 4,
+        "first_pickup": false
+      },
+      "new_layer_asset_paths": [],
+      "new_layer_asset_status": "not_generated_in_this_review",
+      "validation": {
+        "ai_art_design_ta_desktop_review_complete": true,
+        "visible_effect_zone_final": false,
+        "native_source_composite_verified": false,
+        "motion_layers_and_masks_reviewed": false,
+        "pause_and_reduced_motion_tested": false,
+        "in_game_1080p_video_reviewed": false,
+        "runtime_approved": false
+      }
+    },
+    {
+      "song_id": "blue-danube",
+      "title": "蓝色多瑙河",
+      "decision": "revise_visible_water_area_before_asset_production",
+      "scene_identity": "蓝金日暮临河工作间、三联拱与深青帘",
+      "source_binding": {
+        "song_id": "blue-danube",
+        "title": "蓝色多瑙河",
+        "meter": [
+          3,
+          4
+        ],
+        "quarter_bpm": 150,
+        "pulse_steps": 4,
+        "current_rain_amount": 0.0,
+        "slots": {
+          "scene": {
+            "texture_id": "album-scene-blue-danube",
+            "godot_path": "res://assets/albums/blue-danube/scene-draft.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/blue-danube/scene-draft.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "sha256": "ef184dd91de485c200f4c06ca61222844314bbb2ee4ce30cc239a7b744a3404f",
+            "file_exists": true,
+            "source_status": "existing_composition_draft"
+          },
+          "cover": {
+            "texture_id": "album-cover-blue-danube",
+            "godot_path": "res://assets/albums/blue-danube/cover.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/blue-danube/cover.png",
+            "source_size": [
+              1254,
+              1254
+            ],
+            "region": [
+              0,
+              0,
+              1254,
+              1254
+            ],
+            "sha256": "ae418e565ff028077ac0de7c033669de89044d94f9b512d4b935bbdf1fb76650",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "front": {
+            "texture_id": "album-front-blue-danube",
+            "godot_path": "res://assets/albums/blue-danube/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/blue-danube/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              65,
+              22,
+              742,
+              892
+            ],
+            "sha256": "f9555072ba1c754135936ef4c0e770b1e7432f9daa21ef99517276ccd22b5f22",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "back": {
+            "texture_id": "album-back-blue-danube",
+            "godot_path": "res://assets/albums/blue-danube/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/blue-danube/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              865,
+              23,
+              741,
+              891
+            ],
+            "sha256": "f9555072ba1c754135936ef4c0e770b1e7432f9daa21ef99517276ccd22b5f22",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          }
+        },
+        "native_fullscreen_requirement_met": false
+      },
+      "ambient_count": 1,
+      "selected_ambient": {
+        "name": "顺河道方向的细流纹",
+        "meaning": "缓慢舒展的流向对应优雅旋转，但河水不直接跟三拍子抽动",
+        "position": "水域mask内沿河道局部方向流动；现图y0.62–0.74大多遮挡，须保留侧边窄水域",
+        "amplitude": "纹理速度0.5–1.0 px/s，UV扰动≤0.8 px，明暗差≤3%",
+        "period": "无缝长周期16–24 s",
+        "required_assets": [
+          "河道mask",
+          "局部流向图",
+          "窗框/岸线排除mask"
+        ],
+        "visibility_revision": "满配水域不足时可另提顶部外侧帘边微动备选，但需开窗风源与独立透明层，并重新评审；禁止把窗帘与河流同时上线。"
+      },
+      "design_intent": {
+        "effect": "河面低对比弧形水纹沿河道缓缓移动",
+        "meaning": "让河流方向和舒展曲线延续圆舞曲空间意象",
+        "source": "河流缓流",
+        "placement": "河面遮罩，桥和岸线静止",
+        "limit": "定向缓流而非整张背景旋转；波纹幅度低于 1.5 px"
+      },
+      "art_review": {
+        "id": "blue-danube",
+        "title": "蓝色多瑙河",
+        "space": "蓝金暮色河畔厅堂；重复金拱、远岸城镇与弯曲河道",
+        "verdict": "动态方向通过；可见性需修改后复审",
+        "ambient": {
+          "name": "顺河道方向的细流纹",
+          "meaning": "缓慢舒展的流向对应优雅旋转，但河水不直接跟三拍子抽动",
+          "position": "水域mask内沿河道局部方向流动；现图y0.62–0.74大多遮挡，须保留侧边窄水域",
+          "amplitude": "纹理速度0.5–1.0 px/s，UV扰动≤0.8 px，明暗差≤3%",
+          "period": "无缝长周期16–24 s",
+          "required_assets": [
+            "河道mask",
+            "局部流向图",
+            "窗框/岸线排除mask"
+          ],
+          "visibility_revision": "满配水域不足时可另提顶部外侧帘边微动备选，但需开窗风源与独立透明层，并重新评审；禁止把窗帘与河流同时上线。"
+        },
+        "event_motion": null,
+        "forbidden": [
+          "每三拍摆一次整窗",
+          "波纹画成节奏条",
+          "河水加分加速",
+          "整幅城市摆动",
+          "同月光复用相同水流方向与幅度"
+        ]
+      },
+      "music_event_effect": null,
+      "timing": {
+        "environment_clock": "pausable_ambient_clock_not_audio_beat",
+        "meter": [
+          3,
+          4
+        ],
+        "quarter_bpm": 150,
+        "pulse_steps": 4,
+        "first_pickup": true
+      },
+      "new_layer_asset_paths": [],
+      "new_layer_asset_status": "not_generated_in_this_review",
+      "validation": {
+        "ai_art_design_ta_desktop_review_complete": true,
+        "visible_effect_zone_final": false,
+        "native_source_composite_verified": false,
+        "motion_layers_and_masks_reviewed": false,
+        "pause_and_reduced_motion_tested": false,
+        "in_game_1080p_video_reviewed": false,
+        "runtime_approved": false
+      }
+    },
+    {
+      "song_id": "the-entertainer",
+      "title": "演艺人",
+      "decision": "direction_accepted_subject_to_layers_and_anchors",
+      "scene_identity": "复古街角咖啡馆、条纹遮阳篷、暖棕砖楼",
+      "source_binding": {
+        "song_id": "the-entertainer",
+        "title": "演艺人",
+        "meter": [
+          2,
+          4
+        ],
+        "quarter_bpm": 72,
+        "pulse_steps": 4,
+        "current_rain_amount": 0.0,
+        "slots": {
+          "scene": {
+            "texture_id": "album-scene-the-entertainer",
+            "godot_path": "res://assets/albums/the-entertainer/scene-draft.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/the-entertainer/scene-draft.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              0,
+              0,
+              1672,
+              941
+            ],
+            "sha256": "b1626a53bd37f72ded79b122d4d1f9c9dbe4b4c2824f0b2de44eaa3f47f9df50",
+            "file_exists": true,
+            "source_status": "existing_composition_draft"
+          },
+          "cover": {
+            "texture_id": "album-cover-the-entertainer",
+            "godot_path": "res://assets/albums/the-entertainer/cover.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/the-entertainer/cover.png",
+            "source_size": [
+              1254,
+              1254
+            ],
+            "region": [
+              0,
+              0,
+              1254,
+              1254
+            ],
+            "sha256": "7be3dcd73575c89893279560e37a6eb7a1c680a9fa9afad4c966ecdc12ebe878",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "front": {
+            "texture_id": "album-front-the-entertainer",
+            "godot_path": "res://assets/albums/the-entertainer/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/the-entertainer/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              74,
+              21,
+              737,
+              897
+            ],
+            "sha256": "e7b351ffefe8ad4f6349a395f5cc2001c5c2673db771ede0f9f44972abc0d092",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          },
+          "back": {
+            "texture_id": "album-back-the-entertainer",
+            "godot_path": "res://assets/albums/the-entertainer/cards.png",
+            "repository_path": "代码区/雨夜录音室Godot/assets/albums/the-entertainer/cards.png",
+            "source_size": [
+              1672,
+              941
+            ],
+            "region": [
+              860,
+              22,
+              735,
+              896
+            ],
+            "sha256": "e7b351ffefe8ad4f6349a395f5cc2001c5c2673db771ede0f9f44972abc0d092",
+            "file_exists": true,
+            "source_status": "existing_runtime_asset"
+          }
+        },
+        "native_fullscreen_requirement_met": false
+      },
+      "ambient_count": 1,
+      "selected_ambient": {
+        "name": "条纹遮阳篷自由下缘微颤",
+        "meaning": "街角午后风带来松弛俏皮感，保留机械/建筑固定结构的可信度",
+        "position": "上沿两端篷边x0.08–0.21及x0.79–0.92/y0.08–0.16；挂架不动",
+        "amplitude": "自由边2–4 px，短促但柔和的弧度回弹≤1 px",
+        "period": "6–10 s内一次微风，余时静止；不是每拍弹跳",
+        "required_assets": [
+          "透明篷边",
+          "干净檐口底板",
+          "挂架固定权重mask"
+        ]
+      },
+      "design_intent": {
+        "effect": "条纹遮阳篷自由边轻轻翻动",
+        "meaning": "建立松弛、有生活气息的街角，幽默来自构图节奏而非无故乱跳",
+        "source": "街巷微风",
+        "placement": "上缘篷布，框架静止",
+        "limit": "只动下摆，禁灯杆/桌面/设备跟着切分音跳"
+      },
+      "art_review": {
+        "id": "the-entertainer",
+        "title": "娱乐者",
+        "space": "明亮午后街角咖啡馆；橙/米/青条纹篷、黄铜角饰与街道",
+        "verdict": "设计通过，待篷边自由部分分层",
+        "ambient": {
+          "name": "条纹遮阳篷自由下缘微颤",
+          "meaning": "街角午后风带来松弛俏皮感，保留机械/建筑固定结构的可信度",
+          "position": "上沿两端篷边x0.08–0.21及x0.79–0.92/y0.08–0.16；挂架不动",
+          "amplitude": "自由边2–4 px，短促但柔和的弧度回弹≤1 px",
+          "period": "6–10 s内一次微风，余时静止；不是每拍弹跳",
+          "required_assets": [
+            "透明篷边",
+            "干净檐口底板",
+            "挂架固定权重mask"
+          ]
+        },
+        "event_motion": null,
+        "forbidden": [
+          "无故桌面弹跳",
+          "花盆跟拍蹦",
+          "金币/彩纸",
+          "路灯频闪",
+          "整张条纹图横向卷动"
+        ]
+      },
+      "music_event_effect": null,
+      "timing": {
+        "environment_clock": "pausable_ambient_clock_not_audio_beat",
+        "meter": [
+          2,
+          4
+        ],
+        "quarter_bpm": 72,
+        "pulse_steps": 4,
+        "first_pickup": false
+      },
+      "new_layer_asset_paths": [],
+      "new_layer_asset_status": "not_generated_in_this_review",
+      "validation": {
+        "ai_art_design_ta_desktop_review_complete": true,
+        "visible_effect_zone_final": false,
+        "native_source_composite_verified": false,
+        "motion_layers_and_masks_reviewed": false,
+        "pause_and_reduced_motion_tested": false,
+        "in_game_1080p_video_reviewed": false,
+        "runtime_approved": false
+      }
+    }
+  ],
+  "review_files": [
+    "reviews/art-review.json",
+    "reviews/design-review.json",
+    "reviews/ta-audit.json"
+  ]
+}

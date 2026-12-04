@@ -1,0 +1,129 @@
+{
+  "schema": "rainy-reference-art-assets/v1",
+  "created": "2026-12-02",
+  "assetCount": 10,
+  "generator": "built-in image_gen",
+  "coordinateReference": "1920x1080 logical game viewport; each PNG has its own actual dimensions",
+  "sourceGroups": {
+    "modules": [
+      "modules-manifest.json",
+      "drums-module-v2.prompt.txt",
+      "bass-module-v2.prompt.txt",
+      "keys-module-v2.prompt.txt"
+    ],
+    "recorder-pedals": [
+      "recorder-pedals-manifest.json",
+      "recorder-pedals-prompts.txt"
+    ],
+    "core": [
+      "core-assets-prompts.txt"
+    ]
+  },
+  "archiveNotes": [
+    "Original manifests and prompt files are preserved byte-for-byte; historical absolute paths are provenance rather than runtime paths.",
+    "prompts.txt is an unchanged duplicate of recorder-pedals-prompts.txt.",
+    "Existing background, wood, metal and six instrument icons are reused and excluded from the ten new assets."
+  ],
+  "assets": [
+    {
+      "file": "drums-module-v2.png",
+      "slot": "module-drums",
+      "runtimeSource": "./assets/reference-v2/drums-module-v2.png",
+      "width": 1659,
+      "height": 948,
+      "pixelFormat": "Format32bppArgb",
+      "sha256": "0ec6d65b35921e0e76c1a3ff2ed8d39c3dc06a215602c95e9d6584e8ab93a8a7",
+      "provenanceGroup": "modules"
+    },
+    {
+      "file": "bass-module-v2.png",
+      "slot": "module-bass",
+      "runtimeSource": "./assets/reference-v2/bass-module-v2.png",
+      "width": 1672,
+      "height": 941,
+      "pixelFormat": "Format32bppArgb",
+      "sha256": "ddf41db58d6d1657c0eec900e8270c08bdcc9acf7810c0cd4c97ede7166dede8",
+      "provenanceGroup": "modules"
+    },
+    {
+      "file": "keys-module-v2.png",
+      "slot": "module-keys",
+      "runtimeSource": "./assets/reference-v2/keys-module-v2.png",
+      "width": 1672,
+      "height": 941,
+      "pixelFormat": "Format32bppArgb",
+      "sha256": "8ed06bc5a4bfa69d6768c8c993a4c03f5ec6f670af774adf10e2d14ede111620",
+      "provenanceGroup": "modules"
+    },
+    {
+      "file": "monitor-v2.png",
+      "slot": "monitor",
+      "runtimeSource": "./assets/reference-v2/monitor-v2.png",
+      "width": 1672,
+      "height": 941,
+      "pixelFormat": "Format32bppArgb",
+      "sha256": "2fe818b2ca404306e776c3e0384ba7fd9e63ad1ea5c3058ee87547372d7fc89d",
+      "provenanceGroup": "core"
+    },
+    {
+      "file": "recorder-v2.png",
+      "slot": "recorder",
+      "runtimeSource": "./assets/reference-v2/recorder-v2.png",
+      "width": 1190,
+      "height": 1322,
+      "pixelFormat": "Format32bppArgb",
+      "sha256": "6d81b1fd3c404978033d2f63bb704f0c050d9238950dc0bca959a222f7dbbc8b",
+      "provenanceGroup": "recorder-pedals"
+    },
+    {
+      "file": "delay-pedal-v2.png",
+      "slot": "pedal-delay",
+      "runtimeSource": "./assets/reference-v2/delay-pedal-v2.png",
+      "width": 1199,
+      "height": 1312,
+      "pixelFormat": "Format32bppArgb",
+      "sha256": "d7cf3a7e3a1b073a895fccf04ddd5cd414fc412bb4fcf027c5cbb3b8ef007d47",
+      "provenanceGroup": "recorder-pedals"
+    },
+    {
+      "file": "reverb-pedal-v2.png",
+      "slot": "pedal-reverb",
+      "runtimeSource": "./assets/reference-v2/reverb-pedal-v2.png",
+      "width": 1265,
+      "height": 1244,
+      "pixelFormat": "Format32bppArgb",
+      "sha256": "425b9074752eb623f44ba2f50bdde60ac92af45e646d7bc842cd0db80f4b00a9",
+      "provenanceGroup": "recorder-pedals"
+    },
+    {
+      "file": "paper-label-v2.png",
+      "slot": "paper-label",
+      "runtimeSource": "./assets/reference-v2/paper-label-v2.png",
+      "width": 2172,
+      "height": 724,
+      "pixelFormat": "Format32bppArgb",
+      "sha256": "d13e3f8c012d36208f3385821e176972942d6b6421ab25c3e296395fbfe8f54e",
+      "provenanceGroup": "core"
+    },
+    {
+      "file": "card-front-v2.png",
+      "slot": "card",
+      "runtimeSource": "./assets/reference-v2/card-front-v2.png",
+      "width": 1024,
+      "height": 1536,
+      "pixelFormat": "Format32bppArgb",
+      "sha256": "7855b6107c37c1f834a487c4ac2622cf3255509e6ec2639934bc5228564d6778",
+      "provenanceGroup": "core"
+    },
+    {
+      "file": "deck-stack-v2.png",
+      "slot": "deck-stack",
+      "runtimeSource": "./assets/reference-v2/deck-stack-v2.png",
+      "width": 1211,
+      "height": 1299,
+      "pixelFormat": "Format32bppArgb",
+      "sha256": "a1e3fc7e8f7ad9a61229a96c7b7f92aac6932a27996f590ae4d9eb08989e9b28",
+      "provenanceGroup": "core"
+    }
+  ]
+}

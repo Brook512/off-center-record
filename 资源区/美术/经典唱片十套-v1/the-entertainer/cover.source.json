@@ -1,0 +1,12 @@
+{
+  "slug": "the-entertainer",
+  "asset": "cover",
+  "mode": "builtin-image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a23b91-99df-75d1-b806-0a55e2ce62ec\\exec-16e1d23b-2a5d-45a6-bb5a-e3cb6a32cc28.png",
+  "width": 1254,
+  "bytes": 3014077,
+  "height": 1254,
+  "upscaled": false,
+  "reference": "../canon-in-d/cover.png",
+  "visual_review": "passed: paper bowler hat and deliberately abstract syncopated key blocks, no typography"
+}

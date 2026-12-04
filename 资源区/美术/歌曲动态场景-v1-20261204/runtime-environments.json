@@ -1,0 +1,674 @@
+{
+  "schema": "rainy-night/runtime-album-environments/v1",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "source_generation": "built-in image_gen; original bytes, no raster resizing or manual cutouts",
+  "layering": "native 2172x724 upper plate cropped by126px each side; independent native2172x724 desk overlays at y580 with opaque top near700; motion pieces downscaled only",
+  "source_native_composite": true,
+  "qa_runtime_approved": false,
+  "themes": {
+    "rain-night-walk": {
+      "title": "雨夜行记",
+      "far": "res://assets/album-environments/rain-night-walk/far.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "source_sha256": "14ff2071bd056d2914d7060fbe73e5d1f49bdc48479386fc2e93cc0ca7aadbc6",
+      "far_rect": [
+        -126,
+        0,
+        2172,
+        724
+      ],
+      "desk_rect": [
+        -126,
+        580,
+        2172,
+        724
+      ],
+      "desk_tint": "ffffff",
+      "ambient_meaning": "隔开湿冷城市与安静录音桌，建立原作独有天气",
+      "reviewed_effect": "窗外细雨",
+      "music_event_effect": null,
+      "motion": [],
+      "surface": {
+        "kind": 2,
+        "rain_density": 0.14,
+        "zones": [
+          [
+            340,
+            75,
+            220,
+            84
+          ],
+          [
+            600,
+            75,
+            250,
+            84
+          ],
+          [
+            1705,
+            200,
+            180,
+            90
+          ],
+          [
+            1925,
+            210,
+            90,
+            70
+          ]
+        ],
+        "meaning": "窗外可见窗格细雨；排除窗框、灯和花叶"
+      }
+    },
+    "canon-in-d": {
+      "title": "D大调卡农",
+      "far": "res://assets/album-environments/canon-in-d/far.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "source_sha256": "946f1857226100bdf2667f89d2a14931e06f336d1973c814d0f15066ff64b48c",
+      "far_rect": [
+        -126,
+        0,
+        2172,
+        724
+      ],
+      "desk_rect": [
+        -126,
+        580,
+        2172,
+        724
+      ],
+      "desk_tint": "fff1d7",
+      "ambient_meaning": "以缓慢生长般的层次呼应安定与陪伴，保留重复拱廊的静定",
+      "reviewed_effect": "边角茉莉枝叶轻摆",
+      "music_event_effect": null,
+      "motion": [
+        {
+          "id": "jasmine_left",
+          "texture": "res://assets/album-environments/canon-in-d/motion.png",
+          "size": [
+            1774,
+            887
+          ],
+          "bbox": [
+            0,
+            0,
+            1448,
+            796
+          ],
+          "visible_box": [
+            0,
+            -10,
+            335,
+            185
+          ],
+          "kind": "rotate",
+          "pivot_uv": [
+            0,
+            0
+          ],
+          "angle_degrees": 0.55,
+          "period": 9.5,
+          "phase": 0.0
+        },
+        {
+          "id": "jasmine_right",
+          "texture": "res://assets/album-environments/canon-in-d/motion.png",
+          "size": [
+            1774,
+            887
+          ],
+          "bbox": [
+            0,
+            0,
+            1448,
+            796
+          ],
+          "visible_box": [
+            1585,
+            -10,
+            335,
+            185
+          ],
+          "kind": "rotate",
+          "flip_h": true,
+          "pivot_uv": [
+            1,
+            0
+          ],
+          "angle_degrees": 0.48,
+          "period": 11.0,
+          "phase": 1.4
+        }
+      ],
+      "surface": {}
+    },
+    "fur-elise": {
+      "title": "致爱丽丝",
+      "far": "res://assets/album-environments/fur-elise/far.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "source_sha256": "bc9f4a21450ac9aa1fea72b46126de976df2b474e4e626abd66cf000a7be0aa6",
+      "far_rect": [
+        -126,
+        0,
+        2172,
+        724
+      ],
+      "desk_rect": [
+        -126,
+        580,
+        2172,
+        724
+      ],
+      "desk_tint": "f0d8e5",
+      "ambient_meaning": "亲密空间中的犹豫与停顿；以柔软布料给静止屋顶少量生命",
+      "reviewed_effect": "左上帘角轻拂",
+      "music_event_effect": null,
+      "motion": [
+        {
+          "id": "curtain",
+          "texture": "res://assets/album-environments/fur-elise/motion.png",
+          "size": [
+            1086,
+            1448
+          ],
+          "bbox": [
+            39,
+            36,
+            850,
+            1303
+          ],
+          "visible_box": [
+            0,
+            -4,
+            148,
+            232
+          ],
+          "kind": "fabric",
+          "amplitude_px": 2.6,
+          "fixed_until": 0.12,
+          "lower_edge": 0.9,
+          "period": 13.0,
+          "phase": 0.7
+        }
+      ],
+      "surface": {}
+    },
+    "turkish-march": {
+      "title": "土耳其进行曲",
+      "far": "res://assets/album-environments/turkish-march/far.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "source_sha256": "bfd113df756db4e7dfeffdcfa059cbd14c874d2bfca56de0eef7168f576fac8b",
+      "far_rect": [
+        -126,
+        0,
+        2172,
+        724
+      ],
+      "desk_rect": [
+        -126,
+        580,
+        2172,
+        724
+      ],
+      "desk_tint": "fff3d5",
+      "ambient_meaning": "日间开敞工坊的轻快空气感，不把进行曲直译为军事装饰",
+      "reviewed_effect": "卷帘下缘轻动",
+      "music_event_effect": null,
+      "motion": [
+        {
+          "id": "blind",
+          "texture": "res://assets/album-environments/turkish-march/motion.png",
+          "size": [
+            1774,
+            887
+          ],
+          "bbox": [
+            243,
+            73,
+            1538,
+            783
+          ],
+          "visible_box": [
+            1600,
+            112,
+            290,
+            159
+          ],
+          "kind": "fabric",
+          "amplitude_px": 2.5,
+          "fixed_until": 0.65,
+          "lower_edge": 0.88,
+          "period": 6.2,
+          "phase": 0.0
+        }
+      ],
+      "surface": {}
+    },
+    "sugar-plum": {
+      "title": "糖梅仙子之舞",
+      "far": "res://assets/album-environments/sugar-plum/far.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "source_sha256": "f63a84e083ae877028b0b6fbf03fc2c29f319fea6e43715f44c01914e1216509",
+      "far_rect": [
+        -126,
+        0,
+        2172,
+        724
+      ],
+      "desk_rect": [
+        -126,
+        580,
+        2172,
+        724
+      ],
+      "desk_tint": "c6b5eb",
+      "ambient_meaning": "用可理解的微型纸艺机关表现童话与轻盈，避免无源魔法粒子",
+      "reviewed_effect": "有吊点的纸星轻摆",
+      "music_event_effect": null,
+      "motion": [
+        {
+          "id": "star",
+          "texture": "res://assets/album-environments/sugar-plum/motion.png",
+          "size": [
+            1086,
+            1448
+          ],
+          "bbox": [
+            253,
+            85,
+            827,
+            1358
+          ],
+          "visible_box": [
+            1735,
+            75,
+            90,
+            200
+          ],
+          "kind": "rotate",
+          "pivot_uv": [
+            0.5,
+            0.075
+          ],
+          "angle_degrees": 0.9,
+          "period": 10.5,
+          "phase": 0.0
+        }
+      ],
+      "surface": {}
+    },
+    "nocturne-op9-2": {
+      "title": "降E大调夜曲",
+      "far": "res://assets/album-environments/nocturne-op9-2/far.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "source_sha256": "25a39fb7707887a5c0ebe5750d826b411b1024a72cc0e56370afaaebf05f78d9",
+      "far_rect": [
+        -126,
+        0,
+        2172,
+        724
+      ],
+      "desk_rect": [
+        -126,
+        580,
+        2172,
+        724
+      ],
+      "desk_tint": "cdb9d8",
+      "ambient_meaning": "远处真实灯与水之间的柔和关系支撑深夜独白；不增加新的热闹灯串",
+      "reviewed_effect": "现有岸灯的低亮倒影轻扰",
+      "music_event_effect": null,
+      "motion": [],
+      "surface": {
+        "kind": 1,
+        "amplitude_px": 1.0,
+        "period": 11.0,
+        "reflection_gain": 0.018,
+        "zones": [
+          [
+            1740,
+            218,
+            245,
+            70
+          ]
+        ],
+        "meaning": "右侧河水上的真实窗灯倒影，窗和灯不动"
+      }
+    },
+    "clair-de-lune": {
+      "title": "月光",
+      "far": "res://assets/album-environments/clair-de-lune/far.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "source_sha256": "2effe5f79a3cca17e395af922f68e2e3bc00e76296513779ccf75ad9a38defab",
+      "far_rect": [
+        -126,
+        0,
+        2172,
+        724
+      ],
+      "desk_rect": [
+        -126,
+        580,
+        2172,
+        724
+      ],
+      "desk_tint": "c1d1e8",
+      "ambient_meaning": "通过近乎静止的水纹保留空灵与距离，月亮和山脊提供稳定锚点",
+      "reviewed_effect": "极轻湖面细纹",
+      "music_event_effect": null,
+      "motion": [],
+      "surface": {
+        "kind": 1,
+        "amplitude_px": 0.6,
+        "period": 16.0,
+        "reflection_gain": 0.0,
+        "zones": [
+          [
+            1835,
+            208,
+            220,
+            85
+          ],
+          [
+            1635,
+            213,
+            155,
+            80
+          ]
+        ],
+        "meaning": "高处湖窗右侧可见静湖细纹，月亮、山与窗不动"
+      }
+    },
+    "spring": {
+      "title": "春",
+      "far": "res://assets/album-environments/spring/far.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "source_sha256": "1c175e020ddaee4223756c458f43c18a1af9011df21c01a31c63811934dc2dfd",
+      "far_rect": [
+        -126,
+        0,
+        2172,
+        724
+      ],
+      "desk_rect": [
+        -126,
+        580,
+        2172,
+        724
+      ],
+      "desk_tint": "e9efce",
+      "ambient_meaning": "开放通风温室中的新生与活力；由自然风体现春而非全屏花瓣",
+      "reviewed_effect": "顶部藤叶轻摇",
+      "music_event_effect": null,
+      "motion": [
+        {
+          "id": "vine_left",
+          "texture": "res://assets/album-environments/spring/motion.png",
+          "size": [
+            1774,
+            887
+          ],
+          "bbox": [
+            14,
+            10,
+            1737,
+            722
+          ],
+          "visible_box": [
+            0,
+            -3,
+            370,
+            154
+          ],
+          "kind": "rotate",
+          "pivot_uv": [
+            0.01,
+            0.01
+          ],
+          "angle_degrees": 0.8,
+          "period": 7.0,
+          "phase": 0.0
+        },
+        {
+          "id": "vine_right",
+          "texture": "res://assets/album-environments/spring/motion.png",
+          "size": [
+            1774,
+            887
+          ],
+          "bbox": [
+            14,
+            10,
+            1737,
+            722
+          ],
+          "visible_box": [
+            1550,
+            -3,
+            370,
+            154
+          ],
+          "kind": "rotate",
+          "flip_h": true,
+          "pivot_uv": [
+            0.99,
+            0.01
+          ],
+          "angle_degrees": 0.65,
+          "period": 8.1,
+          "phase": 1.1
+        }
+      ],
+      "surface": {}
+    },
+    "the-swan": {
+      "title": "天鹅",
+      "far": "res://assets/album-environments/the-swan/far.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "source_sha256": "bf932aed9287322d83d3af92d6a59c2a14e039761f2c58b7752530224ea65be2",
+      "far_rect": [
+        -126,
+        0,
+        2172,
+        724
+      ],
+      "desk_rect": [
+        -126,
+        580,
+        2172,
+        724
+      ],
+      "desk_tint": "eadfe2",
+      "ambient_meaning": "半开放湖亭微风的柔软质感，呼应优雅与脆弱；水面保持静定",
+      "reviewed_effect": "顶部薄纱角慢拂",
+      "music_event_effect": null,
+      "motion": [
+        {
+          "id": "gauze_left",
+          "texture": "res://assets/album-environments/the-swan/motion.png",
+          "size": [
+            1774,
+            887
+          ],
+          "bbox": [
+            16,
+            17,
+            1758,
+            705
+          ],
+          "visible_box": [
+            -5,
+            0,
+            380,
+            150
+          ],
+          "kind": "fabric",
+          "amplitude_px": 2.0,
+          "fixed_until": 0.06,
+          "lower_edge": 0.75,
+          "period": 14.0,
+          "phase": 0.4
+        },
+        {
+          "id": "gauze_right",
+          "texture": "res://assets/album-environments/the-swan/motion.png",
+          "size": [
+            1774,
+            887
+          ],
+          "bbox": [
+            16,
+            17,
+            1758,
+            705
+          ],
+          "visible_box": [
+            1545,
+            0,
+            380,
+            150
+          ],
+          "kind": "fabric",
+          "flip_h": true,
+          "amplitude_px": 1.8,
+          "fixed_until": 0.06,
+          "lower_edge": 0.75,
+          "period": 15.3,
+          "phase": 1.3
+        }
+      ],
+      "surface": {}
+    },
+    "blue-danube": {
+      "title": "蓝色多瑙河",
+      "far": "res://assets/album-environments/blue-danube/far.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "source_sha256": "d668a1e30c72ed8d52f6c8219dde814b08b315dbb2e668a762d5ff244ea9fc54",
+      "far_rect": [
+        -126,
+        0,
+        2172,
+        724
+      ],
+      "desk_rect": [
+        -126,
+        580,
+        2172,
+        724
+      ],
+      "desk_tint": "c9deeb",
+      "ambient_meaning": "缓慢舒展的流向对应优雅旋转，但河水不直接跟三拍子抽动",
+      "reviewed_effect": "顺河道方向的细流纹",
+      "music_event_effect": null,
+      "motion": [],
+      "surface": {
+        "kind": 1,
+        "amplitude_px": 0.8,
+        "period": 20.0,
+        "reflection_gain": 0.01,
+        "zones": [
+          [
+            1680,
+            252,
+            195,
+            43
+          ],
+          [
+            1920,
+            252,
+            160,
+            43
+          ]
+        ],
+        "meaning": "岸线之下、横框之下的右侧可见河水细流纹"
+      }
+    },
+    "the-entertainer": {
+      "title": "演艺人",
+      "far": "res://assets/album-environments/the-entertainer/far.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "source_sha256": "a863c632f1c52aec01c866065413161053a84efce738ee2d41d336a42fd7bb76",
+      "far_rect": [
+        -126,
+        0,
+        2172,
+        724
+      ],
+      "desk_rect": [
+        -126,
+        580,
+        2172,
+        724
+      ],
+      "desk_tint": "fff0d3",
+      "ambient_meaning": "街角午后风带来松弛俏皮感，保留机械/建筑固定结构的可信度",
+      "reviewed_effect": "条纹遮阳篷自由下缘微颤",
+      "music_event_effect": null,
+      "motion": [
+        {
+          "id": "awning",
+          "texture": "res://assets/album-environments/the-entertainer/motion.png",
+          "size": [
+            2172,
+            724
+          ],
+          "bbox": [
+            43,
+            304,
+            2132,
+            425
+          ],
+          "visible_box": [
+            -84,
+            54,
+            2089,
+            121
+          ],
+          "kind": "fabric",
+          "amplitude_px": 2.4,
+          "fixed_until": 0.43,
+          "lower_edge": 0.58,
+          "period": 8.5,
+          "phase": 0.0
+        }
+      ],
+      "surface": {}
+    }
+  }
+}

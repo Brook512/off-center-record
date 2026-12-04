@@ -3,3 +3,4 @@ output/
 *.tar.gz
 *.tgz
 .site-workflow/
+/试玩评审/2026-12-03-十套主题接入/browser-playtest.*

@@ -1,0 +1,202 @@
+{
+  "version": 2,
+  "instruments": [
+    {
+      "id": "drums",
+      "name": "鼓组",
+      "desc": "稳拍、切分、疏拍与过门；塑造节奏骨架。",
+      "color": "#ffb447",
+      "roles": [
+        "drums"
+      ]
+    },
+    {
+      "id": "bass",
+      "name": "贝斯",
+      "desc": "低音脉冲、行进、反拍与短句；衔接低频和鼓点。",
+      "color": "#69e7d4",
+      "roles": [
+        "bass"
+      ]
+    },
+    {
+      "id": "keys",
+      "name": "电钢琴",
+      "desc": "和声、分解、点答与短奏；拓展伴奏层次。",
+      "color": "#cc9ae5",
+      "roles": [
+        "keys"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "delay",
+      "name": "延迟",
+      "desc": "监听回声；不占伴奏轨"
+    },
+    {
+      "id": "reverb",
+      "name": "混响",
+      "desc": "监听空间；不占伴奏轨"
+    }
+  ],
+  "phrases": [
+    {
+      "key": "drums-steady",
+      "name": "雨滴稳拍",
+      "instrument": "drums",
+      "role": "drums",
+      "pattern": 0,
+      "desc": "较规律地强调主要拍点，建立清晰的节奏参照；具体节拍随唱片变化。",
+      "tags": [
+        "稳拍",
+        "重音"
+      ],
+      "rarity": "普通"
+    },
+    {
+      "key": "drums-sync",
+      "name": "错落夜行",
+      "instrument": "drums",
+      "role": "drums",
+      "pattern": 1,
+      "desc": "在主要拍点之间加入细碎击打，让节奏更活跃。",
+      "tags": [
+        "切分",
+        "推动"
+      ],
+      "rarity": "普通"
+    },
+    {
+      "key": "drums-half",
+      "name": "疏拍呼吸",
+      "instrument": "drums",
+      "role": "drums",
+      "pattern": 2,
+      "desc": "用间隔较开的击打营造呼吸感，留下更宽的节奏空间。",
+      "tags": [
+        "半拍",
+        "留白"
+      ],
+      "rarity": "普通"
+    },
+    {
+      "key": "drums-fill",
+      "name": "雨棚过门",
+      "instrument": "drums",
+      "role": "drums",
+      "pattern": 3,
+      "desc": "在段落尾部集中加入连奏，强调收尾和衔接。",
+      "tags": [
+        "过门",
+        "展开"
+      ],
+      "rarity": "普通"
+    },
+    {
+      "key": "bass-roots",
+      "name": "低音地基",
+      "instrument": "bass",
+      "role": "bass",
+      "pattern": 0,
+      "desc": "以较长的低音支撑当前和声；起音数量和持续时间随歌曲变化。",
+      "tags": [
+        "长音",
+        "稳拍"
+      ],
+      "rarity": "普通"
+    },
+    {
+      "key": "bass-walking",
+      "name": "街灯漫步",
+      "instrument": "bass",
+      "role": "bass",
+      "pattern": 1,
+      "desc": "把和声音拆成较密的短音，增加低频的运动感。",
+      "tags": [
+        "行进",
+        "展开"
+      ],
+      "rarity": "普通"
+    },
+    {
+      "key": "bass-offbeat",
+      "name": "反拍低音",
+      "instrument": "bass",
+      "role": "bass",
+      "pattern": 2,
+      "desc": "把短促低音放在主要脉冲之间，形成弹性的反拍。",
+      "tags": [
+        "反拍",
+        "切分"
+      ],
+      "rarity": "普通"
+    },
+    {
+      "key": "bass-answer",
+      "name": "低声短句",
+      "instrument": "bass",
+      "role": "bass",
+      "pattern": 3,
+      "desc": "用错开的短句增加低音变化，与当前旋律形成不同的交织关系。",
+      "tags": [
+        "回应",
+        "留白"
+      ],
+      "rarity": "普通"
+    },
+    {
+      "key": "keys-chords",
+      "name": "窗边和声",
+      "instrument": "keys",
+      "role": "keys",
+      "pattern": 0,
+      "desc": "用较长的键盘音铺底；部分段落会收束为单音或双音。",
+      "tags": [
+        "和声",
+        "长音"
+      ],
+      "rarity": "普通"
+    },
+    {
+      "key": "keys-arp",
+      "name": "流光分解",
+      "instrument": "keys",
+      "role": "keys",
+      "pattern": 1,
+      "desc": "逐个弹奏较密的键盘音符，让和声形成流动感。",
+      "tags": [
+        "琶音",
+        "展开"
+      ],
+      "rarity": "普通"
+    },
+    {
+      "key": "keys-answer",
+      "name": "轻声点答",
+      "instrument": "keys",
+      "role": "keys",
+      "pattern": 2,
+      "desc": "加入较少的高音点缀。落在旋律空隙时，更容易形成清晰的问答。",
+      "tags": [
+        "回应",
+        "留白"
+      ],
+      "rarity": "普通"
+    },
+    {
+      "key": "keys-stabs",
+      "name": "霓虹短奏",
+      "instrument": "keys",
+      "role": "keys",
+      "pattern": 3,
+      "desc": "让较短的键盘音符切入脉冲之间，增强节奏弹性；和声密度随段落改变。",
+      "tags": [
+        "切分",
+        "短奏"
+      ],
+      "rarity": "普通"
+    }
+  ]
+}

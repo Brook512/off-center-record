@@ -1,0 +1,13 @@
+{
+  "product": "Rainy Night Records",
+  "version": "0.6.0-phrase-tails",
+  "engine": "4.7.2.stable.mono.official.ed1daf0bf",
+  "preset": "Windows Desktop",
+  "built_utc": "2026-12-03T22:32:49.4810095Z",
+  "executable": "RainyNightRecords.exe",
+  "bytes": 208881256,
+  "sha256": "CF9B0BC7E2B59FC08D81D3218A3F30AF992C06C95C0AC8238392EA1E9F7D323B",
+  "embedded_pck": true,
+  "resource_audit": "passed",
+  "signed": false
+}

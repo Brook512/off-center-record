@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-04",
+  "scope": "Offline exact selected voice, provenance, bars, distinct patterns, bundle hashes; no live audio or packaged-build claims",
+  "checks": 2089,
+  "failed": 0,
+  "songs": [
+    {
+      "song_id": "sugar-plum",
+      "assertions": 382,
+      "melody_notes": 165,
+      "chord_onsets": 69,
+      "tie_continuations": 0,
+      "score_sha256": "1063d9491ffce25c407a61e2586a935e1eb8dd2ee376a3066a25d99f793bdf84",
+      "seconds": 30.0
+    },
+    {
+      "song_id": "nocturne-op9-2",
+      "assertions": 375,
+      "melody_notes": 95,
+      "chord_onsets": 0,
+      "tie_continuations": 0,
+      "score_sha256": "7d32b80cbf2aa0561573dfd43aaebabc66fe7dadaa6952ea276aa10b91546cb7",
+      "seconds": 55.0
+    },
+    {
+      "song_id": "spring",
+      "assertions": 597,
+      "melody_notes": 138,
+      "chord_onsets": 0,
+      "tie_continuations": 0,
+      "score_sha256": "6bbfad67b0a02b32c0767558042516854ebf7d30797a6bbdaeff620e441a3d14",
+      "seconds": 41.73913043478261
+    },
+    {
+      "song_id": "blue-danube",
+      "assertions": 224,
+      "melody_notes": 66,
+      "chord_onsets": 20,
+      "tie_continuations": 0,
+      "score_sha256": "b5ba4f86d1ab06d2c0f212a49da38bb082e9e279d99e701d21af6f162b50b988",
+      "seconds": 24.4
+    },
+    {
+      "song_id": "the-swan",
+      "assertions": 511,
+      "melody_notes": 48,
+      "chord_onsets": 0,
+      "tie_continuations": 0,
+      "score_sha256": "fa8e251a1c9675d392dc32db7fe7a66b2806373806179122a42c5dd04ae9b31e",
+      "seconds": 51.42857142857143
+    }
+  ]
+}

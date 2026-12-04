@@ -1,0 +1,10 @@
+{
+  "file": "album-autumn.png",
+  "source": "D:/CodexData/home/generated_images/01a230e6-9983-7852-a132-5bb487b8ebd2/exec-fb0ab1ad-cc4f-4356-b3a9-f45de69edb75.png",
+  "tool": "built-in image_gen",
+  "requestedNativeResolution": "2048x2048",
+  "actualWidth": 1254,
+  "actualHeight": 1254,
+  "upscaled": false,
+  "prompt": "album-autumn.prompt.txt"
+}

@@ -1,0 +1,15 @@
+Use case: precise-object-edit / background-extraction.
+Input image 1 is the authoritative visual reference and edit target. Isolate and carefully recreate ONLY the TOP LEFT DRUM-MACHINE DEVICE from this supplied pixel-art game screenshot as one standalone transparent-background production sprite. The screenshot's texture, heavy chipped copper enclosure edges, small hand-painted PIXEL clusters, warm amber wear, dark navy front and physical hardware richness are the exact target. NOT a simplified icon, NOT a flat vector/CSS panel, NOT a photographic product render.
+
+Output a single horizontal device, body aspect ratio approximately 1.75:1, in a landscape canvas preferably 2048x1152 or higher. Almost orthographic front view with a very slight view from above, matching the reference's front-facing drum device. Entire device visible with small transparent margins. Show the actual enclosure thickness, bevels, warm dark copper side-cheeks, screws, wear marks and two small supporting feet. Main face near level so live HTML labels can be overlaid later.
+
+Recreate the drum unit's specific composition:
+- Upper-left: a LARGE completely EMPTY black/navy rectangular recessed display window, taking roughly left 38% of front face and upper 40% of its height. Keep the display plain and dark, with a thin worn inset bezel. It is a PLACEHOLDER for a separate instrument icon: absolutely NO drum-kit picture or symbol inside.
+- Upper middle: four richly shaded small physical black knobs in a 2x2 grouping with copper rims and tiny indicator notches, real round knobs facing the viewer.
+- Upper-right: a small EMPTY dark status window with a very subtle mint/green inner rim; no letters or symbols, no glowing text.
+- Middle-right edge: one realistic 6.35mm female jack socket with a thick brass nut and dark empty center. No plugged-in cable. Socket faces slightly towards viewer.
+- Lower half: two clear rows of small square drum pads, each physical pad bevelled, several warm amber and several muted grey-pink, exactly as a compact drum machine. Keep pads separated with tiny shadows. One or two tiny auxiliary switches at far right.
+- Top edge: attach one small aged cream paper name strip, EMPTY with NO text or markings. It may protrude slightly above the enclosure, as in the reference.
+- No brands, logos, letters, labels, numbers, musical notation, instrument icons, drawn cables, hands or background scenery anywhere.
+
+Genuine ALPHA TRANSPARENT background outside the device. Do not paint a checkerboard. No desk, wood backdrop, shadow plane, floor, other devices, wires extending outside, or props. Keep all useful painted depth/contact shadows within the sprite's silhouette. Preserve the rich fine pixel aesthetic from the provided image rather than smoothing it into generic digital painting. The result must be a detailed usable 2.5D equipment sprite, with all enclosure and controls actually baked into this image and the three intentionally empty overlay regions.

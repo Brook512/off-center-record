@@ -1,0 +1,387 @@
+[
+  {
+    "song": "blue-danube",
+    "initial": [
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 9,
+        "sustain": 3
+      },
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 9,
+        "sustain": 3
+      },
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      }
+    ],
+    "always": {
+      "space": [],
+      "groove": [],
+      "sustain": []
+    }
+  },
+  {
+    "song": "canon-in-d",
+    "initial": [
+      {
+        "space": 2,
+        "groove": 2,
+        "sustain": 1
+      },
+      {
+        "space": 2,
+        "groove": 10,
+        "sustain": 1
+      },
+      {
+        "space": 2,
+        "groove": 2,
+        "sustain": 1
+      },
+      {
+        "space": 2,
+        "groove": 10,
+        "sustain": 1
+      },
+      {
+        "space": 2,
+        "groove": 2,
+        "sustain": 1
+      }
+    ],
+    "always": {
+      "space": [],
+      "groove": [],
+      "sustain": []
+    }
+  },
+  {
+    "song": "clair-de-lune",
+    "initial": [
+      {
+        "space": 1,
+        "groove": 2,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 10,
+        "sustain": 2
+      },
+      {
+        "space": 1,
+        "groove": 2,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 10,
+        "sustain": 2
+      },
+      {
+        "space": 1,
+        "groove": 2,
+        "sustain": 1
+      }
+    ],
+    "always": {
+      "space": [],
+      "groove": [],
+      "sustain": []
+    }
+  },
+  {
+    "song": "fur-elise",
+    "initial": [
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 9,
+        "sustain": 3
+      },
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 9,
+        "sustain": 3
+      },
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      }
+    ],
+    "always": {
+      "space": [],
+      "groove": [],
+      "sustain": []
+    }
+  },
+  {
+    "song": "nocturne-op9-2",
+    "initial": [
+      {
+        "space": 1,
+        "groove": 2,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 6,
+        "sustain": 3
+      },
+      {
+        "space": 1,
+        "groove": 6,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 6,
+        "sustain": 3
+      },
+      {
+        "space": 1,
+        "groove": 6,
+        "sustain": 1
+      }
+    ],
+    "always": {
+      "space": [],
+      "groove": [],
+      "sustain": []
+    }
+  },
+  {
+    "song": "rain-night-walk",
+    "initial": [
+      {
+        "space": 2,
+        "groove": 4,
+        "sustain": 2
+      },
+      {
+        "space": 2,
+        "groove": 8,
+        "sustain": 3
+      },
+      {
+        "space": 2,
+        "groove": 4,
+        "sustain": 2
+      },
+      {
+        "space": 2,
+        "groove": 8,
+        "sustain": 3
+      },
+      {
+        "space": 2,
+        "groove": 4,
+        "sustain": 2
+      }
+    ],
+    "always": {
+      "space": [],
+      "groove": [],
+      "sustain": []
+    }
+  },
+  {
+    "song": "spring",
+    "initial": [
+      {
+        "space": 1,
+        "groove": 7,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 5,
+        "sustain": 4
+      },
+      {
+        "space": 1,
+        "groove": 7,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 5,
+        "sustain": 4
+      },
+      {
+        "space": 1,
+        "groove": 7,
+        "sustain": 1
+      }
+    ],
+    "always": {
+      "space": [],
+      "groove": [],
+      "sustain": []
+    }
+  },
+  {
+    "song": "sugar-plum",
+    "initial": [
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 8,
+        "sustain": 3
+      },
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 8,
+        "sustain": 3
+      },
+      {
+        "space": 4,
+        "groove": 9,
+        "sustain": 1
+      }
+    ],
+    "always": {
+      "space": [],
+      "groove": [],
+      "sustain": []
+    }
+  },
+  {
+    "song": "the-entertainer",
+    "initial": [
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 8,
+        "sustain": 3
+      },
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 8,
+        "sustain": 3
+      },
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      }
+    ],
+    "always": {
+      "space": [],
+      "groove": [],
+      "sustain": []
+    }
+  },
+  {
+    "song": "the-swan",
+    "initial": [
+      {
+        "space": 1,
+        "groove": 5,
+        "sustain": 1
+      },
+      {
+        "space": 2,
+        "groove": 6,
+        "sustain": 2
+      },
+      {
+        "space": 1,
+        "groove": 5,
+        "sustain": 1
+      },
+      {
+        "space": 2,
+        "groove": 6,
+        "sustain": 2
+      },
+      {
+        "space": 1,
+        "groove": 5,
+        "sustain": 1
+      }
+    ],
+    "always": {
+      "space": [],
+      "groove": [],
+      "sustain": []
+    }
+  },
+  {
+    "song": "turkish-march",
+    "initial": [
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 8,
+        "sustain": 3
+      },
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      },
+      {
+        "space": 3,
+        "groove": 8,
+        "sustain": 3
+      },
+      {
+        "space": 1,
+        "groove": 3,
+        "sustain": 1
+      }
+    ],
+    "always": {
+      "space": [],
+      "groove": [],
+      "sustain": []
+    }
+  }
+]

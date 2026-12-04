@@ -1,0 +1,25 @@
+{
+  "downloads": {
+    "source.mscz": "https://www.de-bra.nl/arrangements/le-cygne.mscz",
+    "source-arrangement.pdf": "https://www.de-bra.nl/arrangements/le-cygne-score.pdf"
+  },
+  "credit": "Paul De Bra, 2018",
+  "license": "CC-BY-4.0",
+  "page": "https://www.de-bra.nl/arrangements.html#lecygne",
+  "corroboration": "https://imslp.org/wiki/Special:ReverseLookup/552431",
+  "notes": [
+    "Author site, source MSCX and PDF say Creative Commons Attribution. Author-uploaded IMSLP quintet edition #520162 and engraving #552431 explicitly specify version 4.0.",
+    "Not the Packham MIDI that is NC-SA, and not the duo edition #552430.",
+    "Stored MSCX pitches are concert pitches; do not apply the display transposeChromatic=-12 again.",
+    "First Acc.1 bar is silent and omitted; measures 2-11 are consecutive."
+  ],
+  "checked_utc_date": "2026-12-04",
+  "recorded_performances_used": false,
+  "commercial_release_gate": "Review target-market composition/edition rights and preserve attribution/license bundle before release.",
+  "official_legal_references": [
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://rightsstatements.org/page/NoC-US/1.0/"
+  ]
+}

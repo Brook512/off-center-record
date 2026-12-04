@@ -1,0 +1,35 @@
+换行标签原生排版修复验收（2026-12-04）
+
+已修复并冻结源文件，可供主任务重新打包。
+
+复现
+- 保留原始发布包失败截图 native-v5-final-details-1920x1080.jpg。
+- 真实源 CommissionUI.details 在 OpenGL 原生窗口复现：说明 Label 设计高度 70，实际高度 1617，最小高度却已回到 69；第一个字符全局 y=992。四条规则说明实际高 765/349/637/669，设计值均为 54。
+- GrowthDescription 设计高 77，实际高 447–807。
+- 原因：标签在零宽度下先填入文本，引发巨大最小高度；之后补上宽度会重算 minimum_size，但已经被撑大的 Control.size 不会自动缩回。垂直居中因此把文字推到面板下方。
+
+修复
+- ui/studio_ui.gd：先设换行与字体覆盖，建立矩形，再入树继承主题，最后填入文字并应用最终矩形。不靠裁切掩盖问题。
+- tests/session_flow_runner.gd：从只检查 width 改为检查精确矩形（含 height）、最小高度、全部行可见性和每个字符实际绘制 bounds；详情每条 criterion 与 workshop 每张成长卡均检查。
+- 增强后的完整源 UI 测试发现另一个真实问题：5 处扩轨说明需要三行，最低高度 87，而原框只有 77；919 checks/15 failures 保留在 session-v5-label-flow.log。
+- ui/commission_ui.gd：购买卡说明改为 y=136、高 88，仍完全位于高 230 的卡片内，三行说明可完整呈现；测试同步检查新的真实设计矩形，没有放宽断言。
+
+最终针对性验收
+- 使用真实源 CommissionUI.details/workshop 创建 3 类委托，原生 OpenGL 渲染，全部截图为 1920×1080。
+- verification/session-v5-label-layout-probe.gd 实例化真实 session_flow_runner 测试对象但不入树，直接执行其 _check_wrapped_label；不会启动整局或写存档设置。
+- 27 个换行标签 × 5 检查 = 135 checks，0 failures，Godot 退出码 0。
+- 说明高 70，规则说明高 54，成长说明高 88；最长三行 min_height=87；字符 bounds 均位于对应框内。
+- 人工查看最终详情与成长卡截图，说明回到对应条目内，三行扩轨说明未越出购买卡。
+- 最终完整发布包 UI 回归由主任务在重新打包后执行；此处没有声称原先 919/15 整局日志已经重跑为全绿。
+
+证据
+- session-v5-label-before.json/.log：修复前的矩形、最小高度和字符 bounds。
+- session-v5-label-flow.log：中间增强检查抓到三行高度不足的真实 919/15 结果。
+- session-v5-label-final.json/.log：最终三委托 135/0 原生检查。
+- session-v5-label-final-details-{space,groove,sustain}-1920x1080.png。
+- session-v5-label-final-workshop-{space,groove,sustain}-1920x1080.png。
+
+冻结文件 SHA256
+- ui/studio_ui.gd: C1AECF56F7C61C3F69274E6B04E7FC1F813F1FE05278755BE455A5DD0A151D29
+- ui/commission_ui.gd: 8013AF3F966DF34E1075452EE0D8C6E0CEFC22C1F0C19F6534ED20E91369D70D
+- tests/session_flow_runner.gd: 5FB3014C092746E7639370FE05D79A6AED91444185674F7861CBC4E7FD1ACDB4

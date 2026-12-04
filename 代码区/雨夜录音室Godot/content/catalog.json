@@ -1,0 +1,37 @@
+{
+ "version": 1,
+ "instruments": [
+  {"id":"drums","name":"鼓组","roles":["drums"],"desc":"节奏 · 重音呼应"},
+  {"id":"bass","name":"贝斯","roles":["bass"],"desc":"低频 · 稳定脉搏"},
+  {"id":"guitar","name":"和弦吉他","roles":["chords","keys"],"desc":"和声 · 温暖铺底"},
+  {"id":"keys","name":"电钢琴","roles":["chords","keys"],"desc":"清透 · 留白回应"},
+  {"id":"synth","name":"合成器","roles":["bass","chords","keys","synth"],"desc":"氛围 · 声音变化"}
+ ],
+ "effects": [
+  {"id":"delay","name":"延迟","desc":"在空拍留下回声"},
+  {"id":"reverb","name":"混响","desc":"延长空间尾音"},
+  {"id":"chorus","name":"合唱","desc":"流动的宽阔声像"},
+  {"id":"compressor","name":"压缩","desc":"收紧力度与瞬态"},
+  {"id":"filter","name":"滤波","desc":"柔化高频"},
+  {"id":"sparkle","name":"泛音","desc":"明亮的高次谐波"}
+ ],
+ "phrases": [
+  {"key":"rain_drums","name":"雨滴鼓点","role":"drums","pattern":0,"rarity":"普通","desc":"稳稳落下的四拍重音"},
+  {"key":"night_bass","name":"夜行低音","role":"bass","pattern":0,"rarity":"普通","desc":"与鼓点相遇，托住旋律"},
+  {"key":"window_chords","name":"窗边和弦","role":"chords","pattern":0,"rarity":"稀有","desc":"铺开的温暖和声"},
+  {"key":"star_keys","name":"星光碎片","role":"keys","pattern":1,"rarity":"稀有","desc":"把空拍留给回声"},
+  {"key":"flow_keys","name":"流动琶音","role":"keys","pattern":2,"rarity":"稀有","desc":"沿雨窗流动的音符"},
+  {"key":"late_drums","name":"晚班节奏","role":"drums","pattern":1,"rarity":"普通","desc":"错落轻拍"},
+  {"key":"corner_bass","name":"街角低音","role":"bass","pattern":1,"rarity":"普通","desc":"重音间穿行"},
+  {"key":"cloud_chords","name":"柔软云层","role":"chords","pattern":1,"rarity":"普通","desc":"淡淡和声"},
+  {"key":"moon_synth","name":"月色脉冲","role":"synth","pattern":0,"rarity":"稀有","desc":"闪烁的电子音色"},
+  {"key":"after_drums","name":"雨后步伐","role":"drums","pattern":2,"rarity":"普通","desc":"密集的节奏脉动"},
+  {"key":"echo_keys","name":"深蓝回声","role":"keys","pattern":1,"rarity":"稀有","desc":"稀疏音符与留白"},
+  {"key":"eave_chords","name":"屋檐和声","role":"chords","pattern":2,"rarity":"普通","desc":"轻微切分的和弦"},
+  {"key":"signal_synth","name":"远方信号","role":"synth","pattern":1,"rarity":"稀有","desc":"光点穿过深蓝雨夜"},
+  {"key":"walk_bass","name":"午夜漫步","role":"bass","pattern":2,"rarity":"普通","desc":"流动的低频步伐"},
+  {"key":"glass_drums","name":"轻敲玻璃","role":"drums","pattern":0,"rarity":"普通","desc":"克制清晰的起音"},
+  {"key":"lamp_keys","name":"灯下独奏","role":"keys","pattern":0,"rarity":"普通","desc":"温暖键声"},
+  {"key":"last_chords","name":"最后一盏灯","role":"chords","pattern":0,"rarity":"稀有","desc":"长音和声的余韵"}
+ ]
+}

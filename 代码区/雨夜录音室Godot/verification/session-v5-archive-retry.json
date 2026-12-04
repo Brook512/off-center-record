@@ -1,0 +1,7 @@
+{
+	"failed": 0,
+	"failures": [],
+	"isolated_directory": "C:/Users/Brook/AppData/Roaming/RainyNightRecords/archive_retry_v5_28068_494396",
+	"passed": 52,
+	"scope": "Real FileAccess failure at library.json.tmp; prior disk/memory preserved, repeated failure then successful retry, dedup and strict reload."
+}

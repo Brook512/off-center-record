@@ -1,0 +1,2887 @@
+{
+  "version": 3,
+  "songs": [
+    {
+      "id": "before_rain",
+      "name": "雨落之前",
+      "status": "playable_prototype",
+      "bpm": 120,
+      "key": "C minor",
+      "target": 1600,
+      "score_provider": "MusicScore",
+      "sections": [
+        {
+          "id": "intro",
+          "name": "序曲",
+          "bars": 4,
+          "chords": [
+            "Cm",
+            "Ab",
+            "Eb",
+            "Bb"
+          ]
+        },
+        {
+          "id": "walk",
+          "name": "雨中的漫步",
+          "bars": 4,
+          "chords": [
+            "Cm",
+            "Ab",
+            "Eb",
+            "Bb"
+          ]
+        },
+        {
+          "id": "echo",
+          "name": "窗边的回声",
+          "bars": 4,
+          "chords": [
+            "Cm",
+            "Ab",
+            "Eb",
+            "Bb"
+          ]
+        },
+        {
+          "id": "last_light",
+          "name": "最后一盏灯",
+          "bars": 4,
+          "chords": [
+            "Cm",
+            "Ab",
+            "Eb",
+            "Bb"
+          ],
+          "melody_octave": 1
+        }
+      ]
+    },
+    {
+      "id": "after_midnight",
+      "name": "午夜之后",
+      "status": "planned_locked",
+      "bpm": 100,
+      "key": "D minor",
+      "target": 1600,
+      "score_provider": "not_implemented",
+      "sections": [
+        {
+          "id": "intro",
+          "name": "微光",
+          "bars": 4,
+          "chords": [
+            "Dm",
+            "Bb",
+            "F",
+            "C"
+          ]
+        },
+        {
+          "id": "city",
+          "name": "街灯",
+          "bars": 4,
+          "chords": [
+            "Bb",
+            "C",
+            "Dm",
+            "Dm"
+          ]
+        },
+        {
+          "id": "bridge",
+          "name": "远处的雨",
+          "bars": 4,
+          "chords": [
+            "Gm",
+            "Bb",
+            "C",
+            "A"
+          ]
+        },
+        {
+          "id": "outro",
+          "name": "天将亮",
+          "bars": 4,
+          "chords": [
+            "Dm",
+            "Bb",
+            "C",
+            "Dm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rain-night-walk",
+      "name": "雨夜行记",
+      "status": "playable_prototype",
+      "bpm": 120,
+      "key": "C minor",
+      "target": 900,
+      "meter": [
+        4,
+        4
+      ],
+      "steps_per_beat": 4,
+      "score_provider": "MusicScore",
+      "score_file": "res://content/scores/rain-night-walk.json",
+      "description": "五段原创旋律",
+      "sections": [
+        {
+          "id": "1",
+          "name": "雨滴初落",
+          "bars": 4,
+          "steps": 64,
+          "focus": "foundation",
+          "description": "先立住节奏与低频，听清主旋律。"
+        },
+        {
+          "id": "2",
+          "name": "沿街漫步",
+          "bars": 4,
+          "steps": 64,
+          "focus": "offbeat",
+          "description": "试试错开正拍，让音乐迈开脚步。"
+        },
+        {
+          "id": "3",
+          "name": "窗前回应",
+          "bars": 4,
+          "steps": 64,
+          "focus": "space",
+          "description": "给旋律留空隙，再用伴奏轻轻回答。"
+        },
+        {
+          "id": "4",
+          "name": "霓虹渐亮",
+          "bars": 4,
+          "steps": 64,
+          "focus": "motion",
+          "description": "用流动音符或尾部过门增加起伏。"
+        },
+        {
+          "id": "5",
+          "name": "雨后归途",
+          "bars": 4,
+          "steps": 64,
+          "focus": "sustain",
+          "description": "用长音与呼吸，让五段音乐落定。"
+        }
+      ]
+    },
+    {
+      "id": "canon-in-d",
+      "name": "D大调卡农",
+      "subtitle": "主题与变奏节选",
+      "status": "playable_prototype",
+      "bpm": 84,
+      "key": "D major",
+      "target": 900,
+      "meter": [
+        4,
+        4
+      ],
+      "steps_per_beat": 4,
+      "score_provider": "MusicScore",
+      "score_file": "res://content/scores/canon-in-d.json",
+      "description": "第一小提琴第3—22小节 · 五段游戏改编",
+      "attribution": "Johann Pachelbel · Typeset © 2015 Michael Fischer v. Mollard / Mutopia-2015/09/02-2047 · CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credits_path": "res://third_party/music/canon-in-d/ATTRIBUTION.txt",
+      "sections": [
+        {
+          "id": "canon-1",
+          "name": "主题初现",
+          "bars": 4,
+          "steps": 64,
+          "source_bars": [
+            3,
+            6
+          ]
+        },
+        {
+          "id": "canon-2",
+          "name": "流动的回廊",
+          "bars": 4,
+          "steps": 64,
+          "source_bars": [
+            7,
+            10
+          ]
+        },
+        {
+          "id": "canon-3",
+          "name": "层叠变奏",
+          "bars": 4,
+          "steps": 64,
+          "source_bars": [
+            11,
+            14
+          ]
+        },
+        {
+          "id": "canon-4",
+          "name": "旋律回应",
+          "bars": 4,
+          "steps": 64,
+          "source_bars": [
+            15,
+            18
+          ]
+        },
+        {
+          "id": "canon-5",
+          "name": "繁花展开",
+          "bars": 4,
+          "steps": 64,
+          "source_bars": [
+            19,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fur-elise",
+      "name": "致爱丽丝",
+      "subtitle": "主题节选 · 3/8 · 72 BPM",
+      "status": "playable_prototype",
+      "bpm": 72,
+      "meter": [
+        3,
+        8
+      ],
+      "key": "A 小调",
+      "target": 900,
+      "steps_per_beat": 4,
+      "pulse_steps": 2,
+      "score_provider": "MusicScore",
+      "score_file": "res://content/scores/fur-elise.json",
+      "description": "致爱丽丝五段主题节选，约25.4秒；主旋律据公共领域数字谱转录，伴奏为游戏改编。",
+      "attribution": "Ludwig van Beethoven; Mutopia Project #931; Stelios Samelis; Public Domain edition. Theme excerpt and accompaniment adaptation by Rainy Night Records project.",
+      "license_url": "https://www.mutopiaproject.org/legal.html#publicdomain",
+      "credits_path": "res://third_party/music/fur-elise/CREDITS.txt",
+      "sections": [
+        {
+          "id": "fur-elise-1",
+          "name": "轻声问候",
+          "bars": 5,
+          "steps": 26.0,
+          "source_bars": [
+            0,
+            4
+          ],
+          "bar_map": [
+            {
+              "source_bar": 0,
+              "source_start_tick": 0,
+              "source_end_tick": 192,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": true,
+              "start_step": 0.0,
+              "length_steps": 2.0,
+              "performance_start_tick": 0,
+              "performance_end_tick": 192
+            },
+            {
+              "source_bar": 1,
+              "source_start_tick": 192,
+              "source_end_tick": 768,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 2.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 192,
+              "performance_end_tick": 768
+            },
+            {
+              "source_bar": 2,
+              "source_start_tick": 768,
+              "source_end_tick": 1344,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 768,
+              "performance_end_tick": 1344
+            },
+            {
+              "source_bar": 3,
+              "source_start_tick": 1344,
+              "source_end_tick": 1920,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 14.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 1344,
+              "performance_end_tick": 1920
+            },
+            {
+              "source_bar": 4,
+              "source_start_tick": 1920,
+              "source_end_tick": 2496,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 20.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 1920,
+              "performance_end_tick": 2496
+            }
+          ]
+        },
+        {
+          "id": "fur-elise-2",
+          "name": "未完的回信",
+          "bars": 4,
+          "steps": 24.0,
+          "source_bars": [
+            5,
+            8
+          ],
+          "bar_map": [
+            {
+              "source_bar": 5,
+              "source_start_tick": 2496,
+              "source_end_tick": 3072,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 2496,
+              "performance_end_tick": 3072
+            },
+            {
+              "source_bar": 6,
+              "source_start_tick": 3072,
+              "source_end_tick": 3648,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 6.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 3072,
+              "performance_end_tick": 3648
+            },
+            {
+              "source_bar": 7,
+              "source_start_tick": 3648,
+              "source_end_tick": 4224,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 12.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 3648,
+              "performance_end_tick": 4224
+            },
+            {
+              "source_bar": 8,
+              "source_start_tick": 4608,
+              "source_end_tick": 5184,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 18.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 4224,
+              "performance_end_tick": 4800
+            }
+          ]
+        },
+        {
+          "id": "fur-elise-3",
+          "name": "窗边絮语",
+          "bars": 4,
+          "steps": 24.0,
+          "source_bars": [
+            9,
+            12
+          ],
+          "bar_map": [
+            {
+              "source_bar": 9,
+              "source_start_tick": 5184,
+              "source_end_tick": 5760,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 4800,
+              "performance_end_tick": 5376
+            },
+            {
+              "source_bar": 10,
+              "source_start_tick": 5760,
+              "source_end_tick": 6336,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 6.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 5376,
+              "performance_end_tick": 5952
+            },
+            {
+              "source_bar": 11,
+              "source_start_tick": 6336,
+              "source_end_tick": 6912,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 12.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 5952,
+              "performance_end_tick": 6528
+            },
+            {
+              "source_bar": 12,
+              "source_start_tick": 6912,
+              "source_end_tick": 7488,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 18.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 6528,
+              "performance_end_tick": 7104
+            }
+          ]
+        },
+        {
+          "id": "fur-elise-4",
+          "name": "微光回旋",
+          "bars": 4,
+          "steps": 24.0,
+          "source_bars": [
+            13,
+            16
+          ],
+          "bar_map": [
+            {
+              "source_bar": 13,
+              "source_start_tick": 7488,
+              "source_end_tick": 8064,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 7104,
+              "performance_end_tick": 7680
+            },
+            {
+              "source_bar": 14,
+              "source_start_tick": 8064,
+              "source_end_tick": 8640,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 6.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 7680,
+              "performance_end_tick": 8256
+            },
+            {
+              "source_bar": 15,
+              "source_start_tick": 8640,
+              "source_end_tick": 9216,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 12.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 8256,
+              "performance_end_tick": 8832
+            },
+            {
+              "source_bar": 16,
+              "source_start_tick": 9216,
+              "source_end_tick": 9792,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 18.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 8832,
+              "performance_end_tick": 9408
+            }
+          ]
+        },
+        {
+          "id": "fur-elise-5",
+          "name": "再次呼唤",
+          "bars": 4,
+          "steps": 24.0,
+          "source_bars": [
+            17,
+            20
+          ],
+          "bar_map": [
+            {
+              "source_bar": 17,
+              "source_start_tick": 9792,
+              "source_end_tick": 10368,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 9408,
+              "performance_end_tick": 9984
+            },
+            {
+              "source_bar": 18,
+              "source_start_tick": 10368,
+              "source_end_tick": 10944,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 6.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 9984,
+              "performance_end_tick": 10560
+            },
+            {
+              "source_bar": 19,
+              "source_start_tick": 10944,
+              "source_end_tick": 11520,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 12.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 10560,
+              "performance_end_tick": 11136
+            },
+            {
+              "source_bar": 20,
+              "source_start_tick": 11520,
+              "source_end_tick": 12096,
+              "meter": [
+                3,
+                8
+              ],
+              "pickup": false,
+              "start_step": 18.0,
+              "length_steps": 6.0,
+              "performance_start_tick": 11136,
+              "performance_end_tick": 11712
+            }
+          ]
+        }
+      ],
+      "theme_id": "fur-elise"
+    },
+    {
+      "id": "turkish-march",
+      "name": "土耳其进行曲",
+      "subtitle": "主题节选 · 2/4 · 120 BPM",
+      "status": "playable_prototype",
+      "bpm": 120,
+      "meter": [
+        2,
+        4
+      ],
+      "key": "A 小调",
+      "target": 900,
+      "steps_per_beat": 4,
+      "pulse_steps": 4,
+      "score_provider": "MusicScore",
+      "score_file": "res://content/scores/turkish-march.json",
+      "description": "土耳其进行曲五段主题节选，约20.5秒；主旋律据公共领域数字谱转录，伴奏为游戏改编。",
+      "attribution": "Wolfgang Amadeus Mozart; Mutopia Project #108; Rune Zedeler and Chris Sawer; Public Domain edition. Theme excerpt and accompaniment adaptation by Rainy Night Records project.",
+      "license_url": "https://www.mutopiaproject.org/legal.html#publicdomain",
+      "credits_path": "res://third_party/music/turkish-march/CREDITS.txt",
+      "sections": [
+        {
+          "id": "turkish-march-1",
+          "name": "踮步登场",
+          "bars": 5,
+          "steps": 36.0,
+          "source_bars": [
+            0,
+            4
+          ],
+          "bar_map": [
+            {
+              "source_bar": 0,
+              "source_start_tick": 0,
+              "source_end_tick": 384,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": true,
+              "start_step": 0.0,
+              "length_steps": 4.0
+            },
+            {
+              "source_bar": 1,
+              "source_start_tick": 384,
+              "source_end_tick": 1152,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 4.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 2,
+              "source_start_tick": 1152,
+              "source_end_tick": 1920,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 12.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 3,
+              "source_start_tick": 1920,
+              "source_end_tick": 2688,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 20.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 4,
+              "source_start_tick": 2688,
+              "source_end_tick": 3456,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 28.0,
+              "length_steps": 8.0
+            }
+          ]
+        },
+        {
+          "id": "turkish-march-2",
+          "name": "清脆脚步",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            5,
+            8
+          ],
+          "bar_map": [
+            {
+              "source_bar": 5,
+              "source_start_tick": 3456,
+              "source_end_tick": 4224,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 6,
+              "source_start_tick": 4224,
+              "source_end_tick": 4992,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 7,
+              "source_start_tick": 4992,
+              "source_end_tick": 5760,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 8,
+              "source_start_tick": 5760,
+              "source_end_tick": 6528,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        },
+        {
+          "id": "turkish-march-3",
+          "name": "旋转回廊",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            9,
+            12
+          ],
+          "bar_map": [
+            {
+              "source_bar": 9,
+              "source_start_tick": 6528,
+              "source_end_tick": 7296,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 10,
+              "source_start_tick": 7296,
+              "source_end_tick": 8064,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 11,
+              "source_start_tick": 8064,
+              "source_end_tick": 8832,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 12,
+              "source_start_tick": 8832,
+              "source_end_tick": 9600,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        },
+        {
+          "id": "turkish-march-4",
+          "name": "行进回声",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            13,
+            16
+          ],
+          "bar_map": [
+            {
+              "source_bar": 13,
+              "source_start_tick": 9600,
+              "source_end_tick": 10368,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 14,
+              "source_start_tick": 10368,
+              "source_end_tick": 11136,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 15,
+              "source_start_tick": 11136,
+              "source_end_tick": 11904,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 16,
+              "source_start_tick": 11904,
+              "source_end_tick": 12672,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        },
+        {
+          "id": "turkish-march-5",
+          "name": "主题归来",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            17,
+            20
+          ],
+          "bar_map": [
+            {
+              "source_bar": 17,
+              "source_start_tick": 12672,
+              "source_end_tick": 13440,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 18,
+              "source_start_tick": 13440,
+              "source_end_tick": 14208,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 19,
+              "source_start_tick": 14208,
+              "source_end_tick": 14976,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 20,
+              "source_start_tick": 14976,
+              "source_end_tick": 15744,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        }
+      ],
+      "theme_id": "turkish-march"
+    },
+    {
+      "id": "clair-de-lune",
+      "name": "月光",
+      "subtitle": "主题节选 · 9/8 · 60 BPM",
+      "status": "playable_prototype",
+      "bpm": 60,
+      "meter": [
+        9,
+        8
+      ],
+      "key": "D♭ 大调",
+      "target": 900,
+      "steps_per_beat": 4,
+      "pulse_steps": 6,
+      "score_provider": "MusicScore",
+      "score_file": "res://content/scores/clair-de-lune.json",
+      "description": "月光五段主题节选，约45.0秒；主旋律据公共领域数字谱转录，伴奏为游戏改编。",
+      "attribution": "Claude Debussy; Mutopia Project #1778; Keith O'Hara; Public Domain edition. Theme excerpt and accompaniment adaptation by Rainy Night Records project.",
+      "license_url": "https://www.mutopiaproject.org/legal.html#publicdomain",
+      "credits_path": "res://third_party/music/clair-de-lune/CREDITS.txt",
+      "sections": [
+        {
+          "id": "clair-de-lune-1",
+          "name": "月光初现",
+          "bars": 2,
+          "steps": 36.0,
+          "source_bars": [
+            1,
+            2
+          ],
+          "bar_map": [
+            {
+              "source_bar": 1,
+              "source_start_tick": 0,
+              "source_end_tick": 1728,
+              "meter": [
+                9,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 18.0
+            },
+            {
+              "source_bar": 2,
+              "source_start_tick": 1728,
+              "source_end_tick": 3456,
+              "meter": [
+                9,
+                8
+              ],
+              "pickup": false,
+              "start_step": 18.0,
+              "length_steps": 18.0
+            }
+          ]
+        },
+        {
+          "id": "clair-de-lune-2",
+          "name": "水面轻颤",
+          "bars": 2,
+          "steps": 36.0,
+          "source_bars": [
+            3,
+            4
+          ],
+          "bar_map": [
+            {
+              "source_bar": 3,
+              "source_start_tick": 3456,
+              "source_end_tick": 5184,
+              "meter": [
+                9,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 18.0
+            },
+            {
+              "source_bar": 4,
+              "source_start_tick": 5184,
+              "source_end_tick": 6912,
+              "meter": [
+                9,
+                8
+              ],
+              "pickup": false,
+              "start_step": 18.0,
+              "length_steps": 18.0
+            }
+          ]
+        },
+        {
+          "id": "clair-de-lune-3",
+          "name": "夜色低语",
+          "bars": 2,
+          "steps": 36.0,
+          "source_bars": [
+            5,
+            6
+          ],
+          "bar_map": [
+            {
+              "source_bar": 5,
+              "source_start_tick": 6912,
+              "source_end_tick": 8640,
+              "meter": [
+                9,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 18.0
+            },
+            {
+              "source_bar": 6,
+              "source_start_tick": 8640,
+              "source_end_tick": 10368,
+              "meter": [
+                9,
+                8
+              ],
+              "pickup": false,
+              "start_step": 18.0,
+              "length_steps": 18.0
+            }
+          ]
+        },
+        {
+          "id": "clair-de-lune-4",
+          "name": "柔光渐落",
+          "bars": 2,
+          "steps": 36.0,
+          "source_bars": [
+            7,
+            8
+          ],
+          "bar_map": [
+            {
+              "source_bar": 7,
+              "source_start_tick": 10368,
+              "source_end_tick": 12096,
+              "meter": [
+                9,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 18.0
+            },
+            {
+              "source_bar": 8,
+              "source_start_tick": 12096,
+              "source_end_tick": 13824,
+              "meter": [
+                9,
+                8
+              ],
+              "pickup": false,
+              "start_step": 18.0,
+              "length_steps": 18.0
+            }
+          ]
+        },
+        {
+          "id": "clair-de-lune-5",
+          "name": "月影重现",
+          "bars": 2,
+          "steps": 36.0,
+          "source_bars": [
+            9,
+            10
+          ],
+          "bar_map": [
+            {
+              "source_bar": 9,
+              "source_start_tick": 13824,
+              "source_end_tick": 15552,
+              "meter": [
+                9,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 18.0
+            },
+            {
+              "source_bar": 10,
+              "source_start_tick": 15552,
+              "source_end_tick": 17280,
+              "meter": [
+                9,
+                8
+              ],
+              "pickup": false,
+              "start_step": 18.0,
+              "length_steps": 18.0
+            }
+          ]
+        }
+      ],
+      "theme_id": "clair-de-lune"
+    },
+    {
+      "id": "the-entertainer",
+      "name": "演艺人",
+      "subtitle": "主题节选 · 2/4 · 72 BPM",
+      "status": "playable_prototype",
+      "bpm": 72,
+      "meter": [
+        2,
+        4
+      ],
+      "key": "C 大调",
+      "target": 900,
+      "steps_per_beat": 4,
+      "pulse_steps": 4,
+      "score_provider": "MusicScore",
+      "score_file": "res://content/scores/the-entertainer.json",
+      "description": "演艺人五段主题节选，约33.3秒；主旋律据公共领域数字谱转录，伴奏为游戏改编。",
+      "attribution": "Scott Joplin; Mutopia Project #263; Chris Sawer; 2015 overhaul by Simon Albrecht; Public Domain edition. Theme excerpt and accompaniment adaptation by Rainy Night Records project.",
+      "license_url": "https://www.mutopiaproject.org/legal.html#publicdomain",
+      "credits_path": "res://third_party/music/the-entertainer/CREDITS.txt",
+      "sections": [
+        {
+          "id": "the-entertainer-1",
+          "name": "舞台开场",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            1,
+            4
+          ],
+          "bar_map": [
+            {
+              "source_bar": 1,
+              "source_start_tick": 0,
+              "source_end_tick": 768,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 2,
+              "source_start_tick": 768,
+              "source_end_tick": 1536,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 3,
+              "source_start_tick": 1536,
+              "source_end_tick": 2304,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 4,
+              "source_start_tick": 2304,
+              "source_end_tick": 3072,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        },
+        {
+          "id": "the-entertainer-2",
+          "name": "招牌切分",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            5,
+            8
+          ],
+          "bar_map": [
+            {
+              "source_bar": 5,
+              "source_start_tick": 3072,
+              "source_end_tick": 3840,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 6,
+              "source_start_tick": 3840,
+              "source_end_tick": 4608,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 7,
+              "source_start_tick": 4608,
+              "source_end_tick": 5376,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 8,
+              "source_start_tick": 5376,
+              "source_end_tick": 6144,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        },
+        {
+          "id": "the-entertainer-3",
+          "name": "轻快步伐",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            9,
+            12
+          ],
+          "bar_map": [
+            {
+              "source_bar": 9,
+              "source_start_tick": 6144,
+              "source_end_tick": 6912,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 10,
+              "source_start_tick": 6912,
+              "source_end_tick": 7680,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 11,
+              "source_start_tick": 7680,
+              "source_end_tick": 8448,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 12,
+              "source_start_tick": 8448,
+              "source_end_tick": 9216,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        },
+        {
+          "id": "the-entertainer-4",
+          "name": "俏皮转身",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            13,
+            16
+          ],
+          "bar_map": [
+            {
+              "source_bar": 13,
+              "source_start_tick": 9216,
+              "source_end_tick": 9984,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 14,
+              "source_start_tick": 9984,
+              "source_end_tick": 10752,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 15,
+              "source_start_tick": 10752,
+              "source_end_tick": 11520,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 16,
+              "source_start_tick": 11520,
+              "source_end_tick": 12288,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        },
+        {
+          "id": "the-entertainer-5",
+          "name": "聚光谢幕",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            17,
+            20
+          ],
+          "bar_map": [
+            {
+              "source_bar": 17,
+              "source_start_tick": 12288,
+              "source_end_tick": 13056,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 18,
+              "source_start_tick": 13056,
+              "source_end_tick": 13824,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 19,
+              "source_start_tick": 13824,
+              "source_end_tick": 14592,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 20,
+              "source_start_tick": 14592,
+              "source_end_tick": 15360,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        }
+      ],
+      "theme_id": "the-entertainer"
+    },
+    {
+      "id": "nocturne-op9-2",
+      "name": "降E大调夜曲",
+      "status": "playable_prototype",
+      "bpm": 66,
+      "key": "E-flat major",
+      "target": 900,
+      "meter": [
+        12,
+        8
+      ],
+      "steps_per_beat": 4,
+      "pulse_steps": 6,
+      "score_provider": "MusicScore",
+      "score_file": "res://content/scores/nocturne-op9-2.json",
+      "description": "Complete upper piano staff, including source ornaments and polyphony; no top-note reduction",
+      "attribution": "Frédéric Chopin · Renato Biolcati Rinaldi · CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credits_path": "res://third_party/music/nocturne-op9-2/ATTRIBUTION.txt",
+      "sections": [
+        {
+          "id": "nocturne-op9-2-1",
+          "name": "夜色初临",
+          "bars": 3,
+          "steps": 50.0,
+          "source_bars": [
+            0,
+            2
+          ],
+          "bar_map": [
+            {
+              "source_bar": 0,
+              "source_start_tick": 0,
+              "source_end_tick": 192,
+              "meter": [
+                12,
+                8
+              ],
+              "pickup": true,
+              "start_step": 0.0,
+              "length_steps": 2.0
+            },
+            {
+              "source_bar": 1,
+              "source_start_tick": 192,
+              "source_end_tick": 2496,
+              "meter": [
+                12,
+                8
+              ],
+              "pickup": false,
+              "start_step": 2.0,
+              "length_steps": 24.0
+            },
+            {
+              "source_bar": 2,
+              "source_start_tick": 2496,
+              "source_end_tick": 4800,
+              "meter": [
+                12,
+                8
+              ],
+              "pickup": false,
+              "start_step": 26.0,
+              "length_steps": 24.0
+            }
+          ]
+        },
+        {
+          "id": "nocturne-op9-2-2",
+          "name": "轻声问候",
+          "bars": 2,
+          "steps": 48.0,
+          "source_bars": [
+            3,
+            4
+          ],
+          "bar_map": [
+            {
+              "source_bar": 3,
+              "source_start_tick": 4800,
+              "source_end_tick": 7104,
+              "meter": [
+                12,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 24.0
+            },
+            {
+              "source_bar": 4,
+              "source_start_tick": 7104,
+              "source_end_tick": 9408,
+              "meter": [
+                12,
+                8
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 24.0
+            }
+          ]
+        },
+        {
+          "id": "nocturne-op9-2-3",
+          "name": "回望灯影",
+          "bars": 2,
+          "steps": 48.0,
+          "source_bars": [
+            5,
+            6
+          ],
+          "bar_map": [
+            {
+              "source_bar": 5,
+              "source_start_tick": 9408,
+              "source_end_tick": 11712,
+              "meter": [
+                12,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 24.0
+            },
+            {
+              "source_bar": 6,
+              "source_start_tick": 11712,
+              "source_end_tick": 14016,
+              "meter": [
+                12,
+                8
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 24.0
+            }
+          ]
+        },
+        {
+          "id": "nocturne-op9-2-4",
+          "name": "心绪流转",
+          "bars": 2,
+          "steps": 48.0,
+          "source_bars": [
+            7,
+            8
+          ],
+          "bar_map": [
+            {
+              "source_bar": 7,
+              "source_start_tick": 14016,
+              "source_end_tick": 16320,
+              "meter": [
+                12,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 24.0
+            },
+            {
+              "source_bar": 8,
+              "source_start_tick": 16320,
+              "source_end_tick": 18624,
+              "meter": [
+                12,
+                8
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 24.0
+            }
+          ]
+        },
+        {
+          "id": "nocturne-op9-2-5",
+          "name": "夜曲余温",
+          "bars": 2,
+          "steps": 48.0,
+          "source_bars": [
+            9,
+            10
+          ],
+          "bar_map": [
+            {
+              "source_bar": 9,
+              "source_start_tick": 18624,
+              "source_end_tick": 20928,
+              "meter": [
+                12,
+                8
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 24.0
+            },
+            {
+              "source_bar": 10,
+              "source_start_tick": 20928,
+              "source_end_tick": 23232,
+              "meter": [
+                12,
+                8
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 24.0
+            }
+          ]
+        }
+      ],
+      "theme_id": "nocturne-op9-2"
+    },
+    {
+      "id": "spring",
+      "name": "春",
+      "status": "playable_prototype",
+      "bpm": 115,
+      "key": "E major",
+      "target": 900,
+      "meter": [
+        4,
+        4
+      ],
+      "steps_per_beat": 4,
+      "pulse_steps": 4,
+      "score_provider": "MusicScore",
+      "score_file": "res://content/scores/spring.json",
+      "description": "First movement, complete solo violin MIDI track 1; other strings provide source harmony",
+      "attribution": "Antonio Vivaldi · Anonymous (Mutopia Project) · CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credits_path": "res://third_party/music/spring/ATTRIBUTION.txt",
+      "sections": [
+        {
+          "id": "spring-1",
+          "name": "春意初醒",
+          "bars": 4,
+          "steps": 64.0,
+          "source_bars": [
+            1,
+            4
+          ],
+          "bar_map": [
+            {
+              "source_bar": 1,
+              "source_start_tick": 0,
+              "source_end_tick": 1536,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 2,
+              "source_start_tick": 1536,
+              "source_end_tick": 3072,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 3,
+              "source_start_tick": 3072,
+              "source_end_tick": 4608,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 32.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 4,
+              "source_start_tick": 4608,
+              "source_end_tick": 6144,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 48.0,
+              "length_steps": 16.0
+            }
+          ]
+        },
+        {
+          "id": "spring-2",
+          "name": "枝头回声",
+          "bars": 4,
+          "steps": 64.0,
+          "source_bars": [
+            5,
+            8
+          ],
+          "bar_map": [
+            {
+              "source_bar": 5,
+              "source_start_tick": 6144,
+              "source_end_tick": 7680,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 6,
+              "source_start_tick": 7680,
+              "source_end_tick": 9216,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 7,
+              "source_start_tick": 9216,
+              "source_end_tick": 10752,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 32.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 8,
+              "source_start_tick": 10752,
+              "source_end_tick": 12288,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 48.0,
+              "length_steps": 16.0
+            }
+          ]
+        },
+        {
+          "id": "spring-3",
+          "name": "暖风轻拂",
+          "bars": 4,
+          "steps": 64.0,
+          "source_bars": [
+            9,
+            12
+          ],
+          "bar_map": [
+            {
+              "source_bar": 9,
+              "source_start_tick": 12288,
+              "source_end_tick": 13824,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 10,
+              "source_start_tick": 13824,
+              "source_end_tick": 15360,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 11,
+              "source_start_tick": 15360,
+              "source_end_tick": 16896,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 32.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 12,
+              "source_start_tick": 16896,
+              "source_end_tick": 18432,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 48.0,
+              "length_steps": 16.0
+            }
+          ]
+        },
+        {
+          "id": "spring-4",
+          "name": "繁花渐盛",
+          "bars": 4,
+          "steps": 64.0,
+          "source_bars": [
+            13,
+            16
+          ],
+          "bar_map": [
+            {
+              "source_bar": 13,
+              "source_start_tick": 18432,
+              "source_end_tick": 19968,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 14,
+              "source_start_tick": 19968,
+              "source_end_tick": 21504,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 15,
+              "source_start_tick": 21504,
+              "source_end_tick": 23040,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 32.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 16,
+              "source_start_tick": 23040,
+              "source_end_tick": 24576,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 48.0,
+              "length_steps": 16.0
+            }
+          ]
+        },
+        {
+          "id": "spring-5",
+          "name": "春日回旋",
+          "bars": 4,
+          "steps": 64.0,
+          "source_bars": [
+            17,
+            20
+          ],
+          "bar_map": [
+            {
+              "source_bar": 17,
+              "source_start_tick": 24576,
+              "source_end_tick": 26112,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 18,
+              "source_start_tick": 26112,
+              "source_end_tick": 27648,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 19,
+              "source_start_tick": 27648,
+              "source_end_tick": 29184,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 32.0,
+              "length_steps": 16.0
+            },
+            {
+              "source_bar": 20,
+              "source_start_tick": 29184,
+              "source_end_tick": 30720,
+              "meter": [
+                4,
+                4
+              ],
+              "pickup": false,
+              "start_step": 48.0,
+              "length_steps": 16.0
+            }
+          ]
+        }
+      ],
+      "theme_id": "spring"
+    },
+    {
+      "id": "blue-danube",
+      "name": "蓝色多瑙河",
+      "status": "playable_prototype",
+      "bpm": 150,
+      "key": "C major (source arrangement)",
+      "target": 900,
+      "meter": [
+        3,
+        4
+      ],
+      "steps_per_beat": 4,
+      "pulse_steps": 4,
+      "score_provider": "MusicScore",
+      "score_file": "res://content/scores/blue-danube.json",
+      "description": "Complete upper piano staff of the C-major simplified main-theme arrangement, including chord pairs",
+      "attribution": "Johann Strauss II · Nikos Kouremenos · CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credits_path": "res://third_party/music/blue-danube/ATTRIBUTION.txt",
+      "sections": [
+        {
+          "id": "blue-danube-1",
+          "name": "水面微光",
+          "bars": 5,
+          "steps": 52.0,
+          "source_bars": [
+            0,
+            4
+          ],
+          "bar_map": [
+            {
+              "source_bar": 0,
+              "source_start_tick": 0,
+              "source_end_tick": 384,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": true,
+              "start_step": 0.0,
+              "length_steps": 4.0
+            },
+            {
+              "source_bar": 1,
+              "source_start_tick": 384,
+              "source_end_tick": 1536,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 4.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 2,
+              "source_start_tick": 1536,
+              "source_end_tick": 2688,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 3,
+              "source_start_tick": 2688,
+              "source_end_tick": 3840,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 28.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 4,
+              "source_start_tick": 3840,
+              "source_end_tick": 4992,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 40.0,
+              "length_steps": 12.0
+            }
+          ]
+        },
+        {
+          "id": "blue-danube-2",
+          "name": "圆舞初起",
+          "bars": 4,
+          "steps": 48.0,
+          "source_bars": [
+            5,
+            8
+          ],
+          "bar_map": [
+            {
+              "source_bar": 5,
+              "source_start_tick": 4992,
+              "source_end_tick": 6144,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 6,
+              "source_start_tick": 6144,
+              "source_end_tick": 7296,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 12.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 7,
+              "source_start_tick": 7296,
+              "source_end_tick": 8448,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 8,
+              "source_start_tick": 8448,
+              "source_end_tick": 9600,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 36.0,
+              "length_steps": 12.0
+            }
+          ]
+        },
+        {
+          "id": "blue-danube-3",
+          "name": "波纹相随",
+          "bars": 4,
+          "steps": 48.0,
+          "source_bars": [
+            9,
+            12
+          ],
+          "bar_map": [
+            {
+              "source_bar": 9,
+              "source_start_tick": 9600,
+              "source_end_tick": 10752,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 10,
+              "source_start_tick": 10752,
+              "source_end_tick": 11904,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 12.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 11,
+              "source_start_tick": 11904,
+              "source_end_tick": 13056,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 12,
+              "source_start_tick": 13056,
+              "source_end_tick": 14208,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 36.0,
+              "length_steps": 12.0
+            }
+          ]
+        },
+        {
+          "id": "blue-danube-4",
+          "name": "河岸灯火",
+          "bars": 4,
+          "steps": 48.0,
+          "source_bars": [
+            13,
+            16
+          ],
+          "bar_map": [
+            {
+              "source_bar": 13,
+              "source_start_tick": 14208,
+              "source_end_tick": 15360,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 14,
+              "source_start_tick": 15360,
+              "source_end_tick": 16512,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 12.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 15,
+              "source_start_tick": 16512,
+              "source_end_tick": 17664,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 16,
+              "source_start_tick": 17664,
+              "source_end_tick": 18816,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 36.0,
+              "length_steps": 12.0
+            }
+          ]
+        },
+        {
+          "id": "blue-danube-5",
+          "name": "流水回旋",
+          "bars": 4,
+          "steps": 48.0,
+          "source_bars": [
+            17,
+            20
+          ],
+          "bar_map": [
+            {
+              "source_bar": 17,
+              "source_start_tick": 18816,
+              "source_end_tick": 19968,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 18,
+              "source_start_tick": 19968,
+              "source_end_tick": 21120,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 12.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 19,
+              "source_start_tick": 21120,
+              "source_end_tick": 22272,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 12.0
+            },
+            {
+              "source_bar": 20,
+              "source_start_tick": 22272,
+              "source_end_tick": 23424,
+              "meter": [
+                3,
+                4
+              ],
+              "pickup": false,
+              "start_step": 36.0,
+              "length_steps": 12.0
+            }
+          ]
+        }
+      ],
+      "theme_id": "blue-danube"
+    },
+    {
+      "id": "the-swan",
+      "name": "天鹅",
+      "status": "playable_prototype",
+      "bpm": 70,
+      "key": "G major",
+      "target": 900,
+      "meter": [
+        6,
+        4
+      ],
+      "steps_per_beat": 4,
+      "pulse_steps": 4,
+      "score_provider": "MusicScore",
+      "score_file": "res://content/scores/the-swan.json",
+      "description": "Complete Acc. 1 concert-pitch voice; source measures 2–11, omitting only the introductory silent melody bar",
+      "attribution": "Camille Saint-Saëns · Paul De Bra · CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credits_path": "res://third_party/music/the-swan/ATTRIBUTION.txt",
+      "sections": [
+        {
+          "id": "the-swan-1",
+          "name": "浮光初现",
+          "bars": 2,
+          "steps": 48.0,
+          "source_bars": [
+            2,
+            3
+          ],
+          "bar_map": [
+            {
+              "source_bar": 2,
+              "source_start_tick": 2880,
+              "source_end_tick": 5760,
+              "meter": [
+                6,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 24.0
+            },
+            {
+              "source_bar": 3,
+              "source_start_tick": 5760,
+              "source_end_tick": 8640,
+              "meter": [
+                6,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 24.0
+            }
+          ]
+        },
+        {
+          "id": "the-swan-2",
+          "name": "轻漾湖心",
+          "bars": 2,
+          "steps": 48.0,
+          "source_bars": [
+            4,
+            5
+          ],
+          "bar_map": [
+            {
+              "source_bar": 4,
+              "source_start_tick": 8640,
+              "source_end_tick": 11520,
+              "meter": [
+                6,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 24.0
+            },
+            {
+              "source_bar": 5,
+              "source_start_tick": 11520,
+              "source_end_tick": 14400,
+              "meter": [
+                6,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 24.0
+            }
+          ]
+        },
+        {
+          "id": "the-swan-3",
+          "name": "羽影流转",
+          "bars": 2,
+          "steps": 48.0,
+          "source_bars": [
+            6,
+            7
+          ],
+          "bar_map": [
+            {
+              "source_bar": 6,
+              "source_start_tick": 14400,
+              "source_end_tick": 17280,
+              "meter": [
+                6,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 24.0
+            },
+            {
+              "source_bar": 7,
+              "source_start_tick": 17280,
+              "source_end_tick": 20160,
+              "meter": [
+                6,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 24.0
+            }
+          ]
+        },
+        {
+          "id": "the-swan-4",
+          "name": "水天相接",
+          "bars": 2,
+          "steps": 48.0,
+          "source_bars": [
+            8,
+            9
+          ],
+          "bar_map": [
+            {
+              "source_bar": 8,
+              "source_start_tick": 20160,
+              "source_end_tick": 23040,
+              "meter": [
+                6,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 24.0
+            },
+            {
+              "source_bar": 9,
+              "source_start_tick": 23040,
+              "source_end_tick": 25920,
+              "meter": [
+                6,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 24.0
+            }
+          ]
+        },
+        {
+          "id": "the-swan-5",
+          "name": "静水回声",
+          "bars": 2,
+          "steps": 48.0,
+          "source_bars": [
+            10,
+            11
+          ],
+          "bar_map": [
+            {
+              "source_bar": 10,
+              "source_start_tick": 25920,
+              "source_end_tick": 28800,
+              "meter": [
+                6,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 24.0
+            },
+            {
+              "source_bar": 11,
+              "source_start_tick": 28800,
+              "source_end_tick": 31680,
+              "meter": [
+                6,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 24.0
+            }
+          ]
+        }
+      ],
+      "theme_id": "the-swan"
+    },
+    {
+      "id": "sugar-plum",
+      "name": "糖梅仙子之舞",
+      "status": "playable_prototype",
+      "bpm": 80,
+      "key": "E minor",
+      "target": 900,
+      "meter": [
+        2,
+        4
+      ],
+      "steps_per_beat": 4,
+      "pulse_steps": 4,
+      "score_provider": "MusicScore",
+      "score_file": "res://content/scores/sugar-plum.json",
+      "description": "Complete notated right-hand celesta staff, source bars 5–24; all chord tones and rests retained. Concert rendering uses written piano-option pitches, without the celesta octave transposition. Accompaniment pitch pools are taken from those actual right-hand sonorities, not a claimed transcription of the orchestral bass.",
+      "attribution": "Pyotr Ilyich Tchaikovsky · Historical score: P. I. Tchaikovsky / D. Rahter; new manual transcription: Rainy Night Records / Codex · CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credits_path": "res://third_party/music/sugar-plum/ATTRIBUTION.txt",
+      "sections": [
+        {
+          "id": "sugar-plum-1",
+          "name": "糖晶闪烁",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            5,
+            8
+          ],
+          "bar_map": [
+            {
+              "source_bar": 5,
+              "source_start_tick": 7680,
+              "source_end_tick": 9600,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 6,
+              "source_start_tick": 9600,
+              "source_end_tick": 11520,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 7,
+              "source_start_tick": 11520,
+              "source_end_tick": 13440,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 8,
+              "source_start_tick": 13440,
+              "source_end_tick": 15360,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        },
+        {
+          "id": "sugar-plum-2",
+          "name": "轻盈足尖",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            9,
+            12
+          ],
+          "bar_map": [
+            {
+              "source_bar": 9,
+              "source_start_tick": 15360,
+              "source_end_tick": 17280,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 10,
+              "source_start_tick": 17280,
+              "source_end_tick": 19200,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 11,
+              "source_start_tick": 19200,
+              "source_end_tick": 21120,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 12,
+              "source_start_tick": 21120,
+              "source_end_tick": 23040,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        },
+        {
+          "id": "sugar-plum-3",
+          "name": "魔法回声",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            13,
+            16
+          ],
+          "bar_map": [
+            {
+              "source_bar": 13,
+              "source_start_tick": 23040,
+              "source_end_tick": 24960,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 14,
+              "source_start_tick": 24960,
+              "source_end_tick": 26880,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 15,
+              "source_start_tick": 26880,
+              "source_end_tick": 28800,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 16,
+              "source_start_tick": 28800,
+              "source_end_tick": 30720,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        },
+        {
+          "id": "sugar-plum-4",
+          "name": "暗香流转",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            17,
+            20
+          ],
+          "bar_map": [
+            {
+              "source_bar": 17,
+              "source_start_tick": 30720,
+              "source_end_tick": 32640,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 18,
+              "source_start_tick": 32640,
+              "source_end_tick": 34560,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 19,
+              "source_start_tick": 34560,
+              "source_end_tick": 36480,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 20,
+              "source_start_tick": 36480,
+              "source_end_tick": 38400,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        },
+        {
+          "id": "sugar-plum-5",
+          "name": "舞步留白",
+          "bars": 4,
+          "steps": 32.0,
+          "source_bars": [
+            21,
+            24
+          ],
+          "bar_map": [
+            {
+              "source_bar": 21,
+              "source_start_tick": 38400,
+              "source_end_tick": 40320,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 0.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 22,
+              "source_start_tick": 40320,
+              "source_end_tick": 42240,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 8.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 23,
+              "source_start_tick": 42240,
+              "source_end_tick": 44160,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 16.0,
+              "length_steps": 8.0
+            },
+            {
+              "source_bar": 24,
+              "source_start_tick": 44160,
+              "source_end_tick": 46080,
+              "meter": [
+                2,
+                4
+              ],
+              "pickup": false,
+              "start_step": 24.0,
+              "length_steps": 8.0
+            }
+          ]
+        }
+      ],
+      "theme_id": "sugar-plum"
+    }
+  ]
+}

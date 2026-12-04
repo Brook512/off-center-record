@@ -1,0 +1,12 @@
+{
+  "slug": "the-swan",
+  "asset": "cover",
+  "mode": "builtin-image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a23b91-99df-75d1-b806-0a55e2ce62ec\\exec-0021c005-725d-40ee-85c7-e4b1f255a0d0.png",
+  "height": 1254,
+  "width": 1254,
+  "bytes": 2736500,
+  "upscaled": false,
+  "reference": "../canon-in-d/cover.png",
+  "visual_review": "passed: single anatomically coherent swan, paper feathers, mist rose and grey-green palette, no typography"
+}

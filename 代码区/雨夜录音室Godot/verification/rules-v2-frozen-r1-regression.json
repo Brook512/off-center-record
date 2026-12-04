@@ -1,0 +1,2153 @@
+{
+	"actual_music_oracles": [
+		{
+			"actual": {
+				"active_count": 1,
+				"coverage_ratio": 0.925000134855509,
+				"non_drum_duration": 59.2,
+				"offpulse_ratio": 0.0,
+				"onset_density": 1.0,
+				"pulse_count": 16.0,
+				"sustain_ratio": 1.0
+			},
+			"fixture": {
+				"coverage": 0.925,
+				"density": 1.0,
+				"off": 0.0,
+				"part": 1,
+				"pass": [
+					false,
+					false,
+					true
+				],
+				"patterns": [
+					-1,
+					0,
+					-1
+				],
+				"pulse": 16.0,
+				"song": "canon-in-d",
+				"sustain": 1.0
+			}
+		},
+		{
+			"actual": {
+				"active_count": 1,
+				"coverage_ratio": 0.443749956786633,
+				"non_drum_duration": 28.4,
+				"offpulse_ratio": 0.333333333333333,
+				"onset_density": 0.75,
+				"pulse_count": 16.0,
+				"sustain_ratio": 0.422535211267606
+			},
+			"fixture": {
+				"coverage": 0.44375,
+				"density": 0.75,
+				"off": 0.333333333333333,
+				"part": 1,
+				"pass": [
+					true,
+					false,
+					false
+				],
+				"patterns": [
+					-1,
+					3,
+					-1
+				],
+				"pulse": 16.0,
+				"song": "canon-in-d",
+				"sustain": 0.422535211267606
+			}
+		},
+		{
+			"actual": {
+				"active_count": 2,
+				"coverage_ratio": 0.649999842047691,
+				"non_drum_duration": 21.6,
+				"offpulse_ratio": 0.666666666666667,
+				"onset_density": 3.0,
+				"pulse_count": 16.0,
+				"sustain_ratio": 0.0
+			},
+			"fixture": {
+				"coverage": 0.65,
+				"density": 3.0,
+				"off": 0.666666666666667,
+				"part": 1,
+				"pass": [
+					false,
+					false,
+					false
+				],
+				"patterns": [
+					0,
+					2,
+					-1
+				],
+				"pulse": 16.0,
+				"song": "canon-in-d",
+				"sustain": 0.0
+			}
+		},
+		{
+			"actual": {
+				"active_count": 3,
+				"coverage_ratio": 0.868750236928463,
+				"non_drum_duration": 108.8,
+				"offpulse_ratio": 0.555555555555556,
+				"onset_density": 6.75,
+				"pulse_count": 16.0,
+				"sustain_ratio": 0.0
+			},
+			"fixture": {
+				"coverage": 0.86875,
+				"density": 6.75,
+				"off": 0.555555555555556,
+				"part": 1,
+				"pass": [
+					false,
+					false,
+					false
+				],
+				"patterns": [
+					1,
+					1,
+					1
+				],
+				"pulse": 16.0,
+				"song": "canon-in-d",
+				"sustain": 0.0
+			}
+		},
+		{
+			"actual": {
+				"active_count": 2,
+				"coverage_ratio": 0.485000014305115,
+				"non_drum_duration": 65.0,
+				"offpulse_ratio": 0.666666666666667,
+				"onset_density": 1.5,
+				"pulse_count": 8.0,
+				"sustain_ratio": 0.876923076923077
+			},
+			"fixture": {
+				"coverage": 0.485,
+				"density": 1.5,
+				"off": 0.666666666666667,
+				"part": 5,
+				"pass": [
+					false,
+					true,
+					false
+				],
+				"patterns": [
+					-1,
+					3,
+					0
+				],
+				"pulse": 8.0,
+				"song": "sugar-plum",
+				"sustain": 0.876923076923077
+			}
+		},
+		{
+			"actual": {
+				"active_count": 2,
+				"coverage_ratio": 0.649999842047691,
+				"non_drum_duration": 21.6,
+				"offpulse_ratio": 0.666666666666667,
+				"onset_density": 3.0,
+				"pulse_count": 16.0,
+				"sustain_ratio": 0.0
+			},
+			"fixture": {
+				"combo": [
+					0.0,
+					2.0,
+					-1.0
+				],
+				"expected": {
+					"groove": true,
+					"space": false,
+					"sustain": false
+				},
+				"metrics": {
+					"active": 2.0,
+					"coverage": 0.65,
+					"density": 3.0,
+					"offpulse": 0.666666666666667,
+					"sustain": 0.0,
+					"tonal_voices": 1.0
+				},
+				"part": 2.0,
+				"song": "canon-in-d"
+			},
+			"source": "independent raw-JSON curve audit"
+		},
+		{
+			"actual": {
+				"active_count": 1,
+				"coverage_ratio": 0.925000134855509,
+				"non_drum_duration": 59.2,
+				"offpulse_ratio": 0.0,
+				"onset_density": 1.0,
+				"pulse_count": 16.0,
+				"sustain_ratio": 1.0
+			},
+			"fixture": {
+				"combo": [
+					-1.0,
+					0.0,
+					-1.0
+				],
+				"expected": {
+					"groove": false,
+					"space": false,
+					"sustain": false
+				},
+				"metrics": {
+					"active": 1.0,
+					"coverage": 0.925,
+					"density": 1.0,
+					"offpulse": 0.0,
+					"sustain": 1.0,
+					"tonal_voices": 1.0
+				},
+				"part": 2.0,
+				"song": "canon-in-d"
+			},
+			"source": "independent raw-JSON curve audit"
+		},
+		{
+			"actual": {
+				"active_count": 2,
+				"coverage_ratio": 0.925000134855509,
+				"non_drum_duration": 59.2,
+				"offpulse_ratio": 0.0588235294117647,
+				"onset_density": 2.125,
+				"pulse_count": 16.0,
+				"sustain_ratio": 1.0
+			},
+			"fixture": {
+				"combo": [
+					2.0,
+					0.0,
+					-1.0
+				],
+				"expected": {
+					"groove": false,
+					"space": false,
+					"sustain": true
+				},
+				"metrics": {
+					"active": 2.0,
+					"coverage": 0.925,
+					"density": 2.125,
+					"offpulse": 0.0588235294117647,
+					"sustain": 1.0,
+					"tonal_voices": 1.0
+				},
+				"part": 2.0,
+				"song": "canon-in-d"
+			},
+			"source": "independent raw-JSON curve audit"
+		},
+		{
+			"actual": {
+				"active_count": 2,
+				"coverage_ratio": 0.646874956786633,
+				"non_drum_duration": 28.4,
+				"offpulse_ratio": 0.2,
+				"onset_density": 1.875,
+				"pulse_count": 16.0,
+				"sustain_ratio": 0.422535211267606
+			},
+			"fixture": {
+				"combo": [
+					2.0,
+					3.0,
+					-1.0
+				],
+				"expected": {
+					"groove": false,
+					"space": true,
+					"sustain": false
+				},
+				"metrics": {
+					"active": 2.0,
+					"coverage": 0.646875,
+					"density": 1.875,
+					"offpulse": 0.2,
+					"sustain": 0.422535211267606,
+					"tonal_voices": 1.0
+				},
+				"part": 2.0,
+				"song": "canon-in-d"
+			},
+			"source": "independent raw-JSON curve audit"
+		},
+		{
+			"actual": {
+				"active_count": 2,
+				"coverage_ratio": 0.649999842047691,
+				"non_drum_duration": 21.6,
+				"offpulse_ratio": 0.666666666666667,
+				"onset_density": 3.0,
+				"pulse_count": 16.0,
+				"sustain_ratio": 0.0
+			},
+			"fixture": {
+				"combo": [
+					0.0,
+					2.0,
+					-1.0
+				],
+				"expected": {
+					"groove": true,
+					"space": false,
+					"sustain": false
+				},
+				"metrics": {
+					"active": 2.0,
+					"coverage": 0.65,
+					"density": 3.0,
+					"offpulse": 0.666666666666667,
+					"sustain": 0.0,
+					"tonal_voices": 1.0
+				},
+				"part": 4.0,
+				"song": "canon-in-d"
+			},
+			"source": "independent raw-JSON curve audit"
+		},
+		{
+			"actual": {
+				"active_count": 1,
+				"coverage_ratio": 0.925000134855509,
+				"non_drum_duration": 59.2,
+				"offpulse_ratio": 0.0,
+				"onset_density": 1.0,
+				"pulse_count": 16.0,
+				"sustain_ratio": 1.0
+			},
+			"fixture": {
+				"combo": [
+					-1.0,
+					0.0,
+					-1.0
+				],
+				"expected": {
+					"groove": false,
+					"space": false,
+					"sustain": false
+				},
+				"metrics": {
+					"active": 1.0,
+					"coverage": 0.925,
+					"density": 1.0,
+					"offpulse": 0.0,
+					"sustain": 1.0,
+					"tonal_voices": 1.0
+				},
+				"part": 4.0,
+				"song": "canon-in-d"
+			},
+			"source": "independent raw-JSON curve audit"
+		},
+		{
+			"actual": {
+				"active_count": 2,
+				"coverage_ratio": 0.925000134855509,
+				"non_drum_duration": 59.2,
+				"offpulse_ratio": 0.0588235294117647,
+				"onset_density": 2.125,
+				"pulse_count": 16.0,
+				"sustain_ratio": 1.0
+			},
+			"fixture": {
+				"combo": [
+					2.0,
+					0.0,
+					-1.0
+				],
+				"expected": {
+					"groove": false,
+					"space": false,
+					"sustain": true
+				},
+				"metrics": {
+					"active": 2.0,
+					"coverage": 0.925,
+					"density": 2.125,
+					"offpulse": 0.0588235294117647,
+					"sustain": 1.0,
+					"tonal_voices": 1.0
+				},
+				"part": 4.0,
+				"song": "canon-in-d"
+			},
+			"source": "independent raw-JSON curve audit"
+		},
+		{
+			"actual": {
+				"active_count": 2,
+				"coverage_ratio": 0.646874956786633,
+				"non_drum_duration": 28.4,
+				"offpulse_ratio": 0.2,
+				"onset_density": 1.875,
+				"pulse_count": 16.0,
+				"sustain_ratio": 0.422535211267606
+			},
+			"fixture": {
+				"combo": [
+					2.0,
+					3.0,
+					-1.0
+				],
+				"expected": {
+					"groove": false,
+					"space": true,
+					"sustain": false
+				},
+				"metrics": {
+					"active": 2.0,
+					"coverage": 0.646875,
+					"density": 1.875,
+					"offpulse": 0.2,
+					"sustain": 0.422535211267606,
+					"tonal_voices": 1.0
+				},
+				"part": 4.0,
+				"song": "canon-in-d"
+			},
+			"source": "independent raw-JSON curve audit"
+		},
+		{
+			"actual": {
+				"active_count": 2,
+				"coverage_ratio": 0.780000013609727,
+				"non_drum_duration": 9.12,
+				"offpulse_ratio": 0.5,
+				"onset_density": 2.0,
+				"pulse_count": 12.0,
+				"sustain_ratio": 0.0
+			},
+			"fixture": {
+				"combo": [
+					0.0,
+					2.0,
+					-1.0
+				],
+				"expected": {
+					"groove": false,
+					"space": true,
+					"sustain": false
+				},
+				"metrics": {
+					"active": 2.0,
+					"coverage": 0.78,
+					"density": 2.0,
+					"offpulse": 0.5,
+					"sustain": 0.0,
+					"tonal_voices": 1.0
+				},
+				"part": 2.0,
+				"song": "fur-elise"
+			},
+			"source": "independent raw-JSON curve audit"
+		},
+		{
+			"actual": {
+				"active_count": 2,
+				"coverage_ratio": 0.899999916553497,
+				"non_drum_duration": 21.6,
+				"offpulse_ratio": 0.2,
+				"onset_density": 1.66666666666667,
+				"pulse_count": 12.0,
+				"sustain_ratio": 1.0
+			},
+			"fixture": {
+				"combo": [
+					2.0,
+					0.0,
+					-1.0
+				],
+				"expected": {
+					"groove": false,
+					"space": false,
+					"sustain": true
+				},
+				"metrics": {
+					"active": 2.0,
+					"coverage": 0.9,
+					"density": 1.66666666666667,
+					"offpulse": 0.2,
+					"sustain": 1.0,
+					"tonal_voices": 1.0
+				},
+				"part": 2.0,
+				"song": "fur-elise"
+			},
+			"source": "independent raw-JSON curve audit"
+		},
+		{
+			"actual": {
+				"active_count": 2,
+				"coverage_ratio": 0.730000038941701,
+				"non_drum_duration": 12.0,
+				"offpulse_ratio": 0.875,
+				"onset_density": 2.66666666666667,
+				"pulse_count": 12.0,
+				"sustain_ratio": 0.0
+			},
+			"fixture": {
+				"combo": [
+					2.0,
+					3.0,
+					-1.0
+				],
+				"expected": {
+					"groove": true,
+					"space": false,
+					"sustain": false
+				},
+				"metrics": {
+					"active": 2.0,
+					"coverage": 0.73,
+					"density": 2.66666666666667,
+					"offpulse": 0.875,
+					"sustain": 0.0,
+					"tonal_voices": 1.0
+				},
+				"part": 2.0,
+				"song": "fur-elise"
+			},
+			"source": "independent raw-JSON curve audit"
+		},
+		{
+			"actual": {
+				"active_count": 2,
+				"coverage_ratio": 0.485000014305115,
+				"non_drum_duration": 65.0,
+				"offpulse_ratio": 0.666666666666667,
+				"onset_density": 1.5,
+				"pulse_count": 8.0,
+				"sustain_ratio": 0.876923076923077
+			},
+			"fixture": {
+				"combo": [
+					-1.0,
+					3.0,
+					0.0
+				],
+				"expected": {
+					"groove": true,
+					"space": false,
+					"sustain": false
+				},
+				"metrics": {
+					"active": 2.0,
+					"coverage": 0.485,
+					"density": 1.5,
+					"offpulse": 0.666666666666667,
+					"sustain": 0.876923076923077,
+					"tonal_voices": 2.0
+				},
+				"part": 5.0,
+				"song": "sugar-plum"
+			},
+			"source": "independent raw-JSON curve audit"
+		}
+	],
+	"cases": [
+		{
+			"coins": 32,
+			"commission": "space",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "rain-night-walk",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "space",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "rain-night-walk",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "space",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "rain-night-walk",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "groove",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "rain-night-walk",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "groove",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 3,
+			"song": "rain-night-walk",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "groove",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "rain-night-walk",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "sustain",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "rain-night-walk",
+			"total": 0
+		},
+		{
+			"coins": 10,
+			"commission": "sustain",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "rain-night-walk",
+			"total": 0
+		},
+		{
+			"coins": 24,
+			"commission": "sustain",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "rain-night-walk",
+			"total": 0
+		},
+		{
+			"coins": 32,
+			"commission": "space",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "canon-in-d",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "space",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "canon-in-d",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "space",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "canon-in-d",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "groove",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "canon-in-d",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "groove",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 3,
+			"song": "canon-in-d",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "groove",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "canon-in-d",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "sustain",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "canon-in-d",
+			"total": 0
+		},
+		{
+			"coins": 10,
+			"commission": "sustain",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "canon-in-d",
+			"total": 0
+		},
+		{
+			"coins": 24,
+			"commission": "sustain",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "canon-in-d",
+			"total": 0
+		},
+		{
+			"coins": 32,
+			"commission": "space",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "fur-elise",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "space",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "fur-elise",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "space",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "fur-elise",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "groove",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "fur-elise",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "groove",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				1,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "fur-elise",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "groove",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "fur-elise",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "sustain",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "fur-elise",
+			"total": 0
+		},
+		{
+			"coins": 10,
+			"commission": "sustain",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "fur-elise",
+			"total": 0
+		},
+		{
+			"coins": 24,
+			"commission": "sustain",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "fur-elise",
+			"total": 0
+		},
+		{
+			"coins": 32,
+			"commission": "space",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "turkish-march",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "space",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "turkish-march",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "space",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "turkish-march",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "groove",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "turkish-march",
+			"total": 0
+		},
+		{
+			"coins": 10,
+			"commission": "groove",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				1,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "turkish-march",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "groove",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "turkish-march",
+			"total": 0
+		},
+		{
+			"coins": 32,
+			"commission": "sustain",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "turkish-march",
+			"total": 0
+		},
+		{
+			"coins": 10,
+			"commission": "sustain",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "turkish-march",
+			"total": 0
+		},
+		{
+			"coins": 24,
+			"commission": "sustain",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "turkish-march",
+			"total": 0
+		},
+		{
+			"coins": 32,
+			"commission": "space",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "clair-de-lune",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "space",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "clair-de-lune",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "space",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "clair-de-lune",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "groove",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "clair-de-lune",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "groove",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				1,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "clair-de-lune",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "groove",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "clair-de-lune",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "sustain",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "clair-de-lune",
+			"total": 0
+		},
+		{
+			"coins": 10,
+			"commission": "sustain",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "clair-de-lune",
+			"total": 0
+		},
+		{
+			"coins": 24,
+			"commission": "sustain",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "clair-de-lune",
+			"total": 0
+		},
+		{
+			"coins": 32,
+			"commission": "space",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "the-entertainer",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "space",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "the-entertainer",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "space",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "the-entertainer",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "groove",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "the-entertainer",
+			"total": 0
+		},
+		{
+			"coins": 10,
+			"commission": "groove",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				1,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "the-entertainer",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "groove",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "the-entertainer",
+			"total": 0
+		},
+		{
+			"coins": 32,
+			"commission": "sustain",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "the-entertainer",
+			"total": 0
+		},
+		{
+			"coins": 10,
+			"commission": "sustain",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "the-entertainer",
+			"total": 0
+		},
+		{
+			"coins": 24,
+			"commission": "sustain",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "the-entertainer",
+			"total": 0
+		},
+		{
+			"coins": 32,
+			"commission": "space",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "nocturne-op9-2",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "space",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "nocturne-op9-2",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "space",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "nocturne-op9-2",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "groove",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				1
+			],
+			"slots": 2,
+			"song": "nocturne-op9-2",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "groove",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				1,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "nocturne-op9-2",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "groove",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				1
+			],
+			"slots": 2,
+			"song": "nocturne-op9-2",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "sustain",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "nocturne-op9-2",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "sustain",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "nocturne-op9-2",
+			"total": 0
+		},
+		{
+			"coins": 24,
+			"commission": "sustain",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "nocturne-op9-2",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "space",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "spring",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "space",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "spring",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "space",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "spring",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "groove",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				1
+			],
+			"slots": 2,
+			"song": "spring",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "groove",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				1,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "spring",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "groove",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				1
+			],
+			"slots": 2,
+			"song": "spring",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "sustain",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "spring",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "sustain",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "spring",
+			"total": 0
+		},
+		{
+			"coins": 24,
+			"commission": "sustain",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "spring",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "space",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "blue-danube",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "space",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "blue-danube",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "space",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "blue-danube",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "groove",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "blue-danube",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "groove",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				1,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "blue-danube",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "groove",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "blue-danube",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "sustain",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "blue-danube",
+			"total": 0
+		},
+		{
+			"coins": 10,
+			"commission": "sustain",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "blue-danube",
+			"total": 0
+		},
+		{
+			"coins": 24,
+			"commission": "sustain",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "blue-danube",
+			"total": 0
+		},
+		{
+			"coins": 32,
+			"commission": "space",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "the-swan",
+			"total": 0
+		},
+		{
+			"coins": 10,
+			"commission": "space",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "the-swan",
+			"total": 0
+		},
+		{
+			"coins": 24,
+			"commission": "space",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "the-swan",
+			"total": 0
+		},
+		{
+			"coins": 32,
+			"commission": "groove",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				1
+			],
+			"slots": 2,
+			"song": "the-swan",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "groove",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				1,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "the-swan",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "groove",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				1
+			],
+			"slots": 2,
+			"song": "the-swan",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "sustain",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "the-swan",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "sustain",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "the-swan",
+			"total": 0
+		},
+		{
+			"coins": 24,
+			"commission": "sustain",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				1,
+				0
+			],
+			"slots": 2,
+			"song": "the-swan",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "space",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "sugar-plum",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "space",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "sugar-plum",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "space",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				1,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "sugar-plum",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "groove",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				1
+			],
+			"slots": 2,
+			"song": "sugar-plum",
+			"total": 1
+		},
+		{
+			"coins": 10,
+			"commission": "groove",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				1,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "sugar-plum",
+			"total": 1
+		},
+		{
+			"coins": 24,
+			"commission": "groove",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				1
+			],
+			"slots": 2,
+			"song": "sugar-plum",
+			"total": 1
+		},
+		{
+			"coins": 32,
+			"commission": "sustain",
+			"events": 19,
+			"route": "save",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "sugar-plum",
+			"total": 0
+		},
+		{
+			"coins": 10,
+			"commission": "sustain",
+			"events": 21,
+			"route": "expand",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 3,
+			"song": "sugar-plum",
+			"total": 0
+		},
+		{
+			"coins": 24,
+			"commission": "sustain",
+			"events": 19,
+			"route": "focus",
+			"scores": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"slots": 2,
+			"song": "sugar-plum",
+			"total": 0
+		}
+	],
+	"elapsed_ms": 13887,
+	"failed": 0,
+	"failures": [],
+	"passed": 12971,
+	"scope": "Independent source-level curve/deck-focus/rule/economy/save/archive verification; no UI, packaged-build, audio or human listening claim"
+}

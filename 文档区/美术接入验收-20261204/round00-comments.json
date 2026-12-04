@@ -1,0 +1,149 @@
+{
+  "schema": "rainy-night/visual-qa-round/v1",
+  "round": "00-interim",
+  "reviewer": "dedicated AI QA",
+  "status": "INTERIM_FAIL_NOT_FINAL",
+  "github_gate": "CLOSED",
+  "screenshot": "代码区/雨夜录音室Godot/verification/studio-1920x1080.png",
+  "screenshot_sha256": "5bc871b1f7c25f97e0445d9c5c6b54c443a971f37043867879b5f61a5d5b7259",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "reference": [
+    "资源区/美术/Godot完整UI-v1-20261204/03-studio-two-tracks-v2.png",
+    "资源区/美术/Godot完整UI-v1-20261204/04-studio-three-tracks-v3.png"
+  ],
+  "scope_notes": [
+    "This is --studio demo fixture, not initial two-track state. Do not fail on 3/3, unlocked keys, only two unused cards, or free score target.",
+    "Background is intentionally old draft for this interim capture and is excluded from current visual verdict.",
+    "Static screenshot cannot establish hover/press/audio sync/pause or animations. Those remain PENDING."
+  ],
+  "positive_observations": [
+    "独立机架/设备、屏框、录音机和卡牌已形成物件体系，比旧默认按钮覆盖设备的状态明显接近参考。",
+    "中心谱面仍是主视觉，卡牌未盖住谱线；左右功能分区可辨。",
+    "播放/设置主按钮图标足够清楚，运行时文字与数字独立。"
+  ],
+  "issues": [
+    {
+      "id": "R00-01",
+      "severity": "P1",
+      "rect": [
+        489,
+        98,
+        356,
+        29
+      ],
+      "finding": "五个完整乐段名挤在一条细字线上，互相连读；与参考的五个清楚灯位不一致。",
+      "fix": "隐藏常驻全段标题，只保留五个状态灯+当前段计数；完整段名移到对应灯的tooltip/选中详情。",
+      "evidence": "visual+code",
+      "status": "OPEN"
+    },
+    {
+      "id": "R00-02",
+      "severity": "P1",
+      "rect": [
+        1505,
+        402,
+        50,
+        300
+      ],
+      "finding": "撤回按钮本体40×40，内部图标约23px，缩在框右侧；参考与规范要求图形约32px并给52px热区。",
+      "fix": "撤回至少52×52命中区、32px可见图形；同步检查接尾按钮（当前42×42）并扩至52px。保持不盖音符。",
+      "evidence": "visual+code",
+      "status": "OPEN"
+    },
+    {
+      "id": "R00-03",
+      "severity": "P1",
+      "rect": [
+        1658,
+        861,
+        188,
+        195
+      ],
+      "finding": "右侧弃牌计数为0仍画出三张封套，空堆被表现为满堆；左右堆也缺少清楚的取/弃方向差异。",
+      "fix": "数量为0时显示空托盘与0；非空才画层叠。为抽/弃加入清楚且独立的方向小图形或轮廓。",
+      "evidence": "visual+code",
+      "status": "OPEN"
+    },
+    {
+      "id": "R00-04",
+      "severity": "P2",
+      "rect": [
+        1597,
+        654,
+        291,
+        151
+      ],
+      "finding": "延迟/混响纸签盖住了踏板的旋钮下半部，破坏可见的设备结构。",
+      "fix": "把名称移到旋钮与LED之间的真实空白或踏板下方独立短签；保留旋钮、LED、脚踏帽无遮挡。别直接在被盖部位再画一份旋钮。",
+      "evidence": "visual",
+      "status": "OPEN"
+    },
+    {
+      "id": "R00-05",
+      "severity": "P2",
+      "rect": [
+        760,
+        850,
+        385,
+        216
+      ],
+      "finding": "卡牌底边到1063，距离底边只有17px；标题几乎贴住纸签上缘，四字标题两侧留白不足。代码五牌总宽954px，也略超规范920px。",
+      "fix": "常态手牌收进约y830–1030，适度缩到约160–170×190–200，标题在纸签内留垂直和水平边距；五牌与悬浮态再拍复验。",
+      "evidence": "visual+code",
+      "status": "OPEN"
+    },
+    {
+      "id": "R00-06",
+      "severity": "P2",
+      "rect": [
+        573,
+        184,
+        777,
+        43
+      ],
+      "finding": "01–04小节标题压在显示器顶沿金属内框，像贴在边框上，未自然落入屏幕内容区。",
+      "fix": "向下移约16–20px，保持标题与谱线首行之间的独立间隔，不减有效谱面高度。",
+      "evidence": "visual",
+      "status": "OPEN"
+    },
+    {
+      "id": "R00-07",
+      "severity": "P2",
+      "rect": [
+        322,
+        304,
+        74,
+        427
+      ],
+      "finding": "三件已接入设备的插孔均为空；参考里线缆明确连接机架与谱面，当前连接关系只靠角落小音符。",
+      "fix": "已接入声部补实际插孔出线并在后层接入汇流排/屏框接线区；待接入与未拥有保持不同状态。线可用曲线材质，但不能从旋钮/实壳穿出。",
+      "evidence": "visual",
+      "status": "OPEN"
+    },
+    {
+      "id": "R00-08",
+      "severity": "P2",
+      "rect": [
+        1597,
+        171,
+        118,
+        117
+      ],
+      "finding": "自由录音的0/900被压在小圆章中；这块形状适合0/4合同印章，不适合多位分数。",
+      "fix": "mode适配：合同保留章形，旧/自由计分使用宽数字牌；不要为了统一贴图改变真实分数含义。",
+      "evidence": "visual",
+      "status": "OPEN"
+    }
+  ],
+  "pending": [
+    "initial 5-card hand",
+    "three-track main/tail fixture",
+    "11-theme final environments",
+    "actual native-source assembly",
+    "all motion and input states"
+  ],
+  "acceptance": "No item is marked final PASS in this interim round."
+}

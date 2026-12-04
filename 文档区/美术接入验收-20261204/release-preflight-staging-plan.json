@@ -1,0 +1,60 @@
+{
+  "status": "preflight_complete_visual_gate_still_pending",
+  "owned_modified_files": [
+    "README.md",
+    "代码区/雨夜录音室Godot/README.md",
+    "代码区/雨夜录音室Godot/PLAYTEST.txt",
+    "代码区/雨夜录音室Godot/tools/export_audit.gd"
+  ],
+  "recommended_scopes": [
+    "README.md",
+    "代码区/README.md",
+    "代码区/雨夜录音室Godot",
+    "代码区/雨夜像素录音室",
+    "文档区/UI美术升级-20261204",
+    "文档区/歌曲动态场景评审-20261204",
+    "文档区/美术接入验收-20261204",
+    "文档区/发行计划",
+    "文档区/雨夜像素录音室-试玩与实现.md",
+    "资源区/美术/Godot完整UI-v1-20261204",
+    "资源区/美术/Godot独立UI素材-v1-20261204",
+    "资源区/美术/Godot接入补充-v1-20261204",
+    "资源区/美术/歌曲动态场景-v1-20261204",
+    "资源区/美术/经典唱片十套-v1",
+    "资源区/音乐/经典曲库-v1"
+  ],
+  "explicit_exclusions": [
+    "代码区/雨夜录音室Godot/.godot/**",
+    "代码区/雨夜录音室Godot/builds/**",
+    "代码区/雨夜录音室Godot/verification/** (add only final evidence and referenced test-summary records separately)",
+    "代码区/雨夜录音室Godot/tools/integrate_studio_art.py (one-off non-idempotent source rewrite)",
+    "代码区/雨夜录音室Godot/third_party/ggt-source-cache/**",
+    "代码区/雨夜录音室Godot/third_party/framework-validation/**",
+    "代码区/雨夜像素录音室/.git/**",
+    "代码区/雨夜像素录音室/.openai/**",
+    "代码区/雨夜像素录音室/output/**",
+    "output/**",
+    "资源区/美术/Godot独立UI素材-v1-20261204.zip",
+    "资源区/美术/经典唱片十套-v1.zip"
+  ],
+  "preserve_but_do_not_stage_unrelated": [
+    "代码区/ThreeJS唱机",
+    "代码区/双主题Godot",
+    "代码区/木壳唱机",
+    "资源区/模型",
+    "earlier unrelated concept exploration folders"
+  ],
+  "notes": [
+    "No staging, commit, push, build, GUI launch or runtime art modification performed.",
+    "Do not remove original generated art or duplicate source assets to reduce size. Git deduplicates byte-identical files.",
+    "Godot .import settings and .uid files should be tracked when not ignored; .godot cache should not.",
+    "Keep third_party/music source.zip/midi.zip and licenses as required music attribution source. Existing root .gitattributes routes all ZIPs through Git LFS; check LFS availability before push.",
+    "Web folder has nested .git metadata but parent repository already tracks its contents. Stage explicit actual paths and verify no new 160000 gitlink is staged.",
+    "Final source and package evidence must match final runtime digest. Do not rename failed round01 findings to passed."
+  ],
+  "validation": {
+    "godot_parse": "--check-only exited 0 without script errors",
+    "source_resource_audit": "All artwork-specific checks succeeded against source imports. Overall exit 1 is expected because this command targets source, which intentionally contains development files and has no project.binary. Actual exported-pack audit still required.",
+    "visual_qa": "Not performed by this release agent; dedicated QA owns approval."
+  }
+}

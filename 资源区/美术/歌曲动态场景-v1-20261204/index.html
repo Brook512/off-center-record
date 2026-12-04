@@ -1,0 +1,334 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐唱片动态场景 · 设计评审</title><style>
+*{box-sizing:border-box}body{margin:0;background:#171d22;color:#eee4d2;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1440px;margin:auto;padding:40px 32px 80px}header{max-width:960px;margin-bottom:32px}small{color:#b5c7b0;letter-spacing:3px}h1{font-size:38px;line-height:1.2;margin:14px 0}p{color:#c4c8c8}a{color:#efc78c}nav{display:flex;gap:20px;flex-wrap:wrap}.notice{border-left:3px solid #cf9e57;padding:14px 18px;background:#25292e}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}article{background:#212930;border:1px solid #3d4950;border-radius:10px;overflow:hidden}.scene{display:block;position:relative}.scene img{width:100%;display:block;aspect-ratio:1672/941}.scene span{display:block;padding:5px 12px;background:#111a22;font-size:12px;color:#abb6bf}.copy{padding:22px}h2{font-size:26px;margin:5px 0}.status{color:#a9c9aa;font-size:13px}.revision .status{color:#f1bc7c}.identity{min-height:3em;margin:6px 0 18px}dl{display:grid;grid-template-columns:36px 1fr;gap:10px 16px;margin:0}dt{color:#d1ae7c}dd{margin:0;color:#d0d6d8}details{margin-top:22px;border-top:1px solid #41505a;padding-top:12px}summary{cursor:pointer;color:#aabec9}pre{white-space:pre-wrap;font:13px/1.7 system-ui;color:#b2c1ca;overflow-wrap:anywhere}footer{padding-top:32px;color:#a0afb4}@media(max-width:800px){main{padding:28px 18px}.grid{grid-template-columns:1fr}h1{font-size:30px}.identity{min-height:0}}
+</style><main><header><small>RAINY NIGHT RECORDS / ART · DESIGN · TA</small><h1>每张唱片，自己的空间与呼吸</h1><p>11 个不同环境，共用清晰的操作布局。第一版每曲只保留一项有物理来源的环境动态，音乐联动背景特效暂不增加。</p><p class="notice">本页是 AI 联合设计评审。下方展示现有静态构图稿，动态尚未制作或接入。原生 1080p 分层素材、遮罩、状态和实机录屏仍需逐项验收。</p><nav><a href="使用说明.txt">接入约定</a><a href="motion-profiles.json">11 曲动态清单</a><a href="asset-sources.json">真实素材绑定</a><a href="reviews/art-review.json">主美</a><a href="reviews/design-review.json">策划</a><a href="reviews/ta-audit.json">TA</a></nav></header><section class="grid"><article id="rain-night-walk" class="">
+<a class="scene" href="../../../代码区/雨夜录音室Godot/assets/paper/scene-room.png"><img loading="lazy" src="../../../代码区/雨夜录音室Godot/assets/paper/scene-room.png" alt="雨夜行记现有构图稿"><span>现有构图稿 · 1672 × 941 · 无新动态</span></a>
+<div class="copy"><div class="status">方向通过，待分层与装配</div><h2>雨夜行记</h2><p class="identity">城市雨夜录音室，窗外冷色街巷与室内暖木材质</p>
+<dl><dt>动态</dt><dd>窗外细雨</dd><dt>意义</dt><dd>隔开湿冷城市与安静录音桌，建立原作独有天气</dd><dt>幅度</dt><dd>雨丝长6–16 px，宽1 px，速度90–140 px/s，斜度0–5°；可见区域同时约12–20条，alpha 0.06–0.12；随机错相连续下降；无同屏闪变</dd><dt>边界</dt><dd>低密度，室内无雨线；不按鼓点增减雨量</dd></dl>
+<details><summary>查看主美评审条件</summary><pre>{
+  &quot;id&quot;: &quot;rain-night-walk&quot;,
+  &quot;title&quot;: &quot;雨夜行记&quot;,
+  &quot;space&quot;: &quot;城市夜间录音室；窗外细雨，室内静暖&quot;,
+  &quot;verdict&quot;: &quot;设计通过，待窗口遮罩与实机可读性验收&quot;,
+  &quot;ambient&quot;: {
+    &quot;name&quot;: &quot;窗外细雨&quot;,
+    &quot;meaning&quot;: &quot;隔开湿冷城市与安静录音桌，建立原作独有天气&quot;,
+    &quot;position&quot;: &quot;实际窗玻璃外，优先顶部和两侧可见窗格；窗框、花叶、桌面、设备、UI排除&quot;,
+    &quot;amplitude&quot;: &quot;雨丝长6–16 px，宽1 px，速度90–140 px/s，斜度0–5°；可见区域同时约12–20条，alpha 0.06–0.12&quot;,
+    &quot;period&quot;: &quot;随机错相连续下降；无同屏闪变&quot;,
+    &quot;required_assets&quot;: [
+      &quot;窗外可见区域mask&quot;,
+      &quot;窗框/室内物遮挡mask&quot;
+    ]
+  },
+  &quot;event_motion&quot;: null,
+  &quot;forbidden&quot;: [
+    &quot;雷闪&quot;,
+    &quot;屏幕/卡面流水&quot;,
+    &quot;窗灯跟分数变亮&quot;,
+    &quot;同一雨shader复制到其余10曲&quot;
+  ]
+}</pre></details>
+</div></article><article id="canon-in-d" class="">
+<a class="scene" href="../../../代码区/雨夜录音室Godot/assets/paper/canon-scene-draft.png"><img loading="lazy" src="../../../代码区/雨夜录音室Godot/assets/paper/canon-scene-draft.png" alt="D大调卡农现有构图稿"><span>现有构图稿 · 1672 × 941 · 无新动态</span></a>
+<div class="copy"><div class="status">方向通过，待分层与装配</div><h2>D大调卡农</h2><p class="identity">蜂蜜金暮色花园回廊，重复拱框与茉莉</p>
+<dl><dt>动态</dt><dd>边角茉莉枝叶轻摆</dd><dt>意义</dt><dd>以缓慢生长般的层次呼应安定与陪伴，保留重复拱廊的静定</dd><dt>幅度</dt><dd>末端2–4 px，旋转±1.2°，每簇不同相位；白花本体最多1 px；7–11 s</dd><dt>边界</dt><dd>相邻簇轻微相位差、一个缓慢系统；不随加牌生长花朵</dd></dl>
+<details><summary>查看主美评审条件</summary><pre>{
+  &quot;id&quot;: &quot;canon-in-d&quot;,
+  &quot;title&quot;: &quot;D大调卡农&quot;,
+  &quot;space&quot;: &quot;晴朗黄昏园廊；蜂蜜色拱门与层层花园&quot;,
+  &quot;verdict&quot;: &quot;设计通过，待叶片与干净底板分层&quot;,
+  &quot;ambient&quot;: {
+    &quot;name&quot;: &quot;边角茉莉枝叶轻摆&quot;,
+    &quot;meaning&quot;: &quot;以缓慢生长般的层次呼应安定与陪伴，保留重复拱廊的静定&quot;,
+    &quot;position&quot;: &quot;上左/上右叶簇，x&lt;0.18或x&gt;0.82，y&lt;0.16；枝干根部固定&quot;,
+    &quot;amplitude&quot;: &quot;末端2–4 px，旋转±1.2°，每簇不同相位；白花本体最多1 px&quot;,
+    &quot;period&quot;: &quot;7–11 s&quot;,
+    &quot;required_assets&quot;: [
+      &quot;2组透明叶簇&quot;,
+      &quot;叶簇清除后的背景底板&quot;,
+      &quot;根部pivot与接触阴影&quot;
+    ]
+  },
+  &quot;event_motion&quot;: null,
+  &quot;forbidden&quot;: [
+    &quot;下雨&quot;,
+    &quot;全场花瓣&quot;,
+    &quot;拱门呼吸&quot;,
+    &quot;金光随拍起伏&quot;
+  ]
+}</pre></details>
+</div></article><article id="fur-elise" class="">
+<a class="scene" href="../../../代码区/雨夜录音室Godot/assets/albums/fur-elise/scene-draft.png"><img loading="lazy" src="../../../代码区/雨夜录音室Godot/assets/albums/fur-elise/scene-draft.png" alt="致爱丽丝现有构图稿"><span>现有构图稿 · 1672 × 941 · 无新动态</span></a>
+<div class="copy"><div class="status">方向通过，待分层与装配</div><h2>致爱丽丝</h2><p class="identity">旧宅阁楼秋日书写角、灰粉屋顶与米色帘</p>
+<dl><dt>动态</dt><dd>左上帘角轻拂</dd><dt>意义</dt><dd>亲密空间中的犹豫与停顿；以柔软布料给静止屋顶少量生命</dd><dt>幅度</dt><dd>自由边2–4 px，旋转≤1°；不得整幅平移；10–14 s，摆后有短停</dd><dt>边界</dt><dd>峰值 2–3 px，周期约 12 秒；不掉落无来源花瓣</dd></dl>
+<details><summary>查看主美评审条件</summary><pre>{
+  &quot;id&quot;: &quot;fur-elise&quot;,
+  &quot;title&quot;: &quot;致爱丽丝&quot;,
+  &quot;space&quot;: &quot;秋日晚间前的旧阁楼；烟粉窗景、秋叶与近处帘角&quot;,
+  &quot;verdict&quot;: &quot;有条件通过：须在分层构图显示窗缝/合理微风源，避免密闭房间无因摆帘&quot;,
+  &quot;ambient&quot;: {
+    &quot;name&quot;: &quot;左上帘角轻拂&quot;,
+    &quot;meaning&quot;: &quot;亲密空间中的犹豫与停顿；以柔软布料给静止屋顶少量生命&quot;,
+    &quot;position&quot;: &quot;左上帘边x&lt;0.13、y&lt;0.20；吊灯与窗框固定&quot;,
+    &quot;amplitude&quot;: &quot;自由边2–4 px，旋转≤1°；不得整幅平移&quot;,
+    &quot;period&quot;: &quot;10–14 s，摆后有短停&quot;,
+    &quot;required_assets&quot;: [
+      &quot;透明左帘角&quot;,
+      &quot;干净窗景底板&quot;,
+      &quot;可见窗缝或半开窗细节&quot;
+    ]
+  },
+  &quot;event_motion&quot;: null,
+  &quot;forbidden&quot;: [
+    &quot;空中情书/字符&quot;,
+    &quot;落花循环&quot;,
+    &quot;吊灯随旋律摆动&quot;,
+    &quot;秋叶越过屏幕&quot;
+  ]
+}</pre></details>
+</div></article><article id="turkish-march" class="">
+<a class="scene" href="../../../代码区/雨夜录音室Godot/assets/albums/turkish-march/scene-draft.png"><img loading="lazy" src="../../../代码区/雨夜录音室Godot/assets/albums/turkish-march/scene-draft.png" alt="土耳其进行曲现有构图稿"><span>现有构图稿 · 1672 × 941 · 无新动态</span></a>
+<div class="copy"><div class="status">方向通过，待分层与装配</div><h2>土耳其进行曲</h2><p class="identity">日间明亮拱廊、红陶屋檐与几何花砖</p>
+<dl><dt>动态</dt><dd>卷帘下缘轻动</dd><dt>意义</dt><dd>日间开敞工坊的轻快空气感，不把进行曲直译为军事装饰</dd><dt>幅度</dt><dd>下缘2–3 px，轻微弧形变形≤1.5 px；4–7 s，非每拍弹跳</dd><dt>边界</dt><dd>角度低于 0.6 度，禁整卷帘弹跳、军事旗帜或国旗</dd></dl>
+<details><summary>查看主美评审条件</summary><pre>{
+  &quot;id&quot;: &quot;turkish-march&quot;,
+  &quot;title&quot;: &quot;土耳其进行曲&quot;,
+  &quot;space&quot;: &quot;晴天日间拱廊工坊；陶瓦、几何边饰与右上卷帘&quot;,
+  &quot;verdict&quot;: &quot;设计通过：采用图中真实卷帘，不新增无源纸带&quot;,
+  &quot;ambient&quot;: {
+    &quot;name&quot;: &quot;卷帘下缘轻动&quot;,
+    &quot;meaning&quot;: &quot;日间开敞工坊的轻快空气感，不把进行曲直译为军事装饰&quot;,
+    &quot;position&quot;: &quot;右上卷帘自由下缘，x0.80–0.98/y0.08–0.20；卷轴与挂带固定&quot;,
+    &quot;amplitude&quot;: &quot;下缘2–3 px，轻微弧形变形≤1.5 px&quot;,
+    &quot;period&quot;: &quot;4–7 s，非每拍弹跳&quot;,
+    &quot;required_assets&quot;: [
+      &quot;卷帘自由下缘透明层&quot;,
+      &quot;干净卷帘/墙面底板&quot;,
+      &quot;顶端固定权重mask&quot;
+    ]
+  },
+  &quot;event_motion&quot;: null,
+  &quot;forbidden&quot;: [
+    &quot;卷帘持续开合&quot;,
+    &quot;砖瓦跳动&quot;,
+    &quot;军事旗帜&quot;,
+    &quot;奔跑式快速云层&quot;,
+    &quot;谱面节拍映射到环境&quot;
+  ]
+}</pre></details>
+</div></article><article id="sugar-plum" class="">
+<a class="scene" href="../../../代码区/雨夜录音室Godot/assets/albums/sugar-plum/scene-draft.png"><img loading="lazy" src="../../../代码区/雨夜录音室Godot/assets/albums/sugar-plum/scene-draft.png" alt="糖梅仙子之舞现有构图稿"><span>现有构图稿 · 1672 × 941 · 无新动态</span></a>
+<div class="copy"><div class="status">方向通过，待分层与装配</div><h2>糖梅仙子之舞</h2><p class="identity">午夜纸艺玩具工坊、蓝紫屋顶与小糖晶</p>
+<dl><dt>动态</dt><dd>有吊点的纸星轻摆</dd><dt>意义</dt><dd>用可理解的微型纸艺机关表现童话与轻盈，避免无源魔法粒子</dd><dt>幅度</dt><dd>旋转±1.5°，尖端位移2–3 px；吊点固定；8–12 s，缓慢衰减式摆动</dd><dt>边界</dt><dd>单个或一组固定系统，不满屏星屑；反光只在其晶面内极弱变化</dd></dl>
+<details><summary>查看主美评审条件</summary><pre>{
+  &quot;id&quot;: &quot;sugar-plum&quot;,
+  &quot;title&quot;: &quot;糖梅仙子之舞&quot;,
+  &quot;space&quot;: &quot;午夜纸艺玩具剧场；深紫拱窗、玩具屋、星形吊饰&quot;,
+  &quot;verdict&quot;: &quot;有条件通过：现图星形需补明确吊线和固定点；至少右上星形完整露在录音机上方&quot;,
+  &quot;ambient&quot;: {
+    &quot;name&quot;: &quot;有吊点的纸星轻摆&quot;,
+    &quot;meaning&quot;: &quot;用可理解的微型纸艺机关表现童话与轻盈，避免无源魔法粒子&quot;,
+    &quot;position&quot;: &quot;优先右上x0.86–0.96/y0.15–0.27；左星若被机架遮挡则保持静态&quot;,
+    &quot;amplitude&quot;: &quot;旋转±1.5°，尖端位移2–3 px；吊点固定&quot;,
+    &quot;period&quot;: &quot;8–12 s，缓慢衰减式摆动&quot;,
+    &quot;required_assets&quot;: [
+      &quot;透明纸星与吊线&quot;,
+      &quot;明确悬挂固定点&quot;,
+      &quot;无原星重影的干净底板&quot;
+    ]
+  },
+  &quot;event_motion&quot;: null,
+  &quot;forbidden&quot;: [
+    &quot;水晶爆闪&quot;,
+    &quot;无源光尘&quot;,
+    &quot;全屏星星漂浮&quot;,
+    &quot;玩具屋节拍弹跳&quot;,
+    &quot;紫光持续闪烁&quot;
+  ]
+}</pre></details>
+</div></article><article id="nocturne-op9-2" class="revision">
+<a class="scene" href="../../../代码区/雨夜录音室Godot/assets/albums/nocturne-op9-2/scene-draft.png"><img loading="lazy" src="../../../代码区/雨夜录音室Godot/assets/albums/nocturne-op9-2/scene-draft.png" alt="降E大调夜曲现有构图稿"><span>现有构图稿 · 1672 × 941 · 无新动态</span></a>
+<div class="copy"><div class="status">需先修改水域可见性</div><h2>降E大调夜曲</h2><p class="identity">临河咖啡馆二层深夜、酒红帘与紫色河岸</p>
+<dl><dt>动态</dt><dd>现有岸灯的低亮倒影轻扰</dd><dt>意义</dt><dd>远处真实灯与水之间的柔和关系支撑深夜独白；不增加新的热闹灯串</dd><dt>幅度</dt><dd>水平扰动0.4–1.2 px；倒影明暗差≤3%，无尖锐高光；8–13 s，连续缓变</dd><dt>边界</dt><dd>0.5–1 px 扰动，无雨、无光尘、无灯罩呼吸</dd></dl>
+<details><summary>查看主美评审条件</summary><pre>{
+  &quot;id&quot;: &quot;nocturne-op9-2&quot;,
+  &quot;title&quot;: &quot;降E大调夜曲&quot;,
+  &quot;space&quot;: &quot;深夜河畔咖啡馆；酒红帘、远处少量窗灯与深色河水&quot;,
+  &quot;verdict&quot;: &quot;动态方向通过；可见性需修改后复审&quot;,
+  &quot;ambient&quot;: {
+    &quot;name&quot;: &quot;现有岸灯的低亮倒影轻扰&quot;,
+    &quot;meaning&quot;: &quot;远处真实灯与水之间的柔和关系支撑深夜独白；不增加新的热闹灯串&quot;,
+    &quot;position&quot;: &quot;仅河面且仅现有亮窗正下方；当前y0.61–0.74大部分被UI遮，须保留一块侧边可见水域&quot;,
+    &quot;amplitude&quot;: &quot;水平扰动0.4–1.2 px；倒影明暗差≤3%，无尖锐高光&quot;,
+    &quot;period&quot;: &quot;8–13 s，连续缓变&quot;,
+    &quot;required_assets&quot;: [
+      &quot;水面区域mask&quot;,
+      &quot;窗框/岸线排除mask&quot;,
+      &quot;真实灯倒影低亮度层&quot;
+    ],
+    &quot;visibility_revision&quot;: &quot;先在满配UI叠加图确认至少一块约64×40 px水域；不满足则只重排小块侧边远景。备选为顶部吊灯流苏轻动，但需真实风源、透明层及单独复审，不能默认开双动态。&quot;
+  },
+  &quot;event_motion&quot;: null,
+  &quot;forbidden&quot;: [
+    &quot;整幅酒红呼吸&quot;,
+    &quot;下雨&quot;,
+    &quot;窗灯按乐句开关&quot;,
+    &quot;光尘&quot;,
+    &quot;把整条河提高到天空区域破坏透视&quot;
+  ]
+}</pre></details>
+</div></article><article id="clair-de-lune" class="revision">
+<a class="scene" href="../../../代码区/雨夜录音室Godot/assets/albums/clair-de-lune/scene-draft.png"><img loading="lazy" src="../../../代码区/雨夜录音室Godot/assets/albums/clair-de-lune/scene-draft.png" alt="月光现有构图稿"><span>现有构图稿 · 1672 × 941 · 无新动态</span></a>
+<div class="copy"><div class="status">需先修改水域可见性</div><h2>月光</h2><p class="identity">湖畔宽窗、银月、低山与大块天空留白</p>
+<dl><dt>动态</dt><dd>极轻湖面细纹</dd><dt>意义</dt><dd>通过近乎静止的水纹保留空灵与距离，月亮和山脊提供稳定锚点</dd><dt>幅度</dt><dd>水平偏移0.3–0.7 px，亮度差≤2%，不改山与窗框轮廓；12–18 s</dd><dt>边界</dt><dd>约 0.5 px 扰动，周期 12–16 秒；不额外加月光束或星粉</dd></dl>
+<details><summary>查看主美评审条件</summary><pre>{
+  &quot;id&quot;: &quot;clair-de-lune&quot;,
+  &quot;title&quot;: &quot;月光&quot;,
+  &quot;space&quot;: &quot;无雨深夜湖畔小屋；银蓝静水、远山、右上恒定月亮&quot;,
+  &quot;verdict&quot;: &quot;动态方向通过；可见性需修改后复审&quot;,
+  &quot;ambient&quot;: {
+    &quot;name&quot;: &quot;极轻湖面细纹&quot;,
+    &quot;meaning&quot;: &quot;通过近乎静止的水纹保留空灵与距离，月亮和山脊提供稳定锚点&quot;,
+    &quot;position&quot;: &quot;只在真实湖面；当前y约0.64–0.74且UI高度遮挡，需要小块侧边湖水可见&quot;,
+    &quot;amplitude&quot;: &quot;水平偏移0.3–0.7 px，亮度差≤2%，不改山与窗框轮廓&quot;,
+    &quot;period&quot;: &quot;12–18 s&quot;,
+    &quot;required_assets&quot;: [
+      &quot;湖面mask&quot;,
+      &quot;岸线与窗框排除mask&quot;
+    ],
+    &quot;visibility_revision&quot;: &quot;先测满配可见水域，不为水波大改构图。若不足，可另提右上现有薄云低速横移的单层备选（≤0.6 px/s、不遮月）；此备选仍需独立图面复审。&quot;
+  },
+  &quot;event_motion&quot;: null,
+  &quot;forbidden&quot;: [
+    &quot;月亮呼吸&quot;,
+    &quot;月光柱扫屏&quot;,
+    &quot;萤火虫&quot;,
+    &quot;银色闪粉&quot;,
+    &quot;暖橙色共享吊灯&quot;,
+    &quot;伪造月亮倒影到无月照方位&quot;
+  ]
+}</pre></details>
+</div></article><article id="spring" class="">
+<a class="scene" href="../../../代码区/雨夜录音室Godot/assets/albums/spring/scene-draft.png"><img loading="lazy" src="../../../代码区/雨夜录音室Godot/assets/albums/spring/scene-draft.png" alt="春现有构图稿"><span>现有构图稿 · 1672 × 941 · 无新动态</span></a>
+<div class="copy"><div class="status">方向通过，待分层与装配</div><h2>春</h2><p class="identity">明亮温室、浅绿窗框、远丘和白花</p>
+<dl><dt>动态</dt><dd>顶部藤叶轻摇</dd><dt>意义</dt><dd>开放通风温室中的新生与活力；由自然风体现春而非全屏花瓣</dd><dt>幅度</dt><dd>叶尖3–5 px，旋转≤1.8°；白花位移≤2 px；5–8 s，各簇轻微错相</dd><dt>边界</dt><dd>叶簇错相但不逐拍跳；不默认撒花瓣；无鸟叫音效盖住音乐</dd></dl>
+<details><summary>查看主美评审条件</summary><pre>{
+  &quot;id&quot;: &quot;spring&quot;,
+  &quot;title&quot;: &quot;四季·春&quot;,
+  &quot;space&quot;: &quot;明亮春日温室；绿色尖顶窗框、上沿藤叶与白花&quot;,
+  &quot;verdict&quot;: &quot;设计通过，待顶部藤叶透明分层&quot;,
+  &quot;ambient&quot;: {
+    &quot;name&quot;: &quot;顶部藤叶轻摇&quot;,
+    &quot;meaning&quot;: &quot;开放通风温室中的新生与活力；由自然风体现春而非全屏花瓣&quot;,
+    &quot;position&quot;: &quot;顶部两侧叶簇x&lt;0.20或x&gt;0.80，避开顶部状态栏；茎部固定&quot;,
+    &quot;amplitude&quot;: &quot;叶尖3–5 px，旋转≤1.8°；白花位移≤2 px&quot;,
+    &quot;period&quot;: &quot;5–8 s，各簇轻微错相&quot;,
+    &quot;required_assets&quot;: [
+      &quot;透明顶部藤叶组&quot;,
+      &quot;去叶干净窗架底板&quot;,
+      &quot;枝茎固定权重mask&quot;
+    ]
+  },
+  &quot;event_motion&quot;: null,
+  &quot;forbidden&quot;: [
+    &quot;花瓣雨&quot;,
+    &quot;鸟反复横穿屏幕&quot;,
+    &quot;几何窗框随风变形&quot;,
+    &quot;高频叶影扫过卡面&quot;,
+    &quot;日光随拍闪亮&quot;
+  ]
+}</pre></details>
+</div></article><article id="the-swan" class="">
+<a class="scene" href="../../../代码区/雨夜录音室Godot/assets/albums/the-swan/scene-draft.png"><img loading="lazy" src="../../../代码区/雨夜录音室Godot/assets/albums/the-swan/scene-draft.png" alt="天鹅现有构图稿"><span>现有构图稿 · 1672 × 941 · 无新动态</span></a>
+<div class="copy"><div class="status">方向通过，待分层与装配</div><h2>天鹅</h2><p class="identity">无雨黎明半开放湖亭，顶部薄纱、灰粉天空和平静湖面</p>
+<dl><dt>动态</dt><dd>顶部薄纱角慢拂</dd><dt>意义</dt><dd>半开放湖亭微风的柔软质感，呼应优雅与脆弱；水面保持静定</dd><dt>幅度</dt><dd>自由下缘2–3 px，布纹变形≤1 px；11–16 s</dd><dt>边界</dt><dd>自由下缘2–3 px，局部布纹变形≤1 px，周期11–16秒；需透明纱角与去纱干净底板。芦苇和小天鹅被设备遮挡，不作主动态</dd></dl>
+<details><summary>查看主美评审条件</summary><pre>{
+  &quot;id&quot;: &quot;the-swan&quot;,
+  &quot;title&quot;: &quot;天鹅&quot;,
+  &quot;space&quot;: &quot;无雨黎明半开放湖亭；薄纱上沿、灰粉天空与平静湖面&quot;,
+  &quot;verdict&quot;: &quot;设计通过：选顶部薄纱角；否决现布局以芦苇/小天鹅作唯一可见动态&quot;,
+  &quot;ambient&quot;: {
+    &quot;name&quot;: &quot;顶部薄纱角慢拂&quot;,
+    &quot;meaning&quot;: &quot;半开放湖亭微风的柔软质感，呼应优雅与脆弱；水面保持静定&quot;,
+    &quot;position&quot;: &quot;顶部左右角x&lt;0.20或x&gt;0.80/y&lt;0.13；支柱与纱布固定点不动&quot;,
+    &quot;amplitude&quot;: &quot;自由下缘2–3 px，布纹变形≤1 px&quot;,
+    &quot;period&quot;: &quot;11–16 s&quot;,
+    &quot;required_assets&quot;: [
+      &quot;透明薄纱左右角&quot;,
+      &quot;去纱背景底板&quot;,
+      &quot;支点与遮挡mask&quot;
+    ],
+    &quot;visibility_note&quot;: &quot;现图左侧小天鹅与两侧芦苇大多落入设备遮挡范围；不得制作隐藏摆动充数，也不把天鹅移到中央谱面。&quot;
+  },
+  &quot;event_motion&quot;: null,
+  &quot;forbidden&quot;: [
+    &quot;羽毛飘满屏&quot;,
+    &quot;天鹅横穿谱面&quot;,
+    &quot;湖面大浪&quot;,
+    &quot;全场泛粉光&quot;,
+    &quot;被设备完全遮住的芦苇动态&quot;
+  ]
+}</pre></details>
+</div></article><article id="blue-danube" class="revision">
+<a class="scene" href="../../../代码区/雨夜录音室Godot/assets/albums/blue-danube/scene-draft.png"><img loading="lazy" src="../../../代码区/雨夜录音室Godot/assets/albums/blue-danube/scene-draft.png" alt="蓝色多瑙河现有构图稿"><span>现有构图稿 · 1672 × 941 · 无新动态</span></a>
+<div class="copy"><div class="status">需先修改水域可见性</div><h2>蓝色多瑙河</h2><p class="identity">蓝金日暮临河工作间、三联拱与深青帘</p>
+<dl><dt>动态</dt><dd>顺河道方向的细流纹</dd><dt>意义</dt><dd>缓慢舒展的流向对应优雅旋转，但河水不直接跟三拍子抽动</dd><dt>幅度</dt><dd>纹理速度0.5–1.0 px/s，UV扰动≤0.8 px，明暗差≤3%；无缝长周期16–24 s</dd><dt>边界</dt><dd>定向缓流而非整张背景旋转；波纹幅度低于 1.5 px</dd></dl>
+<details><summary>查看主美评审条件</summary><pre>{
+  &quot;id&quot;: &quot;blue-danube&quot;,
+  &quot;title&quot;: &quot;蓝色多瑙河&quot;,
+  &quot;space&quot;: &quot;蓝金暮色河畔厅堂；重复金拱、远岸城镇与弯曲河道&quot;,
+  &quot;verdict&quot;: &quot;动态方向通过；可见性需修改后复审&quot;,
+  &quot;ambient&quot;: {
+    &quot;name&quot;: &quot;顺河道方向的细流纹&quot;,
+    &quot;meaning&quot;: &quot;缓慢舒展的流向对应优雅旋转，但河水不直接跟三拍子抽动&quot;,
+    &quot;position&quot;: &quot;水域mask内沿河道局部方向流动；现图y0.62–0.74大多遮挡，须保留侧边窄水域&quot;,
+    &quot;amplitude&quot;: &quot;纹理速度0.5–1.0 px/s，UV扰动≤0.8 px，明暗差≤3%&quot;,
+    &quot;period&quot;: &quot;无缝长周期16–24 s&quot;,
+    &quot;required_assets&quot;: [
+      &quot;河道mask&quot;,
+      &quot;局部流向图&quot;,
+      &quot;窗框/岸线排除mask&quot;
+    ],
+    &quot;visibility_revision&quot;: &quot;满配水域不足时可另提顶部外侧帘边微动备选，但需开窗风源与独立透明层，并重新评审；禁止把窗帘与河流同时上线。&quot;
+  },
+  &quot;event_motion&quot;: null,
+  &quot;forbidden&quot;: [
+    &quot;每三拍摆一次整窗&quot;,
+    &quot;波纹画成节奏条&quot;,
+    &quot;河水加分加速&quot;,
+    &quot;整幅城市摆动&quot;,
+    &quot;同月光复用相同水流方向与幅度&quot;
+  ]
+}</pre></details>
+</div></article><article id="the-entertainer" class="">
+<a class="scene" href="../../../代码区/雨夜录音室Godot/assets/albums/the-entertainer/scene-draft.png"><img loading="lazy" src="../../../代码区/雨夜录音室Godot/assets/albums/the-entertainer/scene-draft.png" alt="演艺人现有构图稿"><span>现有构图稿 · 1672 × 941 · 无新动态</span></a>
+<div class="copy"><div class="status">方向通过，待分层与装配</div><h2>演艺人</h2><p class="identity">复古街角咖啡馆、条纹遮阳篷、暖棕砖楼</p>
+<dl><dt>动态</dt><dd>条纹遮阳篷自由下缘微颤</dd><dt>意义</dt><dd>街角午后风带来松弛俏皮感，保留机械/建筑固定结构的可信度</dd><dt>幅度</dt><dd>自由边2–4 px，短促但柔和的弧度回弹≤1 px；6–10 s内一次微风，余时静止；不是每拍弹跳</dd><dt>边界</dt><dd>只动下摆，禁灯杆/桌面/设备跟着切分音跳</dd></dl>
+<details><summary>查看主美评审条件</summary><pre>{
+  &quot;id&quot;: &quot;the-entertainer&quot;,
+  &quot;title&quot;: &quot;娱乐者&quot;,
+  &quot;space&quot;: &quot;明亮午后街角咖啡馆；橙/米/青条纹篷、黄铜角饰与街道&quot;,
+  &quot;verdict&quot;: &quot;设计通过，待篷边自由部分分层&quot;,
+  &quot;ambient&quot;: {
+    &quot;name&quot;: &quot;条纹遮阳篷自由下缘微颤&quot;,
+    &quot;meaning&quot;: &quot;街角午后风带来松弛俏皮感，保留机械/建筑固定结构的可信度&quot;,
+    &quot;position&quot;: &quot;上沿两端篷边x0.08–0.21及x0.79–0.92/y0.08–0.16；挂架不动&quot;,
+    &quot;amplitude&quot;: &quot;自由边2–4 px，短促但柔和的弧度回弹≤1 px&quot;,
+    &quot;period&quot;: &quot;6–10 s内一次微风，余时静止；不是每拍弹跳&quot;,
+    &quot;required_assets&quot;: [
+      &quot;透明篷边&quot;,
+      &quot;干净檐口底板&quot;,
+      &quot;挂架固定权重mask&quot;
+    ]
+  },
+  &quot;event_motion&quot;: null,
+  &quot;forbidden&quot;: [
+    &quot;无故桌面弹跳&quot;,
+    &quot;花盆跟拍蹦&quot;,
+    &quot;金币/彩纸&quot;,
+    &quot;路灯频闪&quot;,
+    &quot;整张条纹图横向卷动&quot;
+  ]
+}</pre></details>
+</div></article></section><footer>当前缺口：三首水景曲目的动态可能被设备遮挡；全曲共用暖光需要拆除；11 张底图仍是 1672 × 941 草稿。允许关闭全部环境动态，独立主题与玩法信息仍应完整。</footer></main></html>

@@ -1,0 +1,998 @@
+
+> test
+> node --test *.test.mjs
+
+TAP version 13
+# Subtest: decision time starts at zero and advances only while active
+ok 1 - decision time starts at zero and advances only while active
+  ---
+  duration_ms: 1.1723
+  type: 'test'
+  ...
+# Subtest: overlapping menu, preview and background reasons block their entire union
+ok 2 - overlapping menu, preview and background reasons block their entire union
+  ---
+  duration_ms: 0.4658
+  type: 'test'
+  ...
+# Subtest: repeated open and close notifications do not restart or duplicate intervals
+ok 3 - repeated open and close notifications do not restart or duplicate intervals
+  ---
+  duration_ms: 0.4782
+  type: 'test'
+  ...
+# Subtest: background changes cannot resume time while a menu remains open
+ok 4 - background changes cannot resume time while a menu remains open
+  ---
+  duration_ms: 0.28
+  type: 'test'
+  ...
+# Subtest: decision deltas survive changing pause reasons without losing earlier activity
+ok 5 - decision deltas survive changing pause reasons without losing earlier activity
+  ---
+  duration_ms: 0.2316
+  type: 'test'
+  ...
+# Subtest: backwards source samples never produce negative time or count recovery twice
+ok 6 - backwards source samples never produce negative time or count recovery twice
+  ---
+  duration_ms: 0.107
+  type: 'test'
+  ...
+# Subtest: invalid source samples are ignored and later finite samples recover
+ok 7 - invalid source samples are ignored and later finite samples recover
+  ---
+  duration_ms: 0.16
+  type: 'test'
+  ...
+# Subtest: invalid reasons or flags cannot silently leave the clock blocked
+ok 8 - invalid reasons or flags cannot silently leave the clock blocked
+  ---
+  duration_ms: 0.8927
+  type: 'test'
+  ...
+# Subtest: pending lasts until the actual apply callback and retains the prior audible phrase
+ok 9 - pending lasts until the actual apply callback and retains the prior audible phrase
+  ---
+  duration_ms: 2.4387
+  type: 'test'
+  ...
+# Subtest: an older audible callback cannot acknowledge a newer card selection
+ok 10 - an older audible callback cannot acknowledge a newer card selection
+  ---
+  duration_ms: 1.1838
+  type: 'test'
+  ...
+# Subtest: withdrawal is pending until silence is applied; segment changes include the fixed melody
+ok 11 - withdrawal is pending until silence is applied; segment changes include the fixed melody
+  ---
+  duration_ms: 0.2962
+  type: 'test'
+  ...
+# Subtest: paused edits and musically identical requests do not create a waiting state
+ok 12 - paused edits and musically identical requests do not create a waiting state
+  ---
+  duration_ms: 0.363
+  type: 'test'
+  ...
+# Subtest: queued and audible snapshots do not change when caller-owned note data is later edited
+ok 13 - queued and audible snapshots do not change when caller-owned note data is later edited
+  ---
+  duration_ms: 0.4631
+  type: 'test'
+  ...
+# Subtest: exactly twelve unique cards: four genuinely different note patterns per instrument
+ok 14 - exactly twelve unique cards: four genuinely different note patterns per instrument
+  ---
+  duration_ms: 6.925
+  type: 'test'
+  ...
+# Subtest: new runs have two accompaniment slots, no keys cards and both starter instruments in hand
+ok 15 - new runs have two accompaniment slots, no keys cards and both starter instruments in hand
+  ---
+  duration_ms: 5.3223
+  type: 'test'
+  ...
+# Subtest: click adds automatically; another phrase of the same instrument replaces without consuming cards
+ok 16 - click adds automatically; another phrase of the same instrument replaces without consuming cards
+  ---
+  duration_ms: 0.7962
+  type: 'test'
+  ...
+# Subtest: full slots request explicit replacement atomically; no duplicate instrument tracks
+ok 17 - full slots request explicit replacement atomically; no duplicate instrument tracks
+  ---
+  duration_ms: 1.8594
+  type: 'test'
+  ...
+# Subtest: growth choices are equipment or a third slot in either order; acquisition guarantees a keys draw
+ok 18 - growth choices are equipment or a third slot in either order; acquisition guarantees a keys draw
+  ---
+  duration_ms: 1.4257
+  type: 'test'
+  ...
+# Subtest: submit rejects empty and repeat submissions, snapshots tracks, and defers marked discard
+ok 19 - submit rejects empty and repeat submissions, snapshots tracks, and defers marked discard
+  ---
+  duration_ms: 0.5981
+  type: 'test'
+  ...
+# Subtest: a run ends exactly after five submissions and has no sixth growth or edit
+ok 20 - a run ends exactly after five submissions and has no sixth growth or edit
+  ---
+  duration_ms: 1.6718
+  type: 'test'
+  ...
+# Subtest: finishing below the challenge target still retains all five sections for complete playback
+ok 21 - finishing below the challenge target still retains all five sections for complete playback
+  ---
+  duration_ms: 2.6526
+  type: 'test'
+  ...
+# Subtest: same seed and choices reproduce every draw and score; preview has no side effects
+ok 22 - same seed and choices reproduce every draw and score; preview has no side effects
+  ---
+  duration_ms: 7.7026
+  type: 'test'
+  ...
+# Subtest: saving and restoring at every editable, submitted and final state preserves future draws
+ok 23 - saving and restoring at every editable, submitted and final state preserves future draws
+  ---
+  duration_ms: 9.4045
+  type: 'test'
+  ...
+# Subtest: incompatible and inconsistent saves are rejected; display content is normalized from definitions
+ok 24 - incompatible and inconsistent saves are rejected; display content is normalized from definitions
+  ---
+  duration_ms: 1.0937
+  type: 'test'
+  ...
+# Subtest: musical bonuses use actual note relations; dense notes do not automatically beat aligned roots
+ok 25 - musical bonuses use actual note relations; dense notes do not automatically beat aligned roots
+  ---
+  duration_ms: 0.3766
+  type: 'test'
+  ...
+# Subtest: long keys chords and answering keys earn distinct musical bonuses
+ok 26 - long keys chords and answering keys earn distinct musical bonuses
+  ---
+  duration_ms: 0.3238
+  type: 'test'
+  ...
+# Subtest: the target is attainable using no more than two simultaneous accompaniment tracks
+ok 27 - the target is attainable using no more than two simultaneous accompaniment tracks
+  ---
+  duration_ms: 0.5495
+  type: 'test'
+  ...
+# Subtest: score explanation balances removed, changed and newly gained bonuses
+ok 28 - score explanation balances removed, changed and newly gained bonuses
+  ---
+  duration_ms: 1.3264
+  type: 'test'
+  ...
+# Subtest: guide waits for actual audible time, ignores hidden time and resets interrupted listening
+ok 29 - guide waits for actual audible time, ignores hidden time and resets interrupted listening
+  ---
+  duration_ms: 0.587
+  type: 'test'
+  ...
+# Subtest: a queued replacement withdraws the recording prompt until the changed arrangement has actually played
+ok 30 - a queued replacement withdraws the recording prompt until the changed arrangement has actually played
+  ---
+  duration_ms: 1.3863
+  type: 'test'
+  ...
+# Subtest: an earlier audible bank preserves the latest pending choice, and only its matching revision confirms
+ok 31 - an earlier audible bank preserves the latest pending choice, and only its matching revision confirms
+  ---
+  duration_ms: 2.4246
+  type: 'test'
+  ...
+# Subtest: identical musical phrases with different physical card ids do not remain pending, and owner cancellation wins
+ok 32 - identical musical phrases with different physical card ids do not remain pending, and owner cancellation wins
+  ---
+  duration_ms: 0.3658
+  type: 'test'
+  ...
+# Subtest: paused configurations and menu interruption never imply audible confirmation; input snapshots remain isolated
+ok 33 - paused configurations and menu interruption never imply audible confirmation; input snapshots remain isolated
+  ---
+  duration_ms: 0.4197
+  type: 'test'
+  ...
+# Subtest: procedural feedback has a fixed particle budget, four-ring ceiling, and complete cancellation
+ok 34 - procedural feedback has a fixed particle budget, four-ring ceiling, and complete cancellation
+  ---
+  duration_ms: 1.9615
+  type: 'test'
+  ...
+# Subtest: tooltip uses its measured height, chooses the free side and remains inside the viewport
+ok 35 - tooltip uses its measured height, chooses the free side and remains inside the viewport
+  ---
+  duration_ms: 0.5083
+  type: 'test'
+  ...
+# Subtest: press cancels on pointer exit, cancel, blur and hidden page; keyboard repeat cannot add cues
+ok 36 - press cancels on pointer exit, cancel, blur and hidden page; keyboard repeat cannot add cues
+  ---
+  duration_ms: 3.5537
+  type: 'test'
+  ...
+# Subtest: document delegation includes only stage and texture editor; proxy clicks, hover and focus stay silent
+ok 37 - document delegation includes only stage and texture editor; proxy clicks, hover and focus stay silent
+  ---
+  duration_ms: 2.2927
+  type: 'test'
+  ...
+# Subtest: menu cancellation removes queued tips and never lets a stale click play on the next screen
+ok 38 - menu cancellation removes queued tips and never lets a stale click play on the next screen
+  ---
+  duration_ms: 0.5667
+  type: 'test'
+  ...
+# Subtest: committed card feedback clears a queued tooltip and suppresses immediate programmatic focus tips
+ok 39 - committed card feedback clears a queued tooltip and suppresses immediate programmatic focus tips
+  ---
+  duration_ms: 0.7611
+  type: 'test'
+  ...
+# Subtest: growth cards only select; one explicit confirmation commits the selected direction
+ok 40 - growth cards only select; one explicit confirmation commits the selected direction
+  ---
+  duration_ms: 3.0258
+  type: 'test'
+  ...
+# Subtest: specialization renders two different diagrams and keeps the precise scoring descriptions
+ok 41 - specialization renders two different diagrams and keeps the precise scoring descriptions
+  ---
+  duration_ms: 1.6382
+  type: 'test'
+  ...
+# Subtest: a continue reward is clearly a completed recording, with one next-section action
+ok 42 - a continue reward is clearly a completed recording, with one next-section action
+  ---
+  duration_ms: 0.4882
+  type: 'test'
+  ...
+# Subtest: equipment catalogue has four independent auditions, readable names, and no play-card actions
+ok 43 - equipment catalogue has four independent auditions, readable names, and no play-card actions
+  ---
+  duration_ms: 0.7239
+  type: 'test'
+  ...
+# Subtest: an empty or unknown audition selection is safe and never produces an invalid card action
+ok 44 - an empty or unknown audition selection is safe and never produces an invalid card action
+  ---
+  duration_ms: 0.3274
+  type: 'test'
+  ...
+# Subtest: help can restart the practical guide without starting a new run
+ok 45 - help can restart the practical guide without starting a new run
+  ---
+  duration_ms: 0.3039
+  type: 'test'
+  ...
+# Subtest: render budgets fit desktop/mobile caps without distorting the scene
+ok 46 - render budgets fit desktop/mobile caps without distorting the scene
+  ---
+  duration_ms: 2.3447
+  type: 'test'
+  ...
+# Subtest: 30fps ceiling and background suspension avoid accumulating hidden time
+ok 47 - 30fps ceiling and background suspension avoid accumulating hidden time
+  ---
+  duration_ms: 4.6916
+  type: 'test'
+  ...
+# Subtest: reduced motion draws one static frame; rain and lights remain independent
+ok 48 - reduced motion draws one static frame; rain and lights remain independent
+  ---
+  duration_ms: 1.0761
+  type: 'test'
+  ...
+# Subtest: mount replacement moves the same two canvases and releases programs/listeners between menus
+ok 49 - mount replacement moves the same two canvases and releases programs/listeners between menus
+  ---
+  duration_ms: 0.6668
+  type: 'test'
+  ...
+# Subtest: forty fresh menu trees keep two live contexts and never evict another renderer
+ok 50 - forty fresh menu trees keep two live contexts and never evict another renderer
+  ---
+  duration_ms: 2.905
+  type: 'test'
+  ...
+# Subtest: unavailable or failed WebGL falls back without blocking menu/settings and cleans partial compilation
+ok 51 - unavailable or failed WebGL falls back without blocking menu/settings and cleans partial compilation
+  ---
+  duration_ms: 0.8057
+  type: 'test'
+  ...
+# Subtest: context loss stops work and restoration rebuilds the two independent passes
+ok 52 - context loss stops work and restoration rebuilds the two independent passes
+  ---
+  duration_ms: 0.5525
+  type: 'test'
+  ...
+# Subtest: five original phrases have distinct contours/rhythms, an ending cadence, and exact 40-second duration
+ok 53 - five original phrases have distinct contours/rhythms, an ending cadence, and exact 40-second duration
+  ---
+  duration_ms: 2.0404
+  type: 'test'
+  ...
+# Subtest: all 12 patterns remain different, deterministic, bounded, and harmonically compatible in all five sections
+ok 54 - all 12 patterns remain different, deterministic, bounded, and harmonically compatible in all five sections
+  ---
+  duration_ms: 8.1112
+  type: 'test'
+  ...
+# Subtest: pattern names correspond to materially different note density, sustain, rhythm, and response
+ok 55 - pattern names correspond to materially different note density, sustain, rhythm, and response
+  ---
+  duration_ms: 1.2863
+  type: 'test'
+  ...
+# Subtest: a selected accompaniment joins on the next bar and the shader callback waits for that audible boundary
+ok 56 - a selected accompaniment joins on the next bar and the shader callback waits for that audible boundary
+  ---
+  duration_ms: 2.5674
+  type: 'test'
+  ...
+# Subtest: five snapshots schedule on one uninterrupted audio clock and complete at 40 seconds
+ok 57 - five snapshots schedule on one uninterrupted audio clock and complete at 40 seconds
+  ---
+  duration_ms: 5.0821
+  type: 'test'
+  ...
+# Subtest: stop cancels queued changes and hidden-tab catch-up skips old onsets
+ok 58 - stop cancels queued changes and hidden-tab catch-up skips old onsets
+  ---
+  duration_ms: 0.4656
+  type: 'test'
+  ...
+# Subtest: shader displays exactly the current lane count and uses the same score as playback
+ok 59 - shader displays exactly the current lane count and uses the same score as playback
+  ---
+  duration_ms: 3.9567
+  type: 'test'
+  ...
+# Subtest: every real card uses its exact current-segment score and the shared studio output
+ok 60 - every real card uses its exact current-segment score and the shared studio output
+  ---
+  duration_ms: 20.5697
+  type: 'test'
+  ...
+# Subtest: an audition ends once at eight audio seconds, including effect tails when UI ticks are delayed
+ok 61 - an audition ends once at eight audio seconds, including effect tails when UI ticks are delayed
+  ---
+  duration_ms: 0.8192
+  type: 'test'
+  ...
+# Subtest: repeated clicks toggle the same card or replace it, with at most one bank and timer
+ok 62 - repeated clicks toggle the same card or replace it, with at most one bank and timer
+  ---
+  duration_ms: 0.8155
+  type: 'test'
+  ...
+# Subtest: audition cleanup preserves main arrangement, transport position, banks and voices
+ok 63 - audition cleanup preserves main arrangement, transport position, banks and voices
+  ---
+  duration_ms: 0.757
+  type: 'test'
+  ...
+# Subtest: stop while init is pending cannot resume or produce late audio
+ok 64 - stop while init is pending cannot resume or produce late audio
+  ---
+  duration_ms: 0.4132
+  type: 'test'
+  ...
+# Subtest: toggle while resume is pending cancels the original promise
+ok 65 - toggle while resume is pending cancels the original promise
+  ---
+  duration_ms: 0.4029
+  type: 'test'
+  ...
+# Subtest: new card wins even when an older browser resume resolves later
+ok 66 - new card wins even when an older browser resume resolves later
+  ---
+  duration_ms: 0.6184
+  type: 'test'
+  ...
+# Subtest: external transport changes invalidate pending and running auditions without stopping main audio
+ok 67 - external transport changes invalidate pending and running auditions without stopping main audio
+  ---
+  duration_ms: 2.198
+  type: 'test'
+  ...
+# Subtest: document hiding stops scheduled voices and rejects hidden starts
+ok 68 - document hiding stops scheduled voices and rejects hidden starts
+  ---
+  duration_ms: 0.748
+  type: 'test'
+  ...
+# Subtest: clicked note events are copied before resume and remain independent of later edits
+ok 69 - clicked note events are copied before resume and remain independent of later edits
+  ---
+  duration_ms: 0.777
+  type: 'test'
+  ...
+# Subtest: resume failures leave no resources and dispose suppresses all later callbacks
+ok 70 - resume failures leave no resources and dispose suppresses all later callbacks
+  ---
+  duration_ms: 0.4967
+  type: 'test'
+  ...
+# Subtest: fixed keys melody does not turn an unconnected piano card into a replacement
+ok 71 - fixed keys melody does not turn an unconnected piano card into a replacement
+  ---
+  duration_ms: 3.8663
+  type: 'test'
+  ...
+# Subtest: preview card replacements leave the real hand, tracks, save and choice metrics intact
+ok 72 - preview card replacements leave the real hand, tracks, save and choice metrics intact
+  ---
+  duration_ms: 31.6514
+  type: 'test'
+  ...
+# Subtest: preview and background time are excluded from the real run and decision timers
+ok 73 - preview and background time are excluded from the real run and decision timers
+  ---
+  duration_ms: 16.2657
+  type: 'test'
+  ...
+# Subtest: leaving preview while hidden resumes the run clock only after the page returns
+ok 74 - leaving preview while hidden resumes the run clock only after the page returns
+  ---
+  duration_ms: 10.7826
+  type: 'test'
+  ...
+# Subtest: new run from preview closes the old clock and starts normal recording
+ok 75 - new run from preview closes the old clock and starts normal recording
+  ---
+  duration_ms: 13.1082
+  type: 'test'
+  ...
+# Subtest: playing a completed work from preview restores real playback and journal accounting
+ok 76 - playing a completed work from preview restores real playback and journal accounting
+  ---
+  duration_ms: 16.0831
+  type: 'test'
+  ...
+# Subtest: home and nested library menus create no run until the playable record starts
+ok 77 - home and nested library menus create no run until the playable record starts
+  ---
+  duration_ms: 7.2677
+  type: 'test'
+  ...
+# Subtest: browsing all ten themes and paging preserves the active theme, current run, save and choice metrics
+ok 78 - browsing all ten themes and paging preserves the active theme, current run, save and choice metrics
+  ---
+  duration_ms: 32.1048
+  type: 'test'
+  ...
+# Subtest: nested pause menus and overlapping background time stay outside both decision metrics
+ok 79 - nested pause menus and overlapping background time stay outside both decision metrics
+  ---
+  duration_ms: 6.9017
+  type: 'test'
+  ...
+# Subtest: closing a menu while backgrounded does not resume the activity clock
+ok 80 - closing a menu while backgrounded does not resume the activity clock
+  ---
+  duration_ms: 5.7362
+  type: 'test'
+  ...
+# Subtest: Escape pauses and resumes without turning a silent session into playback
+ok 81 - Escape pauses and resumes without turning a silent session into playback
+  ---
+  duration_ms: 3.1219
+  type: 'test'
+  ...
+# Subtest: growth rewards cannot be skipped through Escape, nested menus or resume
+ok 82 - growth rewards cannot be skipped through Escape, nested menus or resume
+  ---
+  duration_ms: 9.4625
+  type: 'test'
+  ...
+# Subtest: a new record replaces an existing run only after confirmation
+ok 83 - a new record replaces an existing run only after confirmation
+  ---
+  duration_ms: 6.9673
+  type: 'test'
+  ...
+# Subtest: deck, help and records inspection return to the current session without changing its state
+ok 84 - deck, help and records inspection return to the current session without changing its state
+  ---
+  duration_ms: 5.8434
+  type: 'test'
+  ...
+# Subtest: returning from the preview pause menu closes it and restores the real session
+ok 85 - returning from the preview pause menu closes it and restores the real session
+  ---
+  duration_ms: 6.9279
+  type: 'test'
+  ...
+# Subtest: completed work returns to its result screen after settings without reopening game edits
+ok 86 - completed work returns to its result screen after settings without reopening game edits
+  ---
+  duration_ms: 7.2499
+  type: 'test'
+  ...
+# Subtest: continuing through the library leaves the exhibition and resumes the saved real arrangement
+ok 87 - continuing through the library leaves the exhibition and resumes the saved real arrangement
+  ---
+  duration_ms: 14.0611
+  type: 'test'
+  ...
+# Subtest: full-slot replacement preserves the arrangement until selection and restores prior playback
+ok 88 - full-slot replacement preserves the arrangement until selection and restores prior playback
+  ---
+  duration_ms: 14.6199
+  type: 'test'
+  ...
+# Subtest: modal Tab wrapping includes focusable diagrams and excludes collapsed detail fields
+ok 89 - modal Tab wrapping includes focusable diagrams and excludes collapsed detail fields
+  ---
+  duration_ms: 2.0497
+  type: 'test'
+  ...
+# Subtest: replay ensemble details resolve scored bonuses from the current history segment
+ok 90 - replay ensemble details resolve scored bonuses from the current history segment
+  ---
+  duration_ms: 8.1915
+  type: 'test'
+  ...
+# Subtest: replay specialization badges follow historical sections, including callbacks with only transport data
+ok 91 - replay specialization badges follow historical sections, including callbacks with only transport data
+  ---
+  duration_ms: 16.5276
+  type: 'test'
+  ...
+# Subtest: restarting the first-session guide from preview help returns to the unchanged real arrangement
+ok 92 - restarting the first-session guide from preview help returns to the unchanged real arrangement
+  ---
+  duration_ms: 8.0449
+  type: 'test'
+  ...
+# Subtest: starting a selected art theme keeps the real song and existing arrangement intact
+ok 93 - starting a selected art theme keeps the real song and existing arrangement intact
+  ---
+  duration_ms: 9.3567
+  type: 'test'
+  ...
+# Subtest: settings and help return to the same selected theme without applying it or starting music
+ok 94 - settings and help return to the same selected theme without applying it or starting music
+  ---
+  duration_ms: 2.4688
+  type: 'test'
+  ...
+# Subtest: home continue resumes the active theme despite a different cover selected in the library
+ok 95 - home continue resumes the active theme despite a different cover selected in the library
+  ---
+  duration_ms: 7.5196
+  type: 'test'
+  ...
+# Subtest: theme identity restores with the real save and legacy or unknown theme IDs fall back safely
+ok 96 - theme identity restores with the real save and legacy or unknown theme IDs fall back safely
+  ---
+  duration_ms: 14.0126
+  type: 'test'
+  ...
+# Subtest: new-run confirmation preserves the active theme until confirming the selected replacement
+ok 97 - new-run confirmation preserves the active theme until confirming the selected replacement
+  ---
+  duration_ms: 5.8254
+  type: 'test'
+  ...
+# Subtest: completed themed work shows its selected cover through result and save restoration
+ok 98 - completed themed work shows its selected cover through result and save restoration
+  ---
+  duration_ms: 32.8014
+  type: 'test'
+  ...
+# Subtest: library arrow keys follow the five-column wall without applying a theme or starting a run
+ok 99 - library arrow keys follow the five-column wall without applying a theme or starting a run
+  ---
+  duration_ms: 2.6831
+  type: 'test'
+  ...
+# Subtest: shop menus expose separate scene layers, unique cover assets and named native controls
+ok 100 - shop menus expose separate scene layers, unique cover assets and named native controls
+  ---
+  duration_ms: 2.7069
+  type: 'test'
+  ...
+# Subtest: recording waits for audible application even after the audio scheduler clears its queue
+ok 101 - recording waits for audible application even after the audio scheduler clears its queue
+  ---
+  duration_ms: 4.4748
+  type: 'test'
+  ...
+# Subtest: rapid replacements only acknowledge the final request and keep recording locked across older callbacks
+ok 102 - rapid replacements only acknowledge the final request and keep recording locked across older callbacks
+  ---
+  duration_ms: 7.9958
+  type: 'test'
+  ...
+# Subtest: a saved segment locks controls and global shortcuts until the local recording transition completes
+ok 103 - a saved segment locks controls and global shortcuts until the local recording transition completes
+  ---
+  duration_ms: 4.6567
+  type: 'test'
+  ...
+# Subtest: Space belongs to editable controls and modified or repeated key presses, not the global transport
+ok 104 - Space belongs to editable controls and modified or repeated key presses, not the global transport
+  ---
+  duration_ms: 2.3196
+  type: 'test'
+  ...
+# Subtest: leaving a preview with a queued phrase invalidates its late feedback and preserves the saved run
+ok 105 - leaving a preview with a queued phrase invalidates its late feedback and preserves the saved run
+  ---
+  duration_ms: 11.2215
+  type: 'test'
+  ...
+# Subtest: pending cable routing remains audible after workbench rerenders, then follows the applied arrangement
+ok 106 - pending cable routing remains audible after workbench rerenders, then follows the applied arrangement
+  ---
+  duration_ms: 4.0259
+  type: 'test'
+  ...
+# Subtest: choosing a card outside a modal restores focus to its destination lane instead of a stale menu opener
+ok 107 - choosing a card outside a modal restores focus to its destination lane instead of a stale menu opener
+  ---
+  duration_ms: 4.226
+  type: 'test'
+  ...
+# Subtest: opening a modal or texture editor cancels a transport still awaiting browser audio permission
+ok 108 - opening a modal or texture editor cancels a transport still awaiting browser audio permission
+  ---
+  duration_ms: 5.8808
+  type: 'test'
+  ...
+# Subtest: full-preview fixture is independent of live content and of subsequent preview sessions
+ok 109 - full-preview fixture is independent of live content and of subsequent preview sessions
+  ---
+  duration_ms: 2.496
+  type: 'test'
+  ...
+# Subtest: full preview has six unique connected instruments, seven nonempty lanes and a coherent twelve-card state
+ok 110 - full preview has six unique connected instruments, seven nonempty lanes and a coherent twelve-card state
+  ---
+  duration_ms: 1.2304
+  type: 'test'
+  ...
+# Subtest: instrument colors stay attached when a card occupies a different row
+ok 111 - instrument colors stay attached when a card occupies a different row
+  ---
+  duration_ms: 1.7291
+  type: 'test'
+  ...
+# Subtest: explicit note events replace generated phrases, and empty/inactive tracks stay silent visually
+ok 112 - explicit note events replace generated phrases, and empty/inactive tracks stay silent visually
+  ---
+  duration_ms: 0.2317
+  type: 'test'
+  ...
+# Subtest: held notes do not acquire grid-step breaks, adjacent attacks retain distinct onset markers, and short hits remain short
+ok 113 - held notes do not acquire grid-step breaks, adjacent attacks retain distinct onset markers, and short hits remain short
+  ---
+  duration_ms: 0.2221
+  type: 'test'
+  ...
+# Subtest: malformed notes cannot spill into another lane, and delayed echoes never overwrite its original notes
+ok 114 - malformed notes cannot spill into another lane, and delayed echoes never overwrite its original notes
+  ---
+  duration_ms: 0.4692
+  type: 'test'
+  ...
+# Subtest: specialization is a mutually exclusive third growth choice that lasts through section five
+ok 115 - specialization is a mutually exclusive third growth choice that lasts through section five
+  ---
+  duration_ms: 12.0603
+  type: 'test'
+  ...
+# Subtest: space rewards real melody gaps, sync rewards offbeats, and neither adds a zero-score bonus
+ok 116 - space rewards real melody gaps, sync rewards offbeats, and neither adds a zero-score bonus
+  ---
+  duration_ms: 4.7441
+  type: 'test'
+  ...
+# Subtest: both specialization scores match unique note-onset fractions across all phrases in sections four and five
+ok 117 - both specialization scores match unique note-onset fractions across all phrases in sections four and five
+  ---
+  duration_ms: 8.7478
+  type: 'test'
+  ...
+# Subtest: selection never changes already submitted scores or replay snapshots
+ok 118 - selection never changes already submitted scores or replay snapshots
+  ---
+  duration_ms: 2.6911
+  type: 'test'
+  ...
+# Subtest: both choices roundtrip at every late editable, submitted and finished state
+ok 119 - both choices roundtrip at every late editable, submitted and finished state
+  ---
+  duration_ms: 11.9211
+  type: 'test'
+  ...
+# Subtest: optional v1 migration preserves early, late and completed legacy scores without retroactive specialization
+ok 120 - optional v1 migration preserves early, late and completed legacy scores without retroactive specialization
+  ---
+  duration_ms: 8.2691
+  type: 'test'
+  ...
+# Subtest: unknown, early and inconsistent specialization save data is rejected
+ok 121 - unknown, early and inconsistent specialization save data is rejected
+  ---
+  duration_ms: 8.1187
+  type: 'test'
+  ...
+# Subtest: output meter measures post-limiter RMS and returns zero for silent or paused transport
+ok 122 - output meter measures post-limiter RMS and returns zero for silent or paused transport
+  ---
+  duration_ms: 3.2558
+  type: 'test'
+  ...
+# Subtest: monitor effects use independent bounded wet branches, smooth toggles and stop removes all tails
+ok 123 - monitor effects use independent bounded wet branches, smooth toggles and stop removes all tails
+  ---
+  duration_ms: 2.2889
+  type: 'test'
+  ...
+# Subtest: explicit noteEvents override score generation including empty arrays, and snapshot mutation cannot change a bank
+ok 124 - explicit noteEvents override score generation including empty arrays, and snapshot mutation cannot change a bank
+  ---
+  duration_ms: 0.8503
+  type: 'test'
+  ...
+# Subtest: audio contexts without an analyser remain compatible and report zero
+ok 125 - audio contexts without an analyser remain compatible and report zero
+  ---
+  duration_ms: 0.6071
+  type: 'test'
+  ...
+# Subtest: reload and resume preserve seed, event order and state without counting offline time
+ok 126 - reload and resume preserve seed, event order and state without counting offline time
+  ---
+  duration_ms: 6.2491
+  type: 'test'
+  ...
+# Subtest: background and replay time are distinct from active arrangement listening
+ok 127 - background and replay time are distinct from active arrangement listening
+  ---
+  duration_ms: 0.7489
+  type: 'test'
+  ...
+# Subtest: offered denominator deduplicates rerenders and excludes ineligible cards
+ok 128 - offered denominator deduplicates rerenders and excludes ineligible cards
+  ---
+  duration_ms: 0.4601
+  type: 'test'
+  ...
+# Subtest: five submissions retain musical snapshots and per-section decision times
+ok 129 - five submissions retain musical snapshots and per-section decision times
+  ---
+  duration_ms: 0.6995
+  type: 'test'
+  ...
+# Subtest: starting again labels abandonment separately from completed-run replay
+ok 130 - starting again labels abandonment separately from completed-run replay
+  ---
+  duration_ms: 0.4624
+  type: 'test'
+  ...
+# Subtest: storage failure keeps exportable memory records and permits recovery
+ok 131 - storage failure keeps exportable memory records and permits recovery
+  ---
+  duration_ms: 0.5965
+  type: 'test'
+  ...
+# Subtest: corrupt and future-version journals remain untouched until explicit clear
+ok 132 - corrupt and future-version journals remain untouched until explicit clear
+  ---
+  duration_ms: 0.6097
+  type: 'test'
+  ...
+# Subtest: retention is bounded, explicitly counted, and preserves musical section summaries
+ok 133 - retention is bounded, explicitly counted, and preserves musical section summaries
+  ---
+  duration_ms: 0.6035
+  type: 'test'
+  ...
+# Subtest: CSV quotes JSON/newlines safely and neutralizes spreadsheet formula prefixes
+ok 134 - CSV quotes JSON/newlines safely and neutralizes spreadsheet formula prefixes
+  ---
+  duration_ms: 1.0279
+  type: 'test'
+  ...
+# Subtest: recorded snapshots are isolated from caller mutations and public getters
+ok 135 - recorded snapshots are isolated from caller mutations and public getters
+  ---
+  duration_ms: 0.4812
+  type: 'test'
+  ...
+# Subtest: resuming in the same page preserves time and different runs remain isolated
+ok 136 - resuming in the same page preserves time and different runs remain isolated
+  ---
+  duration_ms: 0.4769
+  type: 'test'
+  ...
+# Subtest: nested corrupt timing is rejected without overwriting the original journal
+ok 137 - nested corrupt timing is rejected without overwriting the original journal
+  ---
+  duration_ms: 0.3389
+  type: 'test'
+  ...
+# Subtest: a backwards clock cannot produce negative durations or decreasing timestamps
+ok 138 - a backwards clock cannot produce negative durations or decreasing timestamps
+  ---
+  duration_ms: 0.2186
+  type: 'test'
+  ...
+# Subtest: app completion and forty-second replay preserve progress and count only deliberate pauses
+ok 139 - app completion and forty-second replay preserve progress and count only deliberate pauses
+  ---
+  duration_ms: 0.3124
+  type: 'test'
+  ...
+# Subtest: completed game save reconciles an older active journal without inventing missed timings
+ok 140 - completed game save reconciles an older active journal without inventing missed timings
+  ---
+  duration_ms: 1.3602
+  type: 'test'
+  ...
+# Subtest: completed-journal restore supports replay without an extra completion or offline listening
+ok 141 - completed-journal restore supports replay without an extra completion or offline listening
+  ---
+  duration_ms: 0.5722
+  type: 'test'
+  ...
+# Subtest: default configuration covers every surface and icon and matches the shipped file
+ok 142 - default configuration covers every surface and icon and matches the shipped file
+  ---
+  duration_ms: 8.1999
+  type: 'test'
+  ...
+# Subtest: partial skin import preserves defaults, normalizes settings, and does not mutate the input
+ok 143 - partial skin import preserves defaults, normalizes settings, and does not mutate the input
+  ---
+  duration_ms: 0.4941
+  type: 'test'
+  ...
+# Subtest: paper migration upgrades only previous built-ins and preserves imported or custom assets
+ok 144 - paper migration upgrades only previous built-ins and preserves imported or custom assets
+  ---
+  duration_ms: 0.6992
+  type: 'test'
+  ...
+# Subtest: legacy v1 skin fills the new generated-device layers without losing existing choices
+ok 145 - legacy v1 skin fills the new generated-device layers without losing existing choices
+  ---
+  duration_ms: 0.3007
+  type: 'test'
+  ...
+# Subtest: new equipment layers independently accept image overrides and keep the reference defaults
+ok 146 - new equipment layers independently accept image overrides and keep the reference defaults
+  ---
+  duration_ms: 0.5185
+  type: 'test'
+  ...
+# Subtest: old browser saves upgrade only the exact built-in card path while manual imports remain explicit
+ok 147 - old browser saves upgrade only the exact built-in card path while manual imports remain explicit
+  ---
+  duration_ms: 1.9085
+  type: 'test'
+  ...
+# Subtest: generated deck stack is independent of single card backs and fills missing legacy layers
+ok 148 - generated deck stack is independent of single card backs and fills missing legacy layers
+  ---
+  duration_ms: 0.8408
+  type: 'test'
+  ...
+# Subtest: menu layers fill old themes while retaining custom menu and existing surface overrides
+ok 149 - menu layers fill old themes while retaining custom menu and existing surface overrides
+  ---
+  duration_ms: 2.3508
+  type: 'test'
+  ...
+# Subtest: legacy 26-layer saves gain all 14 shop layers without replacing custom materials or mutating input
+ok 150 - legacy 26-layer saves gain all 14 shop layers without replacing custom materials or mutating input
+  ---
+  duration_ms: 2.1857
+  type: 'test'
+  ...
+# Subtest: shop imports override one image independently and retain every other default across migration and round-trip
+ok 151 - shop imports override one image independently and retain every other default across migration and round-trip
+  ---
+  duration_ms: 6.4395
+  type: 'test'
+  ...
+# Subtest: skin normalization never carries application rain or light settings into the exported material configuration
+ok 152 - skin normalization never carries application rain or light settings into the exported material configuration
+  ---
+  duration_ms: 1.3328
+  type: 'test'
+  ...
+# Subtest: CSS variable mapping replaces namespace dots while preserving registry and image binding IDs
+ok 153 - CSS variable mapping replaces namespace dots while preserving registry and image binding IDs
+  ---
+  duration_ms: 0.5609
+  type: 'test'
+  ...
+# Subtest: rejects incompatible, polluted, unknown and malformed configuration fields
+ok 154 - rejects incompatible, polluted, unknown and malformed configuration fields
+  ---
+  duration_ms: 0.72
+  type: 'test'
+  ...
+# Subtest: rejects active URLs, SVG, cross-origin URLs and credentials
+ok 155 - rejects active URLs, SVG, cross-origin URLs and credentials
+  ---
+  duration_ms: 0.3763
+  type: 'test'
+  ...
+# Subtest: embedded images require an allowed MIME and matching actual raster header
+ok 156 - embedded images require an allowed MIME and matching actual raster header
+  ---
+  duration_ms: 0.3476
+  type: 'test'
+  ...
+# Subtest: per-image and whole-skin size caps reject oversized embedded data
+ok 157 - per-image and whole-skin size caps reject oversized embedded data
+  ---
+  duration_ms: 58.9056
+  type: 'test'
+  ...
+# Subtest: texture property mapping changes presentation without creating layout or game fields
+ok 158 - texture property mapping changes presentation without creating layout or game fields
+  ---
+  duration_ms: 0.1921
+  type: 'test'
+  ...
+# Subtest: UI sound only unlocks on trusted input and its bus bypasses the music analyser and wet bus
+ok 159 - UI sound only unlocks on trusted input and its bus bypasses the music analyser and wet bus
+  ---
+  duration_ms: 2.9956
+  type: 'test'
+  ...
+# Subtest: mute immediately stops existing UI voices; unmute and settings never start music
+ok 160 - mute immediately stops existing UI voices; unmute and settings never start music
+  ---
+  duration_ms: 1.3122
+  type: 'test'
+  ...
+# Subtest: sources are single-use, immutable sound buffers are reused, and rapid actions have a four-voice ceiling
+ok 161 - sources are single-use, immutable sound buffers are reused, and rapid actions have a four-voice ceiling
+  ---
+  duration_ms: 0.4519
+  type: 'test'
+  ...
+# Subtest: playing music ducks each new UI voice without connecting it to the musical output meter
+ok 162 - playing music ducks each new UI voice without connecting it to the musical output meter
+  ---
+  duration_ms: 0.3694
+  type: 'test'
+  ...
+# Subtest: late browser unlock discards an expired cue instead of replaying an old click
+ok 163 - late browser unlock discards an expired cue instead of replaying an old click
+  ---
+  duration_ms: 0.2113
+  type: 'test'
+  ...
+# Subtest: backgrounding during audio unlock cannot reconnect an obsolete sound bus
+ok 164 - backgrounding during audio unlock cannot reconnect an obsolete sound bus
+  ---
+  duration_ms: 0.1782
+  type: 'test'
+  ...
+1..164
+# tests 164
+# suites 0
+# pass 164
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 717.7296

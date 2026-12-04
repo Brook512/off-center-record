@@ -1,0 +1,690 @@
+{
+  "song_id": "the-entertainer",
+  "sections": 5,
+  "notes_checked": 985,
+  "quarter_bpm": 72,
+  "seconds": 33.333333333333336,
+  "score_sha256": "f0814452362f4b6ab40398dc5a6358330564ac01f24f87576d00b5988091819b",
+  "metadata": {
+    "id": "the-entertainer",
+    "name": "演艺人",
+    "subtitle": "主题节选 · 2/4 · 72 BPM",
+    "status": "playable_prototype",
+    "bpm": 72,
+    "meter": [
+      2,
+      4
+    ],
+    "key": "C 大调",
+    "target": 900,
+    "steps_per_beat": 4,
+    "pulse_steps": 4,
+    "score_provider": "MusicScore",
+    "score_file": "res://content/scores/the-entertainer.json",
+    "description": "演艺人五段主题节选，约33.3秒；主旋律据公共领域数字谱转录，伴奏为游戏改编。",
+    "attribution": "Scott Joplin; Mutopia Project #263; Chris Sawer; 2015 overhaul by Simon Albrecht; Public Domain edition. Theme excerpt and accompaniment adaptation by Rainy Night Records project.",
+    "license_url": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credits_path": "res://third_party/music/the-entertainer/CREDITS.txt",
+    "sections": [
+      {
+        "id": "the-entertainer-1",
+        "name": "舞台开场",
+        "bars": 4,
+        "steps": 32.0,
+        "source_bars": [
+          1,
+          4
+        ],
+        "bar_map": [
+          {
+            "source_bar": 1,
+            "source_start_tick": 0,
+            "source_end_tick": 768,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 2,
+            "source_start_tick": 768,
+            "source_end_tick": 1536,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 8.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 3,
+            "source_start_tick": 1536,
+            "source_end_tick": 2304,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 16.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 4,
+            "source_start_tick": 2304,
+            "source_end_tick": 3072,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 24.0,
+            "length_steps": 8.0
+          }
+        ]
+      },
+      {
+        "id": "the-entertainer-2",
+        "name": "招牌切分",
+        "bars": 4,
+        "steps": 32.0,
+        "source_bars": [
+          5,
+          8
+        ],
+        "bar_map": [
+          {
+            "source_bar": 5,
+            "source_start_tick": 3072,
+            "source_end_tick": 3840,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 6,
+            "source_start_tick": 3840,
+            "source_end_tick": 4608,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 8.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 7,
+            "source_start_tick": 4608,
+            "source_end_tick": 5376,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 16.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 8,
+            "source_start_tick": 5376,
+            "source_end_tick": 6144,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 24.0,
+            "length_steps": 8.0
+          }
+        ]
+      },
+      {
+        "id": "the-entertainer-3",
+        "name": "轻快步伐",
+        "bars": 4,
+        "steps": 32.0,
+        "source_bars": [
+          9,
+          12
+        ],
+        "bar_map": [
+          {
+            "source_bar": 9,
+            "source_start_tick": 6144,
+            "source_end_tick": 6912,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 10,
+            "source_start_tick": 6912,
+            "source_end_tick": 7680,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 8.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 11,
+            "source_start_tick": 7680,
+            "source_end_tick": 8448,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 16.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 12,
+            "source_start_tick": 8448,
+            "source_end_tick": 9216,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 24.0,
+            "length_steps": 8.0
+          }
+        ]
+      },
+      {
+        "id": "the-entertainer-4",
+        "name": "俏皮转身",
+        "bars": 4,
+        "steps": 32.0,
+        "source_bars": [
+          13,
+          16
+        ],
+        "bar_map": [
+          {
+            "source_bar": 13,
+            "source_start_tick": 9216,
+            "source_end_tick": 9984,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 14,
+            "source_start_tick": 9984,
+            "source_end_tick": 10752,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 8.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 15,
+            "source_start_tick": 10752,
+            "source_end_tick": 11520,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 16.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 16,
+            "source_start_tick": 11520,
+            "source_end_tick": 12288,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 24.0,
+            "length_steps": 8.0
+          }
+        ]
+      },
+      {
+        "id": "the-entertainer-5",
+        "name": "聚光谢幕",
+        "bars": 4,
+        "steps": 32.0,
+        "source_bars": [
+          17,
+          20
+        ],
+        "bar_map": [
+          {
+            "source_bar": 17,
+            "source_start_tick": 12288,
+            "source_end_tick": 13056,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 18,
+            "source_start_tick": 13056,
+            "source_end_tick": 13824,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 8.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 19,
+            "source_start_tick": 13824,
+            "source_end_tick": 14592,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 16.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 20,
+            "source_start_tick": 14592,
+            "source_end_tick": 15360,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 24.0,
+            "length_steps": 8.0
+          }
+        ]
+      }
+    ]
+  },
+  "source": {
+    "catalog_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=263",
+    "title": "演艺人",
+    "composer": "Scott Joplin",
+    "typesetter": "Chris Sawer; 2015 overhaul by Simon Albrecht",
+    "edition": "Reproduction of original 1902 edition",
+    "license": "Public Domain",
+    "license_url": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "midi_sha256": "33e4e81ee64ffb2edf90d1c6a1ddee7276507296bfb915c2bb775231a467f066",
+    "source_midi_quarter_bpm": 72.00002880001152,
+    "written_tempo": "Not fast; MIDI quarter = 72",
+    "part": "Introduction and first strain: performed/source printed bars 1-20 before the first repeat returns. Upper staff MIDI track 1, removing left-hand octave doubling in intro bar 1 (keep pitches >=79), plus the five explicitly cross-staff right-hand notes in bars 3-4 from track 2. All complete right-hand chords and source syncopated/tied durations retained. Lower-staff bass/chords remain player-controlled accompaniment.",
+    "lilypond_evidence": "source.ly:34-79; right-hand cross-staff intro at lines 46-47; source MIDI uses unfoldRepeats at lines 389-391, excerpt ends before return.",
+    "bar_mapping_kind": "Performed source excerpt bars; explicit pickup is bar 0. Fur Elise removes first ending; all raw note ticks remain auditable.",
+    "source_ppq": 384,
+    "source_metadata": {
+      "ppq": 384,
+      "tempos": [
+        {
+          "tick": 0,
+          "quarter_bpm": 72.00002880001152,
+          "microseconds_per_quarter": 833333
+        }
+      ],
+      "meters": [
+        {
+          "tick": 0,
+          "meter": [
+            2,
+            4
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "tick": 0,
+          "sharps": 0,
+          "minor": false,
+          "track": 1
+        },
+        {
+          "tick": 64512,
+          "sharps": -1,
+          "minor": false,
+          "track": 1
+        },
+        {
+          "tick": 89088,
+          "sharps": 0,
+          "minor": false,
+          "track": 1
+        },
+        {
+          "tick": 0,
+          "sharps": 0,
+          "minor": false,
+          "track": 2
+        },
+        {
+          "tick": 64512,
+          "sharps": -1,
+          "minor": false,
+          "track": 2
+        },
+        {
+          "tick": 89088,
+          "sharps": 0,
+          "minor": false,
+          "track": 2
+        }
+      ]
+    }
+  },
+  "adaptation": {
+    "tempo_bpm": 72,
+    "tempo_unit": "quarter_note",
+    "melody_gate": 1,
+    "description": "Five contiguous performed sections, theme excerpt (not complete work). Source pitches/durations retained except explicit cross-staff split in Clair de lune. Twelve source-harmony, meter-aware arranged accompaniment patterns per section; no sampled recordings.",
+    "selection": "Introduction and first strain: performed/source printed bars 1-20 before the first repeat returns. Upper staff MIDI track 1, removing left-hand octave doubling in intro bar 1 (keep pitches >=79), plus the five explicitly cross-staff right-hand notes in bars 3-4 from track 2. All complete right-hand chords and source syncopated/tied durations retained. Lower-staff bass/chords remain player-controlled accompaniment.",
+    "removed_source_ranges": [],
+    "accompaniment_method": "Pulse pitch pools taken from source lower staff, falling back to same-bar upper staff only during empty/unaccompanied material. Bass/keys octave placement is arranged; no chord qualities or melody are fabricated. Percussion follows real bar_map and compound-meter pulse groups."
+  },
+  "source_ranges": [
+    {
+      "id": "the-entertainer-1",
+      "source_start_tick": 0,
+      "source_end_tick": 3072,
+      "bar_map": [
+        {
+          "source_bar": 1,
+          "source_start_tick": 0,
+          "source_end_tick": 768,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 2,
+          "source_start_tick": 768,
+          "source_end_tick": 1536,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 3,
+          "source_start_tick": 1536,
+          "source_end_tick": 2304,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 4,
+          "source_start_tick": 2304,
+          "source_end_tick": 3072,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    },
+    {
+      "id": "the-entertainer-2",
+      "source_start_tick": 3072,
+      "source_end_tick": 6144,
+      "bar_map": [
+        {
+          "source_bar": 5,
+          "source_start_tick": 3072,
+          "source_end_tick": 3840,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 6,
+          "source_start_tick": 3840,
+          "source_end_tick": 4608,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 7,
+          "source_start_tick": 4608,
+          "source_end_tick": 5376,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 8,
+          "source_start_tick": 5376,
+          "source_end_tick": 6144,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    },
+    {
+      "id": "the-entertainer-3",
+      "source_start_tick": 6144,
+      "source_end_tick": 9216,
+      "bar_map": [
+        {
+          "source_bar": 9,
+          "source_start_tick": 6144,
+          "source_end_tick": 6912,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 10,
+          "source_start_tick": 6912,
+          "source_end_tick": 7680,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 11,
+          "source_start_tick": 7680,
+          "source_end_tick": 8448,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 12,
+          "source_start_tick": 8448,
+          "source_end_tick": 9216,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    },
+    {
+      "id": "the-entertainer-4",
+      "source_start_tick": 9216,
+      "source_end_tick": 12288,
+      "bar_map": [
+        {
+          "source_bar": 13,
+          "source_start_tick": 9216,
+          "source_end_tick": 9984,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 14,
+          "source_start_tick": 9984,
+          "source_end_tick": 10752,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 15,
+          "source_start_tick": 10752,
+          "source_end_tick": 11520,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 16,
+          "source_start_tick": 11520,
+          "source_end_tick": 12288,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    },
+    {
+      "id": "the-entertainer-5",
+      "source_start_tick": 12288,
+      "source_end_tick": 15360,
+      "bar_map": [
+        {
+          "source_bar": 17,
+          "source_start_tick": 12288,
+          "source_end_tick": 13056,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 18,
+          "source_start_tick": 13056,
+          "source_end_tick": 13824,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 19,
+          "source_start_tick": 13824,
+          "source_end_tick": 14592,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 20,
+          "source_start_tick": 14592,
+          "source_end_tick": 15360,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    }
+  ]
+}

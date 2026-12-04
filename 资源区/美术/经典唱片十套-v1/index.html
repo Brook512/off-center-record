@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>雨夜录音室 · 十张唱片的美术档案</title>
+  <style>
+    @font-face{font-family:RainyUI;src:url('./fonts/rainy-ui-sans.woff2') format('woff2');font-weight:400 700;font-display:swap}
+    @font-face{font-family:RainyTitle;src:url('./fonts/rainy-paper-title-500.woff2') format('woff2');font-weight:500;font-display:swap}
+    body{font-family:RainyUI,system-ui,sans-serif}h1,h2{font-family:RainyTitle,RainyUI,sans-serif;font-weight:500!important}
+    :root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#e8e5de;background:#11161c;line-height:1.5;color-scheme:dark}
+    *{box-sizing:border-box}body{margin:0}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}a{color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #d8c291;outline-offset:4px}
+    .shell{width:min(1600px,calc(100% - 64px));margin:0 auto}.masthead{padding:60px 0 34px;border-bottom:1px solid #303840}.eyebrow{font-size:12px;letter-spacing:.25em;color:#b5aa93;margin:0 0 14px}h1{font-size:clamp(28px,3.6vw,52px);font-weight:550;line-height:1.2;letter-spacing:.03em;margin:0 0 22px}.lede{max-width:780px;color:#aeb7bd;font-size:16px;margin:0}.notice{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0}.pill{font-size:12px;border:1px solid #39414a;border-radius:99px;padding:5px 12px;color:#bec7cd}.pill.warn{color:#e4c28f;border-color:#756146}.toolbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;background:#11161cf2;backdrop-filter:blur(16px);border-bottom:1px solid #303840}.filters{display:flex;flex-wrap:wrap;gap:6px}.filter,.refresh{color:#adb8bf;border:1px solid transparent;background:transparent;border-radius:6px;padding:8px 13px}.filter[aria-pressed="true"]{background:#e7d6ae;color:#22272b}.filter:hover,.refresh:hover{border-color:#5a656e}.refresh{border-color:#343f47;white-space:nowrap}.status{margin:16px 0 28px;color:#96a3ad;font-size:13px}.status a{text-decoration:underline;text-underline-offset:3px}.catalogue{display:grid;gap:28px;padding-bottom:64px}.song{padding:25px;border:1px solid #303b44;border-radius:12px;background:#192028}.song-head{display:flex;align-items:start;justify-content:space-between;gap:24px;margin-bottom:19px}.song-title{display:flex;align-items:baseline;gap:15px}.song-index{color:#87929d;font-variant-numeric:tabular-nums;font-size:13px;letter-spacing:.1em}h2{font-size:24px;font-weight:550;letter-spacing:.04em;margin:0}.composer{color:#9da8b1;font-size:13px;margin:6px 0 0 34px}.emotion{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0 34px}.emotion span{font-size:12px;color:#b6c0c7}.emotion span+span:before{content:"·";margin-right:8px;color:#61717c}.swatches{display:flex;gap:7px;flex:none;padding-top:5px}.swatch{height:21px;width:21px;border-radius:50%;border:1px solid #ffffff26}.scene-summary{color:#96a4ad;font-size:13px;max-width:980px;margin:0 0 18px}.song-tabs{display:flex;gap:4px;margin:0 0 16px}.song-tab{border:1px solid #34414b;background:transparent;color:#aebac3;font-size:12px;padding:6px 11px;border-radius:5px}.song-tab[aria-pressed="true"]{background:#34414b;color:#f4efe2}.assets{display:grid;grid-template-columns:minmax(180px,.78fr) minmax(320px,1.65fr) minmax(240px,1.12fr);gap:16px;align-items:start}.asset{margin:0;min-width:0}.asset[hidden]{display:none}.preview{display:flex;width:100%;aspect-ratio:1/1;align-items:center;justify-content:center;background:#0f141a;border:1px solid #303b45;border-radius:7px;overflow:hidden;text-decoration:none;position:relative}.preview[data-kind="scene"]{aspect-ratio:16/9}.preview[data-kind="cards"]{aspect-ratio:16/9;background-color:#222932;background-image:linear-gradient(45deg,#2d3540 25%,transparent 25%),linear-gradient(-45deg,#2d3540 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#2d3540 75%),linear-gradient(-45deg,transparent 75%,#2d3540 75%);background-size:24px 24px;background-position:0 0,0 12px,12px -12px,-12px 0}.preview img{display:block;width:100%;height:100%;object-fit:contain;transition:opacity .2s;image-rendering:auto}.preview:hover{border-color:#a8997c}.preview::after{content:"查看原图 ↗";position:absolute;bottom:10px;right:10px;font-size:11px;background:#10151dd9;color:#ddd8c9;border:1px solid #59626a;padding:4px 8px;border-radius:4px;opacity:0;transition:opacity .16s}.preview:hover::after,.preview:focus-visible::after{opacity:1}.preview.is-missing{cursor:default;pointer-events:none;background:#141b23;background-image:none}.preview.is-missing::after{display:none}.empty-state{padding:20px;text-align:center;font-size:13px;color:#788994}.empty-state strong{font-size:25px;font-weight:300;display:block;color:#566a79;margin-bottom:8px}.asset figcaption{display:grid;gap:3px;padding-top:10px;font-size:12px;color:#99a7b1}.asset-label{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#d5d9db;font-size:13px}.size{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12px;color:#a8b5be}.asset-note{font-size:11px;color:#7d8d99}.asset-note.warn{color:#d4ae7c}.assets.single{grid-template-columns:1fr}.assets.single .asset{max-width:1200px;width:100%;margin:auto}.assets.single .asset[data-kind="cover"]{max-width:640px}.assets.single .asset[data-kind="cards"]{max-width:1100px}.foot{padding:28px 0 40px;border-top:1px solid #303840;color:#85929d;font-size:12px}.foot a{color:#c8c3b5}.error-banner{padding:18px;border:1px solid #736249;background:#2b281f;color:#e2cfad;border-radius:8px}.motionless{transition:none!important}
+    @media(max-width:1100px){.assets{grid-template-columns:1fr 1.65fr}.asset[data-kind="cards"]{grid-column:1/-1;max-width:700px}.assets.single .asset[data-kind="cards"]{max-width:1100px}.shell{width:calc(100% - 40px)}}
+    @media(max-width:650px){.shell{width:calc(100% - 24px)}.masthead{padding:32px 0 25px}.toolbar{align-items:start}.filters{gap:2px}.filter,.refresh{font-size:12px;padding:7px 9px}.song{padding:16px}.song-head{gap:12px}.song-title{gap:9px}h2{font-size:20px}.swatches{gap:4px}.swatch{width:13px;height:13px}.composer,.emotion{margin-left:27px}.assets{grid-template-columns:1fr}.asset[data-kind="cover"]{max-width:380px}.asset[data-kind="cards"]{grid-column:auto}.song-tabs{gap:3px}.song-tab{padding:5px 8px}.scene-summary{font-size:12px}.status{font-size:12px}}
+    @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <header class="masthead shell">
+    <p class="eyebrow">RAINY NIGHT RECORDS · ART COLLECTION 01</p>
+    <h1>十张唱片，十种心境。</h1>
+    <p class="lede">封面、空场景与卡牌正背面成套浏览。以纸艺拼贴、柔和材质和统一界面结构，呈现每首音乐的情绪。</p>
+    <div class="notice"><span class="pill warn">美术资源预览 · 非可玩关卡</span><span class="pill">经典曲分轨音频尚未制作</span><span class="pill">尺寸读取原文件 · 不做放大冒充原生</span></div>
+  </header>
+  <main class="shell">
+    <nav class="toolbar" aria-label="素材筛选">
+      <div class="filters" id="filters">
+        <button class="filter" type="button" data-view="all" aria-pressed="true">成套全览</button>
+        <button class="filter" type="button" data-view="cover" aria-pressed="false">唱片封面</button>
+        <button class="filter" type="button" data-view="scene" aria-pressed="false">空场景</button>
+        <button class="filter" type="button" data-view="cards" aria-pressed="false">卡牌底图</button>
+      </div>
+      <button type="button" class="refresh" id="refresh">刷新素材 ↻</button>
+    </nav>
+    <p class="status" id="status" role="status">正在读取素材目录…</p>
+    <div class="catalogue" id="catalogue"></div>
+    <noscript><p class="error-banner">此预览页需要启用 JavaScript。也可直接打开每首曲目的文件夹，查看 cover.png、scene.png 和 cards.png。</p></noscript>
+  </main>
+  <footer class="foot shell">场景框按 16:9 呈现，图片保持 contain，不裁切。标题、图标、音符、雨与光照由游戏独立叠加。<br><a href="./art-direction.json" target="_blank" rel="noopener">美术方向 JSON ↗</a> · <a href="./manifest.json" target="_blank" rel="noopener">素材尺寸与哈希清单 ↗</a></footer>
+  <script type="module" src="./gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,968 @@
+{
+  "version": 1,
+  "origin": "Approved generated paper-c-v1 and classic-albums-v1 originals",
+  "textures": {
+    "scene-room": {
+      "path": "res://assets/paper/scene-room.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "ca1d843cfaa27ce330bb65ac5025dfd395b899e873d377954ce008ca70405705"
+    },
+    "monitor": {
+      "path": "res://assets/paper/monitor.png",
+      "region": [
+        43,
+        42,
+        1659,
+        816
+      ],
+      "source_size": [
+        1747,
+        900
+      ],
+      "sha256": "aef732d3eff0e8c70927be5b22c3b9fe9a04c9f82028494ae28f2aa6666190cb"
+    },
+    "paper-label": {
+      "path": "res://assets/paper/paper-label.png",
+      "region": [
+        61,
+        95,
+        2050,
+        528
+      ],
+      "source_size": [
+        2172,
+        724
+      ],
+      "sha256": "5f68ae65126da82f5bde00379d7b1c249d1a997a8d782b8405721eed1eee633c"
+    },
+    "card-front": {
+      "path": "res://assets/paper/card-front.png",
+      "region": [
+        46,
+        28,
+        1103,
+        1252
+      ],
+      "source_size": [
+        1199,
+        1312
+      ],
+      "sha256": "0723ef4a0f7f054e03f99be59a85e941c294d8f66028a38d2b35d7bb8f097452"
+    },
+    "card-back": {
+      "path": "res://assets/paper/card-back.png",
+      "region": [
+        96,
+        46,
+        999,
+        1221
+      ],
+      "source_size": [
+        1196,
+        1315
+      ],
+      "sha256": "cfd5c27dacdac4ae58dc6bb91fe83adb378f576aafd6bea21c196c8a146da7a5"
+    },
+    "deck-stack": {
+      "path": "res://assets/paper/deck-stack.png",
+      "region": [
+        44,
+        153,
+        1165,
+        1018
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "1e647beef3faa5e566b728315adb48d9ace00219759caa86032fd7f5c983d713"
+    },
+    "module-drums": {
+      "path": "res://assets/paper/module-drums.png",
+      "region": [
+        121,
+        32,
+        1797,
+        706
+      ],
+      "source_size": [
+        2048,
+        768
+      ],
+      "sha256": "71328d6ace3b24dcb52d3b445a42904e71d517a8040a95ac3b44fb35b8ea4999"
+    },
+    "module-bass": {
+      "path": "res://assets/paper/module-bass.png",
+      "region": [
+        44,
+        60,
+        1931,
+        665
+      ],
+      "source_size": [
+        2020,
+        778
+      ],
+      "sha256": "63b742501164f5bf964e573362f2b86a3e00b08588d2e02d3bbdf673003c5b5b"
+    },
+    "module-keys": {
+      "path": "res://assets/paper/module-keys.png",
+      "region": [
+        35,
+        33,
+        1977,
+        702
+      ],
+      "source_size": [
+        2048,
+        768
+      ],
+      "sha256": "dae718d979c37a4d9be7a07f295fc47ff168aa02a6e4f3e4b42bc237a8163b2d"
+    },
+    "icon-drums": {
+      "path": "res://assets/paper/icon-drums.png",
+      "region": [
+        51,
+        222,
+        1146,
+        788
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "a901f8803bef8ba2813831640b7e02a24c785d7c5af03614a6addf8048f40ff1"
+    },
+    "icon-bass": {
+      "path": "res://assets/paper/icon-bass.png",
+      "region": [
+        64,
+        123,
+        1142,
+        1050
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "aee6953efdfb5b262be9cf6dbdbae5d31c6093ff315aece3e6c8c21d86a9d563"
+    },
+    "icon-keys": {
+      "path": "res://assets/paper/icon-keys.png",
+      "region": [
+        69,
+        383,
+        1116,
+        488
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "d43810685ababa9fe41536bab86db2fb8130d5816770dee7d9c5f5c6feb4d465"
+    },
+    "icon-melody": {
+      "path": "res://assets/paper/icon-melody.png",
+      "region": [
+        112,
+        173,
+        1014,
+        924
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "549b69c94eee0f591aba8b0ced0787b59ea01ee28bce8484d7acc751ae3e16fe"
+    },
+    "recorder": {
+      "path": "res://assets/paper/recorder.png",
+      "region": [
+        374,
+        9,
+        1029,
+        853
+      ],
+      "source_size": [
+        1798,
+        875
+      ],
+      "sha256": "f17a8b66b2721516b1131a04851c8bf218cd52ae3bfcfaa3f9775dc1da791b1b"
+    },
+    "pedal-delay": {
+      "path": "res://assets/paper/pedal-delay.png",
+      "region": [
+        56,
+        131,
+        928,
+        1237
+      ],
+      "source_size": [
+        1064,
+        1478
+      ],
+      "sha256": "87ea18c1d09120d853105b2d93ec5f463305dcb7dfd54de60b3bbb17ce1edb6f"
+    },
+    "pedal-reverb": {
+      "path": "res://assets/paper/pedal-reverb.png",
+      "region": [
+        38,
+        98,
+        973,
+        1276
+      ],
+      "source_size": [
+        1063,
+        1479
+      ],
+      "sha256": "cf58cf92a64a8e99f72300b7285c97547dbdeb8b638dff4f7c72f1045edd03ab"
+    },
+    "canon-cover": {
+      "path": "res://assets/paper/canon-cover.png",
+      "region": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "e17729e19e9f54469a1eb05023cdfde29f7ffb8652e7ada049ed7cc7054c7139"
+    },
+    "canon-scene-draft": {
+      "path": "res://assets/paper/canon-scene-draft.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "d6413b940c064cd6bff4a55e26d30f45b570aeb9944541f6052436b138f2e774"
+    },
+    "canon-cards": {
+      "path": "res://assets/paper/canon-cards.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "7885128e32d784a0556899e625087bdd4a885b8b0776f684b7cf7c61fdf14a00"
+    },
+    "canon-front": {
+      "path": "res://assets/paper/canon-cards.png",
+      "region": [
+        40,
+        21,
+        773,
+        902
+      ]
+    },
+    "canon-back": {
+      "path": "res://assets/paper/canon-cards.png",
+      "region": [
+        857,
+        24,
+        767,
+        899
+      ]
+    },
+    "album-cover-rain-night-walk": {
+      "path": "res://assets/paper/card-back.png",
+      "region": [
+        96,
+        46,
+        999,
+        1221
+      ],
+      "source_size": [
+        1196,
+        1315
+      ],
+      "sha256": "cfd5c27dacdac4ae58dc6bb91fe83adb378f576aafd6bea21c196c8a146da7a5"
+    },
+    "album-cover-canon-in-d": {
+      "path": "res://assets/paper/canon-cover.png",
+      "region": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "e17729e19e9f54469a1eb05023cdfde29f7ffb8652e7ada049ed7cc7054c7139"
+    },
+    "album-cover-fur-elise": {
+      "path": "res://assets/albums/fur-elise/cover.png",
+      "region": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "e2732079714ef1e402b51d283d4166792c02c4a3df57c3e83a0074995323b6da"
+    },
+    "album-scene-fur-elise": {
+      "path": "res://assets/albums/fur-elise/scene-draft.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "cb555cea2b81248be860eb4346e36a875e0482d07c298e306c539f8d182fe2bf"
+    },
+    "album-cards-fur-elise": {
+      "path": "res://assets/albums/fur-elise/cards.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "fc27621f3c2b3131e511c75688485bbc6e7b08ef71b3471800f508fcc9b22152"
+    },
+    "album-front-fur-elise": {
+      "path": "res://assets/albums/fur-elise/cards.png",
+      "region": [
+        62,
+        19,
+        758,
+        897
+      ]
+    },
+    "album-back-fur-elise": {
+      "path": "res://assets/albums/fur-elise/cards.png",
+      "region": [
+        853,
+        24,
+        756,
+        892
+      ]
+    },
+    "album-cover-turkish-march": {
+      "path": "res://assets/albums/turkish-march/cover.png",
+      "region": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "d13280afe71e5e41390f14509d7f0ae4e5af1a581eb7ec9a8c03c0d4933ac673"
+    },
+    "album-scene-turkish-march": {
+      "path": "res://assets/albums/turkish-march/scene-draft.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "ad24cffde9d2e547f7591bffa738075a1e95159ea04c177491dac07832e02884"
+    },
+    "album-cards-turkish-march": {
+      "path": "res://assets/albums/turkish-march/cards.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "9861156ff4f17ed5e01b86abf97fd8f29e1c8fcb9532d548eaf7833e4e2d14e2"
+    },
+    "album-front-turkish-march": {
+      "path": "res://assets/albums/turkish-march/cards.png",
+      "region": [
+        93,
+        29,
+        718,
+        887
+      ]
+    },
+    "album-back-turkish-march": {
+      "path": "res://assets/albums/turkish-march/cards.png",
+      "region": [
+        869,
+        36,
+        712,
+        880
+      ]
+    },
+    "album-cover-sugar-plum": {
+      "path": "res://assets/albums/sugar-plum/cover.png",
+      "region": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "baa6d2c49edbbdb6b1adeb32e79d5b34819de24baae6ad39e4c4cdc2addc2b9a"
+    },
+    "album-scene-sugar-plum": {
+      "path": "res://assets/albums/sugar-plum/scene-draft.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "ac792d2a43b94dbcd975042cb588fa1f0d2d2f100f1bbcbf2eb16700dbc4483a"
+    },
+    "album-cards-sugar-plum": {
+      "path": "res://assets/albums/sugar-plum/cards.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "00670b8b318bb8d244920c2967d102efe96204a43624988e0ca3b907161f8b1a"
+    },
+    "album-front-sugar-plum": {
+      "path": "res://assets/albums/sugar-plum/cards.png",
+      "region": [
+        57,
+        16,
+        761,
+        900
+      ]
+    },
+    "album-back-sugar-plum": {
+      "path": "res://assets/albums/sugar-plum/cards.png",
+      "region": [
+        851,
+        23,
+        763,
+        892
+      ]
+    },
+    "album-cover-nocturne-op9-2": {
+      "path": "res://assets/albums/nocturne-op9-2/cover.png",
+      "region": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "6a3481fe6bfecacbc07d4d8b17b9e492928bf7624ad06ca8e4dd7686b341e9be"
+    },
+    "album-scene-nocturne-op9-2": {
+      "path": "res://assets/albums/nocturne-op9-2/scene-draft.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "63ed83e011e81530faaa9506e9e44b5216eaa40ea0c6991a9dbd7a0ea70c8e3d"
+    },
+    "album-cards-nocturne-op9-2": {
+      "path": "res://assets/albums/nocturne-op9-2/cards.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "836663fcba1b394b0976275b0ec5121ca5f2a577665a536a07d3d69e890f0f7f"
+    },
+    "album-front-nocturne-op9-2": {
+      "path": "res://assets/albums/nocturne-op9-2/cards.png",
+      "region": [
+        57,
+        21,
+        753,
+        900
+      ]
+    },
+    "album-back-nocturne-op9-2": {
+      "path": "res://assets/albums/nocturne-op9-2/cards.png",
+      "region": [
+        855,
+        25,
+        752,
+        895
+      ]
+    },
+    "album-cover-clair-de-lune": {
+      "path": "res://assets/albums/clair-de-lune/cover.png",
+      "region": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "29b0e72f017db0c37451e4ec294887f6fbb607af40d725ccd75d6097d0ac54d8"
+    },
+    "album-scene-clair-de-lune": {
+      "path": "res://assets/albums/clair-de-lune/scene-draft.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "1a3b0107c9cd97dc09606a1a7d441de7bb2267ac0bb7790dc54eada62d80cb23"
+    },
+    "album-cards-clair-de-lune": {
+      "path": "res://assets/albums/clair-de-lune/cards.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "ef45eaff62da5d24126a6f99ed94c0dade149794b0f3b6813f248709f1573574"
+    },
+    "album-front-clair-de-lune": {
+      "path": "res://assets/albums/clair-de-lune/cards.png",
+      "region": [
+        58,
+        12,
+        750,
+        921
+      ]
+    },
+    "album-back-clair-de-lune": {
+      "path": "res://assets/albums/clair-de-lune/cards.png",
+      "region": [
+        863,
+        14,
+        751,
+        919
+      ]
+    },
+    "album-cover-spring": {
+      "path": "res://assets/albums/spring/cover.png",
+      "region": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "743057b67ad86a051e80658c488d5b3a1abef930202be61a884853e29b4832c7"
+    },
+    "album-scene-spring": {
+      "path": "res://assets/albums/spring/scene-draft.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "18c0096fc4bf4b0fb338e4c5063eaef52e6980348f98937e8079fb190c0c30f2"
+    },
+    "album-cards-spring": {
+      "path": "res://assets/albums/spring/cards.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "1ddff23663835f27a099fd9fceb540efcb667f9a0fb75f2a2f25226b49a4c376"
+    },
+    "album-front-spring": {
+      "path": "res://assets/albums/spring/cards.png",
+      "region": [
+        54,
+        20,
+        761,
+        895
+      ]
+    },
+    "album-back-spring": {
+      "path": "res://assets/albums/spring/cards.png",
+      "region": [
+        858,
+        20,
+        759,
+        895
+      ]
+    },
+    "album-cover-the-swan": {
+      "path": "res://assets/albums/the-swan/cover.png",
+      "region": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "3877f03d90ef190e48530a128bada773ebedcff762ac63f88af704f1c2ddb66d"
+    },
+    "album-scene-the-swan": {
+      "path": "res://assets/albums/the-swan/scene-draft.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "99a45987617ed3f10cca6c5691cbadf461b8facf672f7391b0b057e9dcccec92"
+    },
+    "album-cards-the-swan": {
+      "path": "res://assets/albums/the-swan/cards.png",
+      "region": [
+        0,
+        0,
+        1671,
+        941
+      ],
+      "source_size": [
+        1671,
+        941
+      ],
+      "sha256": "8dea2c583ebe5356c4889d0880fa60391d16c254f34ec0c3357768d8381a7543"
+    },
+    "album-front-the-swan": {
+      "path": "res://assets/albums/the-swan/cards.png",
+      "region": [
+        76,
+        27,
+        740,
+        878
+      ]
+    },
+    "album-back-the-swan": {
+      "path": "res://assets/albums/the-swan/cards.png",
+      "region": [
+        855,
+        30,
+        737,
+        876
+      ]
+    },
+    "album-cover-blue-danube": {
+      "path": "res://assets/albums/blue-danube/cover.png",
+      "region": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "ae418e565ff028077ac0de7c033669de89044d94f9b512d4b935bbdf1fb76650"
+    },
+    "album-scene-blue-danube": {
+      "path": "res://assets/albums/blue-danube/scene-draft.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "ef184dd91de485c200f4c06ca61222844314bbb2ee4ce30cc239a7b744a3404f"
+    },
+    "album-cards-blue-danube": {
+      "path": "res://assets/albums/blue-danube/cards.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "f9555072ba1c754135936ef4c0e770b1e7432f9daa21ef99517276ccd22b5f22"
+    },
+    "album-front-blue-danube": {
+      "path": "res://assets/albums/blue-danube/cards.png",
+      "region": [
+        65,
+        22,
+        742,
+        892
+      ]
+    },
+    "album-back-blue-danube": {
+      "path": "res://assets/albums/blue-danube/cards.png",
+      "region": [
+        865,
+        23,
+        741,
+        891
+      ]
+    },
+    "album-cover-the-entertainer": {
+      "path": "res://assets/albums/the-entertainer/cover.png",
+      "region": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "source_size": [
+        1254,
+        1254
+      ],
+      "sha256": "7be3dcd73575c89893279560e37a6eb7a1c680a9fa9afad4c966ecdc12ebe878"
+    },
+    "album-scene-the-entertainer": {
+      "path": "res://assets/albums/the-entertainer/scene-draft.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "b1626a53bd37f72ded79b122d4d1f9c9dbe4b4c2824f0b2de44eaa3f47f9df50"
+    },
+    "album-cards-the-entertainer": {
+      "path": "res://assets/albums/the-entertainer/cards.png",
+      "region": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "source_size": [
+        1672,
+        941
+      ],
+      "sha256": "e7b351ffefe8ad4f6349a395f5cc2001c5c2673db771ede0f9f44972abc0d092"
+    },
+    "album-front-the-entertainer": {
+      "path": "res://assets/albums/the-entertainer/cards.png",
+      "region": [
+        74,
+        21,
+        737,
+        897
+      ]
+    },
+    "album-back-the-entertainer": {
+      "path": "res://assets/albums/the-entertainer/cards.png",
+      "region": [
+        860,
+        22,
+        735,
+        896
+      ]
+    }
+  },
+  "themes": {
+    "rain-night-walk": {
+      "scene": "scene-room",
+      "front": "card-front",
+      "back": "card-back",
+      "cover": "album-cover-rain-night-walk",
+      "rain": 0.32
+    },
+    "canon-in-d": {
+      "accent": "#C69B53",
+      "emotion": "安定 · 陪伴 · 逐层生长",
+      "rain": 0.0,
+      "source_background_status": "draft-below-native-1080p",
+      "scene": "canon-scene-draft",
+      "front": "canon-front",
+      "back": "canon-back",
+      "cover": "album-cover-canon-in-d"
+    },
+    "fur-elise": {
+      "accent": "#CB9367",
+      "emotion": "亲密 · 怀念 · 欲言又止",
+      "rain": 0.0,
+      "source_background_status": "draft-below-native-1080p",
+      "cover": "album-cover-fur-elise",
+      "scene": "album-scene-fur-elise",
+      "front": "album-front-fur-elise",
+      "back": "album-back-fur-elise"
+    },
+    "turkish-march": {
+      "accent": "#D77B51",
+      "emotion": "轻快 · 俏皮 · 行进",
+      "rain": 0.0,
+      "source_background_status": "draft-below-native-1080p",
+      "cover": "album-cover-turkish-march",
+      "scene": "album-scene-turkish-march",
+      "front": "album-front-turkish-march",
+      "back": "album-back-turkish-march"
+    },
+    "sugar-plum": {
+      "accent": "#C98FAF",
+      "emotion": "神秘 · 轻盈 · 童话",
+      "rain": 0.0,
+      "source_background_status": "draft-below-native-1080p",
+      "cover": "album-cover-sugar-plum",
+      "scene": "album-scene-sugar-plum",
+      "front": "album-front-sugar-plum",
+      "back": "album-back-sugar-plum"
+    },
+    "nocturne-op9-2": {
+      "accent": "#C88F5D",
+      "emotion": "柔情 · 惆怅 · 深夜独白",
+      "rain": 0.0,
+      "source_background_status": "draft-below-native-1080p",
+      "cover": "album-cover-nocturne-op9-2",
+      "scene": "album-scene-nocturne-op9-2",
+      "front": "album-front-nocturne-op9-2",
+      "back": "album-back-nocturne-op9-2"
+    },
+    "clair-de-lune": {
+      "accent": "#B8B3D2",
+      "emotion": "空灵 · 宁静 · 遥远",
+      "rain": 0.0,
+      "source_background_status": "draft-below-native-1080p",
+      "cover": "album-cover-clair-de-lune",
+      "scene": "album-scene-clair-de-lune",
+      "front": "album-front-clair-de-lune",
+      "back": "album-back-clair-de-lune"
+    },
+    "spring": {
+      "accent": "#D9B95C",
+      "emotion": "新生 · 明朗 · 雀跃",
+      "rain": 0.0,
+      "source_background_status": "draft-below-native-1080p",
+      "cover": "album-cover-spring",
+      "scene": "album-scene-spring",
+      "front": "album-front-spring",
+      "back": "album-back-spring"
+    },
+    "the-swan": {
+      "accent": "#CCADAE",
+      "emotion": "优雅 · 温柔 · 脆弱",
+      "rain": 0.0,
+      "source_background_status": "draft-below-native-1080p",
+      "cover": "album-cover-the-swan",
+      "scene": "album-scene-the-swan",
+      "front": "album-front-the-swan",
+      "back": "album-back-the-swan"
+    },
+    "blue-danube": {
+      "accent": "#C6A36C",
+      "emotion": "舒展 · 优雅 · 旋转",
+      "rain": 0.0,
+      "source_background_status": "draft-below-native-1080p",
+      "cover": "album-cover-blue-danube",
+      "scene": "album-scene-blue-danube",
+      "front": "album-front-blue-danube",
+      "back": "album-back-blue-danube"
+    },
+    "the-entertainer": {
+      "accent": "#CE7551",
+      "emotion": "幽默 · 松弛 · 机灵",
+      "rain": 0.0,
+      "source_background_status": "draft-below-native-1080p",
+      "cover": "album-cover-the-entertainer",
+      "scene": "album-scene-the-entertainer",
+      "front": "album-front-the-entertainer",
+      "back": "album-back-the-entertainer"
+    }
+  },
+  "theme_assets_revision": "classic-albums-v1-native"
+}

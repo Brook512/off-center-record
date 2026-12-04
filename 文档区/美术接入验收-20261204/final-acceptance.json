@@ -1,0 +1,1286 @@
+{
+  "schema": "rainy-night/independent-final-art-acceptance/v1",
+  "date": "2026-12-04",
+  "reviewer": "/root/dedicated_visual_qa",
+  "status": "PASS",
+  "github_gate": "OPEN",
+  "required_checks_passed": 27,
+  "required_checks_total": 27,
+  "open_blockers": [],
+  "accepted_executable": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+  "accepted_package_sha256": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90",
+  "source_runtime_sha256": "7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224",
+  "native_canvas": [
+    1920,
+    1080
+  ],
+  "rendered_suites": [
+    {
+      "suite": "pages",
+      "captures": 27,
+      "checks": 184,
+      "failures": 0,
+      "wrapper": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-art-package-round04-pages.json",
+      "wrapper_sha256": "3113513781c59dd32c79c15fbe7753f5201dd612f01e389b14f782aff46ebfd8",
+      "manifest": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round04-pages\\manifest.json",
+      "manifest_sha256": "d886267ba48ea7b71061f7f19116a7bacb5b41868da0a6dac1e77b6b140adcd0"
+    },
+    {
+      "suite": "supplemental",
+      "captures": 18,
+      "checks": 168,
+      "failures": 0,
+      "wrapper": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-art-package-round04-supplemental.json",
+      "wrapper_sha256": "5012171512fdecac1ee9dcbd617bc6e22c62d187ba2d3207bbd193c753b7c3d9",
+      "manifest": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round04-supplemental\\manifest.json",
+      "manifest_sha256": "122a0817fa5363a7b6b17021a90acbe772abc01a10072dc781c8ce1b6ee06282"
+    },
+    {
+      "suite": "themes",
+      "captures": 88,
+      "checks": 219,
+      "failures": 0,
+      "wrapper": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-art-package-round04-themes.json",
+      "wrapper_sha256": "25572c27cc9c5c6db54a4cb5e4135e9835c0f9abe4304d416291a481cab55626",
+      "manifest": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round04-themes\\manifest.json",
+      "manifest_sha256": "d5332b1fe64a848d3ac5028043ee6f4527a141f68e88da5b34dd26fd4fc956c1"
+    }
+  ],
+  "total_final_captures": 133,
+  "total_final_runtime_checks": 571,
+  "runtime_failures": 0,
+  "visual_review_method": "Round03主页面27个状态、次级18个状态已实际看图（主页面02继承已看round02完全相同SHA）；11曲各实际看00/15帧。最终round04只改自由成长，定向实看修复页、2张主页面回归和2张环境状态；独立237文件摘要认证未变范围，最终包完整重跑采集。动态PNG不冒称全部重新看过或逐像素相同。实际最终EXE启动图已独立看过。",
+  "reports": [
+    "package-round03-pages-review.json",
+    "package-round03-supplemental-review.json",
+    "package-round04-supplemental-delta-review.json",
+    "package-round04-themes-review.json",
+    "package-round04-themes-pixel-audit.json",
+    "package-round04-independent-delta-audit.json"
+  ],
+  "actual_executable_launch": {
+    "report": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\actual-exe-0.7-final\\report.json",
+    "report_sha256": "09d8630ea22992af703dfb4e23e0b9d974a4c5855c445c6e84a85e8642053e41",
+    "screenshot": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\actual-exe-0.7-final\\actual-exe-studio.png",
+    "screenshot_sha256": "5b2babf35efc064bf1f4353f2ac81f91532e32192b2c3d78a7639e43c464684a",
+    "actual_view_image": true,
+    "verdict": "PASS",
+    "scope": "CLI --studio full-equipped demo fixture, not a natural new session; actual exported EXE native screenshot"
+  },
+  "closed_issue_groups": [
+    "Round01 nine UI composition/readability/hitbox findings",
+    "Round02 shared phrase title/clipboard overlap",
+    "Round01 environment mover size/placement and HUD contrast",
+    "Supplemental free-growth pure-text choices"
+  ],
+  "supporting_regression_logs": [
+    "verification/art-final-test_phrase_resolver.log",
+    "verification/art-final-test_commission_run.log",
+    "verification/art-ui-feedback-teardown.log",
+    "verification/art-final-environment-clock.log"
+  ],
+  "limits": [
+    "独立AI参考对照、看图和程序化输入/状态验收；采集音频静音，不声明真人听音或外部玩家测试。",
+    "环境动画依据00/05/10/15采样帧及代码/状态断言；不声明连续视频观感验收。",
+    "通过仅覆盖所列Windows游戏包的本次美术接入，不代表Steam正式发行或全设备认证。"
+  ],
+  "verified_final_capture_index": [
+    {
+      "suite": "pages",
+      "id": "01-main-menu-empty",
+      "sha256": "a22939dd77d3c5dc3f9d6611c34f23795b700129decfe9160a3fc006eab22549",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "01b-library-empty",
+      "sha256": "8d27dbfe9228ab32e63a34cd6ab2f25213661f7df2acfc58964a0b67ccca215c",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "02-album-page1",
+      "sha256": "2f48429f2877595b3d0b869897ad6dedacc3ed98da314fa50e9b1059f6c20836",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "03-album-page2",
+      "sha256": "0f44d97acefd8930dc03640d92a14de78624fa6dc400a374d49ef4237a15aa86",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "04-commission-select",
+      "sha256": "daec24d2f938948ee7427e09b47a2b6e02240f6d28ac033b55a5cf192f185a40",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "05-studio-two-empty",
+      "sha256": "c6e26108117c5d21ea2c835b4590ef4a73931406606a6d2427b7514d77315669",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "06-studio-two-pending",
+      "sha256": "afc0ae25db7169268fc9e07f24e3242a911ed7d8f2d24ae49da0bc5296de9ae0",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "07-studio-two-audible",
+      "sha256": "7c718cd83533a50e059e07019b9291a691b32df4bd8ea8cecbce0be1a39009c8",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "state-record-hover",
+      "sha256": "3387a53c016c31ef3703f14d2db73c3d6f37d67332d8d62f27d7306dcff80ad3",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "state-record-pressed",
+      "sha256": "ac0a494da49df946d89baa5f8f0d89f54183be986ba8fa3f8539898e388b08dc",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "state-record-cancelled",
+      "sha256": "407cfbf507d8b1561aac3e51abf5dafdb07d1f26e8dc04d4a026d33e17e122db",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "08-exchange-open",
+      "sha256": "7c0a346a2b9a34cd5f9de6b1930c6de6b83923642d640ddf5e45b9928470a4b6",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "08b-exchange-selected",
+      "sha256": "15ea4042fdad460d46da2c1b7975539c98b455fc3f168fcc433000c45f61657e",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "08c-exchange-cancelled",
+      "sha256": "d0616265d3e2590c93c73f12c8c51198b6fca6d83770220ef430497bd29f5fe8",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "08d-exchange-committed",
+      "sha256": "8e64c934ddaa64b8ce87ff5df349250c1510abb06a492a0c84be105994877fbc",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "09-settings",
+      "sha256": "821080a196e878ce1a289889ca4ed336c5f905761fcbef7b5354727664667b83",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "10-guidance",
+      "sha256": "7b59f7b43724d223440ce40857b8d70650c850d1276a326cd06efdaf41f410b4",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "11-workshop-can-buy",
+      "sha256": "aba2c06604b1e843d548524b4d1e4286d96dd5eb0e97a44b4eabe474ffea8df5",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "12-workshop-insufficient",
+      "sha256": "a832837319326125e23d78d6d605f4e986915aad87fe495d8a970252595c7549",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "13-studio-three-pair",
+      "sha256": "67c901b83da5691e8b16232117011ca1a86352eb2589ab2469422caebecf3f63",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "14-replacement-main-tail",
+      "sha256": "8402082df3b555b05a8c0b1f10eb23b93ef972196f2a4ec3ded52964a03c649a",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "15-result",
+      "sha256": "0ab5b1c57709b1d90f11effe5a39b142880f1ad320e1d9367cd3aa0bb9025af1",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "16-library",
+      "sha256": "7ea5d6e0bfb2c889cee6af3148d5792e176f7e1e58b7b4bcfaba3c7694c689b7",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "17-replay",
+      "sha256": "0a26309566488378d00387ac44daa632a3ff10c81d1f23e1ee9926de1d8234a3",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "18-main-menu-continue",
+      "sha256": "a98bbd3186d5c7cb797305aa398c88d8759c41c6cbe742792793e4d99e6df33c",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "19-save-error",
+      "sha256": "24e9e68ff7e04118938452640e803d35925d0af46ac67cbb05fd51e86078ff50",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "pages",
+      "id": "20-result-contract",
+      "sha256": "dce6beb3b9c667a00ecf4f4ebc20d8157ea86cff3c93ef55c36d8df2dbc62436",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-01-pause",
+      "sha256": "e76643a0323c40945641d9c7d84dc10f3e5ac55bc329481e2118dd862153464c",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-02-draw-pile",
+      "sha256": "c399b3b575738b9a45c8b33c30eb9861c71d636668e5616e03e38e2a0172acec",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-03-empty-discard",
+      "sha256": "22c356ab4032b649c6a61e2f91db35474f8d3a9e804ff3d2d385e2cec90365b5",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-04-commission-details",
+      "sha256": "3b62f9fc3eed22887680fb8a00c03d11f0c1d95bdc880c258ff8dfee954a59b9",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-05-device-owned",
+      "sha256": "a164743303f1650e9db9402431f39578e462a19f697b57b5cecf0d1f8f4926e9",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-06-device-locked",
+      "sha256": "899578a21675888d6737dfb0095c72b0743d1fdc7bd4432955d0723e7bf11a86",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-07-keyboard-focus",
+      "sha256": "cbd9827460065c5aeb64533567b400c50bf64157e8979ec89a1653627c57019b",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-08-used-discard",
+      "sha256": "298183a4c8781e38b657bee92423e7a6c56b9a85241885935a597a0ba0c54aa7",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-09-device-unlocked",
+      "sha256": "557cc8ff61d59d870ff21412227d6b4e10805b17740928aa8d7c1d933856d029",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-17-exchange-insufficient",
+      "sha256": "8a8b5476e8b164bd05f3aa8fe4e6691325fd346c83bb04811741d815677c9783",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-10-manual",
+      "sha256": "0ad11aca1dbb57b31d34438c33d20ed5f7ef3108488548aea21c1b838f98d145",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-11-credits",
+      "sha256": "0b2152baa89b8b6896b89ec0b6e534ee4f49006b15e23862f7aae608f463ab88",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-12-overwrite-free",
+      "sha256": "797855d20b29ab420ded7650f83870c3fa5d8a581fa422ec21453d5464e7c41c",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-13-overwrite-session",
+      "sha256": "d79fb80d2c0135d869c79cc8d15b274545c1077ebf0140d4efc0d373aa8415e1",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-14-free-mode",
+      "sha256": "690e447cf920a1e826a0a1f6308cea41878a90258db8b337ec0bbe712dc073e6",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-15-free-growth",
+      "sha256": "aaf176644201990119526dc65a8926cdc9f7fb52727dd71a900a676efe84fd5c",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-16-legacy-four-replay",
+      "sha256": "596cf9d4738fb82d938591bec7a108a78deb26727a6a993b18a627c3dbbdf190",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "supplemental",
+      "id": "supp-18-exchange-specialized",
+      "sha256": "6563de6f397264a8efe73acf702ddc1dd32daaa9bb8953f2a6114c0df3d1076b",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-rain-night-walk-00",
+      "sha256": "b4c5eb4d8f19bfdfeefaa15d2444fe894c39c763a59aabaaaf499f186bbdadb9",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-rain-night-walk-05",
+      "sha256": "7d958168c40106d9aab0f593655b052e9cdf287e3f0be31ba536df50eb7a9140",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-rain-night-walk-10",
+      "sha256": "b1e4a1a9557593cf86a0f55c3c29572a938bfc36b6eeba06a057e2ee5d8281e9",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-rain-night-walk-15",
+      "sha256": "af07992806b819a48d58991405b196b8d87f3d639791666e4b3caaf3c0c30025",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-rain-night-walk-paused-a",
+      "sha256": "935b3b7947684645aa747274c9eb8501c771eb0eb12f1f6eb597f5e880c2cda3",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-rain-night-walk-paused-b",
+      "sha256": "935b3b7947684645aa747274c9eb8501c771eb0eb12f1f6eb597f5e880c2cda3",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-rain-night-walk-reduced-a",
+      "sha256": "6dd18177fc34ca70cd3aeb4e399266e81e182e71c20dab240f4a3cd61296ad13",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-rain-night-walk-reduced-b",
+      "sha256": "6dd18177fc34ca70cd3aeb4e399266e81e182e71c20dab240f4a3cd61296ad13",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-canon-in-d-00",
+      "sha256": "7b8d26ac8c69f934514548a64ef2da25312cd61a57d154e30363abcd1bee057c",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-canon-in-d-05",
+      "sha256": "4cd8d7a3fa464eedb58d385bc0050b7c37eb800254820d2e93e2cd98efcb1d08",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-canon-in-d-10",
+      "sha256": "2bec76e5ff059191692f916521f3f479be8058ab8062f357cfddb0b7caf64bb5",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-canon-in-d-15",
+      "sha256": "98e0d1738a15837ee2d15f54bcc585d0b174142e0491eef25d289855d03e67e9",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-canon-in-d-paused-a",
+      "sha256": "c9f9b46163163cc128d00666e5f51cc26b736d73b3a8eb198eafeac9b60cd3b3",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-canon-in-d-paused-b",
+      "sha256": "c9f9b46163163cc128d00666e5f51cc26b736d73b3a8eb198eafeac9b60cd3b3",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-canon-in-d-reduced-a",
+      "sha256": "09a3b1cdf9383c61576e185a20ab66f8ceb2148330b242970092e936f6a2de6b",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-canon-in-d-reduced-b",
+      "sha256": "09a3b1cdf9383c61576e185a20ab66f8ceb2148330b242970092e936f6a2de6b",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-fur-elise-00",
+      "sha256": "335b63c32d32cf53523fea9e4f3a3090d9904538f93dab17815887d3c56d3048",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-fur-elise-05",
+      "sha256": "dc7ffd89dc6cba1ddabf83fd03590c90f18ea6242aa89ad9f6bb8197536dded5",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-fur-elise-10",
+      "sha256": "d89935609e5560f32412006cab6b232d697762ade9cce3903f10d07de14b97a3",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-fur-elise-15",
+      "sha256": "4bcc644c8c1b169d33af030b8f97858bc53af13b44f7b39ca042589c0a3d236e",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-fur-elise-paused-a",
+      "sha256": "795d642b4b620f2a55af8027135a7004233b5dc68b85ab203306951748e474ce",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-fur-elise-paused-b",
+      "sha256": "795d642b4b620f2a55af8027135a7004233b5dc68b85ab203306951748e474ce",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-fur-elise-reduced-a",
+      "sha256": "d2da6097d096024d96255a4a5e217389834e7f66a5a8e69914fc1aa72da40f81",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-fur-elise-reduced-b",
+      "sha256": "d2da6097d096024d96255a4a5e217389834e7f66a5a8e69914fc1aa72da40f81",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-turkish-march-00",
+      "sha256": "6eb17ae2c4b3d5d5578ffbf7a6192a60acd99a7508ca7c5d3dc42fe167bd22dc",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-turkish-march-05",
+      "sha256": "bf495379b5db9209619263ff8d5781bdc522dcd47db600e4c3d3cc2ed38f8158",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-turkish-march-10",
+      "sha256": "381afc78e9ef3c92b0fd65b5f4b20294bb86764b5b766e333e23a89db6342316",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-turkish-march-15",
+      "sha256": "67569ed44fc3f5845e30b33101f8a87b6edd04d4d1d1dcaeada91b0cd56b33a6",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-turkish-march-paused-a",
+      "sha256": "b701c678c49b30e92f2f95f256d6535339c8e524d5b9f6f108bd9790ced484bb",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-turkish-march-paused-b",
+      "sha256": "b701c678c49b30e92f2f95f256d6535339c8e524d5b9f6f108bd9790ced484bb",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-turkish-march-reduced-a",
+      "sha256": "279a51a832c1a0483a758d83f21f4363b44256fdbdf319942233e850cc408382",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-turkish-march-reduced-b",
+      "sha256": "279a51a832c1a0483a758d83f21f4363b44256fdbdf319942233e850cc408382",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-clair-de-lune-00",
+      "sha256": "e36d1a4d65993f98947706ffc0eae8b29c2043fc2aa26f931c5d8142d06ba925",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-clair-de-lune-05",
+      "sha256": "bd54dc08970cfec5c4f59d032d1f8710e43eb814c1f7e0312a8eb6079ac4b072",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-clair-de-lune-10",
+      "sha256": "e4fa74a02bd03b2025db57cc83458a259a6e4d93357c36979d15b48653ab3a1a",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-clair-de-lune-15",
+      "sha256": "76ac90ce5af6be8bf4b77c8b3ae1d08c4e7cffa711a8d5b0c202d4a3984a47f9",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-clair-de-lune-paused-a",
+      "sha256": "16169ded411ce39f1d7975548e25c54a83dbbefc9bb34e9fc0974eba0e90199d",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-clair-de-lune-paused-b",
+      "sha256": "16169ded411ce39f1d7975548e25c54a83dbbefc9bb34e9fc0974eba0e90199d",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-clair-de-lune-reduced-a",
+      "sha256": "075f8e843acae30829469b85aac5a0b6ca8d83f551b3e7beda780fd8801787d7",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-clair-de-lune-reduced-b",
+      "sha256": "075f8e843acae30829469b85aac5a0b6ca8d83f551b3e7beda780fd8801787d7",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-entertainer-00",
+      "sha256": "a2c9e76570680df4e22bafd6440572ffbea9216f4347244a825431ed5fce5e39",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-entertainer-05",
+      "sha256": "b913f5ca7442bf04a291fe146b15b848a99a3b67164fe9bff98c4ff97e6b08a0",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-entertainer-10",
+      "sha256": "93f5a6791f11bcd5ed294e718800aee74e5b6513399217c1d499aaa25343448e",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-entertainer-15",
+      "sha256": "22c21eb2543370723d5ddaed0d30c27947e948521c059b2b2e5297f2935f53c9",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-entertainer-paused-a",
+      "sha256": "982eb9212283b69a7cf28aaaa56e963db4e868e6ce7ae051fe309c2fac4c9ffb",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-entertainer-paused-b",
+      "sha256": "982eb9212283b69a7cf28aaaa56e963db4e868e6ce7ae051fe309c2fac4c9ffb",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-entertainer-reduced-a",
+      "sha256": "004c2074d76fda91c50b3570f14ed7e27c5f60e85cd33f05b594f616d33cd99a",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-entertainer-reduced-b",
+      "sha256": "004c2074d76fda91c50b3570f14ed7e27c5f60e85cd33f05b594f616d33cd99a",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-nocturne-op9-2-00",
+      "sha256": "05362c8176b83149babe6b113acd4a6deed45ca805061a54496be4a4b4083762",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-nocturne-op9-2-05",
+      "sha256": "b73abea0b3d253dec6693aff1add1f1f943723d7fa104621e08c12d9a3e4f632",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-nocturne-op9-2-10",
+      "sha256": "aca77de1fde02b8e46d6e335519e9d9347b5a969e87158ee147f48384b33eb30",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-nocturne-op9-2-15",
+      "sha256": "81367b83b5b7c5e47cbd97e11ecaf80ba6a3d3cfdda5b7b2180643316217effc",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-nocturne-op9-2-paused-a",
+      "sha256": "985ed4d4c23aae5dbb604f7ea6a666ca58b3230f04a309d4d32adcb2cedb0256",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-nocturne-op9-2-paused-b",
+      "sha256": "985ed4d4c23aae5dbb604f7ea6a666ca58b3230f04a309d4d32adcb2cedb0256",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-nocturne-op9-2-reduced-a",
+      "sha256": "0cae8f84d29b00a5176a7c64924ed85c9a4fbeab3eaecddf138cb15205bc13e9",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-nocturne-op9-2-reduced-b",
+      "sha256": "0cae8f84d29b00a5176a7c64924ed85c9a4fbeab3eaecddf138cb15205bc13e9",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-spring-00",
+      "sha256": "8cbfd025a50cb803490aa96d5b9b555f17e92b4a98318ac96679200920a4a7e1",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-spring-05",
+      "sha256": "78c8d247455ab18fd2caba5a7fc6d7feb7abdbfd27ba0e0a6bf425df7709c1c7",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-spring-10",
+      "sha256": "4e927e2dd9ebbd323380162189fbfc17701c6079d6c1888d6b43e493f1114612",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-spring-15",
+      "sha256": "75ca3abf449be85e2a1fb044644b024e64514a1f623790032b3fb8a6e07bafc8",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-spring-paused-a",
+      "sha256": "0c49353d62c54bbf17b40ef4d184ea75657adad001b3c2dcfb4212bffab80141",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-spring-paused-b",
+      "sha256": "0c49353d62c54bbf17b40ef4d184ea75657adad001b3c2dcfb4212bffab80141",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-spring-reduced-a",
+      "sha256": "2d5325df9bfe9ac45d48bf6fc41b935bbafb8f56a6d9d00ac0f3287b69c1a92c",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-spring-reduced-b",
+      "sha256": "2d5325df9bfe9ac45d48bf6fc41b935bbafb8f56a6d9d00ac0f3287b69c1a92c",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-blue-danube-00",
+      "sha256": "86250201c2f673a03967bea556cd8946c3a7a202159afc6f4e90aa6fe0a29b92",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-blue-danube-05",
+      "sha256": "3c817423ad7b4c503b53fcab076c81046a2e58e0069bf96bc6f22176d2559881",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-blue-danube-10",
+      "sha256": "ba4743e0996c83ae4cd1c18396f46ff8a74a87071aecbb7dd2bced094b286a23",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-blue-danube-15",
+      "sha256": "75ba8ecf784e5220810640b22498bddb798740929317362bb6a83db68532ce5c",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-blue-danube-paused-a",
+      "sha256": "06bfc32b4a79c8b7b11e689f43f5d65aaac79f7377b50f291610426f76cf1faf",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-blue-danube-paused-b",
+      "sha256": "06bfc32b4a79c8b7b11e689f43f5d65aaac79f7377b50f291610426f76cf1faf",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-blue-danube-reduced-a",
+      "sha256": "bb89e5a72f468cb2a75649d1e021ad3e6aae4fbb5673f5189c89e2ca0a8d2dd1",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-blue-danube-reduced-b",
+      "sha256": "bb89e5a72f468cb2a75649d1e021ad3e6aae4fbb5673f5189c89e2ca0a8d2dd1",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-swan-00",
+      "sha256": "f962b521bb05e5b39c17b524c73e5af4ed61009b7c59805740ab44a56f66732e",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-swan-05",
+      "sha256": "e3249c957d45310ae6a1a8fd023aa22dfdc300b853509c4b2a869e4b3874fd26",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-swan-10",
+      "sha256": "92153252bf5131ce5b71d9a79f59260ecf0aac6495925fa52439df16adfe37a2",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-swan-15",
+      "sha256": "8884d05f558be20f7eaecb79e7c962ac28cb539b86a517f71bbca1733afb3033",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-swan-paused-a",
+      "sha256": "e5f6f4d330f8a3ba63405f44bcce3f1c4a3e55ab0b4e210fe651635cb068e0fa",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-swan-paused-b",
+      "sha256": "e5f6f4d330f8a3ba63405f44bcce3f1c4a3e55ab0b4e210fe651635cb068e0fa",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-swan-reduced-a",
+      "sha256": "fcc9ce7696168e53017a2e9cf11827abff1ffb587f2a2eb93d560f78df38bfcb",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-the-swan-reduced-b",
+      "sha256": "fcc9ce7696168e53017a2e9cf11827abff1ffb587f2a2eb93d560f78df38bfcb",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-sugar-plum-00",
+      "sha256": "a32a99ff15219aa3fb987bdc8075a4ade4cd75363d3286fa2db47087bf769f62",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-sugar-plum-05",
+      "sha256": "134b52da95feaa5a3ecf8517955873d4c49297976164f0f095d4d50fdd0827c6",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-sugar-plum-10",
+      "sha256": "99f29e0ac6b34462ba1309f759fa8c9ca769fc266f1aff6f8f112d23bce50815",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-sugar-plum-15",
+      "sha256": "b49425664fbbdc597db65d2c03983d922687a7a214e362a7400e8922f0f8e768",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-sugar-plum-paused-a",
+      "sha256": "48ccafc4183c19813c430e2fd8c04604782c87ba182beac3beb19c07a55f9a01",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-sugar-plum-paused-b",
+      "sha256": "48ccafc4183c19813c430e2fd8c04604782c87ba182beac3beb19c07a55f9a01",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-sugar-plum-reduced-a",
+      "sha256": "aea555eca1a16db13f62a64b6ba231c26b9e7bf3b797962915794d846bcd0b93",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "suite": "themes",
+      "id": "theme-sugar-plum-reduced-b",
+      "sha256": "aea555eca1a16db13f62a64b6ba231c26b9e7bf3b797962915794d846bcd0b93",
+      "canvas": [
+        1920,
+        1080
+      ]
+    }
+  ]
+}

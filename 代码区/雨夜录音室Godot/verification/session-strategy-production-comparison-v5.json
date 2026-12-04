@@ -1,0 +1,21 @@
+{
+  "production_runs": 330,
+  "candidate_runs": 330,
+  "comparison_fields": [
+    "stamps",
+    "won",
+    "spent",
+    "exchanges",
+    "purchases",
+    "final_coins",
+    "final_focus",
+    "distinct_arrangements",
+    "parts"
+  ],
+  "case_field_differences": [],
+  "source_changed_during_benchmark": [],
+  "production_failures": [],
+  "song_contract_seed_groups": 66,
+  "groups_without_observed_4_stamp_policy": [],
+  "note": "Equality covers actual selected cards, every part metrics/coins, purchase/exchange resources and outcomes. These are bounded greedy policies on two fixed seeds, not human win rates or optimal reachability."
+}

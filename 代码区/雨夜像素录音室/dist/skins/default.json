@@ -1,0 +1,294 @@
+{
+  "schema": "rainy-workbench-skin/v1",
+  "name": "雨夜 · 纸艺工作台",
+  "layers": {
+    "room": {
+      "src": "./assets/paper-c-v1/scene-room.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 512
+    },
+    "metal": {
+      "src": "./assets/workbench/dark-metal.png",
+      "fit": "repeat",
+      "opacity": 0.48,
+      "tileSize": 256
+    },
+    "wood": {
+      "src": "./assets/workbench/walnut.png",
+      "fit": "repeat",
+      "opacity": 0.8,
+      "tileSize": 512
+    },
+    "module-drums": {
+      "src": "./assets/paper-c-v1/module-drums.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "module-bass": {
+      "src": "./assets/paper-c-v1/module-bass.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "module-keys": {
+      "src": "./assets/paper-c-v1/module-keys.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "monitor": {
+      "src": "./assets/paper-c-v1/monitor.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "recorder": {
+      "src": "./assets/paper-c-v1/recorder.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "pedal-delay": {
+      "src": "./assets/paper-c-v1/pedal-delay.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "pedal-reverb": {
+      "src": "./assets/paper-c-v1/pedal-reverb.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "paper-label": {
+      "src": "./assets/paper-c-v1/paper-label.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "card": {
+      "src": "./assets/paper-c-v1/card-front.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "cardback": {
+      "src": "./assets/paper-c-v1/card-back.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "deck-stack": {
+      "src": "./assets/paper-c-v1/deck-stack.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "menu.turntable": {
+      "src": "./assets/menus-v1/turntable-menu-v1.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "menu.tray": {
+      "src": "./assets/menus-v1/menu-tray-v1.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "menu.album-rain": {
+      "src": "./assets/menus-v1/album-rain-v1.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "menu.album-dawn": {
+      "src": "./assets/menus-v1/album-dawn-v1.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "menu.album-neon": {
+      "src": "./assets/menus-v1/album-neon-v1.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "menu.vinyl-disc": {
+      "src": "./assets/menus-v1/vinyl-disc-v1.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.home-far": {
+      "src": "./assets/shop-layers-v2/home-far.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.home-mid": {
+      "src": "./assets/shop-layers-v2/home-mid.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.home-near": {
+      "src": "./assets/shop-layers-v2/home-near.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.wall-far": {
+      "src": "./assets/shop-layers-v2/wall-far.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.wall-mid": {
+      "src": "./assets/shop-layers-v2/wall-mid.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.wall-near": {
+      "src": "./assets/shop-layers-v2/wall-near.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.records": {
+      "src": "./assets/shop-layers-v2/icon-records.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.headphones": {
+      "src": "./assets/shop-layers-v2/icon-headphones.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.settings": {
+      "src": "./assets/shop-layers-v2/icon-settings.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.help": {
+      "src": "./assets/shop-layers-v2/icon-help.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.album-sea": {
+      "src": "./assets/shop-layers-v2/album-sea.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.album-autumn": {
+      "src": "./assets/shop-layers-v2/album-autumn.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.album-snow": {
+      "src": "./assets/shop-layers-v2/album-snow.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "shop.button": {
+      "src": "./assets/shop-layers-v2/button-round.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "icon.drums": {
+      "src": "./assets/paper-c-v1/icon-drums.png",
+      "fit": "contain",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "icon.bass": {
+      "src": "./assets/paper-c-v1/icon-bass.png",
+      "fit": "contain",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "icon.keys": {
+      "src": "./assets/paper-c-v1/icon-keys.png",
+      "fit": "contain",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "icon.guitar": {
+      "src": "./assets/paper-c-v1/icon-guitar.png",
+      "fit": "contain",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "icon.synth": {
+      "src": "./assets/paper-c-v1/icon-synth.png",
+      "fit": "contain",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "icon.percussion": {
+      "src": "./assets/paper-c-v1/icon-percussion.png",
+      "fit": "contain",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "paper.foreground": {
+      "src": "./assets/paper-c-v1/scene-foreground.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "paper.rack": {
+      "src": "./assets/paper-c-v1/rack-frame.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "paper.recorder-stand": {
+      "src": "./assets/paper-c-v1/recorder-stand.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "paper.patchbay": {
+      "src": "./assets/paper-c-v1/patchbay-rail.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "module-guitar": {
+      "src": "./assets/paper-c-v1/module-guitar.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "module-synth": {
+      "src": "./assets/paper-c-v1/module-synth.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "module-percussion": {
+      "src": "./assets/paper-c-v1/module-percussion.png",
+      "fit": "stretch",
+      "opacity": 1,
+      "tileSize": 256
+    },
+    "icon.melody": {
+      "src": "./assets/paper-c-v1/icon-melody.png",
+      "fit": "contain",
+      "opacity": 1,
+      "tileSize": 256
+    }
+  }
+}

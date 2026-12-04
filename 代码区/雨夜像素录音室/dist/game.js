@@ -1,79 +1,46 @@
-/** Deterministic, browser-independent state for the four-section arrangement prototype. */
-import { createNotes } from './audio.js';
-export const INSTRUMENTS = [
-  { id: 'drums', name: '鼓组', roles: ['drums'], desc: '节奏 · 重音呼应' },
-  { id: 'bass', name: '贝斯', roles: ['bass'], desc: '低频 · 稳定脉搏' },
-  { id: 'guitar', name: '和弦吉他', roles: ['chords', 'keys'], desc: '和声 · 温暖铺底' },
-  { id: 'keys', name: '电钢琴', roles: ['chords', 'keys'], desc: '清透 · 留白回应' },
-  { id: 'synth', name: '合成器', roles: ['bass', 'chords', 'keys', 'synth'], desc: '氛围 · 声音变化' },
-];
-export const EFFECTS = [
-  { id: 'delay', name: '延迟', desc: '空拍中的回声；接入占 1 格' },
-  { id: 'reverb', name: '混响', desc: '延长空间尾音；接入占 1 格' },
-  { id: 'chorus', name: '合唱', desc: '缓慢流动的宽阔声像；接入占 1 格' },
-  { id: 'compressor', name: '压缩', desc: '收紧力度与瞬态；接入占 1 格' },
-  { id: 'filter', name: '滤波', desc: '柔化高频、温暖音色；接入占 1 格' },
-  { id: 'sparkle', name: '泛音', desc: '轻盈明亮的高次谐波；接入占 1 格' },
-];
+/** Browser-independent, seeded rules for the bounded five-section playtest. */
+import { createNotes } from './score.js';
+import { BUILD_VERSION, SONG, INSTRUMENTS, SPECIALIZATIONS, CARDS, SEGMENTS } from './content.js';
+export { BUILD_VERSION, SONG, INSTRUMENTS, SPECIALIZATIONS, CARDS, SEGMENTS } from './content.js';
 
-const PHRASES = [
-  ['雨滴鼓点', 'drums', 0, '普通', '稳稳落下的四拍重音。'],
-  ['夜行低音', 'bass', 0, '普通', '与鼓点相遇，托住整段旋律。'],
-  ['窗边和弦', 'chords', 0, '稀有', '慢慢铺开的温暖和声。'],
-  ['星光碎片', 'keys', 1, '稀有', '把空拍留给回声。'],
-  ['流动琶音', 'keys', 2, '稀有', '明亮的音符沿雨窗流动。'],
-  ['晚班节奏', 'drums', 1, '普通', '错落轻拍，适合松弛的段落。'],
-  ['街角低音', 'bass', 1, '普通', '在重音间穿过的小小低音线。'],
-  ['柔软云层', 'chords', 1, '普通', '淡淡的和声与安静呼吸。'],
-  ['月色脉冲', 'synth', 0, '稀有', '缓慢闪烁的电子音色。'],
-  ['雨后步伐', 'drums', 2, '普通', '更密集的节奏脉动。'],
-  ['深蓝回声', 'keys', 1, '稀有', '稀疏的音符，宽阔的留白。'],
-  ['屋檐和声', 'chords', 2, '普通', '带着轻微切分的和弦。'],
-  ['远方信号', 'synth', 1, '稀有', '几声光点穿过深蓝雨夜。'],
-  ['午夜漫步', 'bass', 2, '普通', '轻盈流动的低频步伐。'],
-  ['轻敲玻璃', 'drums', 0, '普通', '克制而清晰的起音。'],
-  ['灯下独奏', 'keys', 0, '普通', '温暖键声，回应固定旋律。'],
-  ['最后一盏灯', 'chords', 0, '稀有', '长音和声留下温柔的余韵。'],
-];
-
-const DEFAULT_INSTRUMENT = { melody: 'keys', drums: 'drums', bass: 'bass', chords: 'guitar', keys: 'keys', synth: 'synth' };
+const SAVE_VERSION = 1;
 const clone = (value) => JSON.parse(JSON.stringify(value));
-const emptyTrack = () => ({ active: false, cardId: null, role: 'keys', pattern: 0, instrument: 'keys', effects: [] });
+const cardByKey = new Map(CARDS.map((card) => [card.key, card]));
+const instrumentIds = INSTRUMENTS.map((item) => item.id);
+const specializationById = new Map(SPECIALIZATIONS.map((item) => [item.id, item]));
+const emptyTrack = () => ({ active: false, cardId: null, cardKey: null, role: null, pattern: 0, instrument: null, effects: [] });
+const melodyTrack = () => ({ active: true, cardId: null, cardKey: null, role: 'melody', pattern: 0, instrument: 'keys', effects: [] });
+const onsets = (notes) => [...new Set(notes.map((note) => note.step))];
+const averageDuration = (notes) => notes.length ? notes.reduce((sum, note) => sum + note.duration, 0) / notes.length : 0;
+const fraction = (values, predicate) => values.length ? values.filter(predicate).length / values.length : 0;
 
 export class Game {
-  constructor({ seed = Date.now(), demo = true } = {}) {
-    this._seed = seed >>> 0;
+  constructor({ seed = Date.now() } = {}) {
+    if (!Number.isFinite(seed)) throw new Error('种子必须是有效数字。');
+    this.seed = seed >>> 0;
+    this._rngState = this.seed;
     this._nextId = 1;
     this.segment = 1;
-    this.q = demo ? 6 : 2;
-    this.coins = 24;
-    this.score = 0;
-    this.target = 1600;
+    this.slotCount = 2;
+    this.ownedInstruments = ['drums', 'bass'];
+    this.specialization = null;
     this.handLimit = 5;
+    this.score = 0;
+    this.target = 900;
     this.awaitingGrowth = false;
     this.ended = false;
     this.history = [];
-    this.upgrades = {};
-    this.instruments = INSTRUMENTS.map(clone);
-    this.effects = EFFECTS.map(clone);
-    this.hand = PHRASES.slice(0, 5).map((p) => this._card(p));
-    this.deck = this._shuffle(PHRASES.slice(5).map((p) => this._card(p)));
+    this.hand = [];
     this.discard = [];
+    this.deck = this._shuffle(CARDS.filter((card) => this.ownedInstruments.includes(card.instrument)).map((card) => this._card(card)));
+    this._drawToLimit();
+    // Five draws from four drum and four bass cards necessarily contain both.
     this.tracks = this._emptyTracks();
-    if (demo) {
-      this.hand.slice(0, 4).forEach((card, i) => this.place(card.id, i + 1));
-      this.toggleEffect('reverb', 3);
-      this.toggleEffect('delay', 4);
-    }
   }
-
-  _card(phrase) {
-    const [name, role, pattern, rarity, desc] = phrase;
-    return { id: `phrase-${this._nextId++}`, name, role, pattern, rarity, desc, held: false, discard: false, level: 0 };
-  }
+  _card(definition) { return { ...clone(definition), id: `phrase-${this._nextId++}`, held: false, discard: false }; }
   _random() {
-    this._seed = (1664525 * this._seed + 1013904223) >>> 0;
-    return this._seed / 4294967296;
+    this._rngState = (Math.imul(1664525, this._rngState) + 1013904223) >>> 0;
+    return this._rngState / 4294967296;
   }
   _shuffle(cards) {
     for (let i = cards.length - 1; i > 0; i--) {
@@ -82,15 +49,26 @@ export class Game {
     }
     return cards;
   }
-  _emptyTracks() {
-    return [{ active: true, cardId: null, role: 'melody', pattern: 0, instrument: 'keys', effects: [] }, ...Array.from({ length: 6 }, emptyTrack)];
+  _drawToLimit() {
+    const drawn = [];
+    while (this.hand.length < this.handLimit) {
+      if (!this.deck.length) {
+        if (!this.discard.length) break;
+        this.deck = this._shuffle(this.discard.splice(0).map((card) => ({ ...card, held: false, discard: false })));
+      }
+      const card = this.deck.shift();
+      this.hand.push(card);
+      drawn.push(card.id);
+    }
+    return drawn;
   }
+  _emptyTracks() { return [melodyTrack(), ...Array.from({ length: this.slotCount }, emptyTrack)]; }
   _editable() {
-    if (this.ended) throw new Error('整首作品已完成，开启新一局继续编配。');
-    if (this.awaitingGrowth) throw new Error('本段已锁定，请先选择段间成长。');
+    if (this.ended) throw new Error('五段作品已完成，请开始下一次试玩。');
+    if (this.awaitingGrowth) throw new Error('本段已提交，请先完成段间选择。');
   }
   _row(row) {
-    if (!Number.isInteger(row) || row < 1 || row > 6) throw new Error('请选择一条伴奏轨道；主旋律不能修改。');
+    if (!Number.isInteger(row) || row < 1 || row > this.slotCount) throw new Error('请选择已解锁的伴奏轨道。');
     return this.tracks[row];
   }
   _handCard(id) {
@@ -98,179 +76,252 @@ export class Game {
     if (!card) throw new Error('这张乐句不在当前手牌中。');
     return card;
   }
-  get used() {
-    return this.tracks.slice(1).reduce((sum, track) => sum + (track.active ? 1 + track.effects.length : 0), 0);
-  }
-  get availableGrowth() {
-    return [
-      { id: 'capacity', name: '扩展调音台', desc: '编配容量上限 +1', icon: 'synth' },
-      { id: 'upgrade', name: '打磨音源', desc: '当前最常用音源升级；每段条件奖励 +24', icon: 'keys' },
-      { id: 'card', name: '夜雨新乐句', desc: '一张稀有乐句混入抽牌堆，再补足手牌', icon: 'sparkle' },
-    ];
-  }
-  assignedRow(cardId) { return this.tracks.findIndex((track) => track.cardId === cardId); }
-
-  place(cardId, row) {
+  get used() { return this.tracks.slice(1).filter((track) => track.active).length; }
+  get instruments() { return INSTRUMENTS.filter((item) => this.ownedInstruments.includes(item.id)); }
+  assignedRow(id) { return this.tracks.findIndex((track, row) => row > 0 && track.active && track.cardId === id); }
+  playCard(id, replaceRow = null) {
     this._editable();
-    const card = this._handCard(cardId);
-    const track = this._row(row);
-    const assigned = this.assignedRow(cardId);
-    if (assigned === row) return track;
-    if (assigned !== -1) throw new Error('这张乐句已放在另一条轨道，请先撤回。');
-    if (!track.active && this.used + 1 + track.effects.length > this.q) throw new Error('编配容量不足，请先撤回声部或断开效果器。');
-    const previousInstrument = INSTRUMENTS.find((item) => item.id === track.instrument);
-    Object.assign(track, { active: true, cardId, role: card.role, pattern: card.pattern,
-      instrument: track.active && previousInstrument?.roles.includes(card.role) ? track.instrument : DEFAULT_INSTRUMENT[card.role] });
+    const card = this._handCard(id);
+    if (!this.ownedInstruments.includes(card.instrument)) throw new Error('需要先获得对应乐器装备。');
+    const sameInstrument = this.tracks.findIndex((track, row) => row > 0 && track.active && track.instrument === card.instrument);
+    let row;
+    if (sameInstrument > 0) row = sameInstrument;
+    else if (replaceRow !== null) { this._row(replaceRow); row = replaceRow; }
+    else row = this.tracks.findIndex((track, index) => index > 0 && !track.active);
+    if (row < 1) return { needsReplacement: true, rows: Array.from({ length: this.slotCount }, (_, i) => i + 1) };
+    const previousId = this.tracks[row].cardId;
+    const replaced = previousId && previousId !== card.id ? clone(this.hand.find((item) => item.id === previousId)) : null;
+    this.tracks[row] = { active: true, cardId: card.id, cardKey: card.key, role: card.role, pattern: card.pattern, instrument: card.instrument, effects: [] };
     card.held = false;
     card.discard = false;
-    return track;
+    return { row, replaced, card: clone(card) };
   }
-
   remove(row) {
     this._editable();
-    const track = this._row(row);
-    const card = this.hand.find((item) => item.id === track.cardId);
-    track.cardId = null;
-    track.active = false;
-    // Effect instances stay assigned to this row, but are pending and consume no Q.
-    return card || null;
+    const previous = clone(this._row(row));
+    this.tracks[row] = emptyTrack();
+    return previous;
   }
-
-  toggleEffect(effect, row) {
+  toggleHold(id) {
     this._editable();
-    if (!EFFECTS.some((item) => item.id === effect)) throw new Error('未找到这个效果器。');
-    const target = this._row(row);
-    const source = this.tracks.find((track) => track.effects.includes(effect));
-    if (source === target) {
-      target.effects = target.effects.filter((item) => item !== effect);
-      return false;
-    }
-    if (!target.active) throw new Error('请先为这条轨道放入乐句。');
-    const cost = 1 - (source?.active ? 1 : 0);
-    if (this.used + cost > this.q) throw new Error('接入效果器需要 1 格容量，请先释放容量。');
-    if (source) source.effects = source.effects.filter((item) => item !== effect);
-    target.effects.push(effect);
-    return true;
-  }
-
-  setInstrument(instrument, row) {
-    this._editable();
-    const track = this._row(row);
-    if (!track.active) throw new Error('请先为这条轨道放入乐句。');
-    const device = INSTRUMENTS.find((item) => item.id === instrument);
-    if (!device || !device.roles.includes(track.role)) throw new Error('这个音源不能演奏当前类型的乐句，请选择适配的音源。');
-    track.instrument = instrument;
-    return track;
-  }
-
-  toggleHold(cardId) {
-    this._editable();
-    const card = this._handCard(cardId);
-    if (this.assignedRow(cardId) !== -1) throw new Error('已编配的乐句将在录制后弃置，撤回后才可保留。');
+    const card = this._handCard(id);
+    if (this.assignedRow(id) > 0) throw new Error('已编配的乐句将在提交后弃置；请先撤下再保留。');
     card.held = !card.held;
-    if (card.held) card.discard = false;
+    card.discard = false;
     return card.held;
   }
-
-  toggleDiscard(cardId) {
+  toggleDiscard(id) {
     this._editable();
-    const card = this._handCard(cardId);
-    if (this.assignedRow(cardId) !== -1) throw new Error('已编配的乐句将在录制后统一弃置。');
+    const card = this._handCard(id);
+    if (this.assignedRow(id) > 0) throw new Error('已编配的乐句将在提交后自动弃置。');
     card.discard = !card.discard;
-    if (card.discard) card.held = false;
+    card.held = false;
     return card.discard;
   }
-
+  /** These metrics explain arrangement choices; they do not rate musical beauty. */
   preview() {
+    if ((this.awaitingGrowth || this.ended) && this.history.length) {
+      const { score, base, bonuses, activeCount } = this.history.at(-1);
+      return clone({ score, base, bonuses, activeCount });
+    }
     const active = this.tracks.slice(1).filter((track) => track.active);
-    const base = 80 + active.length * 70;
+    if (!active.length) return { score: 0, base: 0, bonuses: [], activeCount: 0 };
+    const phrases = active.map((track) => ({ track, notes: createNotes(track, this.segment) }));
+    const melody = createNotes(this.tracks[0], this.segment);
+    const allNotes = phrases.flatMap((item) => item.notes);
+    const allOnsets = onsets(allNotes);
+    const inGap = (step) => !melody.some((note) => step >= note.step && step < note.step + note.duration);
     const bonuses = [];
-    const events = [];
-    const onsets = (track) => [...new Set(createNotes(track, this.segment).filter((note) => track.role !== 'drums' || note.drum !== 'hat').map((note) => note.step))];
-    const drums = new Set(active.filter((track) => track.role === 'drums').flatMap(onsets));
-    // One device instance can answer a given accent only once, even when reused by several rows.
-    const accentsByInstrument = new Map();
-    active.filter((track) => track.role === 'bass').forEach((track) => {
-      const beats = accentsByInstrument.get(track.instrument) || new Set();
-      onsets(track).filter((beat) => drums.has(beat)).forEach((beat) => beats.add(beat));
-      accentsByInstrument.set(track.instrument, beats);
-    });
-    let accents = 0;
-    for (const [instrument, beats] of accentsByInstrument) {
-      accents += beats.size;
-      beats.forEach((beat) => events.push({ kind: 'accent', beat, instrument, score: 6 }));
+    const add = (name, score, detail) => { if (Math.round(score) > 0) bonuses.push({ name, score: Math.round(score), detail }); };
+    // Coverage is normalized: adding a third instrument does not multiply it.
+    const coverage = new Set(allOnsets.map((step) => Math.floor(step / 16))).size / 4;
+    add('节奏支点', 24 * coverage, `覆盖 ${Math.round(coverage * 4)}/4 个小节，保持段落连贯`);
+    const drums = phrases.find((item) => item.track.instrument === 'drums');
+    const bass = phrases.find((item) => item.track.instrument === 'bass');
+    const keys = phrases.find((item) => item.track.instrument === 'keys');
+    if (drums && bass) {
+      const accents = new Set(drums.notes.filter((note) => note.drum === 'kick' || note.drum === 'snare').map((note) => note.step));
+      const starts = onsets(bass.notes);
+      const aligned = fraction(starts, (step) => accents.has(step));
+      add('重音呼应', 36 * aligned, `${Math.round(aligned * 100)}% 的低音起音与底鼓或军鼓重合`);
+      const interlock = fraction(starts, (step) => !accents.has(step) && [...accents].some((accent) => Math.abs(accent - step) <= 2));
+      add('切分接力', 24 * interlock, `${Math.round(interlock * 100)}% 的低音起音紧邻鼓重音，形成错拍`);
     }
-    if (accents) bonuses.push({ name: '重音呼应', score: accents * 6, detail: `${accents} 次起音对齐` });
-    active.forEach((track) => {
-      if (track.effects.includes('delay')) {
-        const notes = createNotes(track, this.segment);
-        // Audio delay is 0.375 s = three 1/16 steps. Reward only echoes landing
-        // in actual silence, with events deduplicated for polyphonic chords.
-        const echoes = onsets(track).filter((beat) => beat + 3 < 64 && !notes.some((note) => note.step <= beat + 3 && note.step + note.duration > beat + 3));
-        if (echoes.length) {
-          bonuses.push({ name: '留白回应', score: echoes.length * 6, detail: `${echoes.length} 次空拍回声` });
-          echoes.forEach((beat) => events.push({ kind: 'echo', beat: beat + 3, instrument: 'delay', score: 6 }));
-        }
-      }
-      if (track.effects.includes('reverb') && track.role === 'chords' && track.pattern !== 2) {
-        bonuses.push({ name: '和声余韵', score: 24, detail: '长音和声接入混响' });
-      }
-    });
-    const usedInstruments = new Set(active.map((track) => track.instrument));
-    for (const instrument of usedInstruments) {
-      if (this.upgrades[instrument]) bonuses.push({ name: `${INSTRUMENTS.find((i) => i.id === instrument).name}调校`, score: this.upgrades[instrument] * 24, detail: '设备实例每段结算一次' });
+    if (keys) {
+      const gaps = fraction(onsets(keys.notes), inGap);
+      add('留白回应', 32 * gaps, `${Math.round(gaps * 100)}% 的键盘起音落在主旋律空隙`);
+      const sustain = Math.min(1, Math.max(0, (averageDuration(keys.notes) - 4) / 8));
+      add('和声空间', 16 * sustain, '持续键音托住和声；短促与细密音型不会得到长音分');
     }
-    return { score: base + bonuses.reduce((sum, bonus) => sum + bonus.score, 0), base, bonuses, events };
+    let focus = 0;
+    const focusName = SEGMENTS[this.segment - 1].focus;
+    if (focusName === 'foundation') focus = coverage;
+    if (focusName === 'offbeat') focus = Math.min(1, fraction(allOnsets, (step) => step % 4 !== 0) * 2);
+    if (focusName === 'space') focus = Math.min(1, fraction(allOnsets, inGap) * 2);
+    if (focusName === 'motion') {
+      const first = allOnsets.filter((step) => step < 16).length;
+      const last = allOnsets.filter((step) => step >= 48).length;
+      focus = Math.max(Math.min(1, allOnsets.length / 24), last > first ? 1 : 0);
+    }
+    if (focusName === 'sustain') focus = Math.min(1, averageDuration(allNotes.filter((note) => !note.drum)) / 10);
+    add('段落呼应', 24 * focus, `第 ${this.segment} 段「${SEGMENTS[this.segment - 1].title}」的音乐形态`);
+    const previous = this.history.at(-1);
+    if (previous && previous.segment < this.segment) {
+      const familiar = active.some((track) => previous.tracks.some((old) => old.active && old.role === track.role));
+      const changed = active.some((track) => {
+        const old = previous.tracks.find((item) => item.active && item.role === track.role);
+        return !old || JSON.stringify(onsets(createNotes(old, previous.segment))) !== JSON.stringify(onsets(createNotes(track, this.segment)));
+      });
+      if (familiar && changed) add('延续与变化', 16, '保留一种熟悉音色，同时改变伴奏的起音分布');
+    }
+    const specialization = this.segment >= 4 && specializationById.get(this.specialization);
+    if (specialization) {
+      // Count each onset once, including chords and simultaneous instruments.
+      // A denser arrangement cannot multiply this bounded, proportion-based bonus.
+      const matches = allOnsets.filter(this.specialization === 'space' ? inGap : (step) => step % 4 !== 0).length;
+      const ratio = allOnsets.length ? matches / allOnsets.length : 0;
+      const condition = this.specialization === 'space' ? '主旋律空隙' : '非正拍';
+      add(specialization.bonusName, specialization.maxBonus * ratio,
+        `${matches}/${allOnsets.length} 个伴奏起音落在${condition}（${Math.round(ratio * 100)}%）；比例 × ${specialization.maxBonus}，四舍五入，每段最多 +${specialization.maxBonus}`);
+    }
+    const base = 100;
+    return { score: base + bonuses.reduce((sum, bonus) => sum + bonus.score, 0), base, bonuses, activeCount: active.length };
   }
-
   submit() {
     this._editable();
-    if (this.used > this.q) throw new Error('当前编配超过容量上限，不能录制。');
-    if (!this.tracks.slice(1).some((track) => track.active)) throw new Error('先放入至少一张伴奏乐句，再录制这一段。');
+    if (!this.used) throw new Error('至少加入一张伴奏卡，再提交这一段。');
     const result = this.preview();
-    const locked = { segment: this.segment, tracks: clone(this.tracks), ...clone(result) };
-    this.history.push(locked);
     this.score += result.score;
-    this.coins += 8;
-    const usedIds = new Set(this.tracks.slice(1).map((track) => track.cardId).filter(Boolean));
-    const discarded = this.hand.filter((card) => usedIds.has(card.id) || card.discard);
-    discarded.forEach((card) => { card.held = false; card.discard = false; });
-    this.discard.push(...discarded);
-    this.hand = this.hand.filter((card) => !discarded.includes(card));
-    this.ended = this.segment === 4;
+    this.history.push({ segment: this.segment, title: SEGMENTS[this.segment - 1].title, specialization: this.specialization, tracks: clone(this.tracks), ...clone(result) });
+    const usedIds = new Set(this.tracks.slice(1).filter((track) => track.active).map((track) => track.cardId));
+    const consumed = this.hand.filter((card) => usedIds.has(card.id) || card.discard);
+    this.hand = this.hand.filter((card) => !usedIds.has(card.id) && !card.discard);
+    this.discard.push(...consumed.map((card) => ({ ...card, held: false, discard: false })));
+    this.ended = this.segment === SEGMENTS.length;
     this.awaitingGrowth = !this.ended;
-    return { ...result, segment: this.segment, total: this.score, coins: 8, ended: this.ended, won: this.ended && this.score >= this.target };
+    return { ok: true, ...clone(result), segment: this.segment, total: this.score, ended: this.ended, won: this.ended && this.score >= this.target };
   }
-
-  chooseGrowth(type) {
-    if (this.ended || !this.awaitingGrowth) throw new Error('只有完成乐段后才能选择一次成长。');
-    if (!['capacity', 'upgrade', 'card'].includes(type)) throw new Error('请选择一种有效成长。');
-    let reward;
-    if (type === 'capacity') { this.q += 1; reward = '编配容量 +1'; }
-    if (type === 'upgrade') {
-      const counts = {};
-      this.tracks.slice(1).filter((track) => track.active).forEach((track) => { counts[track.instrument] = (counts[track.instrument] || 0) + 1; });
-      const instrument = Object.keys(counts).sort((a, b) => counts[b] - counts[a])[0] || 'keys';
-      this.upgrades[instrument] = (this.upgrades[instrument] || 0) + 1;
-      reward = `${INSTRUMENTS.find((i) => i.id === instrument).name}升级`;
+  get availableGrowth() {
+    if (!this.awaitingGrowth || this.ended) return [];
+    if (this.segment === 3 && !this.specialization) return SPECIALIZATIONS;
+    if (this.segment >= 3) return [{ id: 'continue', name: '进入下一段', desc: '保留未使用的乐句，补齐五张手牌。' }];
+    const choices = [];
+    if (!this.ownedInstruments.includes('keys')) choices.push({ id: 'keys', name: '获得电钢琴', desc: '解锁四张键盘乐句；下一手保证至少一张新乐句。' });
+    if (this.slotCount === 2) choices.push({ id: 'capacity', name: '扩充伴奏轨道', desc: '伴奏轨道从两条扩展为三条，可同时使用三件乐器。' });
+    return choices;
+  }
+  chooseGrowth(id) {
+    if (!this.availableGrowth.some((choice) => choice.id === id)) throw new Error('请选择当前可用的段间成长。');
+    const unlocked = [];
+    const drawn = [];
+    if (id === 'keys') {
+      this.ownedInstruments.push('keys');
+      const added = this._shuffle(CARDS.filter((card) => card.instrument === 'keys').map((card) => this._card(card)));
+      const guaranteed = added.shift();
+      // Submission consumes at least one card, so this never exceeds five cards.
+      this.hand.push(guaranteed);
+      drawn.push(guaranteed.id);
+      this.deck = this._shuffle([...this.deck, ...added]);
+      unlocked.push('keys');
     }
-    if (type === 'card') {
-      const rares = PHRASES.filter((phrase) => phrase[3] === '稀有');
-      const card = this._card(rares[Math.floor(this._random() * rares.length)]);
-      this.deck.push(card);
-      this._shuffle(this.deck);
-      reward = `${card.name}已混入抽牌堆`;
-    }
+    if (id === 'capacity') this.slotCount = 3;
+    if (specializationById.has(id)) this.specialization = id;
     this.segment += 1;
-    this.tracks = this._emptyTracks();
-    while (this.hand.length < this.handLimit) {
-      if (!this.deck.length && this.discard.length) {
-        this.deck = this._shuffle(this.discard.splice(0));
-      }
-      if (!this.deck.length) break;
-      this.hand.push(this.deck.shift());
-    }
     this.awaitingGrowth = false;
-    return { type, reward, segment: this.segment };
+    this.tracks = this._emptyTracks();
+    drawn.push(...this._drawToLimit());
+    return { id, segment: this.segment, slotCount: this.slotCount, specialization: this.specialization, unlocked, drawn };
+  }
+  toJSON() {
+    return clone({ version: SAVE_VERSION, build: BUILD_VERSION, songId: SONG.id, seed: this.seed, rngState: this._rngState, nextId: this._nextId,
+      segment: this.segment, slotCount: this.slotCount, ownedInstruments: this.ownedInstruments, specialization: this.specialization,
+      hand: this.hand, deck: this.deck, discard: this.discard, tracks: this.tracks, history: this.history,
+      score: this.score, target: this.target, awaitingGrowth: this.awaitingGrowth, ended: this.ended });
+  }
+  serialize() { return JSON.stringify(this.toJSON()); }
+  static fromJSON(input) {
+    const data = typeof input === 'string' ? JSON.parse(input) : clone(input);
+    const check = (condition, message) => { if (!condition) throw new Error(`存档无效：${message}`); };
+    check(data && data.version === SAVE_VERSION && data.build === BUILD_VERSION && data.songId === SONG.id, '版本不兼容');
+    for (const field of ['seed', 'rngState']) check(Number.isInteger(data[field]) && data[field] >= 0 && data[field] <= 0xffffffff, field);
+    check(Number.isInteger(data.segment) && data.segment >= 1 && data.segment <= 5, '段落');
+    // Optional v1 extension: missing fields mean the legacy run has no specialization.
+    // Keep BUILD_VERSION and SAVE_VERSION so existing completed/late runs remain playable.
+    const specialization = data.specialization === undefined ? null : data.specialization;
+    check(specialization === null || specializationById.has(specialization), '专精');
+    check(specialization === null || data.segment >= 4, '专精尚未解锁');
+    check(data.slotCount === 2 || data.slotCount === 3, '轨道数量');
+    check(typeof data.ended === 'boolean' && typeof data.awaitingGrowth === 'boolean' && !(data.ended && data.awaitingGrowth), '提交状态');
+    check(!data.ended || data.segment === 5, '未完成五段');
+    check(Array.isArray(data.ownedInstruments) && new Set(data.ownedInstruments).size === data.ownedInstruments.length && data.ownedInstruments.includes('drums') && data.ownedInstruments.includes('bass') && data.ownedInstruments.every((id) => instrumentIds.includes(id)), '乐器装备');
+    const owned = data.ownedInstruments;
+    if (data.segment === 1) check(owned.length === 2 && data.slotCount === 2, '初始成长');
+    if (data.segment === 2) check((owned.length === 3) !== (data.slotCount === 3), '第一次成长');
+    if (data.segment >= 3) check(owned.length === 3 && data.slotCount === 3, '第二次成长');
+    check(Array.isArray(data.hand) && data.hand.length <= 5 && Array.isArray(data.deck) && Array.isArray(data.discard), '牌堆');
+    check(data.awaitingGrowth || data.ended ? data.hand.length <= 4 : data.hand.length === 5, '手牌数量');
+    const allCards = [...data.hand, ...data.deck, ...data.discard];
+    const expected = CARDS.filter((card) => owned.includes(card.instrument));
+    check(allCards.length === expected.length && new Set(allCards.map((card) => card.key)).size === expected.length, '牌库内容');
+    const ids = new Set();
+    const normalizeCard = (card) => {
+      const def = cardByKey.get(card.key);
+      check(def && owned.includes(def.instrument) && /^phrase-[1-9]\d*$/.test(card.id) && !ids.has(card.id), '卡牌');
+      check(typeof card.held === 'boolean' && typeof card.discard === 'boolean' && !(card.held && card.discard), '保留状态');
+      ids.add(card.id);
+      return { ...clone(def), id: card.id, held: card.held, discard: card.discard };
+    };
+    const hand = data.hand.map(normalizeCard), deck = data.deck.map(normalizeCard), discard = data.discard.map(normalizeCard);
+    check([...deck, ...discard].every((card) => !card.held && !card.discard), '牌堆标记');
+    check(Number.isInteger(data.nextId) && data.nextId > Math.max(...allCards.map((card) => Number(card.id.slice(7)))), '卡牌序号');
+    const cards = new Map([...hand, ...deck, ...discard].map((card) => [card.id, card]));
+    const normalizeTracks = (tracks, count, current = false) => {
+      check(Array.isArray(tracks) && tracks.length === count + 1 && tracks[0]?.role === 'melody' && tracks[0]?.active === true, '轨道');
+      const used = new Set();
+      return [melodyTrack(), ...tracks.slice(1).map((track) => {
+        check(typeof track.active === 'boolean', '轨道状态');
+        if (!track.active) return emptyTrack();
+        const card = cards.get(track.cardId);
+        check(card && track.cardKey === card.key && track.instrument === card.instrument && track.role === card.role && track.pattern === card.pattern && !used.has(card.instrument), '编配卡牌');
+        if (current && !data.awaitingGrowth && !data.ended) check(hand.some((item) => item.id === card.id) && !card.held && !card.discard, '当前手牌编配');
+        used.add(card.instrument);
+        return { active: true, cardId: card.id, cardKey: card.key, role: card.role, pattern: card.pattern, instrument: card.instrument, effects: [] };
+      })];
+    };
+    const tracks = normalizeTracks(data.tracks, data.slotCount, true);
+    check(Array.isArray(data.history) && data.history.length === data.segment - (data.awaitingGrowth || data.ended ? 0 : 1), '历史段数');
+    check(Number.isInteger(data.score) && data.score >= 0 && data.target === 900, '得分');
+    const game = new Game({ seed: data.seed });
+    game._rngState = data.rngState;
+    game._nextId = data.nextId;
+    game.slotCount = data.slotCount;
+    game.ownedInstruments = [...owned];
+    game.hand = hand; game.deck = deck; game.discard = discard;
+    game.history = [];
+    let total = 0;
+    for (const [index, snapshot] of data.history.entries()) {
+      check(snapshot.segment === index + 1 && [3, 4].includes(snapshot.tracks?.length), '历史顺序');
+      game.segment = snapshot.segment;
+      const historicalSpecialization = snapshot.specialization === undefined ? null : snapshot.specialization;
+      check(historicalSpecialization === (game.segment >= 4 ? specialization : null), '历史专精');
+      game.specialization = historicalSpecialization;
+      game.tracks = normalizeTracks(snapshot.tracks, snapshot.tracks.length - 1);
+      check(game.tracks.slice(1).some((track) => track.active), '空白历史');
+      const recalculated = game.preview();
+      check(recalculated.score === snapshot.score, '历史得分');
+      // Validation uses the original section's choice, never the current choice.
+      // Legacy history is checked with null and retains its original score.
+      game.history.push({ segment: game.segment, title: SEGMENTS[index].title, specialization: historicalSpecialization, tracks: clone(game.tracks), ...recalculated });
+      total += recalculated.score;
+    }
+    check(total === data.score, '总分');
+    game.segment = data.segment;
+    game.specialization = specialization;
+    game.tracks = tracks;
+    game.score = total;
+    game.awaitingGrowth = data.awaitingGrowth;
+    game.ended = data.ended;
+    if (game.awaitingGrowth || game.ended) check(JSON.stringify(game.tracks) === JSON.stringify(game.history.at(-1).tracks), '锁定段落');
+    return game;
   }
 }

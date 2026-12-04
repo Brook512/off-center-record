@@ -1,0 +1,29 @@
+{
+  "slug": "canon-in-d",
+  "asset": "cards",
+  "mode": "builtin-image_gen",
+  "nativeWidth": 1672,
+  "nativeHeight": 941,
+  "format": "RGBA PNG",
+  "transparencyVerified": {
+    "cornerAlpha": 0,
+    "centerGapAlpha": 0
+  },
+  "source": "D:/CodexData/home/generated_images/01a23b8e-7620-77c3-b713-2e3b18d7a384/exec-b980f03e-f6e3-4240-a2ce-ad5a1ca7d33d.png",
+  "referenceFiles": [
+    "dist/assets/paper-c-v1/card-front.png",
+    "dist/assets/paper-c-v1/card-back.png",
+    "canon-in-d/cover.png"
+  ],
+  "layout": {
+    "front": "left half, title top, empty center, empty bottom preview frame",
+    "back": "right half, centered vinyl and jasmine motifs",
+    "preciseSpriteBounds": "Not yet measured; full left/right half boxes preserve transparent padding."
+  },
+  "qualityReview": {
+    "textAbsent": true,
+    "emptyInstrumentArea": true,
+    "emptyNotePreviewArea": true,
+    "consistentStyle": true
+  }
+}

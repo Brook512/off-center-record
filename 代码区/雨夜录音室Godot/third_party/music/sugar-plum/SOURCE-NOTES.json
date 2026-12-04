@@ -1,0 +1,26 @@
+{
+  "downloads": {
+    "source-original-score.pdf": "https://sibleydigitalscores.lib.rochester.edu/files/original/430472/39087009433006score.pdf"
+  },
+  "credit": "Pyotr Ilyich Tchaikovsky; historical D. Rahter score, plate 319; Sibley Music Library scan",
+  "license": "Historical score: NoC-US-1.0 statement; new manual transcription/arranged data: CC-BY-4.0",
+  "page": "https://sibleydigitalscores.lib.rochester.edu/s/sibley-digital-scores/item/430472",
+  "corroboration": "https://hdl.handle.net/1802/18390",
+  "notes": [
+    "Source is an independently accessible university scan, not a CAPTCHA-protected IMSLP file.",
+    "The library catalog year 1880 is inconsistent with the 1892 composition/publication chronology; it is not relied on as exact edition dating. The score is described as an early reprint, not an authenticated 1880 edition.",
+    "The No Copyright-US rights statement is not worldwide clearance and is not a Creative Commons license for the scan.",
+    "Manual transcription follows printed pages 48-51, bars 5-24, with complete RH chord tones and rests. No third-party performance or restricted MIDI used.",
+    "Piano-option written pitch register retained; the original celesta octave transposition is not added.",
+    "Last two source bars are RH rests. Accompaniment uses right-hand sonorities, not a fabricated transcription of orchestral bass."
+  ],
+  "checked_utc_date": "2026-12-04",
+  "recorded_performances_used": false,
+  "commercial_release_gate": "Review target-market composition/edition rights and preserve attribution/license bundle before release.",
+  "official_legal_references": [
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://rightsstatements.org/page/NoC-US/1.0/"
+  ]
+}

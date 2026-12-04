@@ -1,0 +1,117 @@
+{
+  "schema": "rainy-night/exported-render-qa/v1",
+  "suite": "supplemental",
+  "theme": "",
+  "evidence_tag": "package-round04-supplemental",
+  "status": "CAPTURE_CHECKS_PASSED_PENDING_VISUAL_QA",
+  "package": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+  "expected_sha256": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90",
+  "package_sha256_before": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90",
+  "package_sha256_after": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90",
+  "source_runtime_sha256_before": "7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224",
+  "source_runtime_sha256_after": "7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224",
+  "requested_source_digest": "",
+  "source_mapping": "Recorded source digest is independently checked when SourceDigest is supplied. It identifies the source freeze; the EXE SHA identifies the tested pack. This script does not prove build provenance by itself.",
+  "build_sha256_semantics": "In capture manifest and entries, build_sha256 is an alias of package_sha256 (actual exported EXE bytes), never the source tree digest.",
+  "source_harness_sha256": {
+    "integration_runner.gd": "8c2e230ab98be1fab7efe6ac22d4287614868f01a45119b4f1c0e5c64a928dd4",
+    "input_pipeline_runner.gd": "e5a54cb98044a8e3f63161767c9db002f4669bb8e7fe5493356c6e4052964375",
+    "native_release_runner.gd": "293668f29807a7f09a8e777740e2e7de6a3e79d369af052e3956cd5c25fe38f7",
+    "art_capture_runner.gd": "66074cdbfced30127eae60af4330d8990247add9dddf54b772cc1bdbc9c5727d"
+  },
+  "external_harness_sha256": {
+    "integration_runner.gd": "8c2e230ab98be1fab7efe6ac22d4287614868f01a45119b4f1c0e5c64a928dd4",
+    "input_pipeline_runner.gd": "d715f398e1abf1dffa177f9a0fb5063aa6fcfeb311f51508843ea9f0d755ee69",
+    "native_release_runner.gd": "6e0d400a2b99956357db57360123a22946c0905f33e0a8204b2aaa380ae2a8aa",
+    "art_capture_runner.gd": "2ea20330c8da99c3d5abf1f0e99920990b78c363f60763b854edfe86aef1fa72"
+  },
+  "external_scene": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\exported-art-harness\\package-round04-supplemental\\art_capture_runner.tscn",
+  "external_scene_sha256": "443da3ccdb8ab0e1a295f527c3e2a815128c75170e139b9a2d3ec1c30d4c6ec7",
+  "preparation_script_sha256": "653d3c1fff6097b05aa378385e369c7bb91d0e16f2355741dc6ca013f67d6535",
+  "replacements": [
+    {
+      "file": "input_pipeline_runner.gd",
+      "kind": "external test inheritance / harness identity",
+      "occurrences": 1,
+      "original": "res://tests/integration_runner.gd",
+      "replacement": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-art-harness/package-round04-supplemental/integration_runner.gd"
+    },
+    {
+      "file": "native_release_runner.gd",
+      "kind": "external test inheritance / harness identity",
+      "occurrences": 1,
+      "original": "res://tests/input_pipeline_runner.gd",
+      "replacement": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-art-harness/package-round04-supplemental/input_pipeline_runner.gd"
+    },
+    {
+      "file": "art_capture_runner.gd",
+      "kind": "external test inheritance / harness identity",
+      "occurrences": 1,
+      "original": "res://tests/native_release_runner.gd",
+      "replacement": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-art-harness/package-round04-supplemental/native_release_runner.gd"
+    },
+    {
+      "file": "art_capture_runner.gd",
+      "kind": "external test inheritance / harness identity",
+      "occurrences": 1,
+      "original": "res://tests/art_capture_runner.gd",
+      "replacement": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-art-harness/package-round04-supplemental/art_capture_runner.gd"
+    },
+    {
+      "kind": "digest function: source tree to actual package SHA256",
+      "occurrences": 1,
+      "original": "func _build_digest() -> String:\n\tvar files: Array[String]=[]\n\tfor directory: String in [\"ui\",\"core\",\"audio\",\"services\",\"framework\",\"content\",\"shaders\",\"assets\",\"scenes\"]:\n\t\t_source_files(\"res://\"+directory,files)\n\tfiles.sort()\n\tvar hashes: PackedStringArray=[]\n\tfor path: String in files: hashes.append(path+\":\"+FileAccess.get_sha256(path))\n\treturn \"\\n\".join(hashes).sha256_text()",
+      "replacement": "func _build_digest() -> String:\n\t# Package evidence hashes the actual EXE, not the mutable source directory.\n\treturn FileAccess.get_sha256(\"D:/casual/off-center-record/代码区/雨夜录音室Godot/builds/windows64/RainyNightRecords.exe\")"
+    },
+    {
+      "kind": "writable absolute capture directory",
+      "occurrences": 1,
+      "original": "capture_directory = \"res://verification/art-integration-20261204/\"+tag",
+      "replacement": "capture_directory = \"D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/\"+tag"
+    },
+    {
+      "kind": "digest assertion label (comparison preserved)",
+      "occurrences": 1,
+      "original": "\"implementation and assets did not change during capture\"",
+      "replacement": "\"actual exported package SHA256 did not change during capture\""
+    },
+    {
+      "file": "art_capture_runner.gd",
+      "kind": "explicit package/source hash semantics",
+      "occurrences": 2,
+      "original": "\"build_sha256\":capture_build_hash,",
+      "replacement": "\"build_sha256\":capture_build_hash,\"build_sha256_kind\":\"package_executable_sha256\",\"package_sha256\":capture_build_hash,\"source_runtime_sha256\":\"7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224\","
+    }
+  ],
+  "engine": "D:\\Desktop\\Godot_v4.7.2-stable_mono_win64\\Godot_v4.7.2-stable_mono_win64_console.exe",
+  "arguments": [
+    "--path",
+    "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64",
+    "--audio-driver",
+    "Dummy",
+    "--main-pack",
+    "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+    "--scene",
+    "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-art-harness/package-round04-supplemental/art_capture_runner.tscn",
+    "--",
+    "--qa",
+    "--art-capture",
+    "--art-tag=package-round04-supplemental",
+    "--art-supplemental"
+  ],
+  "capture_directory": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round04-supplemental",
+  "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-art-package-round04-supplemental.log",
+  "exit_code": 0,
+  "checks": 168,
+  "failures": 0,
+  "evidence_errors": [],
+  "visual_qa_status": "PENDING_INDEPENDENT_REVIEW",
+  "github_gate": "CLOSED",
+  "scope": "Actual exported PCK scenes/resources/autoloads with a real GUI renderer and external QA harness. Existing input, fixture, save protection, native screenshot and cleanup assertions are preserved. Master audio is muted; no listening or independent visual approval is claimed.",
+  "started": "2026-12-04T10:49:15.7716829+08:00",
+  "finished": "2026-12-04T10:49:54.7301829+08:00",
+  "capture_manifest": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round04-supplemental\\manifest.json",
+  "capture_manifest_sha256": "122a0817fa5363a7b6b17021a90acbe772abc01a10072dc781c8ce1b6ee06282",
+  "capture_count": 18,
+  "renderer": "Windows"
+}

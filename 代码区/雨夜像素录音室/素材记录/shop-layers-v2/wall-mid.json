@@ -1,0 +1,127 @@
+{
+  "asset": "wall-mid.png",
+  "role": "唱片墙中层",
+  "generation": {
+    "tool": "built-in image_gen",
+    "mode": "edit",
+    "reference": "D:/casual/off-center-record/美术参考/选唱片三布局-2026-12-02/01-record-wall.png",
+    "requestedWidth": 2560,
+    "requestedHeight": 1440,
+    "actualWidth": 1672,
+    "actualHeight": 941,
+    "native1080RequirementMet": false,
+    "resampled": false,
+    "transparentBackgroundRequested": true,
+    "originalFile": "D:/CodexData/home/generated_images/01a232b1-8934-77f2-b5f7-07d11830fae1/exec-7385752b-0ce9-4215-827e-9de401b2c3b4.png"
+  },
+  "alphaCheck": {
+    "method": "System.Drawing LockBits read-only pixel scan",
+    "pixelFormat": "Format32bppArgb",
+    "min": 0,
+    "max": 255,
+    "fullyTransparentPixels": 391867,
+    "fullyOpaquePixels": 1524,
+    "bottom80to100MaxAlpha": 1,
+    "samples": {
+      "windowLeft": 1,
+      "windowRight": 0,
+      "bottom": 0,
+      "slot1": 253,
+      "slot2": 252,
+      "slot3": 253,
+      "slot4": 252,
+      "slot5": 252,
+      "slot6": 252
+    },
+    "note": "真RGBA；部分透明区残余alpha1/255，中央实体为近不透明252–253，未用代码阈值抠图/修改。"
+  },
+  "composition": {
+    "coordinateType": "视觉估算百分比，以左上角为原点",
+    "columnsX": [
+      [
+        22.5,
+        40.1
+      ],
+      [
+        41.5,
+        59
+      ],
+      [
+        60.4,
+        77.6
+      ]
+    ],
+    "rowsY": [
+      [
+        24.7,
+        46.6
+      ],
+      [
+        49.3,
+        71.8
+      ]
+    ],
+    "albumCenters": [
+      [
+        31.3,
+        35.7
+      ],
+      [
+        50.2,
+        35.7
+      ],
+      [
+        69,
+        35.7
+      ],
+      [
+        31.3,
+        60.5
+      ],
+      [
+        50.2,
+        60.5
+      ],
+      [
+        69,
+        60.5
+      ]
+    ],
+    "recommendedSquareSleeveMaxHeightPercent": 21,
+    "lightOrigins": [
+      [
+        30.8,
+        21.1
+      ],
+      [
+        50,
+        21.1
+      ],
+      [
+        69.2,
+        21.1
+      ]
+    ],
+    "blankSignRect": [
+      35,
+      4,
+      30,
+      10
+    ],
+    "counterStartY": 79
+  },
+  "review": {
+    "sixEmptyBackingAreas": true,
+    "threeUnlitLamps": true,
+    "windowPaneAlphaHoles": true,
+    "blankSign": true,
+    "noSleeves": true,
+    "noText": true,
+    "noUI": true,
+    "noFlowers": true,
+    "noRainStreaks": true,
+    "noLightHalos": true,
+    "note": "材质固有铜色仍有暖边，灯下无独立发光锥、灯泡辉光或光晕。"
+  },
+  "promptFile": "wall-mid.prompt.txt"
+}

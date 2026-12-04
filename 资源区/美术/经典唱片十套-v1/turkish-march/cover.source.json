@@ -1,0 +1,12 @@
+{
+  "slug": "turkish-march",
+  "asset": "cover",
+  "mode": "builtin-image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a23b91-99df-75d1-b806-0a55e2ce62ec\\exec-859d69ca-a24d-43d8-8c50-f5340a02a2a3.png",
+  "height": 1254,
+  "bytes": 3298308,
+  "width": 1254,
+  "upscaled": false,
+  "reference": "../canon-in-d/cover.png",
+  "visual_review": "passed: rising arches and playful pennants, no text, matching paper material"
+}

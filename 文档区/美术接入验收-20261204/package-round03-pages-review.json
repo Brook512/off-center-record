@@ -1,0 +1,405 @@
+{
+  "schema": "rainy-night/independent-page-visual-review/v1",
+  "date": "2026-12-04",
+  "reviewer": "/root/dedicated_visual_qa",
+  "status": "PASS_FOR_27_CAPTURED_PAGE_STATES",
+  "gate_note": "This page review is one input, not the final GitHub gate. Supplemental and 11-theme review must independently pass.",
+  "package_sha256": "64f0218901998856f8b549dfdcfd1eef3051e6e1ccbc9475723217f14d631f87",
+  "source_runtime_sha256": "7f442bd1a6b477161e9d7f394515290d0dad6610d2aae06a29726fd513be962d",
+  "native_canvas": [
+    1920,
+    1080
+  ],
+  "coverage": {
+    "total": 27,
+    "this_agent": 24,
+    "delegated_independent_record_states": 3,
+    "byte_identical_prior_view_included": 1
+  },
+  "reference_root": "资源区/美术/Godot完整UI-v1-20261204",
+  "reference_files": [
+    "01-main-menu.png",
+    "02-album-select.png",
+    "03-studio-two-tracks-v2.png",
+    "04-studio-three-tracks-v3.png",
+    "05-workshop-v2.png",
+    "06-result-replay.png",
+    "07-system-ui-v2.png",
+    "09-card-exchange-detail-v2.png"
+  ],
+  "criteria": "Validate approved layout/material hierarchy and real states; concept counters, music and generated lettering are not literal content requirements. Later per-song motion reviews supersede common rainy window in UI references.",
+  "captures": [
+    {
+      "id": "01-main-menu-empty",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\01-main-menu-empty.png",
+      "sha256": "479bdc35de75fbfb593cab281ad3c1dd72b5fcdfc6fd74b504c997dd3f4bf453",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "暖灯对应实际灯罩与砖墙，橱窗唱片有层次；入口及四个导航图标明确，无存档为进店。"
+    },
+    {
+      "id": "01b-library-empty",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\01b-library-empty.png",
+      "sha256": "41b52867bf039ca0405daeb6e2c8decd22c4f30744dc98b545064e7b0284c949",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "空收藏以空封套表达，回放按钮明确禁用，短提示不冒称已有作品。"
+    },
+    {
+      "id": "02-album-page1",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual round02 view_image review inherited by verified identical PNG SHA256",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\02-album-page1.png",
+      "sha256": "4ffdaee080aeba6761a4e5e5e062ad92d72e55842a598986489b5eb16500de85",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "4×2唱片架与右侧真实所选唱片/试听/委托/自由入口完整；与已实看round02同名PNG字节一致。"
+    },
+    {
+      "id": "03-album-page2",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\03-album-page2.png",
+      "sha256": "98333b98e067ee5765b3573a61f25a6b2d9f8e4dfef060023409fcfb2d9d0259",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "剩余三张封套清楚，02/02及翻页入口可见，右侧维持当前选择而非偷换歌曲。"
+    },
+    {
+      "id": "04-commission-select",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\04-commission-select.png",
+      "sha256": "1c5a7094bce21a5eb7e4e214d674ddc98927a862d92b0d07a71e049b0967c69f",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "三张纸页以留白、错拍、延音图示区别；保留必要短条件说明与五段/四印章目标。"
+    },
+    {
+      "id": "05-studio-two-empty",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\05-studio-two-empty.png",
+      "sha256": "c26c205edfd464fa4cea786493616f2adfb271106d85a7278ce7738369d23d0c",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "主旋律+两条空伴奏，键盘锁定；五张卡约200高，纸签名称清晰，未遮谱屏。"
+    },
+    {
+      "id": "06-studio-two-pending",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\06-studio-two-pending.png",
+      "sha256": "bc85b8896464418afe01c0079cfd468bf6bfa51ba8cac930e5820ecf144972bc",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "待发声音型使用暗谱/时钟，录制键未可用；占轨与手牌变化可见，不假称已经发声。"
+    },
+    {
+      "id": "07-studio-two-audible",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\07-studio-two-audible.png",
+      "sha256": "339fd197d27303a8c9ff0f837716d555a061a69109e197d5745285730c8a96f0",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "实际开始后鼓谱变亮、鼓组与音符状态出现，录制键亮红，谱屏与设备线缆关系明确。"
+    },
+    {
+      "id": "state-record-hover",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa/supplemental_ui_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\state-record-hover.png",
+      "sha256": "6934c5154d5b60675c387b751f9aba2dedada9a2d237f44eb506b920d280c9d4",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "由独立次级QA实际看图：悬浮提亮，业务状态未提交。"
+    },
+    {
+      "id": "state-record-pressed",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa/supplemental_ui_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\state-record-pressed.png",
+      "sha256": "3a955373cf5f2990540d3c04700ee770cf7a2c3298d41f8bba77aef73d31a7a0",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "由独立次级QA实际看图：按下压暗/压低，业务状态未提交。"
+    },
+    {
+      "id": "state-record-cancelled",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa/supplemental_ui_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\state-record-cancelled.png",
+      "sha256": "677b704808cf43aaf7d8e98ec80dda95322e290598cdf7f2fb92f692d9c754a9",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "由独立次级QA实际看图：移出释放复原；outside-cancel行为断言保持业务状态。"
+    },
+    {
+      "id": "08-exchange-open",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\08-exchange-open.png",
+      "sha256": "1637b4e56e44819e4b1152defcfe3de0c4b93800ff246561a49e1760ec4141ee",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "全宽抽屉、真实音型、器材分页、预算/价格/余额齐全；独立纸签覆盖旧标题槽，夹子不挡字。"
+    },
+    {
+      "id": "08b-exchange-selected",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\08b-exchange-selected.png",
+      "sha256": "4ea535b5c5c6b8758f8d9dde9d465a66db17cb21a29d9d126c6d1666f60b0b69",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "选择高亮与付款预览同时存在，未立即扣款；确认/取消均可辨。"
+    },
+    {
+      "id": "08c-exchange-cancelled",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\08c-exchange-cancelled.png",
+      "sha256": "37ec7c2d238179304a7409385addd90eaa1d9393ea708f87a6f0327c1e7cbeff",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "取消后同手牌和12预算返回工作台，没有发生换句。"
+    },
+    {
+      "id": "08d-exchange-committed",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\08d-exchange-committed.png",
+      "sha256": "91b0c2dd00fbffa7990fc2cee064cf87e28f4029880225df29a540407a71e9fc",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "确认后钱包9、实际入手卡与一次换句用量一致；不可再次误换。"
+    },
+    {
+      "id": "09-settings",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\09-settings.png",
+      "sha256": "787b1051b3f0c79332e34cfda30545c4a40280339d875f936861b89d14e3f6ab",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "材质滑杆、音量/动态开关与返回一致；文字用于必要设置意义，无重叠。"
+    },
+    {
+      "id": "10-guidance",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\10-guidance.png",
+      "sha256": "26348cffced220f33a18d1d03efcee85b41a1e1dcc79016899177da656508aba",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "短纸签引导位于卡片上方，不盖中央谱屏，关闭热区已扩至52。"
+    },
+    {
+      "id": "11-workshop-can-buy",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\11-workshop-can-buy.png",
+      "sha256": "fa030facb98b3f1b690cfdee1dbd9ba4791b5eb8938b233290cdccbb8af4ba4c",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "设备、四张真实键盘音型、扩轨插口、专精工具与预算构成实物工坊；可购买状态明确。"
+    },
+    {
+      "id": "12-workshop-insufficient",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\12-workshop-insufficient.png",
+      "sha256": "a31a24bbb3ee9356deb332025ce3ef6189f7475df21ce4c03f1ec40b8bf8ec69",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "5预算与10/8价格呈禁用锁态；已购键盘/免费继续可辨，非仅变颜色。"
+    },
+    {
+      "id": "13-studio-three-pair",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\13-studio-three-pair.png",
+      "sha256": "58d3e220c3107c9218bb11ebbc9b36fe91acfc4fc81c66db76ffcf6e470ff0eb",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "3/3伴奏、主尾图标清楚；主句前三小节和尾句末小节互补，HUD深托盘/纸签对比足够。"
+    },
+    {
+      "id": "14-replacement-main-tail",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\14-replacement-main-tail.png",
+      "sha256": "48b3824df7eb72ac5aee78078572c2edd4ed05bca38e6dbfc5c5d280049a670d",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "两个候选有当前卡图与真实音型，明确撤回整组或恢复主句全段后果，取消出口清楚。"
+    },
+    {
+      "id": "15-result",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\15-result.png",
+      "sha256": "6ba0a8b4c4d19026f616740811914e4e117e65f8b6e24aa521a4433e9ca6e30e",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "未达委托仍保存作品；封套、唱机与0/4状态明确，回放/收藏/首页无文字溢出。"
+    },
+    {
+      "id": "16-library",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\16-library.png",
+      "sha256": "3b45580c3b5d8f97fbd1a7e513182cc4ed54c755799d7604f90dc24c114b6e5c",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "封套和唱片机焦点明确，实际五段保存作品可回放，列表缩略项与大封套一致。"
+    },
+    {
+      "id": "17-replay",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\17-replay.png",
+      "sha256": "24035637063b7eb36162029887c2835862d70119ce8d086a7a5a51fc2c45284b",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "作品回放无可编辑手牌；回放纸签、只读设备状态与正在播放音型明确。"
+    },
+    {
+      "id": "18-main-menu-continue",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\18-main-menu-continue.png",
+      "sha256": "dd8c4ea44b63e148e33c1d54cf4213770b78b32e8743b1170c100f865f7c4949",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "有存档时实物入口为继续，暖灯与四导航保持；退出采用独立门图标。"
+    },
+    {
+      "id": "19-save-error",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\19-save-error.png",
+      "sha256": "24e9e68ff7e04118938452640e803d35925d0af46ac67cbb05fd51e86078ff50",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "实际写入失败明确显示未完成收藏与重试，不以完成图文掩盖失败。"
+    },
+    {
+      "id": "20-result-contract",
+      "status": "PASS",
+      "reviewer": "/root/dedicated_visual_qa",
+      "method": "actual view_image of original native PNG",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-pages\\20-result-contract.png",
+      "sha256": "dce6beb3b9c667a00ecf4f4ebc20d8157ea86cff3c93ef55c36d8df2dbc62436",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "note": "实际重试成功后显示委托完成4/4，回放/唱片架/首页入口一致。"
+    }
+  ],
+  "closed_interim_issues": [
+    "R01-01 storefront physical warm lighting",
+    "R01-02 main card title clipping",
+    "R01-03 exchange actual score previews/budget/explicit confirmation",
+    "R01-04 main/tail replacement actual card choices and consequence",
+    "R01-05 enlarged tail icon",
+    "R01-06 readable feedback and top HUD",
+    "R01-07 real workshop phrase previews",
+    "R01-08 exit door icon",
+    "R01-09 Credits and guide hit areas",
+    "R02 shared phrase_card title slot clipping",
+    "R02 exchange payment header occluded by clip"
+  ],
+  "open_blockers": [],
+  "supporting_record_state_review": "package-round03-supplemental-review.json additional_main_pages",
+  "round04_inheritance": "Final runtime delta independently rehashed in package-round04-independent-delta-audit.json. Only free-growth changed. These 27 page conclusions can carry forward with final-package runtime replay and sampled regression; dynamic PNGs are not claimed identical.",
+  "limitations": [
+    "AI screenshot/reference and instrumented input QA; not human listening or a human usability study.",
+    "Captured states are fixtures created through legal public run actions; no claim that every capture is an uninterrupted human play session.",
+    "This review does not claim every possible button state on every resolution or device."
+  ]
+}

@@ -1,0 +1,74 @@
+量化试听 / 待接入 / 引导 QA 调试记录 — 2026-12-04
+
+本文件是本轮源码场景诊断，不是新发布包验收，不更新0.2成品台账，也不声称0.2包包含本轮功能。
+最后已正式绑定的旧包仍为549814D18310CB27662D148631D8281A96F84E960A6C57C99F4A5FE0D6940FEF；本轮最终包hash待主执行者提供后单独验证。
+
+测试入口：tests/quantized_interaction_runner.tscn；真实App/GGT、GUI鼠标/键盘输入。
+旧GUI路由助手沿用Viewport.push_input；“按住跨小节”额外使用Input.parse_input_event，并断言全局Input及目标Button同时处于pressed，以覆盖真实全局按住状态。
+官方API依据：https://docs.godotengine.org/en/stable/classes/class_input.html#class-input-method-parse-input-event
+以及：https://docs.godotengine.org/en/stable/classes/class_viewport.html#class-viewport-method-push-input
+
+已观测功能：
+- 120 BPM的44100帧小节与84 BPM的63000帧小节分别自然提交；实线显示applied，ghost显示desired。
+- pending时Record按钮和控制器均拒绝录制；多个界前编辑合并后保留最终同轨选择和异轨新增。
+- 暂停期间准备完成会静默commit，恢复后播放目标；保存pending后恢复run/牌池/RNG一致。
+- 教程依实际听到的伴奏推进；首次成长完成写QA settings；跳过不改run；回放无编辑队列且不改实时局/存档。
+- 最初“PendingLabel应隐藏”是测试预期错误：它是常驻说明位。现检查进度条隐藏、ghost清空、Record可用，没有取消待接入状态清理断言。
+
+硬卡死复现记录：
+1. quantized-source-verbose-20261204.log：恢复暂停编配后点击PlayButton，日志停止在mouse down，随后进程单核持续繁忙；PID18776/console19104经命令行确认后定向终止。
+2. quantized-source-trace-20261204.log：同路径；所有AUDIO_PREVIEW_TRACE阶段直到playing均完成。PID12420/console27880定向终止。不能据此认定_pump_preview无界。
+3. quantized-ui-trace-20261204.log：这一轮149项全通过，verbose退出无ObjectDB警告。单次通过不代表时序问题已修复。
+4. quantized-expanded-20261204.log：业务callback改为deferred后，附加恢复循环第1次Play仍复现。PID11772/console24940定向终止；因此不能声称UI deferral解决了硬卡死。
+5. quantized-expanded-trace-20261204.log：附加恢复循环第3次Play复现；最后完整经过toggle.transport_returned、render.begin/synced/detached/content/tracks/cards/done、toggle.render_returned，未进入下一process_frame。PID23828/console6392保留用于线程观测后定向终止。
+
+线程证据与纠正：
+PID23828最早主线程24388创建于03:00:49.995，CPU4.109秒且Wait；线程10676持续Running，CPU由63秒增至99秒。故早先“主线程单核忙”的推测不成立；实际是另一引擎线程忙、主线程等待。GetThreadDescription返回空名称，未取得栈，不能把线程10676的身份当已直接确认。
+音频与UI同步函数均打印返回，与底层音频线程/锁竞态一致，但尚非根因栈证明。音频负责人正在移除play后瞬间stream_paused=true/false的非必要预填切换，采用play/get_playback/fill；并独立修正generator欠载后内容时钟被补零时间推进的问题。须修复后重新做多次场景恢复验收。
+有界pump防御及UI业务callback延后分别有合理保护作用，但不能冒称它们是已证明的根因修复。
+
+退出资源警告：
+quantized-source-first-20261204.log首轮退出有2 ObjectDB实例泄漏警告，无verbose类型信息。随后完整quantized-ui-trace轮未再出现。待最终完整verbose复测确认；不得直接把“不再看到一次”写成已定位修复。
+
+测试隔离：
+正式run/library/settings由原字节保护；新runner和native runner均备份、恢复qa_settings.cfg原字节。上述硬卡死都发生在首次成长写设置之前；仅遗留带quantized_PID_前缀的独立QA存档，不覆盖用户正式存档。
+包外harness、日志及此诊断记录不能进入生产PCK；最终证据须记录实际测试包hash和源码/测试脚本hash。
+
+补充复现与上游对照（本轮尚未封版）：
+6. quantized-after-audio-fix-20261204.log：移除启动时瞬间stream_paused切换后，恢复Play仍卡死。PID9140/console11456已按命令行核实并终止；线程11876 CPU约98秒，而主线程22284 Wait约3.34秒。该启动简化没有消除复现，不能写成已修复。
+
+官方来源（2026-12-04核查）：
+- https://github.com/godotengine/godot/issues/124217：当前4.7.2 ed1daf0也有AudioServer BusDetails生命周期缺陷，音频线程被调度延迟时可能读取已释放内存。它提供类似环境的风险证据，但尚未证明本项目走同一栈。
+- https://github.com/godotengine/godot/issues/92349 与 https://github.com/godotengine/godot/pull/124816：官方已证明AudioStreamGeneratorPlayback原先仅持generator裸指针；播放器释放最后引用后，音频线程仍可读取generator。PR已于2026-10-23合并master、里程碑4.8，将裸指针改为Ref。本项目继续使用4.7.2，需对照是否具备该修复；建议由音频负责人在playback元数据中持有generator强引用进行生命周期等效规避并复测。当前仍属于有官方依据的根因候选，尚未取得本地崩溃/挂起调用栈。
+- https://github.com/godotengine/godot/issues/124128：另一个编辑器加载冻结报告，仅作不同场景参考，不视为本项目根因。
+
+对照计划：现有runner默认240 FPS用于测试加速；新增显式--qa-production-fps仅切换为生产60 FPS，不移除任何断言。使用--display-driver headless --audio-driver WASAPI与--headless Dummy分别记录，master=0，不声称听感验收。必须与音频agent的压力进程错开，避免并发竞争扰动结果。
+
+强引用生命周期修复后的对照结果（源码，不是生产包最终验收）：
+音频负责人已让AudioStreamGeneratorPlayback通过metadata持有generator，引用方向与官方PR的Ref修复一致；其独立弱引用测试验证playback存活期间generator存活，playback释放后generator正常释放，无引用环。
+- verification/quantized-keepalive-wasapi60-20261204.log：实际WASAPI、headless显示、60FPS、master0；211项检查，0失败，正常退出，无ObjectDB泄漏警告。
+- verification/quantized-keepalive-dummy240-20261204.log：Dummy、headless、240FPS、master0；完全相同211项检查，0失败，正常退出，无ObjectDB泄漏警告。
+两轮均包括初次续局和另外3轮“菜单→继续→试听”，以及按住跨真实小节边界再释放、FX独立状态灯、暂停静默提交及引导重听、pending存档恢复、回放准备时暂停与只读保护。
+结论范围：此前重复复现的路径在此生命周期修复后未再复现，且与官方已证明的缺陷有一致机制。没有取得此前挂起现场的原生调用栈，故不宣称已通过栈证明唯一根因；仍需最终生产PCK、正常默认设置与长期游玩继续验证。
+本轮工具日志均静音，不可替代听感评价。第一次2实例ObjectDB警告没有类型栈；当前两个完整verbose退出均无此警告，不将未知类型的旧警告另行归因为已证明的同一缺陷。
+完整源码流程回归已补完：verification/quantized-native-release-source-20261204.log，407项/0失败，原406项断言完整保留，另加QA settings字节恢复1项；自然Canon整首回放及新旧收藏均通过，verbose正常退出无ObjectDB警告。旧流程89/0、旧输入18/0证据在quantized-legacy-integration-source-20261204.log与quantized-legacy-input-source-20261204.log。结果汇总quantized-source-comparison-20261204.json；以上都未冒充最终EXE验收。
+
+0.3候选包BD829AFE8B92A5994368070EB941A0872857735D979A89EB008D6E7268A8D110的首次验收（后因设备状态误标而暂停重导）：
+- WASAPI60量化211/0且正常清理。
+- Dummy240量化211/0但退出时ObjectDB 2实例泄漏，包外harness据此判失败，不能按“断言都过”放行。verbose首次确定类型为AudioStreamPlaybackWAV与AudioStreamWAV各ref1，以及Master StringName。
+- 新增最小真实完整回放退出对照verification/replay_quit_diagnostic.gd/.tscn：播放合法Canon全曲WAV 0.12秒后调用实际App.quit_game。Dummy240复现同类2个WAV泄漏；Dummy60、WASAPI60未复现。日志quit-app-{dummy240,dummy60,wasapi60}-20261204.log。QA settings于诊断退出时原字节恢复，App.storage_scope独立。
+这说明不能把WAV退出警告仅归于integration _finish局部引用；实际App.quit_game也可触发。它与generator保活修复是不同问题，音频退出排空的根因/修复仍待负责人核验。不得用任意等待或过滤warning冒充消除。
+设备状态回归已增加：未拥有keys灰色且无pending/active点、拥有但空bass无误标、实际待生效drums有pending点，以及真实成长解锁keys后另一设备占据空槽，keys inactive占位数量变化仍不得出现pending点。后一个情形通过实际点击和合法成长进入，不手工篡改轨道。
+
+退出清理修复后的源码复验：
+共享App.prepare_shutdown_audio只排空、不存档/quit；捕获playback/stream的WeakRef，stop并detach后逐帧确认弱引用消失，1秒上限及可观测remaining/timed_out；未用固定sleep。正式App.quit_game先成功保存、再排空、最后退出。QA_finish先共享排空，再恢复qa_settings原字节，保留失败时非零退出码，不调用会再写设置的quit_game。
+- quit-app-drained-dummy240-20261204.log：同一最小真实Canon回放→生产App.quit_game，pending=0、wait_ms=19、timed_out=false，无WAV/ObjectDB警告。
+- quantized-final-source-dummy240-20261204.log：新增设备状态回归完整通过，总计221项/0失败；pending=0、wait_ms=103、正常无warning退出；QA settings和正式用户文件原字节保护通过。
+原211项全部保留，加9项真实点击/设备状态检查、1项音频排空检查。基类旧流程也加1排空检查，因此最终预计native408、legacy90、input19，不是删除或放宽旧断言。
+最终生产包尚待新hash重新验证；第一候选包BD829AFE…的失败退出记录保留，不覆盖。
+
+最终0.3生产PCK验收完成：
+0.3.0-native-interaction，EXE157056768字节，SHA256 492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D。
+final-package-qa-0.3-20261204.json汇总959项/0失败：WASAPI60量化221、Dummy240量化221、WASAPI60完整native408、旧流程90、旧输入19。全部前后hash一致、退出码0、无ObjectDB warning，音频排空pending0。两个量化环境收尾分别33/68ms。
+自然Canon实际PCM57.142857秒、观测57.157秒、五段均到达，同一PCM且完成一次；本次max_frame27ms，build1320ms/chunk1ms只是本机静音QA诊断。
+旧0.2证据和首个0.3候选warning日志均保留，最终采用0.3-final-*标签。GPU画面、ZIP及实际启动器由主执行者独立验证；上述结果不代替听音、外部玩家、最低配置或Steam可售目标。

@@ -1,0 +1,57 @@
+--- round03/ui/studio.gd
++++ round04/ui/studio.gd
+@@ -439,6 +439,9 @@
+ 		var archived: bool=App.archive_run()
+ 		modal=ArtUI.result(self,run,archived,_show_result)
+ 		return
++	if not run.ended and not run.legacy_mode:
++		_free_growth()
++		return
+ 	var d: Dictionary=StudioUI.modal(self,"这张唱片，属于这个雨夜" if run.ended else "这一段，值得留下",630)
+ 	modal=d.overlay
+ 	var p: Panel=d.panel
+@@ -466,6 +469,44 @@
+ 			if not run.legacy_mode:
+ 				var detail: Label=StudioUI.label(p,str(growth.desc),Rect2(45+i*width,420,width-28,120),19,StudioUI.MUTED)
+ 				detail.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
++
++func _free_growth() -> void:
++	var d: Dictionary=ArtUI.modal(self,"整备 · 选一项",840,1380)
++	modal=d.overlay
++	ArtUI.icon(d.panel,"save",Rect2(480,111,42,42))
++	ArtUI.label(d.panel,"%02d / %02d  ·  录音已保存"%[run.history.size(),run.section_count()],Rect2(535,108,430,50),26)
++	var offers: Array=run.growth_options()
++	var width: float=580 if offers.size()>1 else 700
++	var start: float=(1380.0-(width+40)*offers.size()+40)*.5
++	for index: int in range(offers.size()):
++		var offer: Dictionary=offers[index]
++		var id: String=str(offer.id)
++		var box: Rect2=Rect2(start+index*(width+40),190,width,545)
++		var panel: Panel=ArtUI.panel(d.panel,box)
++		panel.mouse_filter=Control.MOUSE_FILTER_IGNORE
++		ArtUI.paper_title(panel,str(offer.name),Rect2(20,15,width-40,65),30)
++		if id=="keys":
++			ArtUI.image(panel,"devices/keys-module.png",Rect2(95,100,width-190,170))
++			var phrases: Array=run.phrases.filter(func(card: Dictionary): return card.instrument=="keys")
++			for i: int in range(phrases.size()):
++				ArtUI.phrase_card(panel,phrases[i],run.song_id,mini(run.segment+1,run.section_count()),Rect2(55+i*119,292,110,145))
++		elif id=="capacity":
++			ArtUI.image(panel,"devices/patchbay-three.png",Rect2(90,100,width-180,200))
++			ArtUI.icon(panel,"slots",Rect2(115,322,120,95))
++			ArtUI.label(panel,"%d  →  3"%run.q,Rect2(270,333,200,75),44,StudioUI.MINT)
++		elif id in ["space","sync"]:
++			ArtUI.image(panel,"decor/focus-stamp-tool.png",Rect2(width*.5-110,105,220,250))
++			ArtUI.icon(panel,"reverb" if id=="space" else "drums",Rect2(width*.5-70,232,140,110))
++			ArtUI.paper_title(panel,"留出空隙" if id=="space" else "错开正拍",Rect2(120,365,width-240,60),28)
++		else:
++			ArtUI.image(panel,"devices/record-disc.png",Rect2(width*.5-130,110,260,260))
++			ArtUI.icon(panel,"play",Rect2(width*.5-45,195,90,90))
++		var description: String={"keys":"解锁四张乐句","capacity":"多一条伴奏轨道","space":"留白越多，额外得分越高","sync":"错拍越多，额外得分越高","continue":"保留未用牌，补齐五张"}.get(id,str(offer.desc))
++		ArtUI.label(panel,description,Rect2(35,465,width-70,55),24)
++		var choice: Button=ArtUI.hit(d.panel,box,func(): _grow(id),str(offer.desc))
++		choice.name="FreeGrowth_"+id
++		ArtUI.bind_feedback(choice,panel)
++	ArtUI.label(d.panel,"选择后进入下一段",Rect2(390,755,600,45),23,StudioUI.MUTED)
+ 
+ func _grow(type: String) -> void:
+ 	if replaying or recording:

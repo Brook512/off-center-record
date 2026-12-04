@@ -1,0 +1,22 @@
+演艺人 — Scott Joplin
+Public-domain composition and Mutopia digital edition.
+Catalog: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=263
+Edition: Reproduction of original 1902 edition
+Typesetter/maintainer: Chris Sawer; 2015 overhaul by Simon Albrecht
+Edition license: Public Domain (as stated by Mutopia source page and LilyPond header).
+License evidence: https://www.mutopiaproject.org/legal.html#publicdomain (retained locally as license.html).
+Original source files and download URLs/SHA-256: source-manifest.json.
+This package uses symbolic score data, not a third-party recorded performance or sample.
+
+EXCERPT / VOICE SELECTION
+Introduction and first strain: performed/source printed bars 1-20 before the first repeat returns. Upper staff MIDI track 1, removing left-hand octave doubling in intro bar 1 (keep pitches >=79), plus the five explicitly cross-staff right-hand notes in bars 3-4 from track 2. All complete right-hand chords and source syncopated/tied durations retained. Lower-staff bass/chords remain player-controlled accompaniment.
+LilyPond evidence: source.ly:34-79; right-hand cross-staff intro at lines 46-47; source MIDI uses unfoldRepeats at lines 389-391, excerpt ends before return.
+Tempo: Not fast; MIDI quarter = 72
+Runtime tempo: quarter=72; original source MIDI quarter=72.000028800.
+Meter: 2/4; initial pickup: 0 quarter notes.
+This is an arranged theme excerpt, not the full work and not an authentic historical performance.
+The three instruments' four patterns use source-derived pitch pools and the work's own meter.
+Arrangement/extraction changes: transcription-report.json and source_ranges in runtime score.
+Rebuild: python tools/import_classics_a.py
+Runtime: content/scores/the-entertainer.json
+Validation: python tools/test_classics_a.py

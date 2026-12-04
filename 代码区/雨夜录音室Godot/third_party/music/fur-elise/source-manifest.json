@@ -1,0 +1,39 @@
+{
+  "song_id": "fur-elise",
+  "retrieved_utc": "2026-12-04",
+  "edition_license": "Public Domain",
+  "maintainer": "Stelios Samelis",
+  "catalog_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931",
+  "files": [
+    {
+      "file": "source-page.html",
+      "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931",
+      "bytes": 5928,
+      "sha256": "23fefad2a189f34d35ed58a9d05b322931d4ded71bc06d98a7fcc9cf30e98623"
+    },
+    {
+      "file": "license.html",
+      "url": "https://www.mutopiaproject.org/legal.html",
+      "bytes": 6786,
+      "sha256": "21dd9566f45b2b238be3e79c449d03fb964854e85e5d1d6e6c244d3352136aa3"
+    },
+    {
+      "file": "source.mid",
+      "url": "https://www.mutopiaproject.org/ftp/BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59.mid",
+      "bytes": 7590,
+      "sha256": "1c12c21c7bbf4cf163896732672648a69d497636059837abd153c71abe50215a"
+    },
+    {
+      "file": "source.pdf",
+      "url": "https://www.mutopiaproject.org/ftp/BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59-a4.pdf",
+      "bytes": 222242,
+      "sha256": "0641395b4e97811bb89751352719bb9994cacd4f13da7b9429fe65716dfdc328"
+    },
+    {
+      "file": "source.ly",
+      "url": "https://www.mutopiaproject.org/ftp/BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59.ly",
+      "bytes": 8800,
+      "sha256": "828a7bd1b42e441fe1b0eb0389ba46f1502dab28bbe488389e635fb446ba7a67"
+    }
+  ]
+}

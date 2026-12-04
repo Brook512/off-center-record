@@ -1,0 +1,25 @@
+{
+  "song_id": "the-swan",
+  "source_license": "CC-BY-4.0",
+  "adapted_data_license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Paul De Bra",
+  "source_url": "https://www.de-bra.nl/arrangements.html#lecygne",
+  "runtime_score": "content/scores/the-swan.json",
+  "license_scope": "Source arrangement/engraving and these derived music-data files, not all game program code or unrelated artwork.",
+  "distribution": "Ship this editable source-and-adaptation bundle outside the PCK without additional restrictions",
+  "recorded_performance_used": false,
+  "final_territory_review": "required_before_release",
+  "files": {
+    "adapted-example.mid": "0ea1d2b874940426e988baa491e957330b8a3a39123b243093664a7b7fc99599",
+    "adapted-score.json": "fa8e251a1c9675d392dc32db7fe7a66b2806373806179122a42c5dd04ae9b31e",
+    "ATTRIBUTION.txt": "35cc88479d54517432308d2c45ef2fe53551229ecbbda3684738554e8e2d609d",
+    "CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "CREDITS.txt": "35cc88479d54517432308d2c45ef2fe53551229ecbbda3684738554e8e2d609d",
+    "source-arrangement.pdf": "71d0acfc645d0d4dad438360b72c376a6dc30f372a6f2766224017d1354d0458",
+    "SOURCE-NOTES.json": "96d67a5107d70de634b0f84768a5b2a361d87215f820cc933a5efa7d99b8877b",
+    "source.mscx": "2d9672bbafb10868f9b26a1e8534e0e0e3b8f188c5d76eb650a3b1f21c9950da",
+    "source.mscz": "ccddc56f4e2452ae25a83137b5fc50965375a2871d168956353a6cba4562239d",
+    "transcription-report.json": "a20e5b1d05c713c9d1fc8cedcac5f0507e8c4a8b39e0d9f3676936a10ec49672"
+  }
+}

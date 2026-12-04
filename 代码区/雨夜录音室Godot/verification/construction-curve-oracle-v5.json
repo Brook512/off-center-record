@@ -1,0 +1,266 @@
+[
+  {
+    "song": "canon-in-d",
+    "part": 2,
+    "combo": [
+      0,
+      2,
+      -1
+    ],
+    "metrics": {
+      "active": 2,
+      "tonal_voices": 1,
+      "density": 3.0,
+      "offpulse": 0.6666666666666666,
+      "coverage": 0.6500000000000002,
+      "sustain": 0.0
+    },
+    "expected": {
+      "space": false,
+      "sustain": false,
+      "groove": true
+    }
+  },
+  {
+    "song": "canon-in-d",
+    "part": 2,
+    "combo": [
+      -1,
+      0,
+      -1
+    ],
+    "metrics": {
+      "active": 1,
+      "tonal_voices": 1,
+      "density": 1.0,
+      "offpulse": 0.0,
+      "coverage": 0.9250000000000003,
+      "sustain": 1.0
+    },
+    "expected": {
+      "space": false,
+      "sustain": false,
+      "groove": false
+    }
+  },
+  {
+    "song": "canon-in-d",
+    "part": 2,
+    "combo": [
+      2,
+      0,
+      -1
+    ],
+    "metrics": {
+      "active": 2,
+      "tonal_voices": 1,
+      "density": 2.125,
+      "offpulse": 0.058823529411764705,
+      "coverage": 0.9250000000000003,
+      "sustain": 1.0
+    },
+    "expected": {
+      "space": false,
+      "sustain": true,
+      "groove": false
+    }
+  },
+  {
+    "song": "canon-in-d",
+    "part": 2,
+    "combo": [
+      2,
+      3,
+      -1
+    ],
+    "metrics": {
+      "active": 2,
+      "tonal_voices": 1,
+      "density": 1.875,
+      "offpulse": 0.2,
+      "coverage": 0.6468750000000001,
+      "sustain": 0.4225352112676057
+    },
+    "expected": {
+      "space": true,
+      "sustain": false,
+      "groove": false
+    }
+  },
+  {
+    "song": "canon-in-d",
+    "part": 4,
+    "combo": [
+      0,
+      2,
+      -1
+    ],
+    "metrics": {
+      "active": 2,
+      "tonal_voices": 1,
+      "density": 3.0,
+      "offpulse": 0.6666666666666666,
+      "coverage": 0.6500000000000002,
+      "sustain": 0.0
+    },
+    "expected": {
+      "space": false,
+      "sustain": false,
+      "groove": true
+    }
+  },
+  {
+    "song": "canon-in-d",
+    "part": 4,
+    "combo": [
+      -1,
+      0,
+      -1
+    ],
+    "metrics": {
+      "active": 1,
+      "tonal_voices": 1,
+      "density": 1.0,
+      "offpulse": 0.0,
+      "coverage": 0.9250000000000003,
+      "sustain": 1.0
+    },
+    "expected": {
+      "space": false,
+      "sustain": false,
+      "groove": false
+    }
+  },
+  {
+    "song": "canon-in-d",
+    "part": 4,
+    "combo": [
+      2,
+      0,
+      -1
+    ],
+    "metrics": {
+      "active": 2,
+      "tonal_voices": 1,
+      "density": 2.125,
+      "offpulse": 0.058823529411764705,
+      "coverage": 0.9250000000000003,
+      "sustain": 1.0
+    },
+    "expected": {
+      "space": false,
+      "sustain": true,
+      "groove": false
+    }
+  },
+  {
+    "song": "canon-in-d",
+    "part": 4,
+    "combo": [
+      2,
+      3,
+      -1
+    ],
+    "metrics": {
+      "active": 2,
+      "tonal_voices": 1,
+      "density": 1.875,
+      "offpulse": 0.2,
+      "coverage": 0.6468750000000001,
+      "sustain": 0.4225352112676057
+    },
+    "expected": {
+      "space": true,
+      "sustain": false,
+      "groove": false
+    }
+  },
+  {
+    "song": "fur-elise",
+    "part": 2,
+    "combo": [
+      0,
+      2,
+      -1
+    ],
+    "metrics": {
+      "active": 2,
+      "tonal_voices": 1,
+      "density": 2.0,
+      "offpulse": 0.5,
+      "coverage": 0.7800000000000004,
+      "sustain": 0.0
+    },
+    "expected": {
+      "space": true,
+      "sustain": false,
+      "groove": false
+    }
+  },
+  {
+    "song": "fur-elise",
+    "part": 2,
+    "combo": [
+      2,
+      0,
+      -1
+    ],
+    "metrics": {
+      "active": 2,
+      "tonal_voices": 1,
+      "density": 1.6666666666666667,
+      "offpulse": 0.2,
+      "coverage": 0.9000000000000002,
+      "sustain": 1.0
+    },
+    "expected": {
+      "space": false,
+      "sustain": true,
+      "groove": false
+    }
+  },
+  {
+    "song": "fur-elise",
+    "part": 2,
+    "combo": [
+      2,
+      3,
+      -1
+    ],
+    "metrics": {
+      "active": 2,
+      "tonal_voices": 1,
+      "density": 2.6666666666666665,
+      "offpulse": 0.875,
+      "coverage": 0.7300000000000001,
+      "sustain": 0.0
+    },
+    "expected": {
+      "space": false,
+      "sustain": false,
+      "groove": true
+    }
+  },
+  {
+    "song": "sugar-plum",
+    "part": 5,
+    "combo": [
+      -1,
+      3,
+      0
+    ],
+    "metrics": {
+      "active": 2,
+      "tonal_voices": 2,
+      "density": 1.5,
+      "offpulse": 0.6666666666666666,
+      "coverage": 0.48500000000000004,
+      "sustain": 0.8769230769230769
+    },
+    "expected": {
+      "space": false,
+      "sustain": false,
+      "groove": true
+    }
+  }
+]

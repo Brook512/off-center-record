@@ -1,0 +1,23 @@
+{
+	"failed": 0,
+	"failures": [],
+	"fixture_directory": "res://verification/native-v5-final-isolated-save-530be795/",
+	"fixture_executable_sha256": "530be795419a5a2359aa9d8a75027bc1ba54e298cb11c1a6db161c8a2dc12f3f",
+	"passed": 30,
+	"source_file_sha256": {
+		"qa_library.json": "a9d1954860b9ecbbe6d0d08adc6a412c15a7580d585675eb38be0f4f769e100e",
+		"qa_run.json": "7f9167009f5ad21b150656bf19685fb5064028234986c86b3cea143ba9c50106",
+		"qa_run.json.bak": "6eddd8062bfc26b9cb83aa8fdd70f987c438345652599c49e67030c861a5d1e0",
+		"qa_settings.cfg": "40be36ac6ef8467830deeac3ed35e0b45d3494071652bb2dd2a1dc009f7e81a7"
+	},
+	"user_files_written": false,
+	"works": [
+		{
+			"rules_version": 1,
+			"score": 5,
+			"signature": "4a67b3a0b14935ccbb995fe10e2aa4052a1fd08e14d0586a35c66772fab89935",
+			"song_id": "fur-elise",
+			"target": 4
+		}
+	]
+}

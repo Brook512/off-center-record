@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "clair-de-lune",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-4daedeae-a0b3-4c00-8a8e-bbc2c74d5f52.png",
+    "prompt": "Edit target attached: a clean 3:1 native panoramic game backdrop, preserve exact 2172x724 dimensions, paper collage style and silver-blue window. CRITICAL COMPOSITION REVISION: raise the real lake horizon so it lies only ONE QUARTER of the way down the image (about y180), and fill the lower THREE QUARTERS of every window with quiet blue lake water. Look down across a large lake from an upper-floor cabin. Keep just a NARROW sky band with low hills along its lower edge. Reposition the small static moon to x1850,y70 so it is visible after side crop. Water must be plainly visible at x1750..1980,y220..290. Keep window bars straight and fixed. No rain, stars, glow or new decorations. No desk or UI. Not a different mountain at the halfway line: lower mountain horizon must be at top quarter."
+  },
+  {
+    "slug": "spring",
+    "kind": "far",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e7a-f607-7d71-b7fe-16e660f4c727\\exec-6208099e-469f-49f6-ae5b-2eba2d84c097.png",
+    "prompt": "Use case: stylized-concept. Production game background layer. Create a brand-new ultra-wide EXACT 3:1 panorama, ideally 2172x724 or higher, native detail, opaque edge-to-edge. Handmade cut-paper collage and gouache, tactile fibers, soft uneven cut edges and very subtle relief shadows; matches the attached reference's medium and palette. This is a clean upper-room/backdrop layer only, NO desk, NO floor foreground, NO UI, NO screens/devices, NO cards, NO text, NO logos. Near-frontal straight architectural perspective. Entire layer will display 1:1 pixel scale inside a 1920x1080 game, cropped by 126px at left/right, with an independent desk beginning at y700. Main UI later covers x395..1560 y150..800; left rack x20..365 y220..820; right recorder x1580..1900 y300..680; title/status top center. Theme identity must be readable on top edges and at right x1600..1900 y150..290. Center is quiet. No baked rainfall, glow, shafts, sparkles, particles. Keep all environmental light constant, not theatrical.\nTheme: bright spring greenhouse. Light sage-green straight peaked greenhouse frame, warm ivory daylight, pale green hills and tiny white blossoms in garden OUTSIDE. NO foreground leaves/vines/flowers: top left and right corners must be clean blank cream sky/frame for separately composited leaf clusters. Subtle open transom vents at upper outer corners justify breeze. Main geometric roof rhythm still easily seen in top 140 pixels. No animals, no flying petals. Honey wood sill at very bottom, nothing placed on it."
+  }
+]

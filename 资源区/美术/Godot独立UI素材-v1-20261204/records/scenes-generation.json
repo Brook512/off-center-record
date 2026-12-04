@@ -1,0 +1,459 @@
+{
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "far-city-left",
+      "folder": "scenes",
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. Opaque SQUARE environmental far plate, native1536x1536. Quiet dark indigo city alley, old European/Asian-neutral compact brick buildings recede into distant rooftops, alleyvanishingpointnearx60% y55%. Leftwallframesleftedge, rightthirdmostlyquietindigosky anddarkwall to hideunderforegroundshop. Dry matte cobblestones inbottomthird, darkunlitwindows. Night ambience by albedo only; all streetlamps OFF or absent. No shopfacade/mainforegroundobject. Frontenduses thisasLEFT960x1080region croppedfromlargersquareasset. Fullbleednoalpha.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-56b194d2-97a4-43bd-82bc-afeae54abac3.png",
+      "target": "scenes/far-city-left.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "sha256": "0033b3c658af981c3e9547fad402b2bee3d02052ca85a5ba34b8e09c678d882d",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "far-city-right",
+      "folder": "scenes",
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. Opaque SQUARE environmental far plate native1536x1536. Same quietdarkindigocity atnight, distantrooftops and mutedslate skyline overdarkbrickfacade, minimal detail, buildingwindowssmallandDARK, horizonmidheight. Leftthirdverycalm to conceal seamunderforegroundshop, rightedgeindigobuildings. Nodominantlandmark, no brightstarsmoon, no lamplight, no warmglow. Lowerthird darkplaincobblestone. Right960x1080compositionregion, fullbleedsquare.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-d2cffde8-3fb4-41ad-91cf-ec5852a9b10a.png",
+      "target": "scenes/far-city-right.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "sha256": "e7640147e960ee3b6c81bb687b1f0e665dbb6a80119670ea1130f36d9c776067",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "store-facade",
+      "folder": "scenes",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. SINGLE isolated storefront facade CUTOUT, wide16:10frame, native1920x1200ifavailable. Keepentirebuildingwithin3%padding. Front-facingwarmwalnutbrickrecordshop, roofeaves, blankrectangularwoodsignabove, wideleftdisplaywindow withEMPTYshelves, openedrightdoorintoemptyroom withplainfloor. Main facade only; NO street, sky, plants, lamps, records, icons, playmedallion. Window panes and open doorway mustbeTRUEALPHAHOLES, includingroombehind doorway: userwillplaceseparateinteriorbehind. Alloutsidefacadeis genuine transparentbackground. No checkerboardpaint. Drysills neutralambient material, no lighting. Plausiblewooddoorhinge,threshold,brickbase,roofwithdepth. Thisspritewilloccupyabout1390x820logicalpixelsat1920x1080andmustnotbeclipped.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-eb5ebc02-5b24-4fe0-9c15-4cee972fdf12.png",
+      "target": "scenes/store-facade.png",
+      "width": 1635,
+      "height": 962,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.3351739177427251,
+      "alpha_lt16_fraction": 0.3853948514498973,
+      "visible_bbox_alpha16": [
+        11,
+        7,
+        1614,
+        953
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "451ba82df090ce089c8dde28c6f9ba7a0e05e4b875ad56e13909bc802c2f41cf",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "window-wall",
+      "folder": "scenes",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. SINGLE isolated indoor walnut WINDOW FRAME and narrowwalltrim cutout, wide16:9 ratio. Three large tall windowbays eachwith3panes, all glassopeningsTRUE TRANSPARENTalpha forplacingcitybehind, outsideframealsoalpha. Plain agedwalnutwoodwithsubtlecopperjoinery, no curtains, noflowers, noglassrain,no shine, no furniture. Windowframeonly at1600x860logicaldesign, margins3%. Neutralmatteambienttexture. No whitebackgroundnorcheckerboard.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-30998220-8130-48d9-83df-6ae92816b0ad.png",
+      "target": "scenes/window-wall.png",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.462472479140078,
+      "alpha_lt16_fraction": 0.5290646975374869,
+      "visible_bbox_alpha16": [
+        16,
+        0,
+        1659,
+        936
+      ],
+      "corners_alpha": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "sha256": "32690eda1b87d4a63b429fcf435c833949f55c0a6f074a8a01b40f62c109a224",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "desk-foreground",
+      "folder": "scenes",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. SINGLE isolated VERYWIDE SHALLOW wooden recordingdesk foreground, ratio4:1, native2560x640. Fullwidth flat tabletop inverygentleperspective, narrowwoodfrontlipbottom, supportedsideendscroppedonlybyplannedframe (nolegs), noobjects. Deepwalnutplanks subtlegrainandhandpaintedpaperfiber, quietcentralarea forUIcards, enoughdetailatcornersnotbusy. Cleanstraight continuousrear tabletop edge. Outside silhouettealpha; woodfills80%canvasheight and96%width. No lampillumination, nogoldenreflection. Notasquarecrop. Thisoneassetwilldisplay1920x400withoutupscale.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-2070370e-e140-4154-ab34-780b878ab5fd.png",
+      "target": "scenes/desk-foreground.png",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.2826251742417305,
+      "alpha_lt16_fraction": 0.2996245535850554,
+      "visible_bbox_alpha16": [
+        0,
+        121,
+        2172,
+        640
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "4e9807aac551559c406804043fddfe49986d32d715e934eae4105c1e49bc156d",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "record-rack",
+      "folder": "scenes",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. SINGLE isolated freestanding recorddisplay woodenCABINET, wide4:3, exactlyTWOopen horizontalSHELVES eachFOUR emptyrecordpositions (8total), nogriddrawers. Darkwalnut frameandshallowfeltbackpanels tosupportseparatealbumart. Slotsneednotdrawverticaldividers; tinybrassledgestops. No albums,noletters, noicons, nosign, noplants,no lamps. Standcompletevisible, feetandcontactshadowcontainedintransparentpadding. Slight2.5Dfrontview, cameraalmostorthographic. Native1600x1200orhigher. Materialneutralnotspotlit.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-9641273b-98dd-4ce8-9f16-91c643dc4827.png",
+      "target": "scenes/record-rack.png",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.208971795732731,
+      "alpha_lt16_fraction": 0.2585791795122249,
+      "visible_bbox_alpha16": [
+        60,
+        81,
+        1386,
+        1035
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "bcb030304f4983f240acf7312408f90e475d0300364f395979d6a4b309683023",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "interior-backplate",
+      "folder": "scenes",
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. SINGLE squarefullbleed interior albedobackplate 1536x1536: quietemptywalnutrecordshopwall, floordarkwoodinbottom20%, smallunlitplainrecesses,nobigwindowsthatwouldconflictwithseparatewindowlayer. Lowcontrastnavyplasterandwalnutverticalbeams, no furniture, noshelves, no props, no signage, no ornateborder. Composeleftandrightedgesconsistentrepeatablelowdetail. Designedtobepartiallyhiddenbehindstorefacadewindow/openeddoorandrecordrack. Everythingunlitneutralambient.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-2f8358d7-5d60-4004-814a-372c64360bb3.png",
+      "target": "scenes/interior-backplate.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "alpha_zero_fraction": 0.0,
+      "alpha_lt16_fraction": 0.0,
+      "visible_bbox_alpha16": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "corners_alpha": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "sha256": "cff46fa4aa5f473e56961e76d5724fed2105062deb6de49712a060d6a7e07dc2",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "hanging-medallion",
+      "folder": "decor",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. Genuine transparent RGBA background, isolated SINGLEitem, no backdrop/checkerboard, entireitemwithin8%padding, no hardcastshadow beyondpadding. No text/numbers/icons unlessexplicitlyspecificsymbol. Same front orthographic shallow2.5D material. ONE emptyroundbrassplaymedallionbody withtwo shortchains suspendedfromtop, darknavysmooth insetcenter completelyblank forindependentplayglyph. Smallblank creamrectangularpapertag hangsunderbody. Noletter, no playtriangle, no glow. Portrait4:5asset.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-2c027ab1-9be6-4a9d-a5e6-053a0305dcc9.png",
+      "target": "decor/hanging-medallion.png",
+      "width": 1122,
+      "height": 1402,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.550902581237397,
+      "alpha_lt16_fraction": 0.5690355768815113,
+      "visible_bbox_alpha16": [
+        160,
+        0,
+        950,
+        1348
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "e02fdd29fe7eec93285df3601cbb6904cfae7b15cfd97f576f517d198013d82b",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "phase-strip",
+      "folder": "decor",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. Genuine transparent RGBA background, isolated SINGLEitem, no backdrop/checkerboard, entireitemwithin8%padding, no hardcastshadow beyondpadding. No text/numbers/icons unlessexplicitlyspecificsymbol. Same front orthographic shallow2.5D material. ONE horizontal darkwoodandbrassfive-stageprogressstrip, exactlyFIVEequallyspacedROUND EMPTYDARK recesses connectedbyasubtleline, allunlit, no progressrepresented, no numbers. Ratio5:1. Fiveglasscapspresentbutnoemission,theircentreswilltakeindependentstatesprites. Singleobjectonly.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-bc43b432-cd4e-4538-9896-9baf2edcbc3c.png",
+      "target": "decor/phase-strip.png",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.4880669851347639,
+      "alpha_lt16_fraction": 0.5016839127824751,
+      "visible_bbox_alpha16": [
+        21,
+        168,
+        2148,
+        558
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "27b8e2fdfad0d4adc5337ce94b7ef22dc332a312f665ec2a23cd91e372dd8635",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "stamp-seal",
+      "folder": "decor",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. Genuine transparent RGBA background, isolated SINGLEitem, no backdrop/checkerboard, entireitemwithin8%padding, no hardcastshadow beyondpadding. No text/numbers/icons unlessexplicitlyspecificsymbol. Same front orthographic shallow2.5D material. ONE smallscallopedwarmgold stampedwax/paperseal, simpleFIVEPOINTSTAR embossedinthecenter aspositiveachievementmark. Noletters,numeric score,ribbon tails,glow. Perfectfrontalview,squarecanvas,starclearat64px.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-3d0ab2c1-ec86-4ee2-8993-f503b64fe7b4.png",
+      "target": "decor/stamp-seal.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.4546910810446444,
+      "alpha_lt16_fraction": 0.46341086513587143,
+      "visible_bbox_alpha16": [
+        100,
+        86,
+        1143,
+        1175
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "d3317a3957ca1a662cde270bc55702389932d88db25906c27693b045092aaec4",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "focus-stamp-tool",
+      "folder": "decor",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. Genuine transparent RGBA background, isolated SINGLEitem, no backdrop/checkerboard, entireitemwithin8%padding, no hardcastshadow beyondpadding. No text/numbers/icons unlessexplicitlyspecificsymbol. Same front orthographic shallow2.5D material. ONE shortwoodhandledrubberstamp tool withroundantiquebrassfront facingcameraatgentleangle, centerfrontisplaindarknavyblankcircle forindependentinstrumentbadge. Smallwoodenfoot/basecontiguous, noextralogo, noicon,nostars. Completeobject3:4portrait.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-fd9cecd1-52de-40a4-b8d9-8bf9e09e48bb.png",
+      "target": "decor/focus-stamp-tool.png",
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.5832334940935869,
+      "alpha_lt16_fraction": 0.5912199973545781,
+      "visible_bbox_alpha16": [
+        200,
+        29,
+        870,
+        1421
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "2ef489542c6c826e0d6691e5e299daa8f2b6ca4734535e4868a3db57c7a4fa58",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "coin-purse",
+      "folder": "decor",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. Genuine transparent RGBA background, isolated SINGLEitem, no backdrop/checkerboard, entireitemwithin8%padding, no hardcastshadow beyondpadding. No text/numbers/icons unlessexplicitlyspecificsymbol. Same front orthographic shallow2.5D material. ONE closedvintagebrown-leathercoinpurse withbrasskiss-lockclasp, subtlehandsewnedges, compactroundedform, frontblankplainleather. No coinsstickingout,noicon,noletters,no goldhalo. Warmwalnut/purpleundertone samegamepalette, 4:3 landscape.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-54011a6a-35fe-496e-ac89-d5761f186484.png",
+      "target": "decor/coin-purse.png",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.4786948149730879,
+      "alpha_lt16_fraction": 0.4873064263402623,
+      "visible_bbox_alpha16": [
+        169,
+        45,
+        1275,
+        1050
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "5eed6be007e236479f8b526fa6dd5dedfd0b72a19cf9585634aa67546d588eca",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "lamp-unlit",
+      "folder": "decor",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. Genuine transparentRGBA, SINGLEisolatedassetwithclearpadding, no typography,no background,noemission,noilluminationbaked. Neutralpaper/gouachematerialwork. One vintagehangingwalllamp withsmallmetalconicalshade inagedcopper, shortchain/wallbracket above, visiblecreamglassbulbbutOFF, frontviewgentle3Ddepth. Fullobjectincludingmountwithpadding; no brightyellowcone,nohalo,nocastlight,no wall. Compactportrait3:4.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-a19e90be-9600-47fe-87a2-baa9e6239439.png",
+      "target": "decor/lamp-unlit.png",
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.7265593998962181,
+      "alpha_lt16_fraction": 0.737738851072922,
+      "visible_bbox_alpha16": [
+        112,
+        55,
+        970,
+        1391
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "170d2e7e247e160f9317eeb066342c736f4bca446a1ce37b720b45ed182418f3",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "hydrangea-corner",
+      "folder": "decor",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. Genuine transparentRGBA, SINGLEisolatedassetwithclearpadding, no typography,no background,noemission,noilluminationbaked. Neutralpaper/gouachematerialwork. One foregroundcornercluster ofpurplehydrangeablossomsanddeepgreenleaves withsmallwoodybranches, L-shapedcomposition wrappingBOTTOMLEFTcorner butentireplantclusterisinsidepadding, sparseflowersandnegativeopenspace towardupperright. No pot, no ground, no dew, no sparkles. Papercutfoliagewithlayeredleafdepth, shadedneutralambient.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-938ddc21-b11a-4f0e-bbe4-45c5d0a6cf55.png",
+      "target": "decor/hydrangea-corner.png",
+      "rejected_variants": [
+        "exec-19c21f40-0c10-458a-a861-1f77d17df923.png",
+        "exec-4c2a6767-05b8-4edf-a7ab-33036961ba5d.png"
+      ],
+      "repair_prompt": "Use case: background-extraction. Edit the supplied single hydrangea corner game sprite. Preserve every sharp purple paper flower, every crisp green leaf and wooden branch, exact position and papercraft style. Remove ALL diffuse green/purple cloud/blur/halo behind and around the plant. The gaps between leaves and the exterior must be pure transparent alpha=0, not a soft fog or colored shadow. Keep only the crisp physical foliage cutout. Do not add a solid backdrop or checkerboard. Transparent PNG. No glow, no rain, no text. Independent asset, not a concept mockup.",
+      "final_prompt": "Generate ONE isolated physical papercraft hydrangea branch game prop as a clean transparent PNG. Two violet flower clusters and six broad dark-green leaves attached to a bent woody twig. Compact L-like arrangement with all tips inside generous transparent margins. Hand-cut colored paper and gouache texture, crisp silhouette, neutral diffuse light. This is an OBJECT CUTOUT / SPRITE, absolutely no atmospheric fog, gradient clouds, surrounding glow, drop shadow, green wash, background, ground, sky, border, letters or checkerboard. Outside and between leaves MUST be completely transparent. Do not depict foliage in an environment. Use square framing. The surface texture is detailed but all space beyond actual physical plant edges is empty alpha.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.47317928720598074,
+      "alpha_lt16_fraction": 0.4965526582877376,
+      "visible_bbox_alpha16": [
+        24,
+        4,
+        1240,
+        1250
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "14a6e8cea2f97c3b90239f27143e7a2aab5a46921428870fac39f1cdd67146df",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "audio-jack-plug",
+      "folder": "decor",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. Genuine transparentRGBA, SINGLEisolatedassetwithclearpadding, no typography,no background,noemission,noilluminationbaked. Neutralpaper/gouachematerialwork. One singlequarter-inch6.35mmTSaudioplug, brassshaft blackribbedgripsleeve, small2cmstubofblackcable, horizontallyorientedtipfacingRIGHT, lowprofilefront/sideview, accurateoneinsulatingring, no pairedplug,nosecondwire,nolongcablecurve. Originalgamepropnotmanufacturerlogo.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-d92ad10a-049b-49dd-ba76-549353f20ca9.png",
+      "target": "decor/audio-jack-plug.png",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.6799681786270261,
+      "alpha_lt16_fraction": 0.7869983873101146,
+      "visible_bbox_alpha16": [
+        239,
+        220,
+        1945,
+        528
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "9b73bacc3e4af93935c39a5a0e6b4b885348fdcf60065f3d80973f98ed295629",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    },
+    {
+      "id": "speaker-cabinet",
+      "folder": "decor",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. A SINGLE independent game production layer for Rainy Night Records, consistent refined Paper-C tactile paper/gouache illustration, warm walnut, muted antique brass, indigo navy, small purple hydrangeas only when requested. Soft neutral diffuse material shading, NO baked illumination/bloom, NO rain strokes, NO water ripples, NO bright reflections. No text, letters, numerals, icons, UI, characters, watermark. Never a presentation sheet or whole game screenshot. Original bitmap art intended for modular 2.5D composition. Genuine transparentRGBA, SINGLEisolatedassetwithclearpadding, no typography,no background,noemission,noilluminationbaked. Neutralpaper/gouachematerialwork. One smallpassivewalnutbookshelfspeaker cabinet, frontpaneldeepnavy, smallblacktweeteraboveone largerpaperwoofer withbrasssubtlerim, cleansturdyrectangularcabinetwithfeet, front-onwithsmallrightsidethickness. Noletters,nobrandedlogo,nocontrolbuttons,nocables. Portrait3:4. Singleobjectnotpair.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-12251066-5430-49af-952f-12d13880ee1f.png",
+      "target": "decor/speaker-cabinet.png",
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGBA",
+      "alpha_zero_fraction": 0.26588079830693,
+      "alpha_lt16_fraction": 0.2805959575918521,
+      "visible_bbox_alpha16": [
+        78,
+        109,
+        1008,
+        1376
+      ],
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "e05780624d73131b95619dbf88b0a3f03908cfe4c54f394f0d4410491374ca63",
+      "pixel_editing": "none; original generated PNG copied byte-exact",
+      "status": "generated_pending_engine_assembly"
+    }
+  ]
+}

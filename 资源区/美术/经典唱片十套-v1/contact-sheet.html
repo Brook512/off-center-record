@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN" data-ready="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>十首经典 · 成套美术总览</title>
+<style>
+@font-face{font-family:RainyUI;src:url('./fonts/rainy-ui-sans.woff2') format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:RainyTitle;src:url('./fonts/rainy-paper-title-500.woff2') format('woff2');font-weight:500;font-display:swap}
+:root{color-scheme:light;--ink:#293537;--muted:#6f7067;--paper:#e9dfcb}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden}
+body{font-family:RainyUI,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+.sheet{width:100vw;height:100vh;padding:36px 46px 26px;display:grid;grid-template-rows:82px minmax(0,1fr) 28px;gap:24px;background:linear-gradient(110deg,#f4eddd 0%,#eae0cd 58%,#e4d5bd 100%)}
+header{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:1px solid #32484244;padding-bottom:17px;gap:24px}
+h1{font-family:RainyTitle,RainyUI,sans-serif;font-size:42px;line-height:1.12;letter-spacing:4px;font-weight:500;margin:0}
+.collection{display:flex;align-items:center;gap:14px;color:#727569;font-size:17px;letter-spacing:2px;white-space:nowrap}
+.collection:before{content:"";width:25px;height:25px;border:2px solid #4c6359;border-radius:50%;box-shadow:inset 0 0 0 7px #e8dfcb;background:#4c6359}
+main{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:24px 25px;min-height:0}
+figure{margin:0;display:grid;grid-template-rows:minmax(0,1fr) 75px;min-width:0;min-height:0;border:1px solid #3b4d3c30;border-radius:5px;background:#f7f0e08a;box-shadow:0 5px 12px #4939210a;overflow:hidden}
+.media{display:flex;align-items:center;justify-content:center;min-height:0;min-width:0;padding:14px;background:#f5eedf55}
+.media img{display:block;object-fit:contain;width:100%;height:100%;min-height:0;min-width:0;filter:drop-shadow(0 3px 4px #2f241a20)}
+body[data-view="cards"] .media{background:#353b47;padding:16px}
+body[data-view="scene"] .media{background:#ded9cd;padding:12px}
+figcaption{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;gap:7px 12px;align-content:center;padding:11px 16px 12px;border-top:1px solid #3b4d3c24}
+.name{font-size:24px;line-height:1.16;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.author{font-size:16px;color:var(--muted);white-space:nowrap}
+.size{grid-column:2;grid-row:1;align-self:center;font-size:15px;font-variant-numeric:tabular-nums;color:#6c736d;white-space:nowrap}
+.emotion{grid-column:2;grid-row:2;align-self:center;font-size:14px;letter-spacing:1px;color:#8c7562;white-space:nowrap}
+.missing{font-size:22px;color:#9b8d79;letter-spacing:3px}
+footer{display:flex;align-items:center;justify-content:space-between;color:#746f62;font-size:15px;letter-spacing:1px;border-top:1px solid #32484228;padding-top:10px}
+@media(max-width:1600px){.sheet{padding:22px 28px 18px;gap:14px;grid-template-rows:61px minmax(0,1fr) 23px}h1{font-size:29px}.collection{font-size:13px}main{gap:16px}figure{grid-template-rows:minmax(0,1fr) 61px}.media{padding:10px}figcaption{padding:8px 10px;gap:5px 7px}.name{font-size:17px}.author{font-size:12px}.size{font-size:11px}.emotion{font-size:10px}footer{font-size:11px}}
+</style>
+<style>
+figure{grid-template-rows:minmax(0,1fr) 104px}
+figcaption{grid-template-rows:38px 24px;gap:3px 12px;align-content:center}
+.name{font-size:22px;line-height:1.5}
+.author,.emotion{line-height:1.5}
+@media(max-width:1600px){figure{grid-template-rows:minmax(0,1fr) 88px}figcaption{grid-template-rows:30px 22px}.name{font-size:17px}}
+</style>
+</head>
+<body>
+<div class="sheet">
+<header><h1 id="heading">唱片封面 · 十首经典</h1><span class="collection">雨夜录音室 · 纸艺音乐收藏</span></header>
+<main id="gallery" aria-label="十套美术素材"></main>
+<footer><span>美术概念素材 · 音频未接入</span><span id="footnote">原生尺寸随图标注</span></footer>
+</div>
+<script>
+const themes=[
+{slug:"canon-in-d",title:"D 大调卡农",author:"帕赫贝尔",emotion:"安定 · 陪伴"},
+{slug:"fur-elise",title:"致爱丽丝",author:"贝多芬",emotion:"亲密 · 怀念"},
+{slug:"turkish-march",title:"土耳其进行曲",author:"莫扎特",emotion:"轻快 · 俏皮"},
+{slug:"sugar-plum",title:"糖梅仙子之舞",author:"柴可夫斯基",emotion:"神秘 · 童话"},
+{slug:"nocturne-op9-2",title:"夜曲 Op.9 No.2",author:"肖邦",emotion:"柔情 · 惆怅"},
+{slug:"clair-de-lune",title:"月光",author:"德彪西",emotion:"空灵 · 宁静"},
+{slug:"spring",title:"四季 · 春",author:"维瓦尔第",emotion:"新生 · 明朗"},
+{slug:"the-swan",title:"天鹅",author:"圣桑",emotion:"优雅 · 温柔"},
+{slug:"blue-danube",title:"蓝色多瑙河",author:"小约翰·施特劳斯",emotion:"舒展 · 旋转"},
+{slug:"the-entertainer",title:"娱乐者",author:"斯科特·乔普林",emotion:"幽默 · 松弛"}
+];
+const requested=new URLSearchParams(location.search).get("view");
+const view=["cover","scene","cards"].includes(requested)?requested:"cover";
+const titles={cover:"唱片封面 · 十首经典",scene:"游戏场景 · 十种心境",cards:"卡牌正背面 · 十套主题"};
+document.body.dataset.view=view;
+document.getElementById("heading").textContent=titles[view];
+document.title=titles[view]+" · 雨夜录音室";
+let settled=0,loaded=0,failed=0;
+function settle(success){
+ settled++;if(success)loaded++;else failed++;
+ document.documentElement.dataset.loaded=String(loaded);
+ document.documentElement.dataset.failed=String(failed);
+ if(settled===themes.length)document.documentElement.dataset.ready="true";
+}
+for(const theme of themes){
+ const figure=document.createElement("figure");
+ figure.dataset.theme=theme.slug;
+ const media=document.createElement("div");media.className="media";
+ const image=document.createElement("img");image.alt=theme.title+" · "+(view==="cover"?"封面":view==="scene"?"游戏背景":"卡牌正背面");
+ image.loading="eager";image.decoding="sync";
+ const caption=document.createElement("figcaption");
+ const name=document.createElement("span");name.className="name";name.textContent=theme.title;
+ const size=document.createElement("span");size.className="size";size.textContent="加载中";
+ const author=document.createElement("span");author.className="author";author.textContent=theme.author;
+ const emotion=document.createElement("span");emotion.className="emotion";emotion.textContent=theme.emotion;
+ caption.append(name,size,author,emotion);media.append(image);figure.append(media,caption);
+ document.getElementById("gallery").append(figure);
+ let fallback=false;
+ image.onload=()=>{size.textContent=image.naturalWidth+" × "+image.naturalHeight;figure.dataset.source=image.getAttribute("src");settle(true)};
+ image.onerror=()=>{
+  if(view==="scene"&&!fallback){fallback=true;image.src="./"+theme.slug+"/scene-draft.png";return}
+  image.remove();const missing=document.createElement("span");missing.className="missing";missing.textContent="素材待完成";media.append(missing);size.textContent="未载入";settle(false);
+ };
+ image.src="./"+theme.slug+"/"+(view==="cover"?"cover.png":view==="cards"?"cards.png":"scene.png");
+}
+</script>
+</body>
+</html>

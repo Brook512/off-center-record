@@ -1,0 +1,65 @@
+{
+  "executable_sha256": "530be795419a5a2359aa9d8a75027bc1ba54e298cb11c1a6db161c8a2dc12f3f",
+  "executable_bytes": 208859400,
+  "process_id": 12924,
+  "capture_method": "actual_exported_window_via_windows_graphics_capture",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "display_mode": "exclusive fullscreen via -- --qa --fullscreen",
+  "audio_shutdown_ok": true,
+  "screenshots": [
+    "native-v5-530-menu-1920x1080.jpg",
+    "native-v5-530-picker-1920x1080.jpg",
+    "native-v5-530-details-1920x1080.jpg",
+    "native-v5-530-studio-1920x1080.jpg",
+    "native-v5-530-workshop-1920x1080.jpg",
+    "native-v5-530-exchange-1920x1080.jpg",
+    "native-v5-530-expanded-1920x1080.jpg",
+    "native-v5-530-keys-finale-1920x1080.jpg",
+    "native-v5-530-result-1920x1080.jpg",
+    "native-v5-530-library-1920x1080.jpg",
+    "native-v5-530-replay-playing-1920x1080.jpg",
+    "native-v5-530-replay-ended-1920x1080.jpg"
+  ],
+  "screenshot_sha256": {
+    "native-v5-530-menu-1920x1080.jpg": "5541987dcaabcebcd74370e38f82a12c39aef9d99690d6c23e8a07d78f23adcc",
+    "native-v5-530-picker-1920x1080.jpg": "7159a892887c14ec9879153e06bcc6aad9b616ed45136b9c8f663d5b3686f3b2",
+    "native-v5-530-details-1920x1080.jpg": "553e2066c9e9ea06d5f9eadccbfb2bcdc6294289ac1703d5a7f64b7207cc1ce5",
+    "native-v5-530-studio-1920x1080.jpg": "820d1df31a0289dcf39f0bfaa01de30a3982b23f289639ea88aaa095fac142f3",
+    "native-v5-530-workshop-1920x1080.jpg": "025239d1a9252d77ebbea730c23b4eb97c7d1fa532908e1fc4e541bdbadb6681",
+    "native-v5-530-exchange-1920x1080.jpg": "247181cb133a88cd8f13b05e5b54ac97e15759f42ff6927bb1db13986ec5efb8",
+    "native-v5-530-expanded-1920x1080.jpg": "2713a4f53fe6233322cf73f3848465c3a8be982ccdc215df2ebecfa25e2f10d2",
+    "native-v5-530-keys-finale-1920x1080.jpg": "a71134cc8f069003c6af7716b933d01d5c2afb73c16c6f94aa28ff9a552fecd4",
+    "native-v5-530-result-1920x1080.jpg": "508bfee2bc0d376c5e94605b3b78792debf7b5ffea1b636330d4dacf57920347",
+    "native-v5-530-library-1920x1080.jpg": "9062a6c62bdcc94b483e8876171b47a053aa689b0e4c3168c0d3d4da27455805",
+    "native-v5-530-replay-playing-1920x1080.jpg": "63a8eccf913de8b2869bdb9101810966ea741b51db52c273258ac507660de4c0",
+    "native-v5-530-replay-ended-1920x1080.jpg": "c999a9a931034820f9b94031a0ab28fddd3145706f73fa2de71cead304c18e24"
+  },
+  "route": [
+    "Final EXE menu, opened three commission picker and returned.",
+    "Continued compatible QA first-section Fur Elise / space save created in an earlier 0.5 candidate; no sections had been recorded.",
+    "Verified fixed details layout and paper phase labels in the actual final EXE.",
+    "Recorded all five sections in final EXE: bass-offbeat; bass-offbeat + drums-half; bass-offbeat; bass-riff; keys-stabs.",
+    "Growth choices: focus_bass, continue, keys, continue. Two actual free bass retrievals from discard on sections 2 and 3.",
+    "Compared bass-walking and keys-arpeggio against the leave-space requirement; both displayed 95%, then switched arrangements.",
+    "Final result: 5 stamps / required 4, budget 9; collection displayed the completed work.",
+    "Clicked full-work replay, observed section 2 playing at 6.363 seconds after click, then section 5 with replay-completed message at 32.503 seconds after click; no playback controls pressed between observations.",
+    "Closed only this QA process with Alt+F4; audio workers drained without timeout."
+  ],
+  "natural_replay": {
+    "song": "fur-elise",
+    "catalog_excerpt_seconds_approx": 25.4,
+    "playing_observed_after_click_seconds": 6.363,
+    "completed_observed_after_click_seconds": 32.503,
+    "intervening_playback_input": false
+  },
+  "audio_scope": "Headless PCK suites explicitly muted. Actual GUI QA settings retained master_volume=0.5; no direct human listening or sonic-quality evaluation was performed.",
+  "limitations": [
+    "Window capture dimensions are 1920x1080; some background sources remain 1672x941 draft images enlarged for display.",
+    "Earlier windowed capture/presentation anomaly remains unlocalized; these final fullscreen captures do not certify windowed compatibility.",
+    "This is one agent-driven GUI route, not external human player feedback or a Steam release certification.",
+    "Record buttons commit the preset section with a short animation; natural full-duration playback was checked from the completed collection."
+  ]
+}

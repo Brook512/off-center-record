@@ -1,0 +1,70 @@
+{
+  "version": "0.3.0-native-interaction",
+  "exe_sha256": "492c74e3c6e28b8b9713b5145f4a0f35b1d3008cfaa3daa6164be0605d99373d",
+  "exe_matches_manifest": true,
+  "zip_matches_exe": true,
+  "external_notices_present_and_match_archive": true,
+  "zip_bytes": 85274801,
+  "screenshots": {
+    "native-v3-menu-1920x1080.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "cee80bcf7f4ed2ef292705d7b2c7c8844def68e5dd177a1c64cd22a808b4cf31"
+    },
+    "native-v3-guide-1920x1080.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "27cc3ad3a152de8a3968da291bb652d821e8418900281580d2078dcaa925eeb7"
+    },
+    "native-v3-pending-1920x1080.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "c426cbaab697cd71067d71594a8f728f923243bc27fdcf5fcc98027e75575dd3"
+    },
+    "native-v3-ready-1920x1080.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "417778d2047e8ee1b2d5a6eaf4a09b1f25dec106da4e5f4e10f2118f9c720e87"
+    }
+  },
+  "graphics": {
+    "source_or_pack": "exported",
+    "capture_method": "actual_exported_window_via_windows_graphics_capture",
+    "executable_path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+    "executable_sha256": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+    "engine": "4.7.2.stable.mono.official.ed1daf0bf",
+    "gpu": "AMD Radeon RX 6650 XT",
+    "renderer": "OpenGL 3.3 Compatibility",
+    "display_server": "Windows",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "audio_shutdown_ok": true,
+    "audio_shutdown_wait_ms": 14,
+    "audio_counters_observed": false,
+    "skips": null,
+    "log": "native-v3-actual-window.log",
+    "qa_process_id": 15412,
+    "observed": [
+      "Main menu and record selection",
+      "Normal new game: two empty accompaniment tracks, locked keyboard",
+      "Bass and drums selected through actual pointer input",
+      "Pending dashed notes and bar countdown",
+      "Applied solid notes and guide stage 3",
+      "Normal window close: pending=0, no timeout"
+    ],
+    "limitation": "Screenshots and window interaction verify rendering and visible states; no frame-time, underrun-count or human listening certification. --script is disabled in this release export; external capture helper was not used for these images."
+  },
+  "source_backgrounds_remain_draft_1672x941": true,
+  "signed": false,
+  "steam_install_tested": false
+}

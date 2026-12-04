@@ -1,0 +1,22 @@
+{
+  "downloads": {
+    "source.ly": "https://www.mutopiaproject.org/ftp/StraussJJ/O314/blue_danube/blue_danube.ly",
+    "source.mid": "https://www.mutopiaproject.org/ftp/StraussJJ/O314/blue_danube/blue_danube.mid"
+  },
+  "credit": "Nikos Kouremenos; based on Christian Mondrup reduction from WIMA",
+  "license": "CC-BY-SA-4.0",
+  "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=519",
+  "notes": [
+    "C-major simplified main-theme arrangement, not a claim to be Strauss original D-major orchestration.",
+    "Quarter-note pickup is represented as short bar 0, followed by full bars 1-20."
+  ],
+  "checked_utc_date": "2026-12-04",
+  "recorded_performances_used": false,
+  "commercial_release_gate": "Review target-market composition/edition rights and preserve attribution/license bundle before release.",
+  "official_legal_references": [
+    "https://creativecommons.org/licenses/by-sa/3.0/",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://rightsstatements.org/page/NoC-US/1.0/"
+  ]
+}

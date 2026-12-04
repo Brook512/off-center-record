@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "created": "2026-12-02",
+  "generation_mode": "内置 image_gen",
+  "notes": [
+    "素材分别生成，没有把设备、文字、数值、旋钮或交互控件烘焙到环境中。",
+    "rain-room 实际1672×941，未达到原生1920×1080；未插值放大。",
+    "dark-metal与walnut按可平铺材料生成，宜用于CSS背景；卡面使用整张cover或100% 100%，不平铺。",
+    "percussion已读PNG确认32位ARGB和透明角像素。",
+    "现有drums/bass/keys/guitar/synth为1254×1254透明PNG，可继续独立复用。"
+  ],
+  "assets": [
+    {
+      "id": "rain-room",
+      "file": "rain-room.png",
+      "relative_url": "./assets/workbench/rain-room.png",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜像素录音室\\dist\\assets\\workbench\\rain-room.png",
+      "source": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-4f0f72a3-c68d-45a1-8a23-0779955990ae.png",
+      "mode": "builtin-image_gen",
+      "width": 1672,
+      "height": 941,
+      "transparent": false,
+      "prompt": "Use case: precise-object-edit. Input image 1 is the scene edit target. Create a CLEAN EMPTY BACKGROUND PLATE of this exact fine pixel-art rainy nighttime music studio, native 1920x1080 or higher, 16:9. Remove absolutely ALL UI text, logos, numbers, musical notes, cards, card decks, instrument equipment, screen, metal racks, cables, cassette recorder, effect pedals, labels and buttons. Reconstruct the scene behind them naturally. The final image is ONLY the empty environment: deep navy nighttime rain seen through wide dark walnut framed windows across upper 72% of picture, quiet distant blue rooftop silhouettes and a few warm window lights; a clean broad dark warm walnut desktop filling lower 28%, joining window at about y72%. Keep the source's tiny warm hanging lamp at far left and tiny corner light glow, delicate minimal leafy pink-flower vines at extreme corners only. The CENTER is empty and calm so independent UI devices will later be composited over it. No new props, no chair, no person, no foreground objects, no lamps in the center. Preserve exquisite small visible pixel blocks, crisp pixel rain, warm-cool balance and dark calm tones, not smooth painterly realism. Avoid perspective distortion: almost frontal view with a slight tabletop depth exactly as source. No text or watermark anywhere. Output one empty environment plate, no transparent areas.",
+      "reference": "D:\\casual\\off-center-record\\资源区\\美术\\雨夜录音室-实体设备UI-20261202\\03-实体设备UI-后期满配.png"
+    },
+    {
+      "id": "dark-metal",
+      "file": "dark-metal.png",
+      "relative_url": "./assets/workbench/dark-metal.png",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜像素录音室\\dist\\assets\\workbench\\dark-metal.png",
+      "source": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-2727ddbe-b7a4-4744-b558-059e17327161.png",
+      "mode": "builtin-image_gen",
+      "width": 1254,
+      "height": 1254,
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. Asset type: seamless repeatable square material texture for a retro pixel-art audio-device enclosure, 1024x1024 or higher. Flat orthographic FACE-ON view of a single uninterrupted dark charcoal navy powder-coated metal sheet, tiny restrained warm aubergine and copper flecks and very faint short wear scratches. Extremely subtle surface variation, low contrast, mid-dark enough that cream text and knobs drawn on top will read clearly. Fine crisp pixel clusters matching sophisticated 2D pixel game art, no photorealistic pores and no smooth 3D render. Tileable left/right and top/bottom edges with similar color/brightness. Entire image is material only. Absolutely NO frame, NO metal plate border, NO screws, NO knobs, NO object, NO geometry, NO lighting gradient, NO vignette, NO shadows, NO text, NO holes or cracks.",
+      "reference": null
+    },
+    {
+      "id": "walnut",
+      "file": "walnut.png",
+      "relative_url": "./assets/workbench/walnut.png",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜像素录音室\\dist\\assets\\workbench\\walnut.png",
+      "source": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-c0029e57-aab4-45ba-804a-42d708a1e66f.png",
+      "mode": "builtin-image_gen",
+      "width": 1254,
+      "height": 1254,
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. Asset type: square seamless repeatable walnut wood material texture, 1024x1024 or higher, for a fine pixel-art recording studio desk and wooden device side-cheeks. Flat face-on uninterrupted dark warm walnut grain, mainly horizontal flowing grain, tasteful amber highlights and deep reddish brown recesses. Dense fine pixel clusters, low-to-medium contrast, elegant old recording equipment wood. Seamless repeatable edges in both directions, no large dramatic knot at center. Entire picture is one continuous wood surface only, not planks with seams. No table edges, frame, perspective, objects, metal parts, screws, text, lighting gradients, shadows, logos or vignette.",
+      "reference": null
+    },
+    {
+      "id": "card-paper",
+      "file": "card-paper.png",
+      "relative_url": "./assets/workbench/card-paper.png",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜像素录音室\\dist\\assets\\workbench\\card-paper.png",
+      "source": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-9edc86ac-5369-4ffd-9dc0-09067bcc3cde.png",
+      "mode": "builtin-image_gen",
+      "width": 1024,
+      "height": 1536,
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. Asset type: portrait 2:3 blank card FACE texture for an existing pixel-art music game, 1024x1536 or higher. Straight-on flat orthographic single card surface filling the canvas edge to edge, NOT tilted, NOT placed on a table. Deep dark plum / indigo-violet card paper with tiny low-contrast pixel flecks. A very thin warm antique copper-gold double rim inset near the edge with tiny restrained corner details and slight physical edge wear. Keep the large inner 88% area completely empty, softly textured uniform plum; UI labels, instrument sprites and note previews will be independently layered on it. The surface is subtly rich but quiet. Crisp tiny pixel clusters, not photo-real paper. No text, no letters, no music symbols, no illustrations, no star motif, no instruments, no number boxes, no internal panels or separators, no perspective, no shadows outside the card, no watermark. Fully opaque background.",
+      "reference": null
+    },
+    {
+      "id": "percussion",
+      "file": "percussion.png",
+      "relative_url": "./assets/workbench/percussion.png",
+      "path": "D:\\casual\\off-center-record\\代码区\\雨夜像素录音室\\dist\\assets\\workbench\\percussion.png",
+      "source": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-34b51754-f21e-48f4-bb46-42c706ae32c3.png",
+      "mode": "builtin-image_gen",
+      "width": 1254,
+      "height": 1254,
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. Asset type: one independent fine pixel-art inventory icon on a genuinely TRANSPARENT background, square canvas 1024x1024. A small musical tambourine viewed from slightly above at a 25-degree angle, rich reddish walnut circular frame, cream lightly translucent drum skin, six evenly spaced pairs of small brass jingles accurately fitted through slots in the wooden frame. Warm amber rim light, crisp silhouette, tasteful small pixel shading with visible square pixel clusters matching retro music-game instrument icons, enough contrast to read at 48px. The tambourine alone occupies the central 75% of canvas with generous uniform transparent padding. Physically coherent ring and paired jingles, no impossible protrusions. No scene, no floor, no cast shadow outside the object, no checkerboard painted background, no text, no badges, no label, no frame, no watermark. Keep genuine alpha transparency all around the isolated object.",
+      "reference": null
+    }
+  ]
+}

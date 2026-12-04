@@ -1,0 +1,9 @@
+{
+  "method": "Reverse the recorded free-growth patch, then verify reconstructed source against previously captured whole-runtime SHA256. No raster evidence altered.",
+  "previous_runtime_sha256": "7f442bd1a6b477161e9d7f394515290d0dad6610d2aae06a29726fd513be962d",
+  "reconstructed_previous_matches": true,
+  "current_runtime_sha256": "7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224",
+  "runtime_files_count": 237,
+  "only_changed_runtime_file": "ui/studio.gd",
+  "scope": "Add non-legacy free-mode post-recording branch and _free_growth view; preserve gameplay choices and _grow callback. All other runtime files and art bytes produce the recorded previous digest."
+}

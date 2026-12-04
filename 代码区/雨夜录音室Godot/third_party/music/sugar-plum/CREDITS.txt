@@ -1,0 +1,34 @@
+糖梅仙子之舞 — Pyotr Ilyich Tchaikovsky
+Original title: Danse de la Fée-Dragée, Op.71a, II(b)
+Source edition: D. Rahter early full-score reprint, plate 319, printed pages 48–51; Sibley Music Library scan, hdl:1802/18390
+Engraving / arrangement credit: Historical score: P. I. Tchaikovsky / D. Rahter; new manual transcription: Rainy Night Records / Codex
+Supplied notice: Historical composition/edition; scan credited to Sibley Music Library
+Source: https://sibleydigitalscores.lib.rochester.edu/s/sibley-digital-scores/item/430472
+Source data: source-transcription.json (SHA256 595b9e982873bb7ff4fe895620648141eee292d518f49c45f11c28f48e349580)
+Source license/status: Public-domain historical composition/edition; Sibley NoC-US-1.0 statement is US-specific
+Adapted music data license: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+
+Changes by Rainy Night Records / Codex-assisted score pipeline, 2026-12-04:
+- Theme excerpt split into five contiguous sections
+- Source voice reassigned to synthesized game instrument
+- Three instruments with four selectable accompaniment textures each
+- Uniform notated durations; expressive rubato and dynamic variation are not simulated
+- 80 quarter BPM chosen for the source Andante non troppo marking, which has no numeric metronome indication
+- Written pitches retained as the printed piano substitute; no additional celesta octave shift
+- Right-hand rests in bars 23–24 remain rests; accompaniment uses only source right-hand pitch pools and stays silent there except designed drum patterns
+- Manual transcription and new arrangement data CC BY 4.0; this does not relabel the historical composition or scan as CC BY
+Voice: Complete notated right-hand celesta staff, source bars 5–24; all chord tones and rests retained. Concert rendering uses written piano-option pitches, without the celesta octave transposition. Accompaniment pitch pools are taken from those actual right-hand sonorities, not a claimed transcription of the orchestral bass.
+Excerpt: source bars [5, 24]; 80 quarter-note BPM; meter 2/4.
+
+adapted-score.json and adapted-example.mid are offered under CC-BY-4.0.
+The runtime content/scores/sugar-plum.json is byte-identical to adapted-score.json.
+adapted-example.mid demonstrates melody + first pattern per instrument; all twelve
+patterns remain editable in adapted-score.json. No third-party performance recording
+is included. Attribution does not imply the source creator endorses this game.
+
+License scope: New manual transcription and derived music-data files only. The historical composition/edition and library scan retain their original rights status; CC BY is not asserted over the scan. Keep this directory and its
+editable JSON/MIDI available beside the distributed game, without additional legal
+or technical restrictions on these licensed music-data files. Preserve supplied
+notices and the full license text. ShareAlike data retain the corresponding license.
+Final release-territory rights review is still required; no worldwide clearance
+warranty is inferred from a catalog's public-domain or Creative Commons label.

@@ -1,0 +1,1093 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "tool": "built-in image_gen",
+  "group": "components",
+  "notes": [
+    "All PNGs copied byte-exact from generated outputs. No programmatic image generation, cropping, alpha removal, or resizing.",
+    "Use 17 selected:true entries; guide-book initial render is retained as provenance only.",
+    "Images are independent base sprites; hover/press/disabled/light emission remain runtime materials.",
+    "True alpha verified, but compositing quality not yet verified in Godot. Transparent RGB residues in previews must not be mistaken for opaque backdrop."
+  ],
+  "entries": [
+    {
+      "id": "monitor-frame",
+      "dir": "components",
+      "description": "Single central monitor FRAME ONLY. Large horizontal walnut/brass beveled rectangular surround. The inner aperture is a perfect 16:9 rectangle with clipped small corners and MUST BE FULLY TRANSPARENT ALPHA (same as exterior), no glass or navy infill, no reflection, no grid. Frame thickness ~5% outerwidth. Front-facing inner aperture straight lines, tiny visible right/bottom outer casing depth; four restrained brass corner rivets. No legs, no screen, no icons. Request outer native 2048x1280 so central aperture can carry real-time music shader. Hollow asset, inner and outer transparency.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nSingle central monitor FRAME ONLY. Large horizontal walnut/brass beveled rectangular surround. The inner aperture is a perfect 16:9 rectangle with clipped small corners and MUST BE FULLY TRANSPARENT ALPHA (same as exterior), no glass or navy infill, no reflection, no grid. Frame thickness ~5% outerwidth. Front-facing inner aperture straight lines, tiny visible right/bottom outer casing depth; four restrained brass corner rivets. No legs, no screen, no icons. Request outer native 2048x1280 so central aperture can carry real-time music shader. Hollow asset, inner and outer transparency.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-52b2ced3-03df-4a7f-be7e-f3c933e6a608.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-52b2ced3-03df-4a7f-be7e-f3c933e6a608.png",
+      "file": "components/monitor-frame.png",
+      "status": "independent_sprite_candidate",
+      "selected": true,
+      "logical_display": [
+        1252,
+        618
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "sha256": "bcf6fbb9e421a5cb79e50e2ec6f108f1d95455f8daa6f06efb18d22c09cc77e9",
+      "bytes": 886665,
+      "transparent_fraction": 0.7270820515688797,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.27251435152464293,
+      "center_alpha": 0,
+      "alpha_bbox": [
+        47,
+        48,
+        1628,
+        941
+      ],
+      "opaque_content_bbox": [
+        62,
+        60,
+        1613,
+        882
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "button-round-base",
+      "dir": "components",
+      "description": "One circular button HOUSING only, frontal view, original aged brass rim with four tiny rivets and a recessed plain dark navy enamel center. The center is blank, no icon or play mark. Shallow underside thickness, strong smooth circular silhouette, matte base color, no glow. Full object in square native1024x1024 transparentcanvas.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nOne circular button HOUSING only, frontal view, original aged brass rim with four tiny rivets and a recessed plain dark navy enamel center. The center is blank, no icon or play mark. Shallow underside thickness, strong smooth circular silhouette, matte base color, no glow. Full object in square native1024x1024 transparentcanvas.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-06dba4b8-8a2e-4aff-a710-9686af08eaba.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-06dba4b8-8a2e-4aff-a710-9686af08eaba.png",
+      "file": "components/button-round-base.png",
+      "status": "independent_sprite_candidate",
+      "selected": true,
+      "logical_display": [
+        80,
+        80
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "33f16dde6c34c69993f26a5ab91d19e966e3607a3353d8ee6802ee6532387bee",
+      "bytes": 1546205,
+      "transparent_fraction": 0.5340015618283057,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.4658814282334806,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        15,
+        1240,
+        1254
+      ],
+      "opaque_content_bbox": [
+        147,
+        131,
+        1088,
+        1115
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "paper-label",
+      "dir": "components",
+      "description": "One wide SHORT blank cream parchment label. Horizontal aspect4:1, gently torn irregular left/rightedges, cleanmainwritingarea, restrainedagedpaperfibers, tiny folded upperrightcorner, no nails no clip no print no words. Opaquecreaminside, truealphaoutside. It willcarryshortdynamiccardtitle. Native1536x512landscapecanvassurroundedbytransparentpadding.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nOne wide SHORT blank cream parchment label. Horizontal aspect4:1, gently torn irregular left/rightedges, cleanmainwritingarea, restrainedagedpaperfibers, tiny folded upperrightcorner, no nails no clip no print no words. Opaquecreaminside, truealphaoutside. It willcarryshortdynamiccardtitle. Native1536x512landscapecanvassurroundedbytransparentpadding.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-8bf44ad0-eb28-454f-8184-031ad3841db3.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-8bf44ad0-eb28-454f-8184-031ad3841db3.png",
+      "file": "components/paper-label.png",
+      "selected": true,
+      "logical_display": [
+        220,
+        50
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "sha256": "8fdefa6f049fafb33c026d72e7383d04e6026596c4b5307aa5add48380c979c4",
+      "bytes": 1674023,
+      "transparent_fraction": 0.4878577678744035,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.5119489128333486,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        31,
+        2108,
+        688
+      ],
+      "opaque_content_bbox": [
+        75,
+        151,
+        2098,
+        569
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "card-frame-bass",
+      "dir": "cards",
+      "description": "One blank VERTICAL bass phrase cardfront. Samephysicalpapercardlanguage asreference but NO TEXT, NO INSTRUMENTICON, NO MUSICNOTES, NO STATS. Aspect4:5portrait. Creampaperedgethickness, restrainedantiquebrasscornerfiligree, deeptealgreeninkpapercenter. A smallblankcreamname-tabareaattop and a subtlyinsetblankdarkrectangleinthebottomquarterforruntimepattern. Cardfillopaque,outerbackgroundtruealpha. Handcutpaperdetail, frontfacingnocameratilt. Native1024x1280,completecardwith12%padding.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nOne blank VERTICAL bass phrase cardfront. Samephysicalpapercardlanguage asreference but NO TEXT, NO INSTRUMENTICON, NO MUSICNOTES, NO STATS. Aspect4:5portrait. Creampaperedgethickness, restrainedantiquebrasscornerfiligree, deeptealgreeninkpapercenter. A smallblankcreamname-tabareaattop and a subtlyinsetblankdarkrectangleinthebottomquarterforruntimepattern. Cardfillopaque,outerbackgroundtruealpha. Handcutpaperdetail, frontfacingnocameratilt. Native1024x1280,completecardwith12%padding.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-9ac1eade-7cd0-4d18-8fbf-e03d1a351504.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-9ac1eade-7cd0-4d18-8fbf-e03d1a351504.png",
+      "file": "cards/card-frame-bass.png",
+      "selected": true,
+      "logical_display": [
+        154,
+        190
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1122,
+      "height": 1402,
+      "mode": "RGBA",
+      "sha256": "359370616e8b523aef7f7b4780886a675d8a74ba5a94d79ff04680b372ba7e5c",
+      "bytes": 1935264,
+      "transparent_fraction": 0.3433909032423759,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.6565328115424616,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        0,
+        1102,
+        1402
+      ],
+      "opaque_content_bbox": [
+        119,
+        132,
+        1003,
+        1277
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "paper-note",
+      "dir": "components",
+      "description": "One VERTICAL blank cream paper note for contractanderrormodals. Aspect3:4portrait, warmparchmentfibers, gentlydecklededgesandONEsmallbrassbinderclipcenteredontop, no lines no stamps no writing. Clear90%blankpaperarea. Finepaperedgecontactshadowonly, transparentexterior. Completepaperandclipvisible. Native1024x1365.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nOne VERTICAL blank cream paper note for contractanderrormodals. Aspect3:4portrait, warmparchmentfibers, gentlydecklededgesandONEsmallbrassbinderclipcenteredontop, no lines no stamps no writing. Clear90%blankpaperarea. Finepaperedgecontactshadowonly, transparentexterior. Completepaperandclipvisible. Native1024x1365.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-5840fd07-242b-4e0e-ad9c-20bb181ad514.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-5840fd07-242b-4e0e-ad9c-20bb181ad514.png",
+      "file": "components/paper-note.png",
+      "selected": true,
+      "logical_display": [
+        270,
+        380
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1086,
+      "height": 1448,
+      "mode": "RGBA",
+      "sha256": "7938ef46d578aac5d35fc44e3db5cb945a6d555fdc358c4453b5affd983bd89a",
+      "bytes": 2359571,
+      "transparent_fraction": 0.26163095347109877,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.7382316880844093,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        62,
+        17,
+        1077,
+        1404
+      ],
+      "opaque_content_bbox": [
+        72,
+        44,
+        1013,
+        1394
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "felt-tray",
+      "dir": "components",
+      "description": "One wide horizontal EMPTY physical modal tray. Plain deep navy felt rectangular center, gentlyroundedwalnutwoodouterrimwithsmallbrasscornerprotectors. Aspect16:9, frontalviewwithslightbottomthickness, generouslargecleanfeltcontentarea. Singlecompartment, no subdivisions, noitems, noletters, noicon. Truealphaoutside,opaqueclothinside. It is reusable popup base. Native1920x1080.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nOne wide horizontal EMPTY physical modal tray. Plain deep navy felt rectangular center, gentlyroundedwalnutwoodouterrimwithsmallbrasscornerprotectors. Aspect16:9, frontalviewwithslightbottomthickness, generouslargecleanfeltcontentarea. Singlecompartment, no subdivisions, noitems, noletters, noicon. Truealphaoutside,opaqueclothinside. It is reusable popup base. Native1920x1080.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-ea94e0db-fb73-4e47-881f-24984c9beaa0.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-ea94e0db-fb73-4e47-881f-24984c9beaa0.png",
+      "file": "components/felt-tray.png",
+      "selected": true,
+      "logical_display": [
+        920,
+        660
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "sha256": "60532ffaacaaffef3d19313e8643d428ec3edd76988baddfc0d65aca4abaed38",
+      "bytes": 2436389,
+      "transparent_fraction": 0.22878859911831553,
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "partial_alpha_fraction": 0.7709825900370674,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        61,
+        1613,
+        941
+      ],
+      "opaque_content_bbox": [
+        71,
+        74,
+        1602,
+        855
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": false,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Single corner alpha 1/255, retain source; engine composite review required."
+    },
+    {
+      "id": "workshop-drawer",
+      "dir": "components",
+      "ref": "D:\\casual\\off-center-record\\资源区\\美术\\Godot完整UI-v1-20261204\\05-workshop-v2.png",
+      "description": "Extract the STYLE to make ONE independently rendered EMPTY horizontal workshop drawer. No surrounding scene. Wide walnutcase with brasscornersandonecenteredfrontpullhandle. Inside exactly FIVE EMPTY recessed navyfelt compartments: largeleft, largecenter, two smallerupperrightsidebyside, onehorizontalbottomright. No keyboard, no patchbay, no stamps, no coinpurse, no labels, no cards, no diagram, no coins, no tools. Compartmentsaretrulyemptyplaincloth for runtime items. Slighttopdownviewwithmodestdepth, completeoutershapeisolatedintruealpha. Native1920x1080.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nExtract the STYLE to make ONE independently rendered EMPTY horizontal workshop drawer. No surrounding scene. Wide walnutcase with brasscornersandonecenteredfrontpullhandle. Inside exactly FIVE EMPTY recessed navyfelt compartments: largeleft, largecenter, two smallerupperrightsidebyside, onehorizontalbottomright. No keyboard, no patchbay, no stamps, no coinpurse, no labels, no cards, no diagram, no coins, no tools. Compartmentsaretrulyemptyplaincloth for runtime items. Slighttopdownviewwithmodestdepth, completeoutershapeisolatedintruealpha. Native1920x1080.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-db75946e-3937-45ea-8d50-7ef46e7b012c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-db75946e-3937-45ea-8d50-7ef46e7b012c.png",
+      "file": "components/workshop-drawer.png",
+      "selected": true,
+      "logical_display": [
+        1360,
+        760
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "sha256": "5bf0fd6fef83f7932e692f87ef807ee191837e3f82b9f073549882abe98f8649",
+      "bytes": 2424478,
+      "transparent_fraction": 0.23767535808897183,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.7612085534578403,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        23,
+        1654,
+        941
+      ],
+      "opaque_content_bbox": [
+        28,
+        91,
+        1644,
+        857
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "guide-book",
+      "dir": "components",
+      "ref": "D:\\casual\\off-center-record\\资源区\\美术\\Godot完整UI-v1-20261204\\07-system-ui-v2.png",
+      "description": "ONE independently rendered open handbook with TWO completelyBLANKcreamparchmentpages and darkwalnut/leatherbinding, slight handcutpaperstackandtwoor threebrassbindingringsatcenterfold. Fronttopdown mostlyflat forUI content. No text, no numbers, noicons,noarrows,nobookmarkswithwords,no diagrams. Gentlepagecurvature, worncorners,tinyredclothbookmarkpeekingbehindrightedge. Wide3:2composition,bookfills80%oftransparentcanvas. Native1536x1024.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nONE independently rendered open handbook with TWO completelyBLANKcreamparchmentpages and darkwalnut/leatherbinding, slight handcutpaperstackandtwoor threebrassbindingringsatcenterfold. Fronttopdown mostlyflat forUI content. No text, no numbers, noicons,noarrows,nobookmarkswithwords,no diagrams. Gentlepagecurvature, worncorners,tinyredclothbookmarkpeekingbehindrightedge. Wide3:2composition,bookfills80%oftransparentcanvas. Native1536x1024.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-11379892-96af-470e-a833-670f1e02e35d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-11379892-96af-470e-a833-670f1e02e35d.png",
+      "file": "components/guide-book.png",
+      "selected": false,
+      "logical_display": null,
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "f5671bbb8ddf2216d3939307bc06a7c395c2aaa09f286767a75087b4aa0d4c4e",
+      "bytes": 2483103,
+      "transparent_fraction": 0.3067913055419922,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.6932086944580078,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        43,
+        48,
+        1462,
+        1006
+      ],
+      "opaque_content_bbox": [
+        77,
+        110,
+        1459,
+        913
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "superseded_provenance_only",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "card-frame-drums",
+      "dir": "cards",
+      "ref": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-9ac1eade-7cd0-4d18-8fbf-e03d1a351504.png",
+      "description": "Precise color variant of this blank card. Preserve EXACT same framing, proportions, cream top nameplate, gold corners and blank bottom rhythm box, no added content. Change ONLY green/teal central paper and bottom box into dark warm burnt-umber/amber ink paper suitable for drums. Keep all pale paper/brass unchanged. No instrument, no lettering, no music. Preserve transparent background and margins. One single blank card.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nPrecise color variant of this blank card. Preserve EXACT same framing, proportions, cream top nameplate, gold corners and blank bottom rhythm box, no added content. Change ONLY green/teal central paper and bottom box into dark warm burnt-umber/amber ink paper suitable for drums. Keep all pale paper/brass unchanged. No instrument, no lettering, no music. Preserve transparent background and margins. One single blank card.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-78671960-3226-400c-8a34-df059045a3f8.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-78671960-3226-400c-8a34-df059045a3f8.png",
+      "file": "cards/card-frame-drums.png",
+      "selected": true,
+      "logical_display": [
+        154,
+        190
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1122,
+      "height": 1402,
+      "mode": "RGBA",
+      "sha256": "15a853295dc42b743f2784574ddf2725fb1a205249b65f13bef4022ac6abb32d",
+      "bytes": 1900884,
+      "transparent_fraction": 0.3485929192063286,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.6513892809101335,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        41,
+        1083,
+        1398
+      ],
+      "opaque_content_bbox": [
+        117,
+        129,
+        1006,
+        1276
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "card-frame-keys",
+      "dir": "cards",
+      "ref": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-9ac1eade-7cd0-4d18-8fbf-e03d1a351504.png",
+      "description": "Precise color variant of this blank card. Preserve EXACT same framing, proportions, cream top nameplate, gold corners and blank bottom rhythm box, no added content. Change ONLY green/teal central paper and bottom box into dark indigo-plum/purple ink paper suitable for keyboard. Keep all pale paper/brass unchanged. No instrument, no lettering, no music. Preserve transparent background and margins. One single blank card.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nPrecise color variant of this blank card. Preserve EXACT same framing, proportions, cream top nameplate, gold corners and blank bottom rhythm box, no added content. Change ONLY green/teal central paper and bottom box into dark indigo-plum/purple ink paper suitable for keyboard. Keep all pale paper/brass unchanged. No instrument, no lettering, no music. Preserve transparent background and margins. One single blank card.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-566fa221-d4e0-491e-a239-aafbcb124425.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-566fa221-d4e0-491e-a239-aafbcb124425.png",
+      "file": "cards/card-frame-keys.png",
+      "selected": true,
+      "logical_display": [
+        154,
+        190
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1122,
+      "height": 1402,
+      "mode": "RGBA",
+      "sha256": "1e4b30dec6e717627ab0acd5632132616dac5992076906c16a2138087724ea1d",
+      "bytes": 1855066,
+      "transparent_fraction": 0.3473399345472854,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.6526537083514511,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        0,
+        1118,
+        1402
+      ],
+      "opaque_content_bbox": [
+        116,
+        130,
+        1005,
+        1276
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "wood-sign",
+      "dir": "components",
+      "description": "ONE blank wide hanging wooden shop sign, horizontal3.6:1. Darkwalnutplanks, agedbrassnarrowframeandfourcornerfasteners, plainlargecenterforruntimeChinesetitle. Two shortdarkmetalhangingloops ontop but no longchains. NOTEXT,norunes,nosymbols,nofloraldecoration. Neutralmattewood, noillumination. Completeisolatedobjectnative1536x512transparentcanvas.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nONE blank wide hanging wooden shop sign, horizontal3.6:1. Darkwalnutplanks, agedbrassnarrowframeandfourcornerfasteners, plainlargecenterforruntimeChinesetitle. Two shortdarkmetalhangingloops ontop but no longchains. NOTEXT,norunes,nosymbols,nofloraldecoration. Neutralmattewood, noillumination. Completeisolatedobjectnative1536x512transparentcanvas.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-0943b22a-ffa7-4518-9d68-dca0e736c660.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-0943b22a-ffa7-4518-9d68-dca0e736c660.png",
+      "file": "components/wood-sign.png",
+      "selected": true,
+      "logical_display": [
+        690,
+        145
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "sha256": "64abfc278825ae7917b6a3803ac0eaaab26784d041e6b3a4ef240c98c687926a",
+      "bytes": 2063174,
+      "transparent_fraction": 0.33519021600887233,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.6643201265732629,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        4,
+        2150,
+        709
+      ],
+      "opaque_content_bbox": [
+        76,
+        51,
+        2097,
+        657
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "record-cap",
+      "dir": "components",
+      "description": "ONE solidred circular recordBUTTONCAPonly. Frontalview, mattecoralredenameleddiscwithraisedroundedbevelededgeandnarrowdarkredsidewall, tinycentralhighlightfromsoftneutralstudiolight. No icon, no dot paintedinside, no brassouterhousing, no text, no glow, no blackbackplate. A cleanroundphysicalredkeycap forcompositinginsidearecorderhole. Squarecanvas1024x1024,truealphaoutside,bodyoccupies70%.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nONE solidred circular recordBUTTONCAPonly. Frontalview, mattecoralredenameleddiscwithraisedroundedbevelededgeandnarrowdarkredsidewall, tinycentralhighlightfromsoftneutralstudiolight. No icon, no dot paintedinside, no brassouterhousing, no text, no glow, no blackbackplate. A cleanroundphysicalredkeycap forcompositinginsidearecorderhole. Squarecanvas1024x1024,truealphaoutside,bodyoccupies70%.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-fc14e1c7-9307-4d9d-84b2-605dc0769c24.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-fc14e1c7-9307-4d9d-84b2-605dc0769c24.png",
+      "file": "components/record-cap.png",
+      "selected": true,
+      "logical_display": [
+        88,
+        88
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "4631a7e56b9aa5f46c7ff23311c736f2acdd2a4f71557a72240a1b60119115c0",
+      "bytes": 1186444,
+      "transparent_fraction": 0.6315541463489084,
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.36823727071775425,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        0,
+        1232,
+        1254
+      ],
+      "opaque_content_bbox": [
+        203,
+        191,
+        1041,
+        1062
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": false,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Single corner alpha 1/255, retain source; engine composite review required."
+    },
+    {
+      "id": "guide-book-v2",
+      "dir": "components",
+      "ref": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-11379892-96af-470e-a833-670f1e02e35d.png",
+      "description": "BACKGROUND REMOVAL ONLY. Edit provided open blank guidebook. Keep the book, brass binder rings, allblankpaperpages, leathercover and redbookmark exactly unchanged. REMOVE THE ENTIRE brown vignette/background/ground around it and ALL external shadows. Deliver true TRANSPARENT RGBA, pixelalpha0 outsidebook, including fourcorners. Do not replace background with a colororcheckerboard. No new objects, no words. Preserve book shape and internal material. Full isolatedbookcutout.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nBACKGROUND REMOVAL ONLY. Edit provided open blank guidebook. Keep the book, brass binder rings, allblankpaperpages, leathercover and redbookmark exactly unchanged. REMOVE THE ENTIRE brown vignette/background/ground around it and ALL external shadows. Deliver true TRANSPARENT RGBA, pixelalpha0 outsidebook, including fourcorners. Do not replace background with a colororcheckerboard. No new objects, no words. Preserve book shape and internal material. Full isolatedbookcutout.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-9c754ec1-20e7-47e3-ab0e-7d4792e0fb0d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-9c754ec1-20e7-47e3-ab0e-7d4792e0fb0d.png",
+      "file": "components/guide-book.png",
+      "selected": true,
+      "logical_display": [
+        920,
+        610
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "f2c8ec2f694dc11f33e57fd2f1ce332f4f0732589c412e396a09e19354b82092",
+      "bytes": 2383153,
+      "transparent_fraction": 0.3048350016276042,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.6951649983723959,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        74,
+        51,
+        1490,
+        1005
+      ],
+      "opaque_content_bbox": [
+        77,
+        106,
+        1462,
+        913
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "button-rect-base",
+      "dir": "components",
+      "description": "ONE blank horizontal rounded-rectanglebuttonbase, aspect3:1. Shallowdarkwalnutbase, narrowagedbrassrim, flatdarknavyenamelcenterlargeenoughtoruntimeiconandshortlabel. Two smallbrassrivetsatleft/right. Noletter,nosymbol,noextraobject. Straightfrontview, opaqueinsetface, truealphaoutside. Native1536x512.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nONE blank horizontal rounded-rectanglebuttonbase, aspect3:1. Shallowdarkwalnutbase, narrowagedbrassrim, flatdarknavyenamelcenterlargeenoughtoruntimeiconandshortlabel. Two smallbrassrivetsatleft/right. Noletter,nosymbol,noextraobject. Straightfrontview, opaqueinsetface, truealphaoutside. Native1536x512.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-026f845b-5fb1-4148-8a85-b0015602cd49.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-026f845b-5fb1-4148-8a85-b0015602cd49.png",
+      "file": "components/button-rect-base.png",
+      "selected": true,
+      "logical_display": [
+        240,
+        64
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "sha256": "8d6f2faac0bf3718f4f3238e27d71fe2f8fa07afde65d0743c3d3d700825b046",
+      "bytes": 2084450,
+      "transparent_fraction": 0.3627064192179726,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.6366462155204867,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        65,
+        27,
+        2142,
+        724
+      ],
+      "opaque_content_bbox": [
+        102,
+        112,
+        2069,
+        629
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "toggle-base",
+      "dir": "components",
+      "description": "One empty horizontal pill-shaped TOGGLE TRACK. Agedbrassnarrowrim,darknavy recessedinnerchannel. It is a slider housing ONLY, no knob,no illuminatedon/offcolor,noiconorletter,nodots. Perfecthorizontalcapsulesilhouette, aspect3:1, subtlephysicalthickness. Truealphaoutside. Native1536x512.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nOne empty horizontal pill-shaped TOGGLE TRACK. Agedbrassnarrowrim,darknavy recessedinnerchannel. It is a slider housing ONLY, no knob,no illuminatedon/offcolor,noiconorletter,nodots. Perfecthorizontalcapsulesilhouette, aspect3:1, subtlephysicalthickness. Truealphaoutside. Native1536x512.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-a43e47a7-d4fd-4e29-82e4-4c9cf604f476.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-a43e47a7-d4fd-4e29-82e4-4c9cf604f476.png",
+      "file": "components/toggle-base.png",
+      "selected": true,
+      "logical_display": [
+        110,
+        38
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "sha256": "7be0aa7a5b2222cf7d6811d437b42fcab634bad5b64d6685346893935e9af853",
+      "bytes": 1485012,
+      "transparent_fraction": 0.5244472594446649,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.4752710285603818,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        27,
+        23,
+        2150,
+        708
+      ],
+      "opaque_content_bbox": [
+        229,
+        145,
+        1939,
+        600
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "deck-tray",
+      "dir": "components",
+      "description": "One EMPTY small wooden card-deck tray, landscape5:4object, shallowwalnutboxwithlowfrontlipandhigherbackwall, finebrasscornerprotectors, plain deepnavyfeltbottom. No cardsinside, no icons, no labels, no slots or divisions, nohandle. Frontslighttopdownviewso interiorfloorclearlyvisible, butnotsteepisometric. Fitsasmallpileofcardswhencomposited. Entireobjectisolatedwithtruealphaoutside, neutral even lighting, noexternalcastshadow. Native1280x1024.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nOne EMPTY small wooden card-deck tray, landscape5:4object, shallowwalnutboxwithlowfrontlipandhigherbackwall, finebrasscornerprotectors, plain deepnavyfeltbottom. No cardsinside, no icons, no labels, no slots or divisions, nohandle. Frontslighttopdownviewso interiorfloorclearlyvisible, butnotsteepisometric. Fitsasmallpileofcardswhencomposited. Entireobjectisolatedwithtruealphaoutside, neutral even lighting, noexternalcastshadow. Native1280x1024.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-fae94592-8fe2-41d5-87c7-4da87f7eb04c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-fae94592-8fe2-41d5-87c7-4da87f7eb04c.png",
+      "file": "components/deck-tray.png",
+      "selected": true,
+      "logical_display": [
+        185,
+        150
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1402,
+      "height": 1122,
+      "mode": "RGBA",
+      "sha256": "c7aa7a3fedf3993babfb58517948da257bdefc22a66f4f909145bd4e670aeb58",
+      "bytes": 1576963,
+      "transparent_fraction": 0.5153479495805584,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.4843062241107051,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        9,
+        1354,
+        1098
+      ],
+      "opaque_content_bbox": [
+        125,
+        210,
+        1277,
+        909
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "toggle-knob",
+      "dir": "components",
+      "description": "One small CIRCULAR GOLD SLIDER KNOB, front-onwithshallowbevelededge, matteagedbrassgold, noicon,noindentmark,nolabel,nocasing,nobackingplate. Samefamilyasbrassbuttonrim,butstandalonefilleddisc. Neutralnonemissivelightwithtinyedgehighlight. Square1024x1024truealphaoutside, occupies65%canvas.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nOne small CIRCULAR GOLD SLIDER KNOB, front-onwithshallowbevelededge, matteagedbrassgold, noicon,noindentmark,nolabel,nocasing,nobackingplate. Samefamilyasbrassbuttonrim,butstandalonefilleddisc. Neutralnonemissivelightwithtinyedgehighlight. Square1024x1024truealphaoutside, occupies65%canvas.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-19be7835-4199-478c-95a2-216e565ac155.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-19be7835-4199-478c-95a2-216e565ac155.png",
+      "file": "components/toggle-knob.png",
+      "selected": true,
+      "logical_display": [
+        36,
+        36
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "814ea45ff600d3f973f965fa02ce9f49de5b628405448571d1960864e70ef791",
+      "bytes": 1223914,
+      "transparent_fraction": 0.6450217358678704,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.35491085623294133,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        21,
+        1234,
+        1254
+      ],
+      "opaque_content_bbox": [
+        199,
+        203,
+        1030,
+        1054
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "card-back",
+      "dir": "cards",
+      "description": "One vertical CARD BACK insame4:5geometryasblankcardfronts. Creampaperedgethickness, narrowrestrainedagedgolddecorativeborder, deepnavy/lilacinkpaper. Center ORIGINALillustrated blackvinylrecordwithsmallplaincoralcenterlabel, surroundedbyverydelicatesparsehydrangealeafsprigs and smallstar dots. No words,no numbers,norunes,noplayicon,noactualUIcontrol. Elegantquietpattern,notbusyornament. Straightfrontview,transparentoutside,completecardwith10%clearpadding. Native1024x1280.",
+      "prompt": "Use case: product-mockup / isolated game UI asset. Create ONE independent production sprite, not a collage, not a full game screen. Style reference only: refined Paper-C rain-night studio UI, layered gouache paper material, dark walnut, gently aged brass, navy fabric, subtle hand-cut edges, shallow 2.5D thickness. Neutral even studio lighting, no cast shadow beyond object, no glow, no bloom. Absolutely no text, no numbers, no symbols/icons unless explicitly described. TRUE TRANSPARENT PNG alpha everywhere outside the object. Do not paint a checkerboard, white rectangle, scene, tabletop, plants, lamps, or vignette. Center complete object with 8–12% clear transparent margins. Crisp at 100%, native large-resolution sprite, never crop object. Input image is only a material/style reference, do not reproduce its layout or words.\nOne vertical CARD BACK insame4:5geometryasblankcardfronts. Creampaperedgethickness, narrowrestrainedagedgolddecorativeborder, deepnavy/lilacinkpaper. Center ORIGINALillustrated blackvinylrecordwithsmallplaincoralcenterlabel, surroundedbyverydelicatesparsehydrangealeafsprigs and smallstar dots. No words,no numbers,norunes,noplayicon,noactualUIcontrol. Elegantquietpattern,notbusyornament. Straightfrontview,transparentoutside,completecardwith10%clearpadding. Native1024x1280.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-e9707a82-3b11-4fbb-8be5-f76b8bd4c2d6.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-e9707a82-3b11-4fbb-8be5-f76b8bd4c2d6.png",
+      "file": "cards/card-back.png",
+      "selected": true,
+      "logical_display": [
+        154,
+        190
+      ],
+      "visual_review": "viewed_individually; no text or symbols except decorative card-back vinyl",
+      "engine_composite_verified": false,
+      "width": 1122,
+      "height": 1402,
+      "mode": "RGBA",
+      "sha256": "92045c1f09b26ced1e82dda408257dc455587bc8ad9a060803555697d8e7e518",
+      "bytes": 2441050,
+      "transparent_fraction": 0.33937257953369393,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.6603203724752772,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        27,
+        17,
+        1102,
+        1392
+      ],
+      "opaque_content_bbox": [
+        115,
+        114,
+        1005,
+        1263
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "stop-cap",
+      "description": "ONE isolated CREAM SQUARE STOP BUTTON keycap. Front-facingrounded-squareivoryenameledtopwithslightlyraisedbevelededgesandnarrowlowerphysicalsidewall. Exactsingle darkNAVYSQUARE stopsymbolcenteredoncreamface, filledsquare NOToutline. No words,no othericons,no housing,no panel,no glow. Singlekeycaponly, suitableforpress/releaseoverlay.",
+      "prompt": "Use case: isolated game UI production sprite. ONE single independent object, not a sheet or scene. Match the established rain-night Paper-C UI: tactile gouache paper grain, restrained aged brass and cream enamel, deep navy detailing, shallow physically plausible 2.5D thickness. Square native1024x1024 or higher. Object centered occupying65–75% ofcanvas, generous transparentpadding. TRUE RGBA alpha background, no cast shadow beyondobject, no backdrop, no vignette, no checkerboard. No glow/emission, no text, no numbers, no extra symbols unless explicitly requested. Neutral even light. Input image is ONLY style reference.\nONE isolated CREAM SQUARE STOP BUTTON keycap. Front-facingrounded-squareivoryenameledtopwithslightlyraisedbevelededgesandnarrowlowerphysicalsidewall. Exactsingle darkNAVYSQUARE stopsymbolcenteredoncreamface, filledsquare NOToutline. No words,no othericons,no housing,no panel,no glow. Singlekeycaponly, suitableforpress/releaseoverlay.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-3725ab70-c2d9-4bb4-ae8d-1932dc6fd8e7.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-3725ab70-c2d9-4bb4-ae8d-1932dc6fd8e7.png",
+      "file": "components/stop-cap.png",
+      "dir": "components",
+      "selected": true,
+      "logical_display": [
+        54,
+        54
+      ],
+      "visual_review": "viewed individually; no unintended text; independent nonemissive moving part",
+      "engine_composite_verified": false,
+      "assembly_note": "Overlay on static device shell for small rotation/press/emission; fully disassembled device replacement not yet assembled.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "1e04f465c0b34df8ebefd5c808fabe35dfed197b9615b5d196342a299354aa04",
+      "bytes": 1225078,
+      "transparent_fraction": 0.6043525153321174,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.3955966107817027,
+      "center_alpha": 252,
+      "alpha_bbox": [
+        0,
+        0,
+        1230,
+        1254
+      ],
+      "opaque_content_bbox": [
+        232,
+        229,
+        1005,
+        1036
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "knob-rotor",
+      "description": "ONE isolated cream-colored rotary KNOB TOP. Perfectfront-facingcircle forruntimezrotation, raisedivoryenameldiscwithsubtlebrassloweredge. ONE clearlyvisiblethin darknavyradialpointer runningfrom nearcenter toward12o'clock, endingbeforeouterrim. No panel, no tickmarks, no numeric scale, no mountingnut, no externalhalo. Subtlephysicalknurlingaroundknobedge optional. Mechanicalstemnotvisible. Cleanalignedcenterpivot.",
+      "prompt": "Use case: isolated game UI production sprite. ONE single independent object, not a sheet or scene. Match the established rain-night Paper-C UI: tactile gouache paper grain, restrained aged brass and cream enamel, deep navy detailing, shallow physically plausible 2.5D thickness. Square native1024x1024 or higher. Object centered occupying65–75% ofcanvas, generous transparentpadding. TRUE RGBA alpha background, no cast shadow beyondobject, no backdrop, no vignette, no checkerboard. No glow/emission, no text, no numbers, no extra symbols unless explicitly requested. Neutral even light. Input image is ONLY style reference.\nONE isolated cream-colored rotary KNOB TOP. Perfectfront-facingcircle forruntimezrotation, raisedivoryenameldiscwithsubtlebrassloweredge. ONE clearlyvisiblethin darknavyradialpointer runningfrom nearcenter toward12o'clock, endingbeforeouterrim. No panel, no tickmarks, no numeric scale, no mountingnut, no externalhalo. Subtlephysicalknurlingaroundknobedge optional. Mechanicalstemnotvisible. Cleanalignedcenterpivot.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-7ff109c8-5492-4348-a0d7-45127892ade6.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-7ff109c8-5492-4348-a0d7-45127892ade6.png",
+      "file": "components/knob-rotor.png",
+      "dir": "components",
+      "selected": true,
+      "logical_display": [
+        38,
+        38
+      ],
+      "visual_review": "viewed individually; no unintended text; independent nonemissive moving part",
+      "engine_composite_verified": false,
+      "assembly_note": "Overlay on static device shell for small rotation/press/emission; fully disassembled device replacement not yet assembled.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "0a3b47a21b3ec53dc0c444ae64b111af71170e32d41924d09e84330acb7bb995",
+      "bytes": 1451549,
+      "transparent_fraction": 0.5414851104853623,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.45823826275853474,
+      "center_alpha": 252,
+      "alpha_bbox": [
+        0,
+        38,
+        1224,
+        1254
+      ],
+      "opaque_content_bbox": [
+        155,
+        135,
+        1087,
+        1119
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "drum-pad",
+      "description": "ONE isolated ORANGE rubber DRUM PAD keycap. Front-facing roundedSQUARE, mattewarmamber/orangerubber, slightbeveledraisedtopandnarrowdarkerorangeverticalsidewallunderbottomedge, allcornerssame radius. No light/glow,no symbol,nodot,nolabel,no housing,no metallicrim. Singlepadonly. Clean rectangularboundaries forsmallpressanimation.",
+      "prompt": "Use case: isolated game UI production sprite. ONE single independent object, not a sheet or scene. Match the established rain-night Paper-C UI: tactile gouache paper grain, restrained aged brass and cream enamel, deep navy detailing, shallow physically plausible 2.5D thickness. Square native1024x1024 or higher. Object centered occupying65–75% ofcanvas, generous transparentpadding. TRUE RGBA alpha background, no cast shadow beyondobject, no backdrop, no vignette, no checkerboard. No glow/emission, no text, no numbers, no extra symbols unless explicitly requested. Neutral even light. Input image is ONLY style reference.\nONE isolated ORANGE rubber DRUM PAD keycap. Front-facing roundedSQUARE, mattewarmamber/orangerubber, slightbeveledraisedtopandnarrowdarkerorangeverticalsidewallunderbottomedge, allcornerssame radius. No light/glow,no symbol,nodot,nolabel,no housing,no metallicrim. Singlepadonly. Clean rectangularboundaries forsmallpressanimation.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-a72ff59b-b925-4992-9728-77185d260f94.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-a72ff59b-b925-4992-9728-77185d260f94.png",
+      "file": "components/drum-pad.png",
+      "dir": "components",
+      "selected": true,
+      "logical_display": [
+        34,
+        34
+      ],
+      "visual_review": "viewed individually; no unintended text; independent nonemissive moving part",
+      "engine_composite_verified": false,
+      "assembly_note": "Overlay on static device shell for small rotation/press/emission; fully disassembled device replacement not yet assembled.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "4687a170d2d844d021ac3929cfd03bed15d7dd515042f96658eef426a5a72a4d",
+      "bytes": 1276793,
+      "transparent_fraction": 0.5747604475884506,
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.42523637279366316,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        0,
+        1248,
+        1254
+      ],
+      "opaque_content_bbox": [
+        219,
+        213,
+        1030,
+        1041
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": false,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Single corner alpha 1/255, retain source; engine composite review required."
+    },
+    {
+      "id": "led-lens",
+      "description": "ONE independent unlitLEDindicatorLENS. Tinyroundedcream/palemintgreen translucentdomedglasscap in a VERYthin darkbrassseatingring. Mostlyfrontal view,singlecircularprofile, subtlecoolglassyreflectiononly. AbsolutelyNOlightemission,NOhalo,NOglow,NOsparkles,NOstarburst,NOblackbackplate,no panel,no wires. It is the dark/off-state small indicator lens,runtimewilladdemissionlater. Shape cleanandcenteredfor6–12logicalpxuse. Truealphaoutside.",
+      "prompt": "Use case: isolated game UI production sprite. ONE single independent object, not a sheet or scene. Match the established rain-night Paper-C UI: tactile gouache paper grain, restrained aged brass and cream enamel, deep navy detailing, shallow physically plausible 2.5D thickness. Square native1024x1024 or higher. Object centered occupying65–75% ofcanvas, generous transparentpadding. TRUE RGBA alpha background, no cast shadow beyondobject, no backdrop, no vignette, no checkerboard. No glow/emission, no text, no numbers, no extra symbols unless explicitly requested. Neutral even light. Input image is ONLY style reference.\nONE independent unlitLEDindicatorLENS. Tinyroundedcream/palemintgreen translucentdomedglasscap in a VERYthin darkbrassseatingring. Mostlyfrontal view,singlecircularprofile, subtlecoolglassyreflectiononly. AbsolutelyNOlightemission,NOhalo,NOglow,NOsparkles,NOstarburst,NOblackbackplate,no panel,no wires. It is the dark/off-state small indicator lens,runtimewilladdemissionlater. Shape cleanandcenteredfor6–12logicalpxuse. Truealphaoutside.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-9fa7f0d7-cd28-48ff-aa05-5d34a3dcd73a.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-9fa7f0d7-cd28-48ff-aa05-5d34a3dcd73a.png",
+      "file": "components/led-lens.png",
+      "dir": "components",
+      "selected": true,
+      "logical_display": [
+        12,
+        12
+      ],
+      "visual_review": "viewed individually; no unintended text; independent nonemissive moving part",
+      "engine_composite_verified": false,
+      "assembly_note": "Overlay on static device shell for small rotation/press/emission; fully disassembled device replacement not yet assembled.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "0aaa8f40d8eed4fddf77d6c68f8505dae05fd2702a9a5c3b3556e0c90079863e",
+      "bytes": 735095,
+      "transparent_fraction": 0.7842285865453833,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.2156633064464845,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        19,
+        1224,
+        1234
+      ],
+      "opaque_content_bbox": [
+        300,
+        288,
+        941,
+        949
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    },
+    {
+      "id": "pedal-footswitch",
+      "description": "ONE independent mechanical footswitch actuator HEAD for a music effectpedal. A small polishedsilver/nickelroundpushbutton on a shortcylindricalstem with restrainedagedbrasshexagonalretainingnut below. Frontviewwithslighttopdownlook,samecameraasshallowgamepedals. Completeactuatoronly, no pedalbody/no panel/no wires/no feet/no labels. Sturdyphysicallyplausiblemetalshape, subtlepapergouachetexture, notphotoreal. No glow or sparkle. Plentyoftruealphamargins.",
+      "prompt": "Use case: isolated game UI production sprite. ONE single independent object, not a sheet or scene. Match the established rain-night Paper-C UI: tactile gouache paper grain, restrained aged brass and cream enamel, deep navy detailing, shallow physically plausible 2.5D thickness. Square native1024x1024 or higher. Object centered occupying65–75% ofcanvas, generous transparentpadding. TRUE RGBA alpha background, no cast shadow beyondobject, no backdrop, no vignette, no checkerboard. No glow/emission, no text, no numbers, no extra symbols unless explicitly requested. Neutral even light. Input image is ONLY style reference.\nONE independent mechanical footswitch actuator HEAD for a music effectpedal. A small polishedsilver/nickelroundpushbutton on a shortcylindricalstem with restrainedagedbrasshexagonalretainingnut below. Frontviewwithslighttopdownlook,samecameraasshallowgamepedals. Completeactuatoronly, no pedalbody/no panel/no wires/no feet/no labels. Sturdyphysicallyplausiblemetalshape, subtlepapergouachetexture, notphotoreal. No glow or sparkle. Plentyoftruealphamargins.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5 as D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-55e50ade-e88f-43e7-89eb-f829f4ab3761.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-e219-76c2-938b-7ebd3eff1aa5\\exec-55e50ade-e88f-43e7-89eb-f829f4ab3761.png",
+      "file": "components/pedal-footswitch.png",
+      "dir": "components",
+      "selected": true,
+      "logical_display": [
+        32,
+        45
+      ],
+      "visual_review": "viewed individually; no unintended text; independent nonemissive moving part",
+      "engine_composite_verified": false,
+      "assembly_note": "Overlay on static device shell for small rotation/press/emission; fully disassembled device replacement not yet assembled.",
+      "width": 1312,
+      "height": 1199,
+      "mode": "RGBA",
+      "sha256": "022eef63cc0080e443223fcd0333a4658d4dd0b9d2ab1d604cac871dda1d9fa1",
+      "bytes": 934010,
+      "transparent_fraction": 0.755987586199882,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "partial_alpha_fraction": 0.24386620456071118,
+      "center_alpha": 253,
+      "alpha_bbox": [
+        0,
+        20,
+        1284,
+        1181
+      ],
+      "opaque_content_bbox": [
+        353,
+        197,
+        942,
+        1007
+      ],
+      "has_true_transparency": true,
+      "exact_zero_corners": true,
+      "status": "independent_sprite_candidate",
+      "alpha_notes": "Corner alpha zero."
+    }
+  ],
+  "summary": {
+    "selected_assets": 22,
+    "selected_true_alpha": 22,
+    "exact_zero_corner_assets": 19,
+    "low_alpha_corner_assets": [
+      "felt-tray",
+      "record-cap",
+      "drum-pad"
+    ],
+    "component_asset_count": 18,
+    "card_asset_count": 4,
+    "source_pixel_changes": false,
+    "game_code_changes": false
+  }
+}

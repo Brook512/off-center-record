@@ -1,0 +1,30 @@
+{
+	"failed": 0,
+	"failures": [],
+	"pairs": 1980,
+	"passed": 18434,
+	"pcm": [
+		{
+			"compound_sha256": "f67de19f3579c82a5d0235eb1b66b2438c5d3b52fbf55bb78769a8d1699d3601",
+			"full_sha256": "34d1031f60fdff1f61618cc427da74e2960fc1eb6107ffe1575f80740c8ba5bc",
+			"sequence_sha256": "3b81b91987203350b976b7e099c1c03acb6f41746218e4c311acf1c99ba12377",
+			"song": "rain-night-walk"
+		},
+		{
+			"A": "melody + bass-roots + drums-fill full",
+			"A_pcm_sha256": "975e555aee330ebb204e77de5bf5131d6a341a562afb188edea1a83f0f530cbe",
+			"B": "same melody/bass + drums-fill lead -> drums-steady tail",
+			"B_pcm_sha256": "d3e4e887013000f7cdda0b8da6d51729c02730031590951522e9b34bdbc0079c",
+			"boundary_frame": 189000,
+			"boundary_seconds": 8.57142857142857,
+			"duration_seconds": 11.4285714285714,
+			"first_changed_frame": 189002,
+			"first_changed_seconds": 8.57151927437642,
+			"fixture": "controlled-canon-section2-dry",
+			"listening_claim": false,
+			"prefix_byte_identical": true
+		}
+	],
+	"scope": "Actual note/PCM/cache equality, no subjective listening claim; no disk saves or QA settings written.",
+	"valid_pairs": 1953
+}

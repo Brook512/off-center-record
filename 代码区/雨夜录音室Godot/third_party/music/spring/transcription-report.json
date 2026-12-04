@@ -1,0 +1,375 @@
+{
+  "song_id": "spring",
+  "sections": 5,
+  "notes_checked": 1596,
+  "quarter_bpm": 115,
+  "seconds": 41.73913043478261,
+  "score_sha256": "6bbfad67b0a02b32c0767558042516854ebf7d30797a6bbdaeff620e441a3d14",
+  "metadata": {
+    "ppq": 384,
+    "tempos": [
+      {
+        "tick": 0,
+        "quarter_bpm": 115.00002875000719,
+        "microseconds_per_quarter": 521739
+      }
+    ],
+    "meters": [
+      {
+        "tick": 0,
+        "meter": [
+          4,
+          4
+        ]
+      }
+    ],
+    "keys": [
+      {
+        "tick": 0,
+        "sharps": 4,
+        "minor": false,
+        "track": 1
+      },
+      {
+        "tick": 0,
+        "sharps": 4,
+        "minor": false,
+        "track": 2
+      },
+      {
+        "tick": 0,
+        "sharps": 4,
+        "minor": false,
+        "track": 3
+      },
+      {
+        "tick": 0,
+        "sharps": 4,
+        "minor": false,
+        "track": 4
+      },
+      {
+        "tick": 0,
+        "sharps": 4,
+        "minor": false,
+        "track": 5
+      }
+    ]
+  },
+  "source": {
+    "catalog_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=301",
+    "title": "La Primavera / Spring, Op.8 No.1",
+    "composer": "Antonio Vivaldi",
+    "copyright_notice": "Typeset using LilyPond by Anonymous. Copyright © 2010. Mutopia-2010/02/08-301",
+    "typesetter": "Anonymous (Mutopia Project)",
+    "edition": "Mutopia-2010/02/08-301; source Performers' Facsimiles",
+    "license": "CC-BY-SA-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_file": "source-mids/spring-score.mid",
+    "source_sha256": "9f9eaaaac0f1a6b0e1a9af86ff2ff65a0ff786dd4fa8d8b8eda19f8d564e35e0",
+    "part": "First movement, complete solo violin MIDI track 1; other strings provide source harmony",
+    "selected_tracks": [
+      1
+    ],
+    "harmony_tracks": [
+      3,
+      4,
+      5
+    ],
+    "source_bars": [
+      1,
+      20
+    ]
+  },
+  "adaptation": {
+    "tempo_bpm": 115,
+    "bpm_unit": "quarter_note",
+    "melody_gate": 1,
+    "description": "Five contiguous source-score excerpts; full selected voice retained. Twelve newly arranged patterns follow source accompaniment pitch pools and real meter; no recorded performance used.",
+    "adapter": "Rainy Night Records project / Codex-assisted score pipeline",
+    "data_license": "CC-BY-SA-3.0",
+    "changes": [
+      "Theme excerpt split into five contiguous sections",
+      "Source voice reassigned to synthesized game instrument",
+      "Three instruments with four selectable accompaniment textures each",
+      "Uniform notated durations; expressive rubato and dynamic variation are not simulated"
+    ]
+  },
+  "source_ranges": [
+    {
+      "id": "spring-1",
+      "source_start_tick": 0,
+      "source_end_tick": 6144,
+      "bar_map": [
+        {
+          "source_bar": 1,
+          "source_start_tick": 0,
+          "source_end_tick": 1536,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 2,
+          "source_start_tick": 1536,
+          "source_end_tick": 3072,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 3,
+          "source_start_tick": 3072,
+          "source_end_tick": 4608,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 32.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 4,
+          "source_start_tick": 4608,
+          "source_end_tick": 6144,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 48.0,
+          "length_steps": 16.0
+        }
+      ]
+    },
+    {
+      "id": "spring-2",
+      "source_start_tick": 6144,
+      "source_end_tick": 12288,
+      "bar_map": [
+        {
+          "source_bar": 5,
+          "source_start_tick": 6144,
+          "source_end_tick": 7680,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 6,
+          "source_start_tick": 7680,
+          "source_end_tick": 9216,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 7,
+          "source_start_tick": 9216,
+          "source_end_tick": 10752,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 32.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 8,
+          "source_start_tick": 10752,
+          "source_end_tick": 12288,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 48.0,
+          "length_steps": 16.0
+        }
+      ]
+    },
+    {
+      "id": "spring-3",
+      "source_start_tick": 12288,
+      "source_end_tick": 18432,
+      "bar_map": [
+        {
+          "source_bar": 9,
+          "source_start_tick": 12288,
+          "source_end_tick": 13824,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 10,
+          "source_start_tick": 13824,
+          "source_end_tick": 15360,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 11,
+          "source_start_tick": 15360,
+          "source_end_tick": 16896,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 32.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 12,
+          "source_start_tick": 16896,
+          "source_end_tick": 18432,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 48.0,
+          "length_steps": 16.0
+        }
+      ]
+    },
+    {
+      "id": "spring-4",
+      "source_start_tick": 18432,
+      "source_end_tick": 24576,
+      "bar_map": [
+        {
+          "source_bar": 13,
+          "source_start_tick": 18432,
+          "source_end_tick": 19968,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 14,
+          "source_start_tick": 19968,
+          "source_end_tick": 21504,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 15,
+          "source_start_tick": 21504,
+          "source_end_tick": 23040,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 32.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 16,
+          "source_start_tick": 23040,
+          "source_end_tick": 24576,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 48.0,
+          "length_steps": 16.0
+        }
+      ]
+    },
+    {
+      "id": "spring-5",
+      "source_start_tick": 24576,
+      "source_end_tick": 30720,
+      "bar_map": [
+        {
+          "source_bar": 17,
+          "source_start_tick": 24576,
+          "source_end_tick": 26112,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 18,
+          "source_start_tick": 26112,
+          "source_end_tick": 27648,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 19,
+          "source_start_tick": 27648,
+          "source_end_tick": 29184,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 32.0,
+          "length_steps": 16.0
+        },
+        {
+          "source_bar": 20,
+          "source_start_tick": 29184,
+          "source_end_tick": 30720,
+          "meter": [
+            4,
+            4
+          ],
+          "pickup": false,
+          "start_step": 48.0,
+          "length_steps": 16.0
+        }
+      ]
+    }
+  ]
+}

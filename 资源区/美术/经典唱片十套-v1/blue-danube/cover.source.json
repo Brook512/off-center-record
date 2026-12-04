@@ -1,0 +1,12 @@
+{
+  "slug": "blue-danube",
+  "asset": "cover",
+  "mode": "builtin-image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a23b91-99df-75d1-b806-0a55e2ce62ec\\exec-ed45c672-534c-47a2-b7f5-9bf88b5f2014.png",
+  "height": 1254,
+  "bytes": 2960817,
+  "width": 1254,
+  "upscaled": false,
+  "reference": "../canon-in-d/cover.png",
+  "visual_review": "passed: sweeping sapphire river ribbons, gold bridge, quiet paper relief, no typography"
+}

@@ -1,0 +1,20 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "key": "A-workbench-v2",
+      "ref": "D:/CodexData/home/generated_images/01a230e6-9983-7852-a132-5bb487b8ebd2/exec-68305ae9-1519-4ee1-bd49-ca3f95292d6a.png",
+      "prompt": "HIGH-RESOLUTION FINAL REFINEMENT. Output a full native 3840×2160 pixel PNG (16:9), or at least native 1920×1080. The supplied 1672×941 image is a low-resolution draft, NOT the requested output resolution. Re-render crisp fine text and line art at high native resolution; do not just interpolate the draft. Preserve the exact composition, Chinese text, palette, illustrated paper/wood identity, geometry and spacing of the supplied image. Output one complete full-screen image, no crop, no borders, no collage. Only two local content corrections: (1) The miniature rhythm at the bottom of the card titled 根音 must be exactly FOUR LONG mint held-note horizontal rectangles, one long note per equal quarter of the miniature timeline, instead of the current short dotted/stepping pattern. Keep the adjacent 反拍 card distinctly short offbeat notes. (2) Replace the musical-note icon immediately before top capacity 3/3 with a recognizable three-stacked-horizontal-track icon. Everything else remains unchanged: all four central note lanes including walking mint bass and old held-note ghost, exact score 328 / 900, 本段205, difference 215 → 205 and −10, single audition pause control, right red 录制 control, bookmark 标记待用, all short Chinese labels."
+    },
+    {
+      "key": "B-growth-v2",
+      "ref": "D:/CodexData/home/generated_images/01a230e6-9983-7852-a132-5bb487b8ebd2/exec-258f5a84-9441-473e-9118-d100530da259.png",
+      "prompt": "HIGH-RESOLUTION FINAL REFINEMENT. Output a full native 3840×2160 pixel PNG (16:9), or at least native 1920×1080. The supplied 1672×941 image is a low-resolution draft, NOT the requested output resolution. Re-render crisp fine text and line art at high native resolution; do not just interpolate the draft. Preserve the exact composition, Chinese text, palette, illustrated paper/wood identity, geometry and spacing of the supplied image. Output one complete full-screen image, no crop, no borders, no collage. Only one local semantic correction in BOTH choice panels: remove the black cable linking the electric instrument to the acoustic snare drum. Remove any jack that was artificially attached to the acoustic snare. In the gap replace each cable with a small clean cream-and-brown PLUS symbol that clearly means musical combination; instruments remain independent pictograms. The snare itself is an ordinary acoustical snare with no electronic socket. Preserve 留白专精 and 切分专精, 空隙回应 and 错拍接力, both 本局生效 labels, left selected checkmark, 03/05 progress, 确定 button, all diagram notes and entire tray exactly as in the input."
+    },
+    {
+      "key": "C-instrument-v2",
+      "ref": "D:/CodexData/home/generated_images/01a230e6-9983-7852-a132-5bb487b8ebd2/exec-64dcc576-25c9-4770-900e-3bbdc6f3d7ed.png",
+      "prompt": "HIGH-RESOLUTION FINAL REFINEMENT. Output a full native 3840×2160 pixel PNG (16:9), or at least native 1920×1080. The supplied 1672×941 image is a low-resolution draft, NOT the requested output resolution. Re-render crisp fine text and line art at high native resolution; do not just interpolate the draft. Preserve the exact composition, Chinese text, palette, illustrated paper/wood identity, geometry and spacing of the supplied image. Output one complete full-screen image, no crop, no borders, no collage. This is a resolution refinement ONLY. Keep every design element and all short Chinese text exactly as shown, especially the four fully readable unobstructed card names 雨滴四拍 / 后拍夜行 / 半拍呼吸 / 雨棚过门 and corresponding descriptors 稳拍 / 切分 / 留白 / 过门. Keep four equal cards, consistent pattern time scales, second selected, audition strip below, exact dark purple felt and carved wood border. No new elements or text; no resizing of cards relative to the frame."
+    }
+  ]
+}

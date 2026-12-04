@@ -1,0 +1,30 @@
+{
+  "file": "icon-headphones.png",
+  "generator": "built-in image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a230f2-0098-7860-9434-ad62559540b1\\exec-c807e812-b513-4171-8c3c-9f01c2fe8ed6.png",
+  "reference": "D:/casual/off-center-record/美术参考/主菜单五风格-2026-12-02/03-pixel-record-shop.png",
+  "width": 1254,
+  "height": 1254,
+  "transparent_background": true,
+  "cornerAlpha": 0,
+  "alphaThreshold": 16,
+  "subjectBBoxPx": [
+    133,
+    132,
+    1122,
+    1122
+  ],
+  "subjectBBoxNormalized": [
+    0.106061,
+    0.105263,
+    0.894737,
+    0.894737
+  ],
+  "subjectOccupancyWidth": 0.788676,
+  "notes": [
+    "Warm-gold over-ear headphone glyph.",
+    "Genuine alpha exterior measured; independent single asset, no atlas.",
+    "Pixel-stair outlines; slight restrained face shading retained by generator.",
+    "No project checkout files modified."
+  ]
+}

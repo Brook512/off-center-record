@@ -1,0 +1,61 @@
+{
+  "version": "0.5.0-commissions",
+  "exe_sha256": "530be795419a5a2359aa9d8a75027bc1ba54e298cb11c1a6db161c8a2dc12f3f",
+  "exe_bytes": 208859400,
+  "versioned_zip": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\releases\\RainyNightRecords-0.5.0-commissions.zip",
+  "zip_sha256": "2575885db63226a5ccddebf260194874538a509f077b9422e5a21d6eb687c2d5",
+  "production_pck": {
+    "commission-flow": {
+      "checks": 915,
+      "failures": 0,
+      "report": "pck-commission-flow-0.5-layout-final-wasapi60-20261204.json",
+      "scope": "Production EXE PCK resources and real autoloads/scenes; external test harness; headless display and --qa with isolated saves. Master audio is muted; this does not certify visual quality or listening quality."
+    },
+    "native-release": {
+      "checks": 417,
+      "failures": 0,
+      "report": "pck-native-release-0.5-layout-final-wasapi60-20261204.json",
+      "scope": "Production EXE PCK resources and real autoloads/scenes; external test harness; headless display and --qa with isolated saves. Master audio is muted; this does not certify visual quality or listening quality."
+    }
+  },
+  "pre_visual_fix_all_eleven_regression": {
+    "sha256": "6814FEC8DE07454E16BA31C044EFE47C7E1BA47663D0E0D07C9DB350369379B3",
+    "checks": 2154,
+    "failures": 0,
+    "report": "pck-native-release-0.5-all-classics-wasapi60-20261204.json",
+    "scope": "Earlier 0.5 candidate before text-wrap, phase label background and commission coaching fixes. Final package repeats commission flow and original/Canon free-mode flows; not mislabeled as a final-hash eleven-song run."
+  },
+  "source_rules": {
+    "checks": 12971,
+    "failures": 0,
+    "full_runs": 99,
+    "report": "session-v5-curve-verification.txt"
+  },
+  "real_archive_failure_retry": {
+    "checks": 52,
+    "failures": 0,
+    "report": "session-v5-archive-retry.json"
+  },
+  "bounded_strategy_benchmark": {
+    "runs": 330,
+    "transition_errors": 0,
+    "song_contract_seed_groups_with_feasible_path": 66,
+    "report": "session-strategy-production-freeze-v5.json",
+    "human_player_evidence": false
+  },
+  "graphics_report": "native-v5-graphics-diagnostics.json",
+  "artifact_report": "artifact-audit-0.5-20261204.json",
+  "save_protection_report": "native-v5-save-protection.json",
+  "gui_save_metadata": "native-v5-final-isolated-save-metadata-530be795.json",
+  "gui_save_snapshot": "native-v5-final-isolated-save-530be795",
+  "known_limits": [
+    "third-lane strategic benefit unproven",
+    "bounded greedy policies do not certify all seeds or fun",
+    "no new human listening or external playtest",
+    "short music excerpts and synthetic timbres",
+    "background sources include 1672x941 drafts",
+    "windowed capture/presentation issue remains unresolved",
+    "Steam install/review and low-end/long-duration/device coverage incomplete"
+  ],
+  "goal_status": "active; Steam sellable-game objective not achieved"
+}

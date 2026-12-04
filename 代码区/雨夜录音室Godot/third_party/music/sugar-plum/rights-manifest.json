@@ -1,0 +1,24 @@
+{
+  "song_id": "sugar-plum",
+  "source_license": "Public-domain historical composition/edition; Sibley NoC-US-1.0 statement is US-specific",
+  "adapted_data_license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Historical score: P. I. Tchaikovsky / D. Rahter; new manual transcription: Rainy Night Records / Codex",
+  "source_url": "https://sibleydigitalscores.lib.rochester.edu/s/sibley-digital-scores/item/430472",
+  "runtime_score": "content/scores/sugar-plum.json",
+  "license_scope": "New manual transcription and derived music-data files only. The historical composition/edition and library scan retain their original rights status; CC BY is not asserted over the scan.",
+  "distribution": "Ship this editable source-and-adaptation bundle outside the PCK without additional restrictions",
+  "recorded_performance_used": false,
+  "final_territory_review": "required_before_release",
+  "files": {
+    "adapted-example.mid": "1ab31cf7e758bcab6a2a4b0d27a6cf89021f0a2fb3228e8d3b9c51c010e178e7",
+    "adapted-score.json": "1063d9491ffce25c407a61e2586a935e1eb8dd2ee376a3066a25d99f793bdf84",
+    "ATTRIBUTION.txt": "e49abb03d5aeb105b9367e355536cd734cb67031d582091041de48581eff9130",
+    "CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "CREDITS.txt": "e49abb03d5aeb105b9367e355536cd734cb67031d582091041de48581eff9130",
+    "SOURCE-NOTES.json": "b8b322b036141002c8c5501de08f9af8d950854a7bfb13190c1f4bd45b020405",
+    "source-original-score.pdf": "29de8eace207f3cc1521fb4da198249b581f4798e5f28a17d3de8b1736ee12d6",
+    "source-transcription.json": "595b9e982873bb7ff4fe895620648141eee292d518f49c45f11c28f48e349580",
+    "transcription-report.json": "f723d0747cbd0590a6958471254a5fea96ea61a7d85b1bc207e394036b74e510"
+  }
+}

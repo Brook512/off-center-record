@@ -1,0 +1,41 @@
+0.6 主尾实际音符与PCM缓存独立验证（2026-12-04）
+
+生产已冻结，可由主任务导出。我的生产修改仅：core/phrase_resolver.gd、core/music_score.gd、audio/studio_audio.gd。
+
+实现
+- 只有明确 phrase_rules_version=2 的伴奏轨进入新解析。旧轨与固定旋律走原有路径；旋律的跨段连音不裁切。
+- 主句只演奏末个完整小节之前，跨界音符时长截至边界；尾句只接受最后小节原有的新起音。边界前起音但跨入尾窗的持续音不重击、不补发。
+- 至少两个完整非弱起小节，最后一小节必须完整且终点与段末一致。使用真实bar_map，弱起段不能简单按全段25%切分。
+- 配对要求同设备、不同卡和预设、双向引用；空主、空尾、结果与单主句相同均拒绝。失败不返回部分解析轨道。
+- 解析生成 resolved_notes、version/segment/source 身份；播放从原谱重算，不信任序列化的派生音符缓存。
+- offline mix、实时preview worker、整曲replay worker共用 MusicScore.stem_cache_key。旧规则缓存key字符串保持完全一致；新标记加入真实解析音符指纹，完整主句与裁短主句不会错用同一缓存。
+
+实际最终测试
+- tests/test_phrase_resolver.gd：18434 passed，0 failed；Godot headless实际退出码0。
+- 11首×5段×3器×12有序不同配对=1980对，1953合法。对每对检查非空、时间边界、变化、不可变输入、身份信息与忽略伪造resolved_notes。
+- 27对拒绝：Sugar Plum第5段bass/keys的24对无尾新起音；Rain Night Walk第5段keys-answer作尾的3对也无尾新起音。
+- 首轮18426 passed/4 failed保留。独立设计统计原1956只检查“合成与单卡不同”，遗漏Rain Night Walk尾窗B48而keys-answer最后起音47的三对。设计审查确认后修正测试oracle为1953；没有放松生产拒绝。
+- 合成跨界长音测试验证主句精确截断、尾句不补发跨入音、段末释放；直接渲染PCM后，主句边界后、尾句边界前/段末后均为零样本。
+- 660组规则2 full乐句的音符与旧原谱完全相同；旧旋律与连音不受任何新标记影响；历史cache key精确字面值通过。
+- 真正的warm-cache回归：先渲染完整主卡，再改为主尾；offline mix、preview worker、五段replay拼接均与独立构造的解析stem混音逐字节一致。测试可以抓到完整主卡污染裁短主句缓存的错误。
+- audio/pcm_renderer.gd完全未修改，SHA256仍为75E14DC4DFF0BAE1884EB612F9CCD0D3842E066FF2470607C627195B37C98F9C。
+
+供用户试听的干声A/B
+文件：phrase-v6-A-canon-section2.wav、phrase-v6-B-canon-section2.wav。
+均为22050Hz/16bit/mono、11.428571秒，相同主旋律、贝斯、合成器和固定混音增益，没有响度归一化差异，也未加循环延迟/混响。
+A：卡农第2段，主旋律+低音地基+雨棚过门整段。
+B：相同主旋律/低音，鼓组由雨棚过门主句接雨滴稳拍尾句。
+末完整小节边界是frame189000，即8.571428571秒。此前两份PCM逐字节相同；首次不同是frame189002，即8.571519274秒。变化确实位于尾小节。
+试听文件仅提供可听证据，不声称真人已能辨认、喜欢或认为更好听。FX延迟/混响可在原音符窗口外产生效果尾音，因此“此前字节相同”只针对这份明确干声对照。
+
+证据
+- phrase-resolver-v6-tests-first.json/.log：真实首轮失败基线。
+- phrase-resolver-v6-tests-final.json/.log：最终18434/0、PCM指纹与A/B边界。
+- tests/test_phrase_resolver.gd：可重跑的实际解析/合成/缓存验证。
+- trio-synergy-v6-review.txt、trio-synergy-v6.json：转向主尾之前的独立三器协同和固定配方风险研究；不把静态可达当成乐趣或真实手牌可执行性。
+- 旧rules1完整12971/0回归由核心审查代理运行另存 rules-v2-frozen-r1-regression.json，未覆盖0.5证据。真实输入/最终PCK/GUI由主任务另验。
+
+冻结生产SHA256
+- core/phrase_resolver.gd: AB5581C5EB3B714DBAB198008E57F73CC821BFB52B2123E790CC29346D98CC39
+- core/music_score.gd: 950B57609E931E8E77316AA43F9B753000C77FBF36F91E9D22319C4BF105F7A9
+- audio/studio_audio.gd: 9850091468D6559D199EF8695FA93D806FA5B15E98101ACC2AE6BA14E2E865CA

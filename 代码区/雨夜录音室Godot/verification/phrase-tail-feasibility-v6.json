@@ -1,0 +1,871 @@
+{
+  "scope": "Raw-score hypothetical hand enumeration. Same 0.5 curve numbers, but voice count merges same-instrument body/tail. Not real draw/economy API, audio render, or listening proof.",
+  "source_sha256": {
+    "blue-danube.json": "b5ba4f86d1ab06d2c0f212a49da38bb082e9e279d99e701d21af6f162b50b988",
+    "canon-in-d.json": "22b07cdb5a98348eddddb34b5f12d01cb979ce39afc0e444b6d454a7de7544db",
+    "clair-de-lune.json": "6037431d6a250c521a6b64a8fdc898f2a011fdae9e4f3e451fa23837a6c42f3f",
+    "fur-elise.json": "51e32dd510524e1d2145ac1c4e7f973af056abdc69479f2c6cd974bb4ee7dcc6",
+    "nocturne-op9-2.json": "7d32b80cbf2aa0561573dfd43aaebabc66fe7dadaa6952ea276aa10b91546cb7",
+    "rain-night-walk.json": "512bf973dc0e1067ebcdb473d35a3b638c1f7446d22141acffc73e8330b5a16f",
+    "spring.json": "6bbfad67b0a02b32c0767558042516854ebf7d30797a6bbdaeff620e441a3d14",
+    "sugar-plum.json": "1063d9491ffce25c407a61e2586a935e1eb8dd2ee376a3066a25d99f793bdf84",
+    "the-entertainer.json": "f0814452362f4b6ab40398dc5a6358330564ac01f24f87576d00b5988091819b",
+    "the-swan.json": "fa8e251a1c9675d392dc32db7fe7a66b2806373806179122a42c5dd04ae9b31e",
+    "turkish-march.json": "8be7e188d37340cb9b94de4a211f85e58c17b4b792bcc0be18a0e0c26263d35e"
+  },
+  "splice_policy": "Last actual non-pickup bar. Primary notes clipped at boundary; tail notes retain their original section positions; no new pitch or onset; maximum two cards per instrument.",
+  "aggregate": {
+    "ordered_pairs": 1980,
+    "legal_pairs": 1953,
+    "different_from_body": 1956,
+    "not_any_existing_preset": 1956,
+    "rejected_pairs": 27,
+    "duplicates_existing_preset": 24
+  },
+  "by_role": {
+    "drums_different": 660,
+    "drums_new": 660,
+    "bass_different": 648,
+    "bass_new": 648,
+    "keys_different": 648,
+    "keys_new": 648
+  },
+  "hypothetical_initial_5_card_hands": {
+    "space_hands": 3080,
+    "space_q2_pass": 2312,
+    "space_q3_pass": 2332,
+    "groove_hands": 3080,
+    "groove_q2_pass": 2519,
+    "groove_q3_pass": 2741,
+    "sustain_hands": 3080,
+    "sustain_q2_pass": 1942,
+    "sustain_q3_pass": 1974,
+    "groove_capacity_gain": 222,
+    "groove_bass_gain": 126,
+    "groove_drums_gain": 96,
+    "sustain_capacity_gain": 32,
+    "sustain_drums_gain": 24,
+    "space_capacity_gain": 20,
+    "space_drums_gain": 20,
+    "sustain_bass_gain": 8
+  },
+  "capacity_gain_by_part": {
+    "1_groove": 75,
+    "3_groove": 66,
+    "5_groove": 57,
+    "2_sustain": 16,
+    "2_space": 10,
+    "4_sustain": 16,
+    "4_space": 10,
+    "2_groove": 12,
+    "4_groove": 12
+  },
+  "songs": [
+    {
+      "song": "blue-danube",
+      "counts": {
+        "drums_distinct_compounds": 60,
+        "bass_distinct_compounds": 60,
+        "keys_distinct_compounds": 60,
+        "groove_capacity_gain": 27
+      }
+    },
+    {
+      "song": "canon-in-d",
+      "counts": {
+        "drums_distinct_compounds": 60,
+        "bass_distinct_compounds": 60,
+        "keys_distinct_compounds": 60,
+        "groove_capacity_gain": 9,
+        "sustain_capacity_gain": 18,
+        "space_capacity_gain": 6
+      }
+    },
+    {
+      "song": "clair-de-lune",
+      "counts": {
+        "drums_distinct_compounds": 60,
+        "bass_distinct_compounds": 60,
+        "keys_distinct_compounds": 60,
+        "groove_capacity_gain": 45,
+        "sustain_capacity_gain": 2
+      }
+    },
+    {
+      "song": "fur-elise",
+      "counts": {
+        "drums_distinct_compounds": 60,
+        "bass_distinct_compounds": 60,
+        "keys_distinct_compounds": 60,
+        "groove_capacity_gain": 27
+      }
+    },
+    {
+      "song": "nocturne-op9-2",
+      "counts": {
+        "drums_distinct_compounds": 60,
+        "bass_distinct_compounds": 60,
+        "keys_distinct_compounds": 60,
+        "groove_capacity_gain": 19
+      }
+    },
+    {
+      "song": "rain-night-walk",
+      "counts": {
+        "drums_distinct_compounds": 60,
+        "bass_distinct_compounds": 60,
+        "keys_distinct_compounds": 60,
+        "groove_capacity_gain": 3,
+        "space_capacity_gain": 12,
+        "sustain_capacity_gain": 10
+      }
+    },
+    {
+      "song": "spring",
+      "counts": {
+        "drums_distinct_compounds": 60,
+        "bass_distinct_compounds": 60,
+        "keys_distinct_compounds": 60,
+        "groove_capacity_gain": 10
+      }
+    },
+    {
+      "song": "sugar-plum",
+      "counts": {
+        "drums_distinct_compounds": 60,
+        "bass_distinct_compounds": 52,
+        "keys_distinct_compounds": 52,
+        "groove_capacity_gain": 20
+      }
+    },
+    {
+      "song": "the-entertainer",
+      "counts": {
+        "drums_distinct_compounds": 60,
+        "bass_distinct_compounds": 60,
+        "keys_distinct_compounds": 60,
+        "groove_capacity_gain": 29
+      }
+    },
+    {
+      "song": "the-swan",
+      "counts": {
+        "drums_distinct_compounds": 60,
+        "bass_distinct_compounds": 60,
+        "keys_distinct_compounds": 60,
+        "groove_capacity_gain": 7,
+        "space_capacity_gain": 2,
+        "sustain_capacity_gain": 2
+      }
+    },
+    {
+      "song": "turkish-march",
+      "counts": {
+        "drums_distinct_compounds": 60,
+        "bass_distinct_compounds": 60,
+        "keys_distinct_compounds": 60,
+        "groove_capacity_gain": 26
+      }
+    }
+  ],
+  "capacity_witnesses": [
+    {
+      "song": "blue-danube",
+      "part": 1,
+      "commission": "groove",
+      "hand": [
+        [
+          "bass",
+          0
+        ],
+        [
+          "bass",
+          1
+        ],
+        [
+          "drums",
+          0
+        ],
+        [
+          "drums",
+          1
+        ],
+        [
+          "drums",
+          2
+        ]
+      ],
+      "layout": {
+        "bass": [
+          1,
+          0
+        ],
+        "drums": [
+          2
+        ]
+      },
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 1,
+        "density": 2.4615384615384617,
+        "offpulse": 0.4375,
+        "coverage": 0.8538461538461538,
+        "sustain": 0.24324324324324326
+      }
+    },
+    {
+      "song": "canon-in-d",
+      "part": 1,
+      "commission": "groove",
+      "hand": [
+        [
+          "bass",
+          0
+        ],
+        [
+          "bass",
+          2
+        ],
+        [
+          "drums",
+          0
+        ],
+        [
+          "drums",
+          1
+        ],
+        [
+          "drums",
+          3
+        ]
+      ],
+      "layout": {
+        "drums": [
+          3,
+          0
+        ],
+        "bass": [
+          2
+        ]
+      },
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 1,
+        "density": 2.4375,
+        "offpulse": 0.7435897435897436,
+        "coverage": 0.5398437500000002,
+        "sustain": 0.0
+      }
+    },
+    {
+      "song": "canon-in-d",
+      "part": 2,
+      "commission": "sustain",
+      "hand": [
+        [
+          "bass",
+          0
+        ],
+        [
+          "bass",
+          1
+        ],
+        [
+          "drums",
+          0
+        ],
+        [
+          "drums",
+          1
+        ],
+        [
+          "drums",
+          3
+        ]
+      ],
+      "layout": {
+        "drums": [
+          3,
+          0
+        ],
+        "bass": [
+          0
+        ]
+      },
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 1,
+        "density": 2.4375,
+        "offpulse": 0.3333333333333333,
+        "coverage": 0.9250000000000003,
+        "sustain": 1.0
+      }
+    },
+    {
+      "song": "canon-in-d",
+      "part": 2,
+      "commission": "space",
+      "hand": [
+        [
+          "bass",
+          0
+        ],
+        [
+          "bass",
+          3
+        ],
+        [
+          "drums",
+          0
+        ],
+        [
+          "drums",
+          1
+        ],
+        [
+          "drums",
+          3
+        ]
+      ],
+      "layout": {
+        "drums": [
+          3,
+          0
+        ],
+        "bass": [
+          3
+        ]
+      },
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 1,
+        "density": 2.1875,
+        "offpulse": 0.4857142857142857,
+        "coverage": 0.6859375000000002,
+        "sustain": 0.4225352112676057
+      }
+    },
+    {
+      "song": "clair-de-lune",
+      "part": 1,
+      "commission": "groove",
+      "hand": [
+        [
+          "bass",
+          0
+        ],
+        [
+          "bass",
+          1
+        ],
+        [
+          "drums",
+          0
+        ],
+        [
+          "drums",
+          1
+        ],
+        [
+          "drums",
+          2
+        ]
+      ],
+      "layout": {
+        "bass": [
+          0,
+          1
+        ],
+        "drums": [
+          2
+        ]
+      },
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 1,
+        "density": 2.1666666666666665,
+        "offpulse": 0.38461538461538464,
+        "coverage": 0.8700000000000001,
+        "sustain": 0.5172413793103449
+      }
+    },
+    {
+      "song": "clair-de-lune",
+      "part": 2,
+      "commission": "sustain",
+      "hand": [
+        [
+          "bass",
+          0
+        ],
+        [
+          "bass",
+          1
+        ],
+        [
+          "bass",
+          2
+        ],
+        [
+          "drums",
+          1
+        ],
+        [
+          "drums",
+          3
+        ]
+      ],
+      "layout": {
+        "drums": [
+          3,
+          1
+        ],
+        "bass": [
+          0
+        ]
+      },
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 1,
+        "density": 2.3333333333333335,
+        "offpulse": 0.21428571428571427,
+        "coverage": 0.8999999999999998,
+        "sustain": 1.0
+      }
+    },
+    {
+      "song": "fur-elise",
+      "part": 1,
+      "commission": "groove",
+      "hand": [
+        [
+          "bass",
+          0
+        ],
+        [
+          "bass",
+          1
+        ],
+        [
+          "drums",
+          0
+        ],
+        [
+          "drums",
+          1
+        ],
+        [
+          "drums",
+          2
+        ]
+      ],
+      "layout": {
+        "bass": [
+          1,
+          0
+        ],
+        "drums": [
+          2
+        ]
+      },
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 1,
+        "density": 2.4615384615384617,
+        "offpulse": 0.4375,
+        "coverage": 0.8784615384615384,
+        "sustain": 0.24324324324324326
+      }
+    },
+    {
+      "song": "nocturne-op9-2",
+      "part": 1,
+      "commission": "groove",
+      "hand": [
+        [
+          "bass",
+          0
+        ],
+        [
+          "drums",
+          0
+        ],
+        [
+          "drums",
+          1
+        ],
+        [
+          "drums",
+          2
+        ],
+        [
+          "drums",
+          3
+        ]
+      ],
+      "layout": {
+        "drums": [
+          1,
+          2
+        ],
+        "bass": [
+          0
+        ]
+      },
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 1,
+        "density": 2.28,
+        "offpulse": 0.42105263157894735,
+        "coverage": 0.8999999999999999,
+        "sustain": 0.9600000000000001
+      }
+    },
+    {
+      "song": "rain-night-walk",
+      "part": 1,
+      "commission": "groove",
+      "hand": [
+        [
+          "bass",
+          1
+        ],
+        [
+          "bass",
+          2
+        ],
+        [
+          "drums",
+          0
+        ],
+        [
+          "drums",
+          1
+        ],
+        [
+          "drums",
+          3
+        ]
+      ],
+      "layout": {
+        "drums": [
+          3,
+          0
+        ],
+        "bass": [
+          2
+        ]
+      },
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 1,
+        "density": 2.4375,
+        "offpulse": 0.7435897435897436,
+        "coverage": 0.5398437500000002,
+        "sustain": 0.0
+      }
+    },
+    {
+      "song": "rain-night-walk",
+      "part": 2,
+      "commission": "space",
+      "hand": [
+        [
+          "bass",
+          0
+        ],
+        [
+          "bass",
+          3
+        ],
+        [
+          "drums",
+          0
+        ],
+        [
+          "drums",
+          1
+        ],
+        [
+          "drums",
+          3
+        ]
+      ],
+      "layout": {
+        "drums": [
+          3,
+          0
+        ],
+        "bass": [
+          3
+        ]
+      },
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 1,
+        "density": 2.1875,
+        "offpulse": 0.4857142857142857,
+        "coverage": 0.6859375000000002,
+        "sustain": 0.4225352112676057
+      }
+    },
+    {
+      "song": "rain-night-walk",
+      "part": 2,
+      "commission": "sustain",
+      "hand": [
+        [
+          "bass",
+          1
+        ],
+        [
+          "bass",
+          2
+        ],
+        [
+          "drums",
+          0
+        ],
+        [
+          "drums",
+          1
+        ],
+        [
+          "drums",
+          3
+        ]
+      ],
+      "layout": {
+        "drums": [
+          3,
+          0
+        ],
+        "bass": [
+          1
+        ]
+      },
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 1,
+        "density": 2.4375,
+        "offpulse": 0.3333333333333333,
+        "coverage": 0.8343749999999998,
+        "sustain": 1.0
+      }
+    },
+    {
+      "song": "spring",
+      "part": 2,
+      "commission": "groove",
+      "hand": [
+        [
+          "bass",
+          0
+        ],
+        [
+          "drums",
+          0
+        ],
+        [
+          "drums",
+          1
+        ],
+        [
+          "drums",
+          2
+        ],
+        [
+          "drums",
+          3
+        ]
+      ],
+      "layout": {
+        "drums": [
+          1,
+          3
+        ],
+        "bass": [
+          0
+        ]
+      },
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 1,
+        "density": 2.875,
+        "offpulse": 0.43478260869565216,
+        "coverage": 0.9000000000000002,
+        "sustain": 1.0
+      }
+    }
+  ],
+  "duplicate_examples": [
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "bass",
+      "body": 0,
+      "tail": 1
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "bass",
+      "body": 0,
+      "tail": 2
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "bass",
+      "body": 0,
+      "tail": 3
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "bass",
+      "body": 1,
+      "tail": 0
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "bass",
+      "body": 1,
+      "tail": 2
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "bass",
+      "body": 1,
+      "tail": 3
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "bass",
+      "body": 2,
+      "tail": 0
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "bass",
+      "body": 2,
+      "tail": 1
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "bass",
+      "body": 2,
+      "tail": 3
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "bass",
+      "body": 3,
+      "tail": 0
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "bass",
+      "body": 3,
+      "tail": 1
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "bass",
+      "body": 3,
+      "tail": 2
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "keys",
+      "body": 0,
+      "tail": 1
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "keys",
+      "body": 0,
+      "tail": 2
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "keys",
+      "body": 0,
+      "tail": 3
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "keys",
+      "body": 1,
+      "tail": 0
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "keys",
+      "body": 1,
+      "tail": 2
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "keys",
+      "body": 1,
+      "tail": 3
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "keys",
+      "body": 2,
+      "tail": 0
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "keys",
+      "body": 2,
+      "tail": 1
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "keys",
+      "body": 2,
+      "tail": 3
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "keys",
+      "body": 3,
+      "tail": 0
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "keys",
+      "body": 3,
+      "tail": 1
+    },
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "role": "keys",
+      "body": 3,
+      "tail": 2
+    }
+  ]
+}

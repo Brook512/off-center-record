@@ -1,0 +1,100 @@
+[
+  {
+    "asset_id": "reuse.font.rainy-ui-sans.woff2",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\fonts\\rainy-ui-sans.woff2",
+    "path": "fonts/rainy-ui-sans.woff2",
+    "sha256": "243c011732e8734e678963677fe5db4b4ec87d55d9638f2102a938949e81ec77",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.font.rainy-paper-title-500.woff2",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\fonts\\rainy-paper-title-500.woff2",
+    "path": "fonts/rainy-paper-title-500.woff2",
+    "sha256": "0163044c81580a1cb4e686563713934223951287ef882dcf38fba1f64bcfe386",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.font.rainy-meter-600.woff2",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\fonts\\rainy-meter-600.woff2",
+    "path": "fonts/rainy-meter-600.woff2",
+    "sha256": "ede540e3b55258ff170db48385d0d0bb8415a04799d173ce56ed80603c6e7908",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.cover.rain-night-walk",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\paper\\card-back.png",
+    "path": "covers/rain-night-walk.png",
+    "sha256": "cfd5c27dacdac4ae58dc6bb91fe83adb378f576aafd6bea21c196c8a146da7a5",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.cover.canon-in-d",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\paper\\canon-cover.png",
+    "path": "covers/canon-in-d.png",
+    "sha256": "e17729e19e9f54469a1eb05023cdfde29f7ffb8652e7ada049ed7cc7054c7139",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.cover.fur-elise",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\albums\\fur-elise\\cover.png",
+    "path": "covers/fur-elise.png",
+    "sha256": "e2732079714ef1e402b51d283d4166792c02c4a3df57c3e83a0074995323b6da",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.cover.turkish-march",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\albums\\turkish-march\\cover.png",
+    "path": "covers/turkish-march.png",
+    "sha256": "d13280afe71e5e41390f14509d7f0ae4e5af1a581eb7ec9a8c03c0d4933ac673",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.cover.sugar-plum",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\albums\\sugar-plum\\cover.png",
+    "path": "covers/sugar-plum.png",
+    "sha256": "baa6d2c49edbbdb6b1adeb32e79d5b34819de24baae6ad39e4c4cdc2addc2b9a",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.cover.nocturne-op9-2",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\albums\\nocturne-op9-2\\cover.png",
+    "path": "covers/nocturne-op9-2.png",
+    "sha256": "6a3481fe6bfecacbc07d4d8b17b9e492928bf7624ad06ca8e4dd7686b341e9be",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.cover.clair-de-lune",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\albums\\clair-de-lune\\cover.png",
+    "path": "covers/clair-de-lune.png",
+    "sha256": "29b0e72f017db0c37451e4ec294887f6fbb607af40d725ccd75d6097d0ac54d8",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.cover.spring",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\albums\\spring\\cover.png",
+    "path": "covers/spring.png",
+    "sha256": "743057b67ad86a051e80658c488d5b3a1abef930202be61a884853e29b4832c7",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.cover.the-swan",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\albums\\the-swan\\cover.png",
+    "path": "covers/the-swan.png",
+    "sha256": "3877f03d90ef190e48530a128bada773ebedcff762ac63f88af704f1c2ddb66d",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.cover.blue-danube",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\albums\\blue-danube\\cover.png",
+    "path": "covers/blue-danube.png",
+    "sha256": "ae418e565ff028077ac0de7c033669de89044d94f9b512d4b935bbdf1fb76650",
+    "status": "reused_existing_project_asset"
+  },
+  {
+    "asset_id": "reuse.cover.the-entertainer",
+    "source": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\assets\\albums\\the-entertainer\\cover.png",
+    "path": "covers/the-entertainer.png",
+    "sha256": "7be3dcd73575c89893279560e37a6eb7a1c680a9fa9afad4c966ecdc12ebe878",
+    "status": "reused_existing_project_asset"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "fonts": [
+    {
+      "id": "paper-title",
+      "upstreamFamily": "LXGW WenKai",
+      "webFamily": "Rainy Paper Title",
+      "weight": 500,
+      "sourceFile": "LXGWWenKai-Medium.ttf",
+      "outputFile": "rainy-paper-title-500.woff2",
+      "sourceUrl": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf",
+      "sourceCommit": "4becfb4d5cf0c92cfdb60a6e9b504bda43315325",
+      "release": "v1.530",
+      "expectedSha256": "f4b8a34d1f838fe411540cb7c97b1c384ac9738a876c4104500bc42508b2312a",
+      "licenseFile": "OFL-LXGW-WenKai.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/lxgw/LxgwWenKai/4becfb4d5cf0c92cfdb60a6e9b504bda43315325/OFL.txt"
+    },
+    {
+      "id": "ui-sans",
+      "upstreamFamily": "Noto Sans SC",
+      "webFamily": "Rainy UI Sans",
+      "weight": [400, 700],
+      "sourceFile": "NotoSansSC-wght.ttf",
+      "outputFile": "rainy-ui-sans.woff2",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/a3ce071dcb9e6fee84b92523b8064a9eee8742ad/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+      "sourceCommit": "a3ce071dcb9e6fee84b92523b8064a9eee8742ad",
+      "licenseFile": "OFL-Noto-Sans-SC.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/a3ce071dcb9e6fee84b92523b8064a9eee8742ad/ofl/notosanssc/OFL.txt"
+    },
+    {
+      "id": "meter",
+      "upstreamFamily": "Barlow Semi Condensed",
+      "webFamily": "Rainy Meter",
+      "weight": 600,
+      "sourceFile": "BarlowSemiCondensed-SemiBold.ttf",
+      "outputFile": "rainy-meter-600.woff2",
+      "sourceUrl": "https://raw.githubusercontent.com/google/fonts/a3ce071dcb9e6fee84b92523b8064a9eee8742ad/ofl/barlowsemicondensed/BarlowSemiCondensed-SemiBold.ttf",
+      "sourceCommit": "a3ce071dcb9e6fee84b92523b8064a9eee8742ad",
+      "licenseFile": "OFL-Barlow-Semi-Condensed.txt",
+      "licenseUrl": "https://raw.githubusercontent.com/google/fonts/a3ce071dcb9e6fee84b92523b8064a9eee8742ad/ofl/barlowsemicondensed/OFL.txt"
+    }
+  ]
+}

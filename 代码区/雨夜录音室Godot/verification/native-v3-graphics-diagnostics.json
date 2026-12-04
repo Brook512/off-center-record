@@ -1,0 +1,29 @@
+{
+  "source_or_pack": "exported",
+  "capture_method": "actual_exported_window_via_windows_graphics_capture",
+  "executable_path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+  "executable_sha256": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+  "engine": "4.7.2.stable.mono.official.ed1daf0bf",
+  "gpu": "AMD Radeon RX 6650 XT",
+  "renderer": "OpenGL 3.3 Compatibility",
+  "display_server": "Windows",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "audio_shutdown_ok": true,
+  "audio_shutdown_wait_ms": 14,
+  "audio_counters_observed": false,
+  "skips": null,
+  "log": "native-v3-actual-window.log",
+  "qa_process_id": 15412,
+  "observed": [
+    "Main menu and record selection",
+    "Normal new game: two empty accompaniment tracks, locked keyboard",
+    "Bass and drums selected through actual pointer input",
+    "Pending dashed notes and bar countdown",
+    "Applied solid notes and guide stage 3",
+    "Normal window close: pending=0, no timeout"
+  ],
+  "limitation": "Screenshots and window interaction verify rendering and visible states; no frame-time, underrun-count or human listening certification. --script is disabled in this release export; external capture helper was not used for these images."
+}

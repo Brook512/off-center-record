@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "createdDate": "2026-12-02",
+  "assetId": "icon-settings",
+  "file": "icon-settings.png",
+  "source": "builtin image_gen",
+  "sourcePath": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-fd625afc-2137-46a5-bec1-c67b11d9b191.png",
+  "promptFile": "icon-settings.prompt.txt",
+  "reference": "D:\\casual\\off-center-record\\美术参考\\主菜单五风格-2026-12-02\\03-pixel-record-shop.png",
+  "path": "D:\\casual\\.site-artifacts\\record-shop-v1\\icon-settings.png",
+  "width": 1254,
+  "height": 1254,
+  "alphaThreshold": 8,
+  "transparentPixels": 522942,
+  "dominantAlpha": [
+    {
+      "alpha": 254,
+      "pixels": 972967
+    },
+    {
+      "alpha": 0,
+      "pixels": 522942
+    },
+    {
+      "alpha": 253,
+      "pixels": 54105
+    },
+    {
+      "alpha": 255,
+      "pixels": 3486
+    },
+    {
+      "alpha": 252,
+      "pixels": 2047
+    }
+  ],
+  "pixelFormat": "Format32bppArgb",
+  "bytes": 995607,
+  "transparentBackground": true,
+  "generationCount": 1,
+  "editedAfterGeneration": false,
+  "interpolated": false,
+  "subject": "One large eight-tooth cream-gold gear on a deep purple square pixel button",
+  "contentBounds": {
+    "method": "Exact alpha >8 scan; x,y,width,height",
+    "pixels": {
+      "x": 101,
+      "y": 118,
+      "width": 1054,
+      "height": 1017
+    },
+    "normalized": {
+      "x": 0.08054226475279107,
+      "y": 0.09409888357256778,
+      "width": 0.8405103668261563,
+      "height": 0.8110047846889952
+    }
+  },
+  "qualityReview": {
+    "visuallyInspected": true,
+    "noTextOrNumbers": true,
+    "frontFacing": true,
+    "transparentExteriorVerified": true,
+    "clearSteppedPixelEdges": true
+  },
+  "integrationNotes": [
+    "Keep external alpha; apparent black outside the button in some viewers is transparency.",
+    "Original source preserved without compositing, resizing or alpha normalization.",
+    "The two independently generated button silhouettes differ slightly in canvas occupancy. Use contentBounds for optional display normalization to match other menu icons.",
+    "Only generated art files, prompts and metadata were written; no checkout or source code changes."
+  ]
+}

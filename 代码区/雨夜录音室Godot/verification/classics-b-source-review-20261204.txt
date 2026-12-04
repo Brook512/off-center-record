@@ -1,0 +1,114 @@
+Classic music group B — source and adaptation review — 2026-12-04
+
+This is an offline source/data review. It does not assert packaged-build behavior,
+listening quality, or worldwide commercial clearance. No external performances
+were downloaded or used. The ten-song release remains subject to final music and
+target-territory review.
+
+DELIVERED MUSIC
+nocturne-op9-2: 66 quarter BPM, 12/8, pulse 6 sixteenth steps, 55 seconds.
+  Source eighth=132 is correctly converted to quarter=66. Eighth pickup plus
+  first 10 complete source bars; complete upper piano MIDI track, 95 notes.
+spring: 115 quarter BPM, 4/4, 41.7391304 seconds.
+  First-movement solo violin track 1, source bars 1-20, 138 notes.
+blue-danube: 150 quarter BPM, 3/4, 24.4 seconds.
+  Quarter pickup plus 20 complete bars. C-major simplified main-theme edition
+  by Nikos Kouremenos, not Strauss's original D-major orchestral score. All 66
+  upper-staff notes retained, including 20 chord onsets.
+the-swan: 70 quarter BPM, 6/4, 51.4285714 seconds.
+  Paul De Bra accordion quintet source, complete Acc.1 voice in source bars 2-11,
+  48 notes after merging ties. Stored concert pitches retained; display
+  transposeChromatic=-12 is not applied a second time. Tempo 70 lies within the
+  source 65-75 marking. Only the silent introductory melody bar is omitted.
+sugar-plum: 80 quarter BPM, 2/4, 30 seconds.
+  Manual transcription from historical orchestral score, source bars 5-24,
+  printed pages 48-51. All 165 right-hand celesta notes retained, including
+  69 chord onsets. No numeric tempo occurs at the source marking Andante non
+  troppo; 80 is an explicit game arrangement choice. Printed piano-option
+  register is used without an additional celesta octave. Bars 23-24 are right-
+  hand rests, not missing JSON. Accompaniment pitch pools are explicitly taken
+  from this selected right-hand staff, not asserted to be the orchestral bass.
+
+Every song has five consecutive sections and three instruments with four
+different selectable patterns. The actual melody is not replaced by a generic
+four-chord theme. Accompaniment textures use the shared meter-aware helper and
+source pitch pools; they remain game arrangements, not full orchestral editions.
+The same source phrase can repeat where the original repeats it.
+
+SOURCE AND LICENSING
+Nocturne — Mutopia 1590, engraving by Renato Biolcati Rinaldi, Copyright 2014,
+  CC BY-SA 3.0. https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590
+Spring — Mutopia 301, typesetter explicitly credited as Anonymous, Copyright
+  2010, CC BY-SA 3.0. https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=301
+  Do not invent a typesetter name from an email address or reveal the source
+  comment as the public attribution; preserve the supplied Anonymous credit.
+Blue Danube — Mutopia 519, The Mutopia Project and Nikos Kouremenos, 2005-2014,
+  CC BY-SA 4.0. https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=519
+Swan — actual MuseScore source and PDF from the arranger's primary site:
+  https://www.de-bra.nl/arrangements.html#lecygne
+  https://www.de-bra.nl/arrangements/le-cygne.mscz
+  PDF/MSCX state Creative Commons Attribution. The author-uploaded quintet
+  engraving entry IMSLP 552431 / score 520162 specifies CC BY 4.0.
+  https://imslp.org/wiki/Special:ReverseLookup/552431
+  This is not the Packham NC-SA MIDI and not the duo file 552430.
+Sugar Plum — university library scan from an independent accessible source:
+  https://sibleydigitalscores.lib.rochester.edu/s/sibley-digital-scores/item/430472
+  https://hdl.handle.net/1802/18390
+  Historical D. Rahter reprint, plate 319. The library's catalog date 1880 is
+  inconsistent with this work's chronology and is not used as exact edition
+  dating. The source's NoC-US notice is US-specific, not worldwide clearance.
+  New manual transcription and arranged data are CC BY 4.0; the scan retains
+  its separate rights status. No CC license is falsely imposed on that scan.
+
+Official license references checked:
+  https://creativecommons.org/licenses/by-sa/3.0/
+  https://creativecommons.org/licenses/by-sa/4.0/
+  https://creativecommons.org/licenses/by/4.0/
+  https://rightsstatements.org/page/NoC-US/1.0/
+Attribution, license links, changes, corresponding ShareAlike data licenses,
+supplied notices and full legal texts are included. These licenses govern the
+relevant music sources and derived score data, not unrelated game code/art.
+
+DISTRIBUTION
+Copy each complete third_party/music/<song-id> directory to MusicCredits/<id>
+outside the PCK. Each includes CREDITS.txt, ATTRIBUTION.txt, full license text,
+SOURCE-NOTES.json, source files, adapted-score.json, adapted-example.mid,
+transcription-report.json and rights-manifest.json with SHA256 hashes.
+Runtime content/scores/<id>.json is byte-identical to adapted-score.json.
+The example MIDI is an editable realization of melody + pattern 0 per instrument;
+all twelve patterns are retained in JSON. No technical or contractual restriction
+should be added to the open music-data bundle. Final territory review remains.
+
+Research screenshots/HTML and blocked download responses are kept only under
+verification/classics-b-score-reading and verification/music/research, not in
+the distributable music directories. No NC material or performance recording is
+present in the delivered music source directories.
+
+REPRODUCE
+  py -3.11 tools/import_classics_b.py sugar-plum nocturne-op9-2 spring blue-danube the-swan
+  py -3.11 verification/validate_classics_b.py
+Evidence: verification/classics-b-offline-20261204.json (2089 checks, 0 failures).
+Checks include exact selected-voice note multisets, provenance against sources,
+continuous bar maps, distinct patterns, readable exported MIDI and all manifest
+hashes. This does not replace the separate source-reading and listening review.
+
+VISUAL REVIEW
+Original Sugar Plum PDF was rendered with PyMuPDF and read at high magnification.
+The independent music agent checked bar 22's accidental: retain G5/C#6/E6
+(79/85/88), not G#5. The single sharp symbol has two horizontal strokes; a second
+sharp must not be invented. Evidence image:
+verification/classics-b-score-reading/sugar-bar22-independent-detail.png.
+The independent music agent also checked source printed pages 48-51 and the
+high-resolution details: bar 10 D#5/F#5/C6 -> E5/G5/B5 is correct; all four
+sonorities in each of bars 17-19 agree with the source. Bars 21-22 alternate
+LH then RH sixteenths, so RH onsets are steps 1/3/5/7 and 1/3/5 respectively,
+with duration 1 step. Bar 22 ends with an eighth rest. Bars 23-24 are complete
+RH rests. No data correction was required after this second reading.
+The independent note-event comparison found all 165 runtime notes identical
+to the manual source transcription. Contiguous excerpt ranges are 5-8, 9-12,
+13-16, 17-20 and 21-24, totaling 160 steps. The last RH note ends at step 142;
+the remaining 18 steps are the source's bar-22 eighth rest and two full bars.
+Manual transcription SHA256:
+595b9e982873bb7ff4fe895620648141eee292d518f49c45f11c28f48e349580
+Final Sugar Plum runtime score SHA256:
+1063d9491ffce25c407a61e2586a935e1eb8dd2ee376a3066a25d99f793bdf84

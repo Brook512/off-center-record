@@ -1,0 +1,442 @@
+{
+  "schema": "rainy-night/independent-supplemental-visual-qa/v1",
+  "reviewer": "/root/dedicated_visual_qa/supplemental_ui_qa",
+  "reviewed_at": "2026-12-04T10:38:26.532867+08:00",
+  "verdict": "FAIL",
+  "scope": "18 latest exported-PCK supplemental screenshots only; independent direct visual inspection, with manifest and capture assertions as secondary evidence.",
+  "counts": {
+    "actual_images_viewed": 18,
+    "pass": 17,
+    "fail": 1,
+    "pending": 0
+  },
+  "package_sha256": "64f0218901998856f8b549dfdcfd1eef3051e6e1ccbc9475723217f14d631f87",
+  "source_runtime_sha256": "7f442bd1a6b477161e9d7f394515290d0dad6610d2aae06a29726fd513be962d",
+  "manifest_sha256": "a39f286baf32705a94e7ac6f2b7df40a1f13907c84ef8d859e82494396e5b861",
+  "all_png_hashes_match_manifest": true,
+  "all_png_native_1920x1080": true,
+  "references_actually_viewed": [
+    {
+      "path": "D:/casual/off-center-record/资源区/美术/Godot完整UI-v1-20261204/05-workshop-v2.png",
+      "sha256": "bb0831b3fa266fb32908f3b01908e1b9d7541d4cd0123dfdcb3c99d1cde4bb98",
+      "actual_view_image": true
+    },
+    {
+      "path": "D:/casual/off-center-record/资源区/美术/Godot完整UI-v1-20261204/07-system-ui-v2.png",
+      "sha256": "bf86f85b903a7d617dc9ed106e4e1cfe18c3c1746306c8015de6b442881af233",
+      "actual_view_image": true
+    },
+    {
+      "path": "D:/casual/off-center-record/资源区/美术/Godot完整UI-v1-20261204/09-card-exchange-detail-v2.png",
+      "sha256": "db70dc0776b194c176d187b30af0131fddace83bc63f74f19d20a92d36876dca",
+      "actual_view_image": true
+    }
+  ],
+  "spec_read": "文档区/UI美术升级-20261204/完整UI美术方案.txt",
+  "old_round02_images_viewed": [],
+  "captures": [
+    {
+      "id": "supp-01-pause",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-01-pause.png",
+      "actual_view_image": true,
+      "sha256": "f436baf3c08bacee05f8d8d379f87be710ff1e9548af57e63e9d68762d41f00a",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Physical pause tray; resume/settings/home are large separate icon actions, autosave footer is readable.",
+      "capture_state": "actual Escape pause menu",
+      "keyboard_focus_owner": ""
+    },
+    {
+      "id": "supp-02-draw-pile",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-02-draw-pile.png",
+      "actual_view_image": true,
+      "sha256": "211d8058cd985aa6a777b5fd5519177e059cbdef8676a8b5f14cf8bec6b8ba46",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Three actual cards in draw tray; full titles and distinct note patterns; clear return and read-only label.",
+      "capture_state": "actual draw-pile contents; read only",
+      "keyboard_focus_owner": "/root/Studio/@Control@793/DeckPileButton"
+    },
+    {
+      "id": "supp-03-empty-discard",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-03-empty-discard.png",
+      "actual_view_image": true,
+      "sha256": "e93043d4c82b02dd1c0771e488e17c29ee5671db3e70c3922f944cfce7e20dc5",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Zero-card discard tray is visibly empty; no misleading thick pile or selectable fake cards.",
+      "capture_state": "actual empty discard contents",
+      "keyboard_focus_owner": "/root/Studio/@Control@793/DiscardPileButton"
+    },
+    {
+      "id": "supp-04-commission-details",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-04-commission-details.png",
+      "actual_view_image": true,
+      "sha256": "eb05882f0e75f8a9beb2b04b2dae5b88702d6c2827f48efb9e895b50d3b4190f",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "All three commission criteria retain exact values and targets; illustrated notes separate the conditions and unmet state.",
+      "capture_state": "actual exact criterion values and targets",
+      "keyboard_focus_owner": "/root/Studio/@Control@1101/CommissionDetailsButton"
+    },
+    {
+      "id": "supp-05-device-owned",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-05-device-owned.png",
+      "actual_view_image": true,
+      "sha256": "6a81b66b892d043e60d01f77728fe33041680aa6c38f2b60e653fb114626a323",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Owned drum device is enlarged; four related phrase titles and actual differing patterns are legible.",
+      "capture_state": "actual owned device information",
+      "keyboard_focus_owner": "/root/Studio/@Control@1395/DeviceInfo_drums"
+    },
+    {
+      "id": "supp-06-device-locked",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-06-device-locked.png",
+      "actual_view_image": true,
+      "sha256": "2cdd762fe9b1c2fba8cff04d4716fbb23db2de1c8296f13e5365975fdbad8a33",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Locked keyboard uses a large lock and acquisition explanation; four phrase locks do not obscure titles.",
+      "capture_state": "actual locked device information",
+      "keyboard_focus_owner": "/root/Studio/@Control@1395/DeviceInfo_keys"
+    },
+    {
+      "id": "supp-07-keyboard-focus",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-07-keyboard-focus.png",
+      "actual_view_image": true,
+      "sha256": "c6f9b74ed6c33a8f28124747b322988c7bd455bd7be853fd1ad17b4299681e35",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Real Tab focus visibly surrounds settings with a pale shape; metadata identifies StudioSettingsButton, not hover.",
+      "capture_state": "real Tab focus transition; no hover",
+      "keyboard_focus_owner": "/root/Studio/@Control@1740/StudioSettingsButton"
+    },
+    {
+      "id": "supp-08-used-discard",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-08-used-discard.png",
+      "actual_view_image": true,
+      "sha256": "f0f2c720a37b5832147403cd6e76a39ee9402942a2061d73ebb3e35cebdec006",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Three actual discarded bass cards are readable and clearly read only.",
+      "capture_state": "actual nonempty discard contents",
+      "keyboard_focus_owner": "/root/Studio/@Control@2432/DiscardPileButton"
+    },
+    {
+      "id": "supp-09-device-unlocked",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-09-device-unlocked.png",
+      "actual_view_image": true,
+      "sha256": "c216e2135e504719d5132fc9f63334ada778c90202a76aa6b7280e1d13f8e8fe",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Unlocked keyboard differs clearly from locked state; all four real keyboard phrases are shown without locks.",
+      "capture_state": "actual unlocked keyboard information",
+      "keyboard_focus_owner": "/root/Studio/@Control@2687/DeviceInfo_keys"
+    },
+    {
+      "id": "supp-10-manual",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-10-manual.png",
+      "actual_view_image": true,
+      "sha256": "4c8712d83ddf7a70d996c05488a60e54acb3731c380066a14dd820f163e335c4",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Three concise pictorial learning steps explain listening, arranging and recording; equipment/track rule retained.",
+      "capture_state": "actual manual from storefront",
+      "keyboard_focus_owner": "/root/MainMenu/StoreEntrance/GuideButton"
+    },
+    {
+      "id": "supp-11-credits",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-11-credits.png",
+      "actual_view_image": true,
+      "sha256": "3492c383008b54c9231f1f34a69a32465f8c0ad35dcced2f87f0e28633867660",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Credits preserve readable authorship/licensing content in scroll tray and two large bottom actions; legal text density is intentional.",
+      "capture_state": "actual credits reading page; links not activated",
+      "keyboard_focus_owner": "/root/MainMenu/StoreEntrance/CreditsButton"
+    },
+    {
+      "id": "supp-12-overwrite-free",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-12-overwrite-free.png",
+      "actual_view_image": true,
+      "sha256": "b7211623735eb0d1d55a6bc0057c1cacdfa1e6c56cc802037639a4323498db1e",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Free-mode overwrite clearly contrasts old/new covers, old progress and destructive consequence; distinct keep/start actions.",
+      "capture_state": "real existing-save overwrite confirmation; no destructive confirmation pressed",
+      "keyboard_focus_owner": "/root/MainMenu/SelectedRecord/NewGameButton"
+    },
+    {
+      "id": "supp-13-overwrite-session",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-13-overwrite-session.png",
+      "actual_view_image": true,
+      "sha256": "5ce5bea8fa29305876eadafe1a68d2e09c59e1695bcf9e67747904e7d7dbc6d7",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Commission overwrite retains the same clear old/new contrast and commission identity, with explicit preservation of collected works.",
+      "capture_state": "real session overwrite confirmation; no confirmation pressed",
+      "keyboard_focus_owner": ""
+    },
+    {
+      "id": "supp-14-free-mode",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-14-free-mode.png",
+      "actual_view_image": true,
+      "sha256": "65fd9b86c3885b366a9984f60b604b2a500d604f4ad93d4b83492a3a0d69e4d7",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Modern free mode shows 900 score target, five sections, two accompaniment slots and locked keyboard, with readable card names.",
+      "capture_state": "real modern non-commission mode with 900-point score target",
+      "keyboard_focus_owner": ""
+    },
+    {
+      "id": "supp-15-free-growth",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-15-free-growth.png",
+      "actual_view_image": true,
+      "sha256": "e3cdb718db2cccf5964f5704cf34a87e8e11c6a63f2c5466d8857dcf1c8b194a",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "FAIL",
+      "observations": "Free-mode growth is still two text-only buttons plus paragraphs. It lacks the corresponding equipment and expansion visual objects required by the shared growth design.",
+      "capture_state": "actual free-mode post-record offers",
+      "keyboard_focus_owner": ""
+    },
+    {
+      "id": "supp-16-legacy-four-replay",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-16-legacy-four-replay.png",
+      "actual_view_image": true,
+      "sha256": "f4cff6db0c286f047ec3e41b0bbb6e86377b2c721721388019ba4781b23c3a12",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Historical four-section replay preserves its explicit legacy adapter, 1600 score target, seven rows and read-only replay banner. It is not judged as the new five-section HUD.",
+      "capture_state": "actual four-section legacy work; score and history generated by legal fixture actions",
+      "keyboard_focus_owner": ""
+    },
+    {
+      "id": "supp-17-exchange-insufficient",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-17-exchange-insufficient.png",
+      "actual_view_image": true,
+      "sha256": "160a26419ebf8db4a67d5ee02807d6e1e614a48524b91e630939a63029575200",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Insufficient budget shows 2, cost 3, remaining -1, locked candidates and disabled confirm with reason. Shared title strips and post-exchange heading are unobstructed.",
+      "capture_state": "actual insufficient budget; generated by capacity/keyboard purchases",
+      "keyboard_focus_owner": "/root/Studio/@Control@2687/OpenExchangeButton"
+    },
+    {
+      "id": "supp-18-exchange-specialized",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-supplemental/supp-18-exchange-specialized.png",
+      "actual_view_image": true,
+      "sha256": "d61f7dbc15873f15be0831380be399f3ec25f9219c81679ac8ff328c226efb52",
+      "sha256_matches_manifest": true,
+      "png_dimensions": [
+        1920,
+        1080
+      ],
+      "verdict": "PASS",
+      "observations": "Specialized exchange shows cost 0, remaining 8, one use, instrument lock, legal/illegal candidate separation and enabled confirm. Shared titles and clip spacing are fixed.",
+      "capture_state": "actual focused-instrument price is zero and uses remain one",
+      "keyboard_focus_owner": ""
+    }
+  ],
+  "issues": [
+    {
+      "id": "SUPP-ART-01",
+      "priority": "P2",
+      "status": "RESOLVED_IN_PACKAGE_ROUND04",
+      "page": "supp-15-free-growth",
+      "rect_xywh": [
+        540,
+        545,
+        825,
+        180
+      ],
+      "observed": "The free-mode growth panel contains only two large written action buttons (keyboard unlock / track expansion) and explanatory text. Neither choice has its equipment/expansion visual.",
+      "basis": "Full UI scheme sections 01/02/04 require one coherent material UI system and growth choices as physical equipment / expansion connectors. Free-mode score compatibility changes rules, not the shared artwork requirement.",
+      "required_fix": "Keep the legal free-mode options and prices unchanged. Present these options with the existing independent keyboard and expansion artwork, short paper labels and selected/focus state; use concise text for consequences.",
+      "retest": "Targeted actual-PCK capture of free-mode growth and the action/advance check, plus provenance of revised package. No need to regenerate unchanged reference art.",
+      "resolution_report": "package-round04-supplemental-delta-review.json"
+    }
+  ],
+  "nonblocking_notes": [
+    {
+      "pages": [
+        "supp-02-draw-pile",
+        "supp-03-empty-discard",
+        "supp-08-used-discard"
+      ],
+      "note": "Read-only footer crosses the lower tray seam slightly, but remains readable and does not overlap the return hit target."
+    },
+    {
+      "pages": [
+        "supp-16-legacy-four-replay"
+      ],
+      "note": "Legacy artwork remains visibly different; accepted here only as the explicit historical four-section compatibility adapter, not evidence that it matches the modern five-section design."
+    }
+  ],
+  "supporting_checks": {
+    "reported_checks": 162,
+    "reported_failures": 0,
+    "capture_log_read": true,
+    "highlights": [
+      "Actual Tab focus exists",
+      "Insufficient-budget confirm is disabled",
+      "Mouse down/hold do not submit; release submits once in exercised flows",
+      "Four-section work comes from legal fixture actions",
+      "Specialization fixture bought actual drum focus",
+      "Real-save protection checks completed"
+    ]
+  },
+  "limits": [
+    "Static screenshots cannot establish audio quality, motion timing or perceptual comfort.",
+    "Audio capture used Dummy/muted output; no listening claim.",
+    "Credits links were not activated; full legal accuracy was not separately audited.",
+    "This reviewer did not launch GUI, modify runtime code, or push Git.",
+    "Overall release/GitHub gate belongs to primary independent QA; this report does not approve unreviewed main pages, themes, or production readiness."
+  ],
+  "additional_main_pages": {
+    "reviewed_at": "2026-12-04T11:02:05.558877+08:00",
+    "package_sha256": "64f0218901998856f8b549dfdcfd1eef3051e6e1ccbc9475723217f14d631f87",
+    "verdict": "PASS",
+    "captures": [
+      {
+        "id": "state-record-hover",
+        "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-pages/state-record-hover.png",
+        "sha256": "6934c5154d5b60675c387b751f9aba2dedada9a2d237f44eb506b920d280c9d4",
+        "manifest_sha256": "6934c5154d5b60675c387b751f9aba2dedada9a2d237f44eb506b920d280c9d4",
+        "canvas": [
+          1920,
+          1080
+        ],
+        "actual_view_image": true,
+        "verdict": "PASS",
+        "observation": "The physical red record button brightens locally and shows a short action tooltip. No saved/recorded confirmation is shown.",
+        "run_state": {
+          "awaiting_growth": false,
+          "coins": 12,
+          "ended": false,
+          "q": 2,
+          "score": 0,
+          "segment": 1,
+          "used": 1
+        },
+        "state": "real hovered button"
+      },
+      {
+        "id": "state-record-pressed",
+        "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-pages/state-record-pressed.png",
+        "sha256": "3a955373cf5f2990540d3c04700ee770cf7a2c3298d41f8bba77aef73d31a7a0",
+        "manifest_sha256": "3a955373cf5f2990540d3c04700ee770cf7a2c3298d41f8bba77aef73d31a7a0",
+        "canvas": [
+          1920,
+          1080
+        ],
+        "actual_view_image": true,
+        "verdict": "PASS",
+        "observation": "The button visibly darkens and depresses while held; no section completion, score or budget mutation is displayed.",
+        "run_state": {
+          "awaiting_growth": false,
+          "coins": 12,
+          "ended": false,
+          "q": 2,
+          "score": 0,
+          "segment": 1,
+          "used": 1
+        },
+        "state": "real held button, before release"
+      },
+      {
+        "id": "state-record-cancelled",
+        "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round03-pages/state-record-cancelled.png",
+        "sha256": "677b704808cf43aaf7d8e98ec80dda95322e290598cdf7f2fb92f692d9c754a9",
+        "manifest_sha256": "677b704808cf43aaf7d8e98ec80dda95322e290598cdf7f2fb92f692d9c754a9",
+        "canvas": [
+          1920,
+          1080
+        ],
+        "actual_view_image": true,
+        "verdict": "PASS",
+        "observation": "After release outside, the button restores its red available appearance; the playing arrangement remains and no save-success UI appears.",
+        "run_state": {
+          "awaiting_growth": false,
+          "coins": 12,
+          "ended": false,
+          "q": 2,
+          "score": 0,
+          "segment": 1,
+          "used": 1
+        },
+        "state": "record release outside target cancelled"
+      }
+    ],
+    "behavior_evidence": "All three capture run_state values are identical (segment 1, score 0, coins 12, q 2, used 1, awaiting_growth false). Capture log explicitly confirms release outside cancels record. Visual state changes were independently observed; this is not an audio assessment."
+  },
+  "historical_verdict_note": "The original round03 verdict remains FAIL for audit history; its only issue is closed by the separate round04 delta report."
+}

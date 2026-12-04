@@ -1,0 +1,33 @@
+{
+	"applied_frame": 44100,
+	"applied_revision": 4,
+	"audible_frame": 48587,
+	"bar_frames": 44100,
+	"buffer_seconds": 0.18,
+	"build_ms": 83,
+	"deferred_boundaries": 0,
+	"desired_revision": 4,
+	"display_server": "Windows",
+	"fps_limit": 60,
+	"max_prepare_main_ms": 1,
+	"prepared_frames": 176400,
+	"render_revision": 4,
+	"sample_rate": 22050,
+	"skips": 0,
+	"source_or_pack": "source",
+	"start_stage": "playing",
+	"target_frame": -1,
+	"tutorial_stage": 3,
+	"viewport": "(1920.0, 1080.0)",
+	"worker_active": false,
+	"write_commits": [
+		{
+			"frame": 44100,
+			"pcm_sha256": "2c624c42465c22eba9d9b6d71c3df951275f8cbe045e1a46e2bca19899e5cac1",
+			"revision": 4,
+			"segment": 1,
+			"song_id": "rain-night-walk"
+		}
+	],
+	"written_frame": 51967
+}

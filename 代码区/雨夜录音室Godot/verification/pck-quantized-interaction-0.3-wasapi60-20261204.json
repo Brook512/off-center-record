@@ -1,0 +1,44 @@
+{
+  "suite": "quantized-interaction",
+  "started": "2026-12-04T03:19:52.1780060+08:00",
+  "finished": "2026-12-04T03:20:13.9527076+08:00",
+  "package": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+  "package_sha256_before": "BD829AFE8B92A5994368070EB941A0872857735D979A89EB008D6E7268A8D110",
+  "package_sha256_after": "BD829AFE8B92A5994368070EB941A0872857735D979A89EB008D6E7268A8D110",
+  "expected_sha256": "BD829AFE8B92A5994368070EB941A0872857735D979A89EB008D6E7268A8D110",
+  "package_bytes": 157052320,
+  "engine": "D:\\Desktop\\Godot_v4.7.2-stable_mono_win64\\Godot_v4.7.2-stable_mono_win64_console.exe",
+  "arguments": [
+    "--display-driver",
+    "headless",
+    "--audio-driver",
+    "WASAPI",
+    "--verbose",
+    "--main-pack",
+    "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+    "--scene",
+    "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-qa-harness/0.3-wasapi60-20261204/quantized-interaction/quantized_interaction_runner.tscn",
+    "--",
+    "--qa",
+    "--qa-production-fps"
+  ],
+  "external_scene": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\exported-qa-harness\\0.3-wasapi60-20261204\\quantized-interaction\\quantized_interaction_runner.tscn",
+  "test_source_sha256": {
+    "integration_runner.gd": "D1484AB69A84C38147E95DDD40908FC334C9504EB4A12CC6A1A9045AE4976C3E",
+    "input_pipeline_runner.gd": "B4E3B792B08AD2869DD16A1D0B080939AB1528BE3C462FBA31D0A1CD0D55D718",
+    "native_release_runner.gd": "55162C9106033600C45976EA37791506E1E1C68603F298F7E5F3DBDE04950A39",
+    "quantized_interaction_runner.gd": "AEEF153EF9B98657481B2E5802397F8F115350D9774B2B85A1EC03E88739DF67"
+  },
+  "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-quantized-interaction-0.3-wasapi60-20261204.log",
+  "exit_code": 0,
+  "checks": 211,
+  "failures": 0,
+  "error_lines": [],
+  "natural_playback": [],
+  "requested_audio_driver": "WASAPI",
+  "requested_fps": 60,
+  "environment_lines": [
+    "QUANTIZED ENVIRONMENT: engine=4.7.2-stable (official) display=headless audio=WASAPI fps=60 master=0"
+  ],
+  "scope": "Production EXE PCK resources and real autoloads/scenes; external test harness; headless display and --qa with isolated saves. Master audio is muted; this does not certify visual quality or listening quality."
+}

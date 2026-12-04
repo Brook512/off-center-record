@@ -1,0 +1,39 @@
+{
+  "song_id": "turkish-march",
+  "retrieved_utc": "2026-12-04",
+  "edition_license": "Public Domain",
+  "maintainer": "Rune Zedeler and Chris Sawer",
+  "catalog_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=108",
+  "files": [
+    {
+      "file": "source-page.html",
+      "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=108",
+      "bytes": 6000,
+      "sha256": "d4eb1311d8536c49c058688fbc6c1876a29f2f46d80b5fb60611cb7044e568ef"
+    },
+    {
+      "file": "license.html",
+      "url": "https://www.mutopiaproject.org/legal.html",
+      "bytes": 6786,
+      "sha256": "21dd9566f45b2b238be3e79c449d03fb964854e85e5d1d6e6c244d3352136aa3"
+    },
+    {
+      "file": "source.mid",
+      "url": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_3_RondoAllaTurca/KV331_3_RondoAllaTurca.mid",
+      "bytes": 13772,
+      "sha256": "c14299cbdd34c8b2081da84dc06519ef8a52a0d589ee53c758d28b8e3d727d1c"
+    },
+    {
+      "file": "source.pdf",
+      "url": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_3_RondoAllaTurca/KV331_3_RondoAllaTurca-a4.pdf",
+      "bytes": 268670,
+      "sha256": "605b2f3f18f50f202fb80efadada57548757b19fc7d9529ef9cd55a591a16259"
+    },
+    {
+      "file": "source-lys.zip",
+      "url": "https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_3_RondoAllaTurca/KV331_3_RondoAllaTurca-lys.zip",
+      "bytes": 3719,
+      "sha256": "ac2eba084c584b5e820e8a4554efdf630fa63e661b61ad064a85c041ce92fb24"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "generator": "built-in image_gen",
+  "file": "vinyl-disc-v1.png",
+  "sourcePath": "D:\\CodexData\\home\\generated_images\\01a230f2-0098-7860-9434-ad62559540b1\\exec-c8a8af4e-a56b-4f36-b3d3-8789aae58dde.png",
+  "width": 1254,
+  "height": 1254,
+  "transparent_background": true,
+  "alphaThreshold": 16,
+  "subjectBBoxPx": [
+    49,
+    48,
+    1199,
+    1208
+  ],
+  "subjectBBoxNormalized": [
+    0.03907496012759171,
+    0.03827751196172249,
+    0.956140350877193,
+    0.9633173843700159
+  ],
+  "spindleHoleBBoxPx": [
+    597,
+    598,
+    651,
+    653
+  ],
+  "spindleHoleCenterPx": [
+    624,
+    625.5
+  ],
+  "rotationOriginNormalized": [
+    0.49760765550239233,
+    0.4988038277511962
+  ],
+  "centerPixelAlpha": 0,
+  "labelApproxBBoxPx": [
+    406,
+    409,
+    838,
+    844
+  ],
+  "notes": [
+    "Full isolated top-down record with image-generated grooves; no CSS reconstruction needed.",
+    "Exterior and spindle hole transparency verified by alpha scan.",
+    "Near-circular outer silhouette width 1150px height1160px; use square display and rotation-origin from spindle center.",
+    "Preserve original asset; all semantic overlays absent except decorative moon and flower."
+  ]
+}

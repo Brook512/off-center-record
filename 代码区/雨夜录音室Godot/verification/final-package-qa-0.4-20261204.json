@@ -1,0 +1,34 @@
+{
+  "version": "0.4.0-classic-library",
+  "exe_sha256": "95df01f3d6db459eb1447014fa4c89943e84e2c9b0288e15468dada6906046f8",
+  "exe_bytes": 208834800,
+  "versioned_zip": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\releases\\RainyNightRecords-0.4.0-classic-library.zip",
+  "zip_sha256": "0df84324c56c53ae18ae28e3758032ff046793e3986e6b638a82901db37b803d",
+  "production_pck": {
+    "checks": 2109,
+    "failures": 0,
+    "report": "pck-native-release-0.4-verified-all-wasapi60-20261204.json",
+    "scope": "Production EXE PCK resources and real autoloads/scenes; external test harness; headless display and --qa with isolated saves. Master audio is muted; this does not certify visual quality or listening quality."
+  },
+  "source_checks_separate_not_coverage": {
+    "runtime_pcm": 1253,
+    "catalog": 516,
+    "quantized_boundaries": 150,
+    "tie_continuity": 13,
+    "source_b_assertions": 2089,
+    "source_a_test_methods": 9,
+    "failures": 0
+  },
+  "graphics_report": "native-v4-graphics-diagnostics.json",
+  "artifact_report": "artifact-audit-0.4-20261204.json",
+  "save_protection_report": "native-v4-save-protection.json",
+  "internal_score_percent": 73.0,
+  "score_is_not_steam_completion_or_player_satisfaction": true,
+  "known_limits": [
+    "windowed capture/presentation distinction unresolved",
+    "short musical excerpts and synthetic timbres; human listening pending",
+    "1672x941 source background drafts",
+    "build depth, external playtest, low-end/long-run testing, Steam install/review not complete"
+  ],
+  "goal_status": "active; Steam sellable-game objective not achieved"
+}

@@ -1,0 +1,259 @@
+{
+  "schema": "rainy-night/independent-environment-visual-qa/v2",
+  "date": "2026-12-04",
+  "reviewer": "/root/dedicated_visual_qa/independent_theme_qa",
+  "implementation_authorship": false,
+  "verdict": "PASS",
+  "scope": "11唱片环境美术接入、物理语义、遮挡及暂停/减弱状态；总项目GitHub门槛由主QA汇总。",
+  "final_package_sha256": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90",
+  "final_runtime_sha256": "7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224",
+  "visual_evidence": {
+    "actual_viewed_count": 24,
+    "package_round03_theme_00_15_count": 22,
+    "package_round04_state_spotchecks_count": 2,
+    "actual_viewed_images": [
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-rain-night-walk-00.png",
+        "sha256": "78e57e2b6ac3a86c8b0c05c12e2d7e69e45fc0ae0af88761e3fbe0f1c8703e20",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-rain-night-walk-15.png",
+        "sha256": "9420ff015736d5029752cf73bf9138b674b6a048173292ad27ab085900e6792f",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-canon-in-d-00.png",
+        "sha256": "ef3324f2849655201bce2775215715c3e1c2c23263ecf1fa5a098ddcdaaf52dd",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-canon-in-d-15.png",
+        "sha256": "6406e7d62287123ea363185b3ceac2afca071ab465cda1ec9da356e6e74eae7f",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-fur-elise-00.png",
+        "sha256": "c3621ba0629c345c74b32e090e5f5004a9c33794c252eefa0c6229742eec409a",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-fur-elise-15.png",
+        "sha256": "02f9efa159fb3adc9b6ede839ec97a8e9161ff13f6ad8d589f11060a597759e2",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-turkish-march-00.png",
+        "sha256": "dce7b24bfe13a90d54acac47bb9fa66e519711ec0d78ac0f90282de777236357",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-turkish-march-15.png",
+        "sha256": "57bdd7c30b00342dff7872d765324c7d7b4cf99a7fb3ec2849cd89925604dc3b",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-clair-de-lune-00.png",
+        "sha256": "113ca247bf40c2be398c07f53dac6b53a04556601e14fc7c2fe591c63c015695",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-clair-de-lune-15.png",
+        "sha256": "c1c723ee978a6975843a450fe4033516d8d5fa65c94b680789ab89619989f90c",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-the-entertainer-00.png",
+        "sha256": "5a7de2454022c158359cdda5df348959e7a878511d80d1c552d8eb4d1247fe42",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-the-entertainer-15.png",
+        "sha256": "498e57eb9ffb6131b3ccabada8c97088c41af843d7e5173a220b12c65ca2b99d",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-nocturne-op9-2-00.png",
+        "sha256": "6409c449d4d9ce5228b24e6b429516a547f13ce370f6b9cf5f478a1f39bb9f90",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-nocturne-op9-2-15.png",
+        "sha256": "563a42630e526e6f557532358ac8f6cecffdabbebe92f4537680b18c92725962",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-spring-00.png",
+        "sha256": "0e8423bcec79c30603d6a934fcd0e69f18f65cba15d0be0589af9a2dc6b85410",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-spring-15.png",
+        "sha256": "1c4021d3867072e6ebfe479ebfbd640c8a38e5c4b56f0bfe1c35469bd3cd61bc",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-blue-danube-00.png",
+        "sha256": "153c13e5d9cc3cf9fda744b4f2522b2b1becdd30db933c3bb6f2a5dabcaefb4f",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-blue-danube-15.png",
+        "sha256": "9e79527c87a6f1ba14381e5b28b6bbeb102393454378a2c0c72ed1d2f09ec08f",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-the-swan-00.png",
+        "sha256": "40aff875701915359a077d153ab3f221baf1c11a5985d70e1c1c1830b8fae361",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-the-swan-15.png",
+        "sha256": "612111d8a6a912d4168bbe76789ffb766254140d8e52743e15ea5b36d90cd74d",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-sugar-plum-00.png",
+        "sha256": "cb2d2722b3504f1c97c25cbc0c6dbc61a3ef69b8efcc7f954d6a95438d49ab77",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round03-themes\\theme-sugar-plum-15.png",
+        "sha256": "ce93b293d0c641f5789cc290d16ac0bd25d0c3d280cf9b49ba1b4069c75f0f14",
+        "manifest_match": true,
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round04-themes\\theme-sugar-plum-paused-a.png",
+        "sha256": "48ccafc4183c19813c430e2fd8c04604782c87ba182beac3beb19c07a55f9a01",
+        "method": "actual view_image at original 1920x1080"
+      },
+      {
+        "path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\package-round04-themes\\theme-sugar-plum-reduced-a.png",
+        "sha256": "aea555eca1a16db13f62a64b6ba231c26b9e7bf3b797962915794d846bcd0b93",
+        "method": "actual view_image at original 1920x1080"
+      }
+    ],
+    "explicit_exclusion": "未宣称重看final04全部88张；final04全88张进行了SHA/尺寸和像素审计。"
+  },
+  "delta_inheritance": {
+    "method": "实际查看round03全部11曲00/15；读取round03-to-round04.patch，只增加录后自由成长分支/窗口；source-delta 237文件整体SHA反证其他runtime与素材不变。final04同名00/15像素变化全部位于上方环境区，未产生UI/桌面变化；继承既有逐曲视觉结论。",
+    "proof": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\source-delta\\delta-proof.json",
+    "proof_sha256": "0d9a027bf9d53e4ac9eae46a98da48a29a080db7cfa8ea8152da46ab216bd667",
+    "patch_sha256": "285a6d967e671ab271d06b3dcda8f4a41b85a494aba69c30f8077e4770e1dec1",
+    "previous_runtime_sha256": "7f442bd1a6b477161e9d7f394515290d0dad6610d2aae06a29726fd513be962d",
+    "current_runtime_sha256": "7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224",
+    "reconstructed_previous_matches": true,
+    "only_changed_runtime_file": "ui/studio.gd"
+  },
+  "per_theme": [
+    {
+      "song_id": "rain-night-walk",
+      "verdict": "PASS",
+      "finding": "窗外稀疏细雨；室内台面和UI未附着雨；城市窗景独立。"
+    },
+    {
+      "song_id": "canon-in-d",
+      "verdict": "PASS",
+      "finding": "上下文为茉莉窗景，透明枝叶恢复顶角小尺度，枝干锚定、未放大侵入设备。"
+    },
+    {
+      "song_id": "fur-elise",
+      "verdict": "PASS",
+      "finding": "左上帘角恢复窄幅并固定上端，原整屏巨幅布料消失；明亮墙面上的数字清晰。"
+    },
+    {
+      "song_id": "turkish-march",
+      "verdict": "PASS",
+      "finding": "右上卷帘滚轴和支撑可辨，自由下缘露于约[1600,226,272,48]，不再落到桌面。"
+    },
+    {
+      "song_id": "clair-de-lune",
+      "verdict": "PASS",
+      "finding": "月亮、窗框与远山固定，右侧湖水有效可见，局部细纹未漂浮到UI。"
+    },
+    {
+      "song_id": "the-entertainer",
+      "verdict": "PASS",
+      "finding": "条纹篷布下缘有局部变化，顶端固定；72 BPM/3/3/金币不再被背景横线穿过。"
+    },
+    {
+      "song_id": "nocturne-op9-2",
+      "verdict": "PASS",
+      "finding": "右侧约[1617,219,238,69]可见暖色岸灯水面倒影，窗框与城市固定，无UI遮罩越界。"
+    },
+    {
+      "song_id": "spring",
+      "verdict": "PASS",
+      "finding": "枝叶恢复上角小尺度与固定茎部，明亮温室背景保持独立；115 BPM及状态值清晰。"
+    },
+    {
+      "song_id": "blue-danube",
+      "verdict": "PASS",
+      "finding": "河面在右侧窗区有局部低幅变化，金属窗格与河岸固定，未见全景扭曲。"
+    },
+    {
+      "song_id": "the-swan",
+      "verdict": "PASS",
+      "finding": "上角薄纱恢复合适尺度和上端固定点，独立粉灰湖景；纱不再占满画面。"
+    },
+    {
+      "song_id": "sugar-plum",
+      "verdict": "PASS",
+      "finding": "纸星位于约[1733,195,96,80]，吊线延伸至约[1780,79]固定点，未碰录音机，大小与重力关系合理。"
+    }
+  ],
+  "closed_findings": [
+    {
+      "id": "ENV-R01-01",
+      "status": "CLOSED",
+      "evidence": "实际逐图确认canon/elise/turkish/sugar/spring/swan透明运动件的尺寸、固定端及层级恢复；不再有原图尺寸直接作为节点尺寸的视觉结果。"
+    },
+    {
+      "id": "ENV-R01-02",
+      "status": "CLOSED",
+      "evidence": "所有曲目的BPM/容量/金币位于稳定深色实体铭牌约[1040,26,578,75]内；录音反馈有独立纸标签。春、爱丽丝、演艺人等明亮/高纹理背景仍清晰。"
+    }
+  ],
+  "open_environment_issues": [],
+  "pixel_and_state_evidence": {
+    "audit": "D:\\casual\\off-center-record\\文档区\\美术接入验收-20261204\\package-round04-themes-pixel-audit.json",
+    "native_canvas_and_manifest_sha_match": "88/88 = 1920×1080且SHA匹配capture manifest",
+    "pause_pairs": "11/11 A/B 逐像素完全一致",
+    "reduced_pairs": "11/11 A/B 逐像素完全一致",
+    "sampled_motion": "final04每曲00/05/10/15差异审计见附表；变化局部且背景/遮挡意义由逐图视觉评估。",
+    "capture_checks": {
+      "wrapper_checks": 219,
+      "wrapper_failures": 0,
+      "source_before_after_equal": true,
+      "package_before_after_equal": true
+    },
+    "clock_code_review": "已独立只读审查 tests/album_environment_runner.gd 的暂停、减弱、恢复相位及失焦断言；未由本QA重新运行121检查，运行数字属于root证据，不替代视觉。"
+  },
+  "observation_limits": [
+    "当前动态证据限于00/05/10/15四个时间采样：00/15实际逐图看过，05/10仅像素审计；无连续视频观感结论，不新增视频门槛。",
+    "本QA不验证音频听感，也不签署整体交互/玩法质量；本轮主/次页面由其他独立QA验收。",
+    "final04实际看过糖梅暂停与减弱各一张；其他状态通过全11组A/B逐像素一致性核对。"
+  ]
+}

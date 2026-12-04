@@ -1,0 +1,20 @@
+{
+  "id": "icons.icon-tail-v3",
+  "path": "icons/icon-tail-v3.png",
+  "category": "icons",
+  "width": 1254,
+  "height": 1254,
+  "visible_bbox_alpha16": [
+    124,
+    145,
+    1124,
+    1135
+  ],
+  "sha256": "f4f85a6677af7ebf22d41de0cb5cb2cbedd06c0e11867f21e775f5761255ca26",
+  "status": "qa_revision",
+  "pixels_edited": false,
+  "source_path": "D:/CodexData/home/generated_images/01a230e6-9983-7852-a132-5bb487b8ebd2/exec-3279eb53-9310-4913-b60a-a3c2e89f681f.png",
+  "tool": "built-in image_gen",
+  "reference": "Godot独立UI素材-v1-20261204/icons/icon-tail-v2.png",
+  "prompt": "Use case: precise-object-edit. Create a replacement independent game UI icon in the exact tactile cream paper with narrow aged gold rim material of this reference. The current 4 boxes are unreadable at button size. Replace the entire symbol with ONE BOLD SIMPLE downward then rightward curved elbow arrow, like ↳, with a large triangular arrowhead aiming right. Square composition, arrow occupies about 80% width and 75% height, visually thick generous silhouette readable at 32 by 32 pixels. NO timeline boxes, no bars, no instruments, no letters, no labels, no text, no button frame, no cast glow. Genuine transparent background, anti-aliased clean alpha. Single standalone flat-front 2.5D paper pictogram, cream face with thin gold edge and only restrained contact depth. Its function is attach a phrase at the end of an arrangement. Keep all parts connected as one clear arrow."
+}

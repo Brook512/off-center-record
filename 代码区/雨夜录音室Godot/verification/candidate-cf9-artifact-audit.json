@@ -1,0 +1,1359 @@
+{
+  "version": "0.6.0-phrase-tails",
+  "scope": "Delivery bytes, source notices and embedded pack only; no game process or player save access.",
+  "exe_sha256": "cf9b0bc7e2b59fc08d81d3218a3f30af992c06c95c0ac8238392ea1e9f7d323b",
+  "exe_bytes": 208881256,
+  "exe_matches_manifest": true,
+  "zip_sha256": "64ef8e7f8fa7abef35a053113bdc53e992e5c5fb73ddd94459d06ed563754273",
+  "zip_bytes": 148858550,
+  "zip_path": "builds/RainyNightRecords-Windows-x64.zip",
+  "all_delivery_files_match_zip": true,
+  "delivery_file_count": 170,
+  "delivery_files": [
+    {
+      "path": "BUILD_MANIFEST.json",
+      "bytes": 433,
+      "sha256": "43c5c222571b8b890885750d55c3a44ef50ae2f25491e07a6d4b199edcdd81b2",
+      "source": null
+    },
+    {
+      "path": "FontCredits/FONT-NOTICE.txt",
+      "bytes": 2059,
+      "sha256": "0be364ab7860431c424ebadc3b726ca9e09b08a3a32f547aa696f9b69619b0bd",
+      "source": "assets/fonts/FONT-NOTICE.txt"
+    },
+    {
+      "path": "FontCredits/OFL-Barlow-Semi-Condensed.txt",
+      "bytes": 4377,
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "source": "assets/fonts/OFL-Barlow-Semi-Condensed.txt"
+    },
+    {
+      "path": "FontCredits/OFL-LXGW-WenKai.txt",
+      "bytes": 5171,
+      "sha256": "1a25e35da1031c6c3436fde545bb9cb5aca954e9873afe510c834b8b79bd21a0",
+      "source": "assets/fonts/OFL-LXGW-WenKai.txt"
+    },
+    {
+      "path": "FontCredits/OFL-Noto-Sans-SC.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "source": "assets/fonts/OFL-Noto-Sans-SC.txt"
+    },
+    {
+      "path": "GGT_LICENSE.txt",
+      "bytes": 1068,
+      "sha256": "0cd46134ead28316fcd025cb9c1544131da5bd11f65adce1dd05257e2056f7ba",
+      "source": "third_party/ggt/LICENSE.txt"
+    },
+    {
+      "path": "GODOT_COPYRIGHT.txt",
+      "bytes": 106900,
+      "sha256": "048a3612dde7555ecc63340de152f4e9059a378a663630c649d1bb15343fbb7f",
+      "source": "third_party/godot/COPYRIGHT.txt"
+    },
+    {
+      "path": "GODOT_LICENSE.txt",
+      "bytes": 1149,
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+      "source": "third_party/godot/LICENSE.txt"
+    },
+    {
+      "path": "MusicCredits/ATTRIBUTION.txt",
+      "bytes": 1855,
+      "sha256": "0562077873def975ba57a8d5650c97fc0b47eb0b3cf0311c26894e41cbf2bb6c",
+      "source": "third_party/music/canon-in-d/ATTRIBUTION.txt"
+    },
+    {
+      "path": "MusicCredits/blue-danube/ATTRIBUTION.txt",
+      "bytes": 2188,
+      "sha256": "0a5a68eb326d76242d37e663522eeb8cd815190a9d3309ac88f9fa37085f819e",
+      "source": "third_party/music/blue-danube/ATTRIBUTION.txt"
+    },
+    {
+      "path": "MusicCredits/blue-danube/CC-BY-SA-4.0.txt",
+      "bytes": 20138,
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+      "source": "third_party/music/blue-danube/CC-BY-SA-4.0.txt"
+    },
+    {
+      "path": "MusicCredits/blue-danube/CREDITS.txt",
+      "bytes": 2188,
+      "sha256": "0a5a68eb326d76242d37e663522eeb8cd815190a9d3309ac88f9fa37085f819e",
+      "source": "third_party/music/blue-danube/CREDITS.txt"
+    },
+    {
+      "path": "MusicCredits/blue-danube/SOURCE-NOTES.json",
+      "bytes": 1098,
+      "sha256": "4f2778ef10ab8a5691ccddf25bf0ca16de82430b5cf1a1061cedf695a2f9cdf9",
+      "source": "third_party/music/blue-danube/SOURCE-NOTES.json"
+    },
+    {
+      "path": "MusicCredits/blue-danube/adapted-example.mid",
+      "bytes": 2809,
+      "sha256": "e4e6683e3f11294cc52c7461fef0d7b372861c4539d5ff054ae4836b63504efa",
+      "source": "third_party/music/blue-danube/adapted-example.mid"
+    },
+    {
+      "path": "MusicCredits/blue-danube/adapted-score.json",
+      "bytes": 268856,
+      "sha256": "b5ba4f86d1ab06d2c0f212a49da38bb082e9e279d99e701d21af6f162b50b988",
+      "source": "third_party/music/blue-danube/adapted-score.json"
+    },
+    {
+      "path": "MusicCredits/blue-danube/rights-manifest.json",
+      "bytes": 1557,
+      "sha256": "c7009029c69d02287031fbcb55c2658063ebf84641f57a1279a69626490bd387",
+      "source": "third_party/music/blue-danube/rights-manifest.json"
+    },
+    {
+      "path": "MusicCredits/blue-danube/runtime-score.json",
+      "bytes": 268856,
+      "sha256": "b5ba4f86d1ab06d2c0f212a49da38bb082e9e279d99e701d21af6f162b50b988",
+      "source": "content/scores/blue-danube.json"
+    },
+    {
+      "path": "MusicCredits/blue-danube/source.ly",
+      "bytes": 6044,
+      "sha256": "c28063f6166eb058c52a2ff9550d532e17de1297709bdf5719a4faf829d4f575",
+      "source": "third_party/music/blue-danube/source.ly"
+    },
+    {
+      "path": "MusicCredits/blue-danube/source.mid",
+      "bytes": 2315,
+      "sha256": "9de3cb52a3ef8a118369d22d49c33896080afd1113749e4c07c559a1502c4df4",
+      "source": "third_party/music/blue-danube/source.mid"
+    },
+    {
+      "path": "MusicCredits/blue-danube/transcription-report.json",
+      "bytes": 9143,
+      "sha256": "2222abc249b175334dae0800e00075f5f2312662246b6cb2d834fc8bc389e31c",
+      "source": "third_party/music/blue-danube/transcription-report.json"
+    },
+    {
+      "path": "MusicCredits/canon-in-d.json",
+      "bytes": 411978,
+      "sha256": "22b07cdb5a98348eddddb34b5f12d01cb979ce39afc0e444b6d454a7de7544db",
+      "source": "content/scores/canon-in-d.json"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/ATTRIBUTION.txt",
+      "bytes": 1855,
+      "sha256": "0562077873def975ba57a8d5650c97fc0b47eb0b3cf0311c26894e41cbf2bb6c",
+      "source": "third_party/music/canon-in-d/ATTRIBUTION.txt"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/CC-BY-3.0.txt",
+      "bytes": 19467,
+      "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+      "source": "third_party/music/canon-in-d/CC-BY-3.0.txt"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/CanonInD.ly",
+      "bytes": 2433,
+      "sha256": "d0909b505b57f0ddcc21f867346b91ca527bd30521414d997bd516548fefcb2b",
+      "source": "third_party/music/canon-in-d/CanonInD.ly"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/CanonInD.mid",
+      "bytes": 1370,
+      "sha256": "1358ba0799aeb727be0ef155fc9090ea55762a3b41f85d3dbb02918f4ac66515",
+      "source": "third_party/music/canon-in-d/CanonInD.mid"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "source": "third_party/music/canon-in-d/mutopia-2047/CC-BY-4.0.txt"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/manifest.json",
+      "bytes": 4260,
+      "sha256": "114bec5f3dbbfb695f52476dc2203657cb2d2cb20dc37f6817d6e7d9a913ab25",
+      "source": "third_party/music/canon-in-d/mutopia-2047/manifest.json"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/midi.zip",
+      "bytes": 7021,
+      "sha256": "d05d47d19130688728d43476ee30d7e6c41dfc5369e40f2a1dd50a69d389b29c",
+      "source": "third_party/music/canon-in-d/mutopia-2047/midi.zip"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/midi/canon_per_3_violini_e_basso.mid",
+      "bytes": 16705,
+      "sha256": "953b73e270117d388e9ef1a76f8b9e97ff640d1400768849f41a3cf71c59cbc1",
+      "source": "third_party/music/canon-in-d/mutopia-2047/midi/canon_per_3_violini_e_basso.mid"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/midi/violin_one_part.mid",
+      "bytes": 5088,
+      "sha256": "d40eef070fd430d82f75ee0696fd498c9b865f349b22e18279f47a0c1eadef81",
+      "source": "third_party/music/canon-in-d/mutopia-2047/midi/violin_one_part.mid"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/midi/violin_three_part.mid",
+      "bytes": 4803,
+      "sha256": "528383ee9cc4c1c2224d41f2d06e397a0dbc0c3bc3db86c14c268daaf8e4d00c",
+      "source": "third_party/music/canon-in-d/mutopia-2047/midi/violin_three_part.mid"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/midi/violin_two_part.mid",
+      "bytes": 4946,
+      "sha256": "074504ac1fe6c62837c22b74abba0a6f4578d4234ce3846a638edf72ab879046",
+      "source": "third_party/music/canon-in-d/mutopia-2047/midi/violin_two_part.mid"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/midi/violoncellopart.mid",
+      "bytes": 2183,
+      "sha256": "d6e4f1f3f84c8a43e7c82ebccf48903c5ea84d2576b926fbc144c3d18e5fcb08",
+      "source": "third_party/music/canon-in-d/mutopia-2047/midi/violoncellopart.mid"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source-page.html",
+      "bytes": 6067,
+      "sha256": "2d29858f1e26cfd11e76e474e493c3deb789f0fdd5ee4330cbaeeeec5d330f87",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source-page.html"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source.zip",
+      "bytes": 7161,
+      "sha256": "ff8ff9c026f3596844929a5c1a88ba19318c466be5005978f5acbeea81e16272",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source.zip"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/Makefile",
+      "bytes": 1061,
+      "sha256": "91c7f7236b7068bdca5ffe7a04d785e2a5a2f6baa3d6f1acaf0eaaa8d74f91bb",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/Makefile"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/canon_per_3_violini_e_basso.ly",
+      "bytes": 1221,
+      "sha256": "19d264c0d68b832d7095c4ff791bbff1d331d47b351a1c0c4d588664e486c0fc",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/canon_per_3_violini_e_basso.ly"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/header.ily",
+      "bytes": 1426,
+      "sha256": "9338d1aaf673772d349f1b019e544c84e5f4cb75f3951b990a971bc7d8194a1c",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/header.ily"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/midi.ily",
+      "bytes": 41,
+      "sha256": "09c1ad4c40cb3cd5d4d6fc2142d1b979bb2ff8a40c596e1f888fc70fb751c98a",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/midi.ily"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/paper.ily",
+      "bytes": 139,
+      "sha256": "e015a3ccc07e49de862bccc445193e77d898b75665bcf0930d9e46a2406437d3",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/paper.ily"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_common.ily",
+      "bytes": 2462,
+      "sha256": "42442889c4a5830fb90bab344253bd9c2c4763454f31589f99babd981e44e5a4",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_common.ily"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_one.ily",
+      "bytes": 282,
+      "sha256": "38b81adcc25643bab07e2bf99d22031c67345a50aca71d0b95210d7c9970617e",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_one.ily"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_one_part.ly",
+      "bytes": 350,
+      "sha256": "a2a4163e7f14d1590c4f3579f6432ce2dddf5f66b28000576ff1d28e38482f2a",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_one_part.ly"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_three.ily",
+      "bytes": 149,
+      "sha256": "1afa8a6667441d986aa22587586cc8ad369c432fcd21be6f70d7c75ceeb18321",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_three.ily"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_three_part.ly",
+      "bytes": 356,
+      "sha256": "58290be5f42527bb369cea359ceb2d95aa070f3a95fbd99fd47444ce8960201a",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_three_part.ly"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_two.ily",
+      "bytes": 237,
+      "sha256": "7fedbac0b998a5da396c2c3646a867a2a9884dde2c2ee3fb42e731a8642053e9",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_two.ily"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_two_part.ly",
+      "bytes": 352,
+      "sha256": "82b0114c0c48091afc458792c300ba9289b4bf4fee058d253847dc5ca24c609a",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violin_two_part.ly"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violoncello.ily",
+      "bytes": 150,
+      "sha256": "33234ebdcce2adf5724084d1149dcfd9d3d55712c3f86b39ffd85fd553270003",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violoncello.ily"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violoncellopart.ly",
+      "bytes": 385,
+      "sha256": "647a2721343ff004d2592f1cdf464ba6a767b119ab6c4b4a8165af5d18f2472a",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source/Canon_per_3_Violini_e_Basso-lys/violoncellopart.ly"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/runtime-score.json",
+      "bytes": 411978,
+      "sha256": "22b07cdb5a98348eddddb34b5f12d01cb979ce39afc0e444b6d454a7de7544db",
+      "source": "content/scores/canon-in-d.json"
+    },
+    {
+      "path": "MusicCredits/canon-in-d/source-page.html",
+      "bytes": 5739,
+      "sha256": "a39e568f3e7e09678114df0b34c4d77bde2f77be7105cc4ce576dfab89d3380a",
+      "source": "third_party/music/canon-in-d/source-page.html"
+    },
+    {
+      "path": "MusicCredits/clair-de-lune/CREDITS.txt",
+      "bytes": 2051,
+      "sha256": "7428a13c9437eb6d49443b893361a61cb7bf7c82c0506674cd641246067612e4",
+      "source": "third_party/music/clair-de-lune/CREDITS.txt"
+    },
+    {
+      "path": "MusicCredits/clair-de-lune/license.html",
+      "bytes": 6786,
+      "sha256": "21dd9566f45b2b238be3e79c449d03fb964854e85e5d1d6e6c244d3352136aa3",
+      "source": "third_party/music/clair-de-lune/license.html"
+    },
+    {
+      "path": "MusicCredits/clair-de-lune/runtime-score.json",
+      "bytes": 175703,
+      "sha256": "6037431d6a250c521a6b64a8fdc898f2a011fdae9e4f3e451fa23837a6c42f3f",
+      "source": "content/scores/clair-de-lune.json"
+    },
+    {
+      "path": "MusicCredits/clair-de-lune/source-manifest.json",
+      "bytes": 1515,
+      "sha256": "4a9dd1b6a01ce038a9abf38238571efb08a4d907d07c0db6d4668bad3f263486",
+      "source": "third_party/music/clair-de-lune/source-manifest.json"
+    },
+    {
+      "path": "MusicCredits/clair-de-lune/source-page.html",
+      "bytes": 5970,
+      "sha256": "a273c1d38902025e0df518133d4ab73adb6ef010370df3dccad7cdefeb2dfe18",
+      "source": "third_party/music/clair-de-lune/source-page.html"
+    },
+    {
+      "path": "MusicCredits/clair-de-lune/source.ly",
+      "bytes": 17978,
+      "sha256": "c1c58f806a8939fc5a157707ea479403abb9655a4820b25bb6b98e39fd781e7a",
+      "source": "third_party/music/clair-de-lune/source.ly"
+    },
+    {
+      "path": "MusicCredits/clair-de-lune/source.mid",
+      "bytes": 12476,
+      "sha256": "4eee9a1546ffde1ff74cb9824ba0e57cbc821185a15185bfea9faed97820bf8c",
+      "source": "third_party/music/clair-de-lune/source.mid"
+    },
+    {
+      "path": "MusicCredits/clair-de-lune/source.pdf",
+      "bytes": 129300,
+      "sha256": "6f8ab460228af0f86663c9eba64e508e1af408bb635dcd593a037241d19b6cc3",
+      "source": "third_party/music/clair-de-lune/source.pdf"
+    },
+    {
+      "path": "MusicCredits/clair-de-lune/transcription-report.json",
+      "bytes": 12881,
+      "sha256": "fe408fb2d8f2ea7355debf22125013ea5055c1743eda6b6e6acbfe70ea07743d",
+      "source": "third_party/music/clair-de-lune/transcription-report.json"
+    },
+    {
+      "path": "MusicCredits/fur-elise/CREDITS.txt",
+      "bytes": 1562,
+      "sha256": "7a123d5b911bbbbd4b644b7e38c5c4fd04626e647499575220c9e1d20c643c8a",
+      "source": "third_party/music/fur-elise/CREDITS.txt"
+    },
+    {
+      "path": "MusicCredits/fur-elise/license.html",
+      "bytes": 6786,
+      "sha256": "21dd9566f45b2b238be3e79c449d03fb964854e85e5d1d6e6c244d3352136aa3",
+      "source": "third_party/music/fur-elise/license.html"
+    },
+    {
+      "path": "MusicCredits/fur-elise/runtime-score.json",
+      "bytes": 300804,
+      "sha256": "51e32dd510524e1d2145ac1c4e7f973af056abdc69479f2c6cd974bb4ee7dcc6",
+      "source": "content/scores/fur-elise.json"
+    },
+    {
+      "path": "MusicCredits/fur-elise/source-manifest.json",
+      "bytes": 1454,
+      "sha256": "6f4b8782ec7c13194dda9510f40724fe8b5ec07bdadb3022140149b990cc077f",
+      "source": "third_party/music/fur-elise/source-manifest.json"
+    },
+    {
+      "path": "MusicCredits/fur-elise/source-page.html",
+      "bytes": 5928,
+      "sha256": "23fefad2a189f34d35ed58a9d05b322931d4ded71bc06d98a7fcc9cf30e98623",
+      "source": "third_party/music/fur-elise/source-page.html"
+    },
+    {
+      "path": "MusicCredits/fur-elise/source.ly",
+      "bytes": 8800,
+      "sha256": "828a7bd1b42e441fe1b0eb0389ba46f1502dab28bbe488389e635fb446ba7a67",
+      "source": "third_party/music/fur-elise/source.ly"
+    },
+    {
+      "path": "MusicCredits/fur-elise/source.mid",
+      "bytes": 7590,
+      "sha256": "1c12c21c7bbf4cf163896732672648a69d497636059837abd153c71abe50215a",
+      "source": "third_party/music/fur-elise/source.mid"
+    },
+    {
+      "path": "MusicCredits/fur-elise/source.pdf",
+      "bytes": 222242,
+      "sha256": "0641395b4e97811bb89751352719bb9994cacd4f13da7b9429fe65716dfdc328",
+      "source": "third_party/music/fur-elise/source.pdf"
+    },
+    {
+      "path": "MusicCredits/fur-elise/transcription-report.json",
+      "bytes": 21824,
+      "sha256": "5aaf407a46580cf060ca01155d387b7e73e4c70eac527040a36ff0cb89caa5a6",
+      "source": "third_party/music/fur-elise/transcription-report.json"
+    },
+    {
+      "path": "MusicCredits/mutopia-2047/CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "source": "third_party/music/canon-in-d/mutopia-2047/CC-BY-4.0.txt"
+    },
+    {
+      "path": "MusicCredits/mutopia-2047/manifest.json",
+      "bytes": 4260,
+      "sha256": "114bec5f3dbbfb695f52476dc2203657cb2d2cb20dc37f6817d6e7d9a913ab25",
+      "source": "third_party/music/canon-in-d/mutopia-2047/manifest.json"
+    },
+    {
+      "path": "MusicCredits/mutopia-2047/midi.zip",
+      "bytes": 7021,
+      "sha256": "d05d47d19130688728d43476ee30d7e6c41dfc5369e40f2a1dd50a69d389b29c",
+      "source": "third_party/music/canon-in-d/mutopia-2047/midi.zip"
+    },
+    {
+      "path": "MusicCredits/mutopia-2047/source.zip",
+      "bytes": 7161,
+      "sha256": "ff8ff9c026f3596844929a5c1a88ba19318c466be5005978f5acbeea81e16272",
+      "source": "third_party/music/canon-in-d/mutopia-2047/source.zip"
+    },
+    {
+      "path": "MusicCredits/nocturne-op9-2/ATTRIBUTION.txt",
+      "bytes": 2116,
+      "sha256": "e013b17d561935ab56ce99000a2d258b7fda8ef8ba25dccbff8c0e3346c2fdf2",
+      "source": "third_party/music/nocturne-op9-2/ATTRIBUTION.txt"
+    },
+    {
+      "path": "MusicCredits/nocturne-op9-2/CC-BY-SA-3.0.txt",
+      "bytes": 22240,
+      "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+      "source": "third_party/music/nocturne-op9-2/CC-BY-SA-3.0.txt"
+    },
+    {
+      "path": "MusicCredits/nocturne-op9-2/CREDITS.txt",
+      "bytes": 2116,
+      "sha256": "e013b17d561935ab56ce99000a2d258b7fda8ef8ba25dccbff8c0e3346c2fdf2",
+      "source": "third_party/music/nocturne-op9-2/CREDITS.txt"
+    },
+    {
+      "path": "MusicCredits/nocturne-op9-2/SOURCE-NOTES.json",
+      "bytes": 1049,
+      "sha256": "45f0ac5d56c84a805de88bffe190b26db511e8b5fe2167b0741b1e9bbadc40b5",
+      "source": "third_party/music/nocturne-op9-2/SOURCE-NOTES.json"
+    },
+    {
+      "path": "MusicCredits/nocturne-op9-2/adapted-example.mid",
+      "bytes": 3017,
+      "sha256": "8df5c65810db0569ec0af3c359add31fbaa8e15821ed010bba088e81fd64be99",
+      "source": "third_party/music/nocturne-op9-2/adapted-example.mid"
+    },
+    {
+      "path": "MusicCredits/nocturne-op9-2/adapted-score.json",
+      "bytes": 276129,
+      "sha256": "7d32b80cbf2aa0561573dfd43aaebabc66fe7dadaa6952ea276aa10b91546cb7",
+      "source": "third_party/music/nocturne-op9-2/adapted-score.json"
+    },
+    {
+      "path": "MusicCredits/nocturne-op9-2/rights-manifest.json",
+      "bytes": 1571,
+      "sha256": "5094c1acef953551f14b2f665e07c1c73f7ded93fef6ab7d78df7f91d512ea0a",
+      "source": "third_party/music/nocturne-op9-2/rights-manifest.json"
+    },
+    {
+      "path": "MusicCredits/nocturne-op9-2/runtime-score.json",
+      "bytes": 276129,
+      "sha256": "7d32b80cbf2aa0561573dfd43aaebabc66fe7dadaa6952ea276aa10b91546cb7",
+      "source": "content/scores/nocturne-op9-2.json"
+    },
+    {
+      "path": "MusicCredits/nocturne-op9-2/source.ly",
+      "bytes": 16266,
+      "sha256": "f35863a752f5b2805cd50272909b06bb8b1b1a8412d2b549fd13969a4481ab65",
+      "source": "third_party/music/nocturne-op9-2/source.ly"
+    },
+    {
+      "path": "MusicCredits/nocturne-op9-2/source.mid",
+      "bytes": 11295,
+      "sha256": "e202d3941ce5f26397f57f59f0e2e4e3ad9e19061fa3c4dc596c5ee6a6a2548e",
+      "source": "third_party/music/nocturne-op9-2/source.mid"
+    },
+    {
+      "path": "MusicCredits/nocturne-op9-2/transcription-report.json",
+      "bytes": 6254,
+      "sha256": "1c8f4697a69fb6bedd4a4ed1c6ba2510bf77a69588d5c54935e4d5489de50ba6",
+      "source": "third_party/music/nocturne-op9-2/transcription-report.json"
+    },
+    {
+      "path": "MusicCredits/spring/ATTRIBUTION.txt",
+      "bytes": 2109,
+      "sha256": "4fce7034e7b7c5d1a5e94a90ba56e791fd151d5174d49cd1af307cc84266fc59",
+      "source": "third_party/music/spring/ATTRIBUTION.txt"
+    },
+    {
+      "path": "MusicCredits/spring/CC-BY-SA-3.0.txt",
+      "bytes": 22240,
+      "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+      "source": "third_party/music/spring/CC-BY-SA-3.0.txt"
+    },
+    {
+      "path": "MusicCredits/spring/CREDITS.txt",
+      "bytes": 2109,
+      "sha256": "4fce7034e7b7c5d1a5e94a90ba56e791fd151d5174d49cd1af307cc84266fc59",
+      "source": "third_party/music/spring/CREDITS.txt"
+    },
+    {
+      "path": "MusicCredits/spring/SOURCE-NOTES.json",
+      "bytes": 1127,
+      "sha256": "9f9b3309ecd62f2593581ebbe898d45b8224be5af68df47bd7da5e223bd2d67c",
+      "source": "third_party/music/spring/SOURCE-NOTES.json"
+    },
+    {
+      "path": "MusicCredits/spring/adapted-example.mid",
+      "bytes": 4687,
+      "sha256": "4650fe4d8fc9e7ef71c2e6425e17f92dbaeb0e1e218a3e857d078614537db450",
+      "source": "third_party/music/spring/adapted-example.mid"
+    },
+    {
+      "path": "MusicCredits/spring/adapted-score.json",
+      "bytes": 443810,
+      "sha256": "6bbfad67b0a02b32c0767558042516854ebf7d30797a6bbdaeff620e441a3d14",
+      "source": "third_party/music/spring/adapted-score.json"
+    },
+    {
+      "path": "MusicCredits/spring/rights-manifest.json",
+      "bytes": 4778,
+      "sha256": "a5f6332c695db99ffce79f0c99d74036f81e002dd57eb676464e3d6513fc729a",
+      "source": "third_party/music/spring/rights-manifest.json"
+    },
+    {
+      "path": "MusicCredits/spring/runtime-score.json",
+      "bytes": 443810,
+      "sha256": "6bbfad67b0a02b32c0767558042516854ebf7d30797a6bbdaeff620e441a3d14",
+      "source": "content/scores/spring.json"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys.zip",
+      "bytes": 20909,
+      "sha256": "3a87fa93faace5b2d6689fe6d39b3ee32dde6649d924a394f6b05239b22cbab9",
+      "source": "third_party/music/spring/source-lys.zip"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/Makefile",
+      "bytes": 2037,
+      "sha256": "8fd900dfd5c754fee642093038016ea24fec272a14768d1d499731434ffd6743",
+      "source": "third_party/music/spring/source-lys/spring-lys/Makefile"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring-cello.ly",
+      "bytes": 1467,
+      "sha256": "88eb0a5f74043e6c186d6f142a9c92a10d3a26bb9167ee59b3d1569ffd98bef8",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring-cello.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring-header.ly",
+      "bytes": 1511,
+      "sha256": "e597d7c794c345a1ce645354d9a7051ac2741839227c9a202e6acb5f78e0d9dc",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring-header.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring-score.ly",
+      "bytes": 4840,
+      "sha256": "fbb8be5879aaf75f2341820dd55dcfe50d865a35121e3939952703e5a084822c",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring-score.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring-solo.ly",
+      "bytes": 1981,
+      "sha256": "d98666f3f58361cbab7fc49178ba521d6f89427ed7ebfe622ad6dcbc0a5e61c6",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring-solo.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring-sonnet.ly",
+      "bytes": 1753,
+      "sha256": "31efd5eef319d8fe40a5b50372c5dd54fc36a8e8edfe7c9997474400107d4ad1",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring-sonnet.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring-viola.ly",
+      "bytes": 1381,
+      "sha256": "34ddc30ac341325721698ea127a062d33a1e16acdc5c0d47cbd0c6ff6f64d9a9",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring-viola.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring-violin1.ly",
+      "bytes": 1414,
+      "sha256": "f238027872b1eeec4a58252e20132448411043c7a1e1710f275c1c583aa1c6ed",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring-violin1.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring-violin2.ly",
+      "bytes": 1426,
+      "sha256": "23556a0d5ae4f73eca054d21ff925ae6861b0749ed06e588237dfe3b0d09dadc",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring-violin2.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring1.ly",
+      "bytes": 4732,
+      "sha256": "6f949898b73cad9b3eb815c03507bbb2090f4bd598d15bc041a4ff9e3077a28d",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring1.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring1a.ly",
+      "bytes": 4054,
+      "sha256": "85a13422f89ea3edba39ee84076588c9b05b34c833fc3a99f1a222b10c3a9271",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring1a.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring1b.ly",
+      "bytes": 3753,
+      "sha256": "807acc2cb88208b1a8af4c6460feebc53e696ac97b56e5dd0129586f8d567291",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring1b.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring1c.ly",
+      "bytes": 2048,
+      "sha256": "bd1cb46276e8b0f5020a0d0701d7b464f126686f9dc7e12a49334cb0b42336bf",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring1c.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring1d.ly",
+      "bytes": 2184,
+      "sha256": "21b6ca9cd81bfa53006e4299f34e9c229bac40445f31df0a66df46af91a570a2",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring1d.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring1f.ly",
+      "bytes": 1119,
+      "sha256": "6a31de6f971d876024fb6dbe55ce3eab510fd9f77debd88e15752c9fa0884bfe",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring1f.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring2.ly",
+      "bytes": 803,
+      "sha256": "2f95410b99bb88975fc1fe34e7e754df3d54d8b91d496fad2cc84094cc7be7d5",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring2.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring2a.ly",
+      "bytes": 3187,
+      "sha256": "8b9d808d9840d6467e75a69bdddd6d18facea01925efd447dedf804219d39ad9",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring2a.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring2b.ly",
+      "bytes": 3173,
+      "sha256": "0a6b155684491437a5c8d601bb1910ebcc38c5e84504e5813346bfb7e7efd847",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring2b.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring2c.ly",
+      "bytes": 921,
+      "sha256": "bbcc012fbdcebaedaae0c54afb068ad4d9bfd8b245ed2eb6785d1d2d691e8935",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring2c.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring2d.ly",
+      "bytes": 329,
+      "sha256": "517869e2dfd5a1d0ff3545eaa4e6180b8a41f517f101ca7386cfb1354f241575",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring2d.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring3.ly",
+      "bytes": 4793,
+      "sha256": "7754000e9ae9ad391ca05de57063e40ab662de86b5a74ab09cfb5152cbe6e8a2",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring3.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring3a.ly",
+      "bytes": 2895,
+      "sha256": "d9d3781224b4441627333607a07b632050772a5cfb24654a583f78d1bc0ab28d",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring3a.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring3b.ly",
+      "bytes": 2536,
+      "sha256": "e224a7a04da671268681aebbe8c96a37d3afab172eccebec767e030a304604a0",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring3b.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring3c.ly",
+      "bytes": 1406,
+      "sha256": "3b45738254c878125156de94602105158e3b11a020d6e6dacf92b0ed33e2b577",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring3c.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring3d.ly",
+      "bytes": 1715,
+      "sha256": "7ea8ba9f0dd81636f39798893dba321b23c4034afd4784cba5693f3ff8ac8919",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring3d.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-lys/spring-lys/spring3f.ly",
+      "bytes": 1845,
+      "sha256": "eaaf029ae3018c1be42c6e02048e33f3bb6d7aa561965f983a386f9d4221d78d",
+      "source": "third_party/music/spring/source-lys/spring-lys/spring3f.ly"
+    },
+    {
+      "path": "MusicCredits/spring/source-mids.zip",
+      "bytes": 6972,
+      "sha256": "1e3d57ffee2dc77a4d06d777f01633d3726c57221b35661d6093095ca8cef3fd",
+      "source": "third_party/music/spring/source-mids.zip"
+    },
+    {
+      "path": "MusicCredits/spring/source-mids/spring-score-1.mid",
+      "bytes": 9309,
+      "sha256": "66df8c8a0f1907049e7afbe1ab0b042ba176a69f7d8447cc0577117c31fe0f1d",
+      "source": "third_party/music/spring/source-mids/spring-score-1.mid"
+    },
+    {
+      "path": "MusicCredits/spring/source-mids/spring-score-2.mid",
+      "bytes": 18801,
+      "sha256": "e64de4135996b9a73e6aea351bf9de21948691651095cb3ec9dadc10444ce158",
+      "source": "third_party/music/spring/source-mids/spring-score-2.mid"
+    },
+    {
+      "path": "MusicCredits/spring/source-mids/spring-score.mid",
+      "bytes": 27075,
+      "sha256": "9f9eaaaac0f1a6b0e1a9af86ff2ff65a0ff786dd4fa8d8b8eda19f8d564e35e0",
+      "source": "third_party/music/spring/source-mids/spring-score.mid"
+    },
+    {
+      "path": "MusicCredits/spring/transcription-report.json",
+      "bytes": 9143,
+      "sha256": "1df543550be364face66032ce5ce20a97297562cc589851c11c5b6b6d835dbd6",
+      "source": "third_party/music/spring/transcription-report.json"
+    },
+    {
+      "path": "MusicCredits/sugar-plum/ATTRIBUTION.txt",
+      "bytes": 3150,
+      "sha256": "e49abb03d5aeb105b9367e355536cd734cb67031d582091041de48581eff9130",
+      "source": "third_party/music/sugar-plum/ATTRIBUTION.txt"
+    },
+    {
+      "path": "MusicCredits/sugar-plum/CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "source": "third_party/music/sugar-plum/CC-BY-4.0.txt"
+    },
+    {
+      "path": "MusicCredits/sugar-plum/CREDITS.txt",
+      "bytes": 3150,
+      "sha256": "e49abb03d5aeb105b9367e355536cd734cb67031d582091041de48581eff9130",
+      "source": "third_party/music/sugar-plum/CREDITS.txt"
+    },
+    {
+      "path": "MusicCredits/sugar-plum/SOURCE-NOTES.json",
+      "bytes": 1873,
+      "sha256": "b8b322b036141002c8c5501de08f9af8d950854a7bfb13190c1f4bd45b020405",
+      "source": "third_party/music/sugar-plum/SOURCE-NOTES.json"
+    },
+    {
+      "path": "MusicCredits/sugar-plum/adapted-example.mid",
+      "bytes": 3233,
+      "sha256": "1ab31cf7e758bcab6a2a4b0d27a6cf89021f0a2fb3228e8d3b9c51c010e178e7",
+      "source": "third_party/music/sugar-plum/adapted-example.mid"
+    },
+    {
+      "path": "MusicCredits/sugar-plum/adapted-score.json",
+      "bytes": 276200,
+      "sha256": "1063d9491ffce25c407a61e2586a935e1eb8dd2ee376a3066a25d99f793bdf84",
+      "source": "third_party/music/sugar-plum/adapted-score.json"
+    },
+    {
+      "path": "MusicCredits/sugar-plum/rights-manifest.json",
+      "bytes": 1834,
+      "sha256": "6115caae0dbe2c40de5f0594247f9cc329640329774f450988a14821adcff900",
+      "source": "third_party/music/sugar-plum/rights-manifest.json"
+    },
+    {
+      "path": "MusicCredits/sugar-plum/runtime-score.json",
+      "bytes": 276200,
+      "sha256": "1063d9491ffce25c407a61e2586a935e1eb8dd2ee376a3066a25d99f793bdf84",
+      "source": "content/scores/sugar-plum.json"
+    },
+    {
+      "path": "MusicCredits/sugar-plum/source-original-score.pdf",
+      "bytes": 12077756,
+      "sha256": "29de8eace207f3cc1521fb4da198249b581f4798e5f28a17d3de8b1736ee12d6",
+      "source": "third_party/music/sugar-plum/source-original-score.pdf"
+    },
+    {
+      "path": "MusicCredits/sugar-plum/source-transcription.json",
+      "bytes": 5822,
+      "sha256": "595b9e982873bb7ff4fe895620648141eee292d518f49c45f11c28f48e349580",
+      "source": "third_party/music/sugar-plum/source-transcription.json"
+    },
+    {
+      "path": "MusicCredits/sugar-plum/transcription-report.json",
+      "bytes": 9689,
+      "sha256": "f723d0747cbd0590a6958471254a5fea96ea61a7d85b1bc207e394036b74e510",
+      "source": "third_party/music/sugar-plum/transcription-report.json"
+    },
+    {
+      "path": "MusicCredits/the-entertainer/CREDITS.txt",
+      "bytes": 1815,
+      "sha256": "a5744de148a6537bc543ceb16ff823bda50a48b7df7aa0ba1f79129ff68e94cc",
+      "source": "third_party/music/the-entertainer/CREDITS.txt"
+    },
+    {
+      "path": "MusicCredits/the-entertainer/license.html",
+      "bytes": 6786,
+      "sha256": "21dd9566f45b2b238be3e79c449d03fb964854e85e5d1d6e6c244d3352136aa3",
+      "source": "third_party/music/the-entertainer/license.html"
+    },
+    {
+      "path": "MusicCredits/the-entertainer/runtime-score.json",
+      "bytes": 303846,
+      "sha256": "f0814452362f4b6ab40398dc5a6358330564ac01f24f87576d00b5988091819b",
+      "source": "content/scores/the-entertainer.json"
+    },
+    {
+      "path": "MusicCredits/the-entertainer/source-manifest.json",
+      "bytes": 1404,
+      "sha256": "698d39a4b99cbf9aa4ec103ca1b62dcd45a9e8f63eb41c1c5654a4cc418e8eef",
+      "source": "third_party/music/the-entertainer/source-manifest.json"
+    },
+    {
+      "path": "MusicCredits/the-entertainer/source-page.html",
+      "bytes": 5937,
+      "sha256": "27025530b16ec6f96ea14ff46365eeba6c9e75a0c67965370124d0a014fc3403",
+      "source": "third_party/music/the-entertainer/source-page.html"
+    },
+    {
+      "path": "MusicCredits/the-entertainer/source.ly",
+      "bytes": 11100,
+      "sha256": "3a07fcf4f47b6000ced3e6579ef74bebb3c15af82d542a3aa42271f797544f7d",
+      "source": "third_party/music/the-entertainer/source.ly"
+    },
+    {
+      "path": "MusicCredits/the-entertainer/source.mid",
+      "bytes": 22084,
+      "sha256": "33e4e81ee64ffb2edf90d1c6a1ddee7276507296bfb915c2bb775231a467f066",
+      "source": "third_party/music/the-entertainer/source.mid"
+    },
+    {
+      "path": "MusicCredits/the-entertainer/source.pdf",
+      "bytes": 255142,
+      "sha256": "c1371e0827ee8ec5df5f1a56483bc826035c2608e2f3e5f35cd43fc12fe292f7",
+      "source": "third_party/music/the-entertainer/source.pdf"
+    },
+    {
+      "path": "MusicCredits/the-entertainer/transcription-report.json",
+      "bytes": 18475,
+      "sha256": "5333690e4392507b06843e9e57eefec2a4c7e24cfc2465fb998445fa83343950",
+      "source": "third_party/music/the-entertainer/transcription-report.json"
+    },
+    {
+      "path": "MusicCredits/the-swan/ATTRIBUTION.txt",
+      "bytes": 2243,
+      "sha256": "35cc88479d54517432308d2c45ef2fe53551229ecbbda3684738554e8e2d609d",
+      "source": "third_party/music/the-swan/ATTRIBUTION.txt"
+    },
+    {
+      "path": "MusicCredits/the-swan/CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "source": "third_party/music/the-swan/CC-BY-4.0.txt"
+    },
+    {
+      "path": "MusicCredits/the-swan/CREDITS.txt",
+      "bytes": 2243,
+      "sha256": "35cc88479d54517432308d2c45ef2fe53551229ecbbda3684738554e8e2d609d",
+      "source": "third_party/music/the-swan/CREDITS.txt"
+    },
+    {
+      "path": "MusicCredits/the-swan/SOURCE-NOTES.json",
+      "bytes": 1311,
+      "sha256": "96d67a5107d70de634b0f84768a5b2a361d87215f820cc933a5efa7d99b8877b",
+      "source": "third_party/music/the-swan/SOURCE-NOTES.json"
+    },
+    {
+      "path": "MusicCredits/the-swan/adapted-example.mid",
+      "bytes": 3468,
+      "sha256": "0ea1d2b874940426e988baa491e957330b8a3a39123b243093664a7b7fc99599",
+      "source": "third_party/music/the-swan/adapted-example.mid"
+    },
+    {
+      "path": "MusicCredits/the-swan/adapted-score.json",
+      "bytes": 354996,
+      "sha256": "fa8e251a1c9675d392dc32db7fe7a66b2806373806179122a42c5dd04ae9b31e",
+      "source": "third_party/music/the-swan/adapted-score.json"
+    },
+    {
+      "path": "MusicCredits/the-swan/rights-manifest.json",
+      "bytes": 1624,
+      "sha256": "2fa80882d4a30d9e34ebb9f2627ff5818712d9d8f26f1f7563e646df7fd94395",
+      "source": "third_party/music/the-swan/rights-manifest.json"
+    },
+    {
+      "path": "MusicCredits/the-swan/runtime-score.json",
+      "bytes": 354996,
+      "sha256": "fa8e251a1c9675d392dc32db7fe7a66b2806373806179122a42c5dd04ae9b31e",
+      "source": "content/scores/the-swan.json"
+    },
+    {
+      "path": "MusicCredits/the-swan/source-arrangement.pdf",
+      "bytes": 1078536,
+      "sha256": "71d0acfc645d0d4dad438360b72c376a6dc30f372a6f2766224017d1354d0458",
+      "source": "third_party/music/the-swan/source-arrangement.pdf"
+    },
+    {
+      "path": "MusicCredits/the-swan/source.mscx",
+      "bytes": 763820,
+      "sha256": "2d9672bbafb10868f9b26a1e8534e0e0e3b8f188c5d76eb650a3b1f21c9950da",
+      "source": "third_party/music/the-swan/source.mscx"
+    },
+    {
+      "path": "MusicCredits/the-swan/source.mscz",
+      "bytes": 72730,
+      "sha256": "ccddc56f4e2452ae25a83137b5fc50965375a2871d168956353a6cba4562239d",
+      "source": "third_party/music/the-swan/source.mscz"
+    },
+    {
+      "path": "MusicCredits/the-swan/transcription-report.json",
+      "bytes": 5679,
+      "sha256": "a20e5b1d05c713c9d1fc8cedcac5f0507e8c4a8b39e0d9f3676936a10ec49672",
+      "source": "third_party/music/the-swan/transcription-report.json"
+    },
+    {
+      "path": "MusicCredits/turkish-march/CREDITS.txt",
+      "bytes": 1758,
+      "sha256": "b10cab20f92a11ed3f654a3b41e4933be0b51dd9ca0d47f99708d2e8dc1af1ea",
+      "source": "third_party/music/turkish-march/CREDITS.txt"
+    },
+    {
+      "path": "MusicCredits/turkish-march/license.html",
+      "bytes": 6786,
+      "sha256": "21dd9566f45b2b238be3e79c449d03fb964854e85e5d1d6e6c244d3352136aa3",
+      "source": "third_party/music/turkish-march/license.html"
+    },
+    {
+      "path": "MusicCredits/turkish-march/lilypond/KV331_3_RondoAllaTurca-lys/KV331_3_RondoAllaTurca.ly",
+      "bytes": 1646,
+      "sha256": "eb5aeab7ca2cd4299e7a99f95dee9c8d2d52d73c8327474b6249c1ee4d5a20d9",
+      "source": "third_party/music/turkish-march/lilypond/KV331_3_RondoAllaTurca-lys/KV331_3_RondoAllaTurca.ly"
+    },
+    {
+      "path": "MusicCredits/turkish-march/lilypond/KV331_3_RondoAllaTurca-lys/KV331_3_RondoAllaTurcaNotes.ly",
+      "bytes": 8569,
+      "sha256": "281da85484e82f2c874d8ab6d710868b70b54d44b3a01b5b7d396b4086125d89",
+      "source": "third_party/music/turkish-march/lilypond/KV331_3_RondoAllaTurca-lys/KV331_3_RondoAllaTurcaNotes.ly"
+    },
+    {
+      "path": "MusicCredits/turkish-march/runtime-score.json",
+      "bytes": 246650,
+      "sha256": "8be7e188d37340cb9b94de4a211f85e58c17b4b792bcc0be18a0e0c26263d35e",
+      "source": "content/scores/turkish-march.json"
+    },
+    {
+      "path": "MusicCredits/turkish-march/source-lys.zip",
+      "bytes": 3719,
+      "sha256": "ac2eba084c584b5e820e8a4554efdf630fa63e661b61ad064a85c041ce92fb24",
+      "source": "third_party/music/turkish-march/source-lys.zip"
+    },
+    {
+      "path": "MusicCredits/turkish-march/source-manifest.json",
+      "bytes": 1515,
+      "sha256": "cd80df96d0be004e0779035213fccdfe5580c50f302cf50ba376fe1fd31877f5",
+      "source": "third_party/music/turkish-march/source-manifest.json"
+    },
+    {
+      "path": "MusicCredits/turkish-march/source-page.html",
+      "bytes": 6000,
+      "sha256": "d4eb1311d8536c49c058688fbc6c1876a29f2f46d80b5fb60611cb7044e568ef",
+      "source": "third_party/music/turkish-march/source-page.html"
+    },
+    {
+      "path": "MusicCredits/turkish-march/source.mid",
+      "bytes": 13772,
+      "sha256": "c14299cbdd34c8b2081da84dc06519ef8a52a0d589ee53c758d28b8e3d727d1c",
+      "source": "third_party/music/turkish-march/source.mid"
+    },
+    {
+      "path": "MusicCredits/turkish-march/source.pdf",
+      "bytes": 268670,
+      "sha256": "605b2f3f18f50f202fb80efadada57548757b19fc7d9529ef9cd55a591a16259",
+      "source": "third_party/music/turkish-march/source.pdf"
+    },
+    {
+      "path": "MusicCredits/turkish-march/transcription-report.json",
+      "bytes": 18939,
+      "sha256": "e8e6e8af52d98d9a2c88d4e6d338ceeb6cf599151df776ce6db5777c2f70bb0d",
+      "source": "third_party/music/turkish-march/transcription-report.json"
+    },
+    {
+      "path": "PlayFullscreen.cmd",
+      "bytes": 76,
+      "sha256": "03a992e69b2a7d39c958e74d738168829fff07e8da0f7e1bafc6b4a20ad0b01f",
+      "source": null
+    },
+    {
+      "path": "RainyNightRecords.exe",
+      "bytes": 208881256,
+      "sha256": "cf9b0bc7e2b59fc08d81d3218a3f30af992c06c95c0ac8238392ea1e9f7d323b",
+      "source": null
+    },
+    {
+      "path": "试玩说明.txt",
+      "bytes": 3952,
+      "sha256": "50fa81e19405987b6f65e24dbb987c5413f8f0fa485f40ec2b98bb94d86a78a0",
+      "source": "PLAYTEST.txt"
+    }
+  ],
+  "external_source_files_verified": 167,
+  "ten_classic_credits_and_editable_data_verified": [
+    {
+      "song": "canon-in-d",
+      "source_files": 29,
+      "runtime_score_matches": true
+    },
+    {
+      "song": "fur-elise",
+      "source_files": 8,
+      "runtime_score_matches": true
+    },
+    {
+      "song": "turkish-march",
+      "source_files": 10,
+      "runtime_score_matches": true
+    },
+    {
+      "song": "clair-de-lune",
+      "source_files": 8,
+      "runtime_score_matches": true
+    },
+    {
+      "song": "the-entertainer",
+      "source_files": 8,
+      "runtime_score_matches": true
+    },
+    {
+      "song": "nocturne-op9-2",
+      "source_files": 10,
+      "runtime_score_matches": true
+    },
+    {
+      "song": "spring",
+      "source_files": 39,
+      "runtime_score_matches": true
+    },
+    {
+      "song": "blue-danube",
+      "source_files": 10,
+      "runtime_score_matches": true
+    },
+    {
+      "song": "the-swan",
+      "source_files": 11,
+      "runtime_score_matches": true
+    },
+    {
+      "song": "sugar-plum",
+      "source_files": 10,
+      "runtime_score_matches": true
+    }
+  ],
+  "embedded_pck": {
+    "format": 4,
+    "engine": [
+      4,
+      7,
+      2
+    ],
+    "start": 109513728,
+    "bytes": 99367516,
+    "entries": 239,
+    "all_entry_md5_match": true,
+    "method": "independent Python read of embedded PCK directory and payloads",
+    "development_files_excluded": true,
+    "required_runtime_data_matches_sources": true,
+    "build_audit_log": "builds/audit.out.log",
+    "all_paths": [
+      ".godot/exported/133200997/export-254f89f4aa4ea4ee9ed7b7eab447c9e2-library.scn",
+      ".godot/exported/133200997/export-28599b0ba28ca1305ec3a0b0e504055d-config.res",
+      ".godot/exported/133200997/export-daaad984b3939b7d286c6140f8ab362d-studio.scn",
+      ".godot/exported/133200997/export-ea5c6ad4629af728dc514cefde332394-main_menu.scn",
+      ".godot/global_script_class_cache.cfg",
+      ".godot/imported/background.png-1fdba8b6a966ce2c2ffc607f7c096e95.ctex",
+      ".godot/imported/bass.png-96bc4659f11b3cb545ca72ce5c69c380.ctex",
+      ".godot/imported/canon-cards.png-9138a5ee620d797c3e47f7bf427b6328.ctex",
+      ".godot/imported/canon-cover.png-d60203f0691562e55f6a53287492a649.ctex",
+      ".godot/imported/canon-scene-draft.png-0855d50aa3b6c7c57e9ff100680de820.ctex",
+      ".godot/imported/card-back.png-22e111e3cf30f9949d079f0af4de4ea7.ctex",
+      ".godot/imported/card-back.png-44a2211ae2e69b5eabe29dceedbbe521.ctex",
+      ".godot/imported/card-face.png-b7ec0426d212e7502d46c47db248b913.ctex",
+      ".godot/imported/card-front.png-2a008970cd3a30b586c6f33fb77f172a.ctex",
+      ".godot/imported/cards.png-052fd2d2732cf7ce87da3968d146b2a4.ctex",
+      ".godot/imported/cards.png-0a098bf90896d2b9b1e299a3eeb37b04.ctex",
+      ".godot/imported/cards.png-1ac936a173481fe22d8c060cbad9d459.ctex",
+      ".godot/imported/cards.png-293d04981a46f9aa0b666afb125d1ad0.ctex",
+      ".godot/imported/cards.png-3e2f9d1461c448ff8a8ab4901f9eea2c.ctex",
+      ".godot/imported/cards.png-71a502ee7b8f150c38fb0b0b1e3e29e7.ctex",
+      ".godot/imported/cards.png-cf2909269d6c705f8503fd0b92cab190.ctex",
+      ".godot/imported/cards.png-e00a0bb4a28d2bd1ef4eaaea64082873.ctex",
+      ".godot/imported/cards.png-f5db66a2fdf26fdaa9a13d6d50fd52cd.ctex",
+      ".godot/imported/chorus.png-3a4310c70d4f59266c00458e9d2c8806.ctex",
+      ".godot/imported/compressor.png-e0fbcdb7b0cf1c52a0bc46beee54d6a2.ctex",
+      ".godot/imported/cover.png-131d0c840b97f9c4bb4d649745d13e89.ctex",
+      ".godot/imported/cover.png-25404c3de6f78c289218a800b785115e.ctex",
+      ".godot/imported/cover.png-4a91a9139481a3a35b8ac23deb05dd73.ctex",
+      ".godot/imported/cover.png-6d2eb74e68e5f98b8c0af0cd27435753.ctex",
+      ".godot/imported/cover.png-75cee02ec1f1bea71590cf66e6ade10c.ctex",
+      ".godot/imported/cover.png-8021acf4c85b2bee4d22c76ff1a6a056.ctex",
+      ".godot/imported/cover.png-9187e88456d14a6d4011f73951404078.ctex",
+      ".godot/imported/cover.png-e1d254b0e7a88f8620da9f4040bd3984.ctex",
+      ".godot/imported/cover.png-e54b33c4083b0f5e86ff0b12d48ec8e9.ctex",
+      ".godot/imported/deck-stack.png-6107c70fb0218de10dab58b4bfd8e7c2.ctex",
+      ".godot/imported/delay.png-8e1e4d5239a36dbd1a08a1adc503231a.ctex",
+      ".godot/imported/drums.png-c29d3bb92835df8e2762220651809e12.ctex",
+      ".godot/imported/effect-tile.png-82cb20de8caa7cc19636a26e321ba9d8.ctex",
+      ".godot/imported/filter.png-4a6c7643a51826ab8ef2fa3110c3f04b.ctex",
+      ".godot/imported/guitar.png-c66c400b7fc051574e0c1fcc53f7e159.ctex",
+      ".godot/imported/icon-bass.png-69aa1e9f80a3331dbdb27e01fd762f39.ctex",
+      ".godot/imported/icon-drums.png-f633e69d8ef32c585d5d0b15eea675fd.ctex",
+      ".godot/imported/icon-keys.png-2cfbe9642fb92e43a07aaae88c501583.ctex",
+      ".godot/imported/icon-melody.png-2b5d5dc72917bb932c371463a26975b4.ctex",
+      ".godot/imported/instrument-tile.png-4ac6f3705830bd7726009e09b2470e6d.ctex",
+      ".godot/imported/keys.png-ffd22c3018535eb04f375ef9c344b944.ctex",
+      ".godot/imported/module-bass.png-134c1e3a9192bd411e278e1076485c5d.ctex",
+      ".godot/imported/module-drums.png-57b4bb094c85fd07ec1cf9a632b35eae.ctex",
+      ".godot/imported/module-keys.png-a4231ad1d172e37718b24265182d55e6.ctex",
+      ".godot/imported/monitor.png-17f8fd595404f928a4ab5692b7dd65d4.ctex",
+      ".godot/imported/panel.png-98abd75f17820992d19abbe4c1e458c7.ctex",
+      ".godot/imported/paper-label.png-131f29ed25d7a48191f5fdae0d689264.ctex",
+      ".godot/imported/pedal-delay.png-c5615375c9d16f322dffa1fabdebaa41.ctex",
+      ".godot/imported/pedal-reverb.png-eb6083cadd4c4dcfc273b99a468acc69.ctex",
+      ".godot/imported/rainy-meter-600.woff2-cc65b512e53e2b064ed4b85e71ab077b.fontdata",
+      ".godot/imported/rainy-paper-title-500.woff2-ca5607630741f3ad1fe254601465731e.fontdata",
+      ".godot/imported/rainy-ui-sans.woff2-6978c1f35480aea9985e45341f54d029.fontdata",
+      ".godot/imported/record-button.png-0bdd4a2497e3ab37ee1287e25aa03e4f.ctex",
+      ".godot/imported/recorder.png-6f2e45734cf61e2b39304f7e9fa0e155.ctex",
+      ".godot/imported/reverb.png-d5ef779968c63ffa4ee1e00c0b3397aa.ctex",
+      ".godot/imported/scene-draft.png-2927f94f9e0ff51287777fdd61e41b26.ctex",
+      ".godot/imported/scene-draft.png-5280abdfed1c13e68f9f4b7991325140.ctex",
+      ".godot/imported/scene-draft.png-8aeccd12b588a1a3fc402f71c986daca.ctex",
+      ".godot/imported/scene-draft.png-9c6dc1d70479afca98e9472f38f7e7c2.ctex",
+      ".godot/imported/scene-draft.png-c857e5047c41e0924bfd6af2d24bac24.ctex",
+      ".godot/imported/scene-draft.png-d29506ded9a42687b298db5ae09a787c.ctex",
+      ".godot/imported/scene-draft.png-de760da18f5e0d4fac6c205431722f7d.ctex",
+      ".godot/imported/scene-draft.png-dea8ef741ccc4db3aa5a04b9b3b7f615.ctex",
+      ".godot/imported/scene-draft.png-e2d8226b4a94f67ed3622d5bac752b0e.ctex",
+      ".godot/imported/scene-room.png-bc94013fb90f52cb6818580bb8a1d8db.ctex",
+      ".godot/imported/sparkle.png-af136f5f90e6793ac717cc01398cdab8.ctex",
+      ".godot/imported/synth.png-61f021c7039aaad46b230240280c4237.ctex",
+      ".godot/uid_cache.bin",
+      "assets/albums/blue-danube/cards.png.import",
+      "assets/albums/blue-danube/cover.png.import",
+      "assets/albums/blue-danube/scene-draft.png.import",
+      "assets/albums/clair-de-lune/cards.png.import",
+      "assets/albums/clair-de-lune/cover.png.import",
+      "assets/albums/clair-de-lune/scene-draft.png.import",
+      "assets/albums/fur-elise/cards.png.import",
+      "assets/albums/fur-elise/cover.png.import",
+      "assets/albums/fur-elise/scene-draft.png.import",
+      "assets/albums/nocturne-op9-2/cards.png.import",
+      "assets/albums/nocturne-op9-2/cover.png.import",
+      "assets/albums/nocturne-op9-2/scene-draft.png.import",
+      "assets/albums/spring/cards.png.import",
+      "assets/albums/spring/cover.png.import",
+      "assets/albums/spring/scene-draft.png.import",
+      "assets/albums/sugar-plum/cards.png.import",
+      "assets/albums/sugar-plum/cover.png.import",
+      "assets/albums/sugar-plum/scene-draft.png.import",
+      "assets/albums/the-entertainer/cards.png.import",
+      "assets/albums/the-entertainer/cover.png.import",
+      "assets/albums/the-entertainer/scene-draft.png.import",
+      "assets/albums/the-swan/cards.png.import",
+      "assets/albums/the-swan/cover.png.import",
+      "assets/albums/the-swan/scene-draft.png.import",
+      "assets/albums/turkish-march/cards.png.import",
+      "assets/albums/turkish-march/cover.png.import",
+      "assets/albums/turkish-march/scene-draft.png.import",
+      "assets/background.png.import",
+      "assets/bass.png.import",
+      "assets/card-back.png.import",
+      "assets/card-face.png.import",
+      "assets/chorus.png.import",
+      "assets/compressor.png.import",
+      "assets/delay.png.import",
+      "assets/drums.png.import",
+      "assets/effect-tile.png.import",
+      "assets/filter.png.import",
+      "assets/fonts/FONT-NOTICE.txt",
+      "assets/fonts/OFL-Barlow-Semi-Condensed.txt",
+      "assets/fonts/OFL-LXGW-WenKai.txt",
+      "assets/fonts/OFL-Noto-Sans-SC.txt",
+      "assets/fonts/font-manifest.json",
+      "assets/fonts/rainy-meter-600.woff2.import",
+      "assets/fonts/rainy-paper-title-500.woff2.import",
+      "assets/fonts/rainy-ui-sans.woff2.import",
+      "assets/guitar.png.import",
+      "assets/instrument-tile.png.import",
+      "assets/keys.png.import",
+      "assets/panel.png.import",
+      "assets/paper/canon-cards.png.import",
+      "assets/paper/canon-cover.png.import",
+      "assets/paper/canon-scene-draft.png.import",
+      "assets/paper/card-back.png.import",
+      "assets/paper/card-front.png.import",
+      "assets/paper/deck-stack.png.import",
+      "assets/paper/icon-bass.png.import",
+      "assets/paper/icon-drums.png.import",
+      "assets/paper/icon-keys.png.import",
+      "assets/paper/icon-melody.png.import",
+      "assets/paper/module-bass.png.import",
+      "assets/paper/module-drums.png.import",
+      "assets/paper/module-keys.png.import",
+      "assets/paper/monitor.png.import",
+      "assets/paper/paper-label.png.import",
+      "assets/paper/pedal-delay.png.import",
+      "assets/paper/pedal-reverb.png.import",
+      "assets/paper/recorder.png.import",
+      "assets/paper/scene-room.png.import",
+      "assets/record-button.png.import",
+      "assets/reverb.png.import",
+      "assets/sparkle.png.import",
+      "assets/synth.png.import",
+      "audio/pcm_renderer.gd.remap",
+      "audio/pcm_renderer.gdc",
+      "audio/studio_audio.gd.remap",
+      "audio/studio_audio.gdc",
+      "audio/ui_feedback.gd.remap",
+      "audio/ui_feedback.gdc",
+      "content/catalog.json",
+      "content/paper_skin.json",
+      "content/playtest_catalog.json",
+      "content/scores/blue-danube.json",
+      "content/scores/canon-in-d.json",
+      "content/scores/clair-de-lune.json",
+      "content/scores/fur-elise.json",
+      "content/scores/nocturne-op9-2.json",
+      "content/scores/rain-night-walk.json",
+      "content/scores/spring.json",
+      "content/scores/sugar-plum.json",
+      "content/scores/the-entertainer.json",
+      "content/scores/the-swan.json",
+      "content/scores/turkish-march.json",
+      "content/songs.json",
+      "core/arrangement_run.gd.remap",
+      "core/arrangement_run.gdc",
+      "core/music_score.gd.remap",
+      "core/music_score.gdc",
+      "core/phrase_resolver.gd.remap",
+      "core/phrase_resolver.gdc",
+      "core/session_rules.gd.remap",
+      "core/session_rules.gdc",
+      "core/session_rules_v2.gd.remap",
+      "core/session_rules_v2.gdc",
+      "core/song_catalog.gd.remap",
+      "core/song_catalog.gdc",
+      "framework/scene_router.gd.remap",
+      "framework/scene_router.gdc",
+      "framework/settings.gd.remap",
+      "framework/settings.gdc",
+      "project.binary",
+      "scenes/library.tscn.remap",
+      "scenes/main_menu.tscn.remap",
+      "scenes/studio.tscn.remap",
+      "services/app.gd.remap",
+      "services/app.gdc",
+      "shaders/card_tilt.gdshader",
+      "shaders/music_tracks.gdshader",
+      "shaders/paper_atmosphere.gdshader",
+      "third_party/ggt/LICENSE.txt",
+      "third_party/ggt/core/autoload/game_settings_config.gd.remap",
+      "third_party/ggt/core/autoload/game_settings_config.gdc",
+      "third_party/ggt/core/config.gd.remap",
+      "third_party/ggt/core/config.gdc",
+      "third_party/ggt/core/config.tres.remap",
+      "third_party/ggt/core/scenes/scene-data.gd.remap",
+      "third_party/ggt/core/scenes/scene-data.gdc",
+      "third_party/ggt/core/scenes/scenes-history.gd.remap",
+      "third_party/ggt/core/scenes/scenes-history.gdc",
+      "third_party/ggt/core/utils/resource_multithread_loader.gd.remap",
+      "third_party/ggt/core/utils/resource_multithread_loader.gdc",
+      "third_party/godot/COPYRIGHT.txt",
+      "third_party/godot/LICENSE.txt",
+      "third_party/music/blue-danube/ATTRIBUTION.txt",
+      "third_party/music/blue-danube/CC-BY-SA-4.0.txt",
+      "third_party/music/blue-danube/CREDITS.txt",
+      "third_party/music/canon-in-d/ATTRIBUTION.txt",
+      "third_party/music/canon-in-d/CC-BY-3.0.txt",
+      "third_party/music/canon-in-d/mutopia-2047/CC-BY-4.0.txt",
+      "third_party/music/clair-de-lune/CREDITS.txt",
+      "third_party/music/fur-elise/CREDITS.txt",
+      "third_party/music/nocturne-op9-2/ATTRIBUTION.txt",
+      "third_party/music/nocturne-op9-2/CC-BY-SA-3.0.txt",
+      "third_party/music/nocturne-op9-2/CREDITS.txt",
+      "third_party/music/spring/ATTRIBUTION.txt",
+      "third_party/music/spring/CC-BY-SA-3.0.txt",
+      "third_party/music/spring/CREDITS.txt",
+      "third_party/music/sugar-plum/ATTRIBUTION.txt",
+      "third_party/music/sugar-plum/CC-BY-4.0.txt",
+      "third_party/music/sugar-plum/CREDITS.txt",
+      "third_party/music/the-entertainer/CREDITS.txt",
+      "third_party/music/the-swan/ATTRIBUTION.txt",
+      "third_party/music/the-swan/CC-BY-4.0.txt",
+      "third_party/music/the-swan/CREDITS.txt",
+      "third_party/music/turkish-march/CREDITS.txt",
+      "ui/commission_ui.gd.remap",
+      "ui/commission_ui.gdc",
+      "ui/library.gd.remap",
+      "ui/library.gdc",
+      "ui/main_menu.gd.remap",
+      "ui/main_menu.gdc",
+      "ui/studio.gd.remap",
+      "ui/studio.gdc",
+      "ui/studio_ui.gd.remap",
+      "ui/studio_ui.gdc",
+      "ui/track_view.gd.remap",
+      "ui/track_view.gdc"
+    ]
+  },
+  "graphics": {
+    "covered": false,
+    "screenshots": [],
+    "reason": "No final 0.6 GUI capture is part of this byte audit; v4 captures are not reused."
+  },
+  "listening": {
+    "covered": false,
+    "reason": "No audio playback or listening assessment performed by this audit."
+  },
+  "versioned_release_zip": {
+    "covered": false,
+    "reason": "Parent creates the versioned ZIP after GUI verification; this audit verifies the current delivery ZIP only."
+  },
+  "steam_install_tested": false,
+  "signed": false
+}

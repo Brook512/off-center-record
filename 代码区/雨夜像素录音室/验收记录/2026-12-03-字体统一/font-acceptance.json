@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "scope": "Unified locally hosted fonts; no gameplay logic changes",
+  "fontFamilies": {
+    "title": "Rainy Paper Title — LXGW WenKai Medium 500",
+    "body": "Rainy UI Sans — Noto Sans SC variable 400–700",
+    "number": "Rainy Meter — Barlow Semi Condensed SemiBold 600"
+  },
+  "webFontBytes": 3472456,
+  "coverage": {
+    "gb2312HanPerChineseFont": 6763,
+    "missingCurrentChineseCopy": 0,
+    "numberTabularAdvanceUnits": 507,
+    "deterministicRebuild": true
+  },
+  "regressionTests": {"passed": 161, "failed": 0},
+  "browser": {
+    "url": "http://127.0.0.1:4184/",
+    "screenshotResolution": [1920, 1080],
+    "checkedScreens": ["主菜单", "成品结算", "编曲工作台", "设备乐句详情"],
+    "consoleErrors": [],
+    "scoreComputedFont": "Rainy Meter",
+    "scoreComputedWeight": 600,
+    "scoreNumericVariant": "tabular-nums",
+    "phraseComputedFont": "Rainy Paper Title",
+    "phraseComputedWeight": 500,
+    "phraseNamesNoHorizontalOverflow": true,
+    "viewportOverrideReset": true
+  },
+  "screenshots": ["01-主菜单.jpg", "02-成品结算.jpg", "03-编曲工作台.jpg", "04-设备乐句详情.jpg"]
+}

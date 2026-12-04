@@ -1,0 +1,194 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 Core Profile Context 26.6.1.260520 - Compatibility - Using Device: ATI Technologies Inc. - AMD Radeon RX 6650 XT
+
+PASS: capture run uses a fresh evidence directory
+PASS: evidence directory created
+ART CAPTURE START D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental renderer=Windows content=a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90
+PASS: supplemental session uses public constructor
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: real physical pause controls are present
+PASS: native viewport capture supp-01-pause
+PASS: rendered PNG saved supp-01-pause
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-01-pause.png
+PASS: viewport target available: inspect actual draw pile
+PASS: mouse down does not activate: inspect actual draw pile
+PASS: holding the button does not mutate game state: inspect actual draw pile
+PASS: mouse release activates exactly once: inspect actual draw pile
+PASS: native viewport capture supp-02-draw-pile
+PASS: rendered PNG saved supp-02-draw-pile
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-02-draw-pile.png
+PASS: viewport target available: close read-only draw pile
+PASS: mouse down does not activate: close read-only draw pile
+PASS: holding the button does not mutate game state: close read-only draw pile
+PASS: mouse release activates exactly once: close read-only draw pile
+PASS: viewport target available: inspect actual empty discard pile
+PASS: mouse down does not activate: inspect actual empty discard pile
+PASS: holding the button does not mutate game state: inspect actual empty discard pile
+PASS: mouse release activates exactly once: inspect actual empty discard pile
+PASS: native viewport capture supp-03-empty-discard
+PASS: rendered PNG saved supp-03-empty-discard
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-03-empty-discard.png
+PASS: viewport target available: open exact commission conditions
+PASS: mouse down does not activate: open exact commission conditions
+PASS: holding the button does not mutate game state: open exact commission conditions
+PASS: mouse release activates exactly once: open exact commission conditions
+PASS: native viewport capture supp-04-commission-details
+PASS: rendered PNG saved supp-04-commission-details
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-04-commission-details.png
+PASS: viewport target available: inspect owned drum device
+PASS: mouse down does not activate: inspect owned drum device
+PASS: holding the button does not mutate game state: inspect owned drum device
+PASS: mouse release activates exactly once: inspect owned drum device
+PASS: native viewport capture supp-05-device-owned
+PASS: rendered PNG saved supp-05-device-owned
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-05-device-owned.png
+PASS: viewport target available: close owned device details
+PASS: mouse down does not activate: close owned device details
+PASS: holding the button does not mutate game state: close owned device details
+PASS: mouse release activates exactly once: close owned device details
+PASS: viewport target available: inspect locked keyboard
+PASS: mouse down does not activate: inspect locked keyboard
+PASS: holding the button does not mutate game state: inspect locked keyboard
+PASS: mouse release activates exactly once: inspect locked keyboard
+PASS: locked device opens real details rather than only a toast
+PASS: native viewport capture supp-06-device-locked
+PASS: rendered PNG saved supp-06-device-locked
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-06-device-locked.png
+PASS: pause, pile and device inspection preserve entire run state
+PASS: real Tab input leaves a focused studio control
+PASS: native viewport capture supp-07-keyboard-focus
+PASS: rendered PNG saved supp-07-keyboard-focus
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-07-keyboard-focus.png
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: viewport target available: inspect nonempty discard
+PASS: mouse down does not activate: inspect nonempty discard
+PASS: holding the button does not mutate game state: inspect nonempty discard
+PASS: mouse release activates exactly once: inspect nonempty discard
+PASS: native viewport capture supp-08-used-discard
+PASS: rendered PNG saved supp-08-used-discard
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-08-used-discard.png
+PASS: viewport target available: inspect unlocked keyboard
+PASS: mouse down does not activate: inspect unlocked keyboard
+PASS: holding the button does not mutate game state: inspect unlocked keyboard
+PASS: mouse release activates exactly once: inspect unlocked keyboard
+PASS: native viewport capture supp-09-device-unlocked
+PASS: rendered PNG saved supp-09-device-unlocked
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-09-device-unlocked.png
+PASS: viewport target available: close unlocked device details
+PASS: mouse down does not activate: close unlocked device details
+PASS: holding the button does not mutate game state: close unlocked device details
+PASS: mouse release activates exactly once: close unlocked device details
+PASS: viewport target available: exchange with actual two-coin budget
+PASS: mouse down does not activate: exchange with actual two-coin budget
+PASS: holding the button does not mutate game state: exchange with actual two-coin budget
+PASS: mouse release activates exactly once: exchange with actual two-coin budget
+PASS: native viewport capture supp-17-exchange-insufficient
+PASS: rendered PNG saved supp-17-exchange-insufficient
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-17-exchange-insufficient.png
+PASS: insufficient-budget exchange cannot confirm
+PASS: scene ready: main_menu.tscn
+PASS: viewport target available: open illustrated manual
+PASS: mouse down does not activate: open illustrated manual
+PASS: holding the button does not mutate game state: open illustrated manual
+PASS: mouse release activates exactly once: open illustrated manual
+PASS: native viewport capture supp-10-manual
+PASS: rendered PNG saved supp-10-manual
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-10-manual.png
+PASS: viewport target available: open authors and licenses
+PASS: mouse down does not activate: open authors and licenses
+PASS: holding the button does not mutate game state: open authors and licenses
+PASS: mouse release activates exactly once: open authors and licenses
+PASS: native viewport capture supp-11-credits
+PASS: rendered PNG saved supp-11-credits
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-11-credits.png
+PASS: viewport target available: open album shelf with unfinished recording
+PASS: mouse down does not activate: open album shelf with unfinished recording
+PASS: holding the button does not mutate game state: open album shelf with unfinished recording
+PASS: mouse release activates exactly once: open album shelf with unfinished recording
+PASS: viewport target available: select a different record
+PASS: mouse down does not activate: select a different record
+PASS: holding the button does not mutate game state: select a different record
+PASS: mouse release activates exactly once: select a different record
+PASS: viewport target available: request new free recording
+PASS: mouse down does not activate: request new free recording
+PASS: holding the button does not mutate game state: request new free recording
+PASS: mouse release activates exactly once: request new free recording
+PASS: new recording opens actual old/new overwrite confirmation
+PASS: native viewport capture supp-12-overwrite-free
+PASS: rendered PNG saved supp-12-overwrite-free
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-12-overwrite-free.png
+PASS: viewport target available: request another commission
+PASS: mouse down does not activate: request another commission
+PASS: holding the button does not mutate game state: request another commission
+PASS: mouse release activates exactly once: request another commission
+PASS: viewport target available: select space commission with existing save
+PASS: mouse down does not activate: select space commission with existing save
+PASS: holding the button does not mutate game state: select space commission with existing save
+PASS: mouse release activates exactly once: select space commission with existing save
+PASS: new commission opens actual overwrite confirmation
+PASS: native viewport capture supp-13-overwrite-session
+PASS: rendered PNG saved supp-13-overwrite-session
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-13-overwrite-session.png
+PASS: both overwrite cancellations preserve the unfinished run
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture supp-14-free-mode
+PASS: rendered PNG saved supp-14-free-mode
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-14-free-mode.png
+PASS: viewport target available: place free-mode phrase
+PASS: mouse down does not activate: place free-mode phrase
+PASS: holding the button does not mutate game state: place free-mode phrase
+PASS: mouse release activates exactly once: place free-mode phrase
+PASS: viewport target available: record free-mode segment
+PASS: mouse down does not activate: record free-mode segment
+PASS: holding the button does not mutate game state: record free-mode segment
+PASS: mouse release activates exactly once: record free-mode segment
+PASS: native viewport capture supp-15-free-growth
+PASS: rendered PNG saved supp-15-free-growth
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-15-free-growth.png
+PASS: free growth starts with locked keyboard and two accompaniment lanes
+PASS: viewport target available: choose physical keyboard growth
+PASS: mouse down does not activate: choose physical keyboard growth
+PASS: holding the button does not mutate game state: choose physical keyboard growth
+PASS: mouse release activates exactly once: choose physical keyboard growth
+PASS: free keyboard growth release unlocks its pool and advances once without granting capacity
+PASS: supplemental four-section work is a valid action-produced legacy fixture
+PASS: scene ready: studio.tscn
+PASS: native viewport capture supp-16-legacy-four-replay
+PASS: rendered PNG saved supp-16-legacy-four-replay
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-16-legacy-four-replay.png
+PASS: specialization fixture is a legal session
+PASS: specialization fixture placed actual phrase
+PASS: specialization fixture recorded actual section
+PASS: specialization fixture bought actual drum focus
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: viewport target available: exchange with purchased specialization
+PASS: mouse down does not activate: exchange with purchased specialization
+PASS: holding the button does not mutate game state: exchange with purchased specialization
+PASS: mouse release activates exactly once: exchange with purchased specialization
+PASS: viewport target available: inspect free specialized drum candidates
+PASS: mouse down does not activate: inspect free specialized drum candidates
+PASS: holding the button does not mutate game state: inspect free specialized drum candidates
+PASS: mouse release activates exactly once: inspect free specialized drum candidates
+PASS: native viewport capture supp-18-exchange-specialized
+PASS: rendered PNG saved supp-18-exchange-specialized
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-supplemental/supp-18-exchange-specialized.png
+PASS: actual exported package SHA256 did not change during capture
+ART EVIDENCE COMPLETE: 18 captures; still requires independent visual review
+AUDIO_SHUTDOWN pending=0 wait_ms=0 timed_out=false
+PASS: native QA restores the pre-test tutorial settings bytes
+NATIVE RELEASE SUMMARY (before real-save protection checks): 162 checks, 0 failures
+PASS: audio playbacks and workers drain before test exit
+PASS: real user file untouched: run.json
+PASS: real user file untouched: run.json.bak
+PASS: real user file untouched: library.json
+PASS: real user file untouched: library.json.bak
+PASS: real user file untouched: settings.cfg
+INTEGRATION RESULT: 168 checks, 0 failures

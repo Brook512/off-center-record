@@ -1,0 +1,561 @@
+{
+  "scope": "Pure rules simulation, not audio evaluation or UI/player evidence. No strategic discards or full-run optimization. 100 deterministic seeds per policy.",
+  "sourceCommit": "7fbab9b8a4a7c0103b7a96e7b735957116d6cd29",
+  "groups": [
+    {
+      "policy": "single-first",
+      "firstGrowth": "keys",
+      "seeds": "0..99",
+      "n": 100,
+      "won": 0,
+      "mean": 717.49,
+      "min": 661,
+      "max": 765,
+      "sectionMeans": [
+        148,
+        145.54,
+        139.71,
+        146.4,
+        137.84
+      ],
+      "example": {
+        "seed": 0,
+        "score": 725,
+        "won": false,
+        "sections": [
+          {
+            "segment": 1,
+            "slots": 2,
+            "owned": [
+              "drums",
+              "bass"
+            ],
+            "cards": [
+              "drums-half"
+            ],
+            "score": 148
+          },
+          {
+            "segment": 2,
+            "slots": 2,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "drums-steady"
+            ],
+            "score": 164
+          },
+          {
+            "segment": 3,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "bass-walking"
+            ],
+            "score": 133
+          },
+          {
+            "segment": 4,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "bass-offbeat"
+            ],
+            "score": 156
+          },
+          {
+            "segment": 5,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "drums-fill"
+            ],
+            "score": 124
+          }
+        ]
+      }
+    },
+    {
+      "policy": "single-first",
+      "firstGrowth": "capacity",
+      "seeds": "0..99",
+      "n": 100,
+      "won": 0,
+      "mean": 717.49,
+      "min": 661,
+      "max": 765,
+      "sectionMeans": [
+        148,
+        145.54,
+        139.71,
+        146.4,
+        137.84
+      ],
+      "example": {
+        "seed": 0,
+        "score": 725,
+        "won": false,
+        "sections": [
+          {
+            "segment": 1,
+            "slots": 2,
+            "owned": [
+              "drums",
+              "bass"
+            ],
+            "cards": [
+              "drums-half"
+            ],
+            "score": 148
+          },
+          {
+            "segment": 2,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass"
+            ],
+            "cards": [
+              "drums-steady"
+            ],
+            "score": 164
+          },
+          {
+            "segment": 3,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "bass-walking"
+            ],
+            "score": 133
+          },
+          {
+            "segment": 4,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "bass-offbeat"
+            ],
+            "score": 156
+          },
+          {
+            "segment": 5,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "drums-fill"
+            ],
+            "score": 124
+          }
+        ]
+      }
+    },
+    {
+      "policy": "first-fit",
+      "firstGrowth": "keys",
+      "seeds": "0..99",
+      "n": 100,
+      "won": 97,
+      "mean": 944.24,
+      "min": 890,
+      "max": 1010,
+      "sectionMeans": [
+        178.36,
+        187.31,
+        191.54,
+        206.13,
+        180.9
+      ],
+      "example": {
+        "seed": 0,
+        "score": 971,
+        "won": true,
+        "sections": [
+          {
+            "segment": 1,
+            "slots": 2,
+            "owned": [
+              "drums",
+              "bass"
+            ],
+            "cards": [
+              "drums-half",
+              "bass-walking"
+            ],
+            "score": 169
+          },
+          {
+            "segment": 2,
+            "slots": 2,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "drums-steady",
+              "bass-offbeat"
+            ],
+            "score": 188
+          },
+          {
+            "segment": 3,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "drums-fill",
+              "keys-chords",
+              "bass-answer"
+            ],
+            "score": 203
+          },
+          {
+            "segment": 4,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "bass-roots",
+              "keys-answer",
+              "drums-sync"
+            ],
+            "score": 232
+          },
+          {
+            "segment": 5,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "keys-stabs",
+              "drums-sync",
+              "bass-walking"
+            ],
+            "score": 179
+          }
+        ]
+      }
+    },
+    {
+      "policy": "first-fit",
+      "firstGrowth": "capacity",
+      "seeds": "0..99",
+      "n": 100,
+      "won": 100,
+      "mean": 948.58,
+      "min": 902,
+      "max": 1002,
+      "sectionMeans": [
+        178.36,
+        191.31,
+        194.74,
+        205.8,
+        178.37
+      ],
+      "example": {
+        "seed": 0,
+        "score": 917,
+        "won": true,
+        "sections": [
+          {
+            "segment": 1,
+            "slots": 2,
+            "owned": [
+              "drums",
+              "bass"
+            ],
+            "cards": [
+              "drums-half",
+              "bass-walking"
+            ],
+            "score": 169
+          },
+          {
+            "segment": 2,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass"
+            ],
+            "cards": [
+              "drums-steady",
+              "bass-offbeat"
+            ],
+            "score": 188
+          },
+          {
+            "segment": 3,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "drums-fill",
+              "bass-roots",
+              "keys-chords"
+            ],
+            "score": 215
+          },
+          {
+            "segment": 4,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "bass-answer",
+              "drums-sync",
+              "keys-stabs"
+            ],
+            "score": 200
+          },
+          {
+            "segment": 5,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "keys-arp",
+              "bass-offbeat"
+            ],
+            "score": 145
+          }
+        ]
+      }
+    },
+    {
+      "policy": "greedy-current-section",
+      "firstGrowth": "keys",
+      "seeds": "0..99",
+      "n": 100,
+      "won": 100,
+      "mean": 984.05,
+      "min": 932,
+      "max": 1035,
+      "sectionMeans": [
+        183.7,
+        195.34,
+        201.53,
+        212.03,
+        191.45
+      ],
+      "example": {
+        "seed": 0,
+        "score": 990,
+        "won": true,
+        "sections": [
+          {
+            "segment": 1,
+            "slots": 2,
+            "owned": [
+              "drums",
+              "bass"
+            ],
+            "cards": [
+              "drums-steady",
+              "bass-walking"
+            ],
+            "score": 184
+          },
+          {
+            "segment": 2,
+            "slots": 2,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "drums-half",
+              "bass-offbeat"
+            ],
+            "score": 190
+          },
+          {
+            "segment": 3,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "drums-fill",
+              "bass-roots",
+              "keys-answer"
+            ],
+            "score": 220
+          },
+          {
+            "segment": 4,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "keys-chords",
+              "bass-answer",
+              "drums-sync"
+            ],
+            "score": 212
+          },
+          {
+            "segment": 5,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "drums-steady",
+              "bass-walking"
+            ],
+            "score": 184
+          }
+        ]
+      }
+    },
+    {
+      "policy": "greedy-current-section",
+      "firstGrowth": "capacity",
+      "seeds": "0..99",
+      "n": 100,
+      "won": 100,
+      "mean": 984.86,
+      "min": 932,
+      "max": 1042,
+      "sectionMeans": [
+        183.7,
+        199.06,
+        202.35,
+        211.36,
+        188.39
+      ],
+      "example": {
+        "seed": 0,
+        "score": 1042,
+        "won": true,
+        "sections": [
+          {
+            "segment": 1,
+            "slots": 2,
+            "owned": [
+              "drums",
+              "bass"
+            ],
+            "cards": [
+              "drums-steady",
+              "bass-walking"
+            ],
+            "score": 184
+          },
+          {
+            "segment": 2,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass"
+            ],
+            "cards": [
+              "drums-fill",
+              "bass-roots"
+            ],
+            "score": 200
+          },
+          {
+            "segment": 3,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "bass-answer",
+              "keys-chords",
+              "drums-sync"
+            ],
+            "score": 213
+          },
+          {
+            "segment": 4,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "drums-half",
+              "bass-offbeat",
+              "keys-answer"
+            ],
+            "score": 222
+          },
+          {
+            "segment": 5,
+            "slots": 3,
+            "owned": [
+              "drums",
+              "bass",
+              "keys"
+            ],
+            "cards": [
+              "keys-answer",
+              "bass-roots",
+              "drums-sync"
+            ],
+            "score": 223
+          }
+        ]
+      }
+    }
+  ]
+}

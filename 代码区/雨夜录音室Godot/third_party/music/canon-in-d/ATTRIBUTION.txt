@@ -1,0 +1,32 @@
+D 大调卡农 · 主题与变奏节选 / Canon in D · Theme and variations excerpt
+
+Composition: Johann Pachelbel (1653–1706), Canon per 3 Violini e Basso.
+Score typeset © 2015 Michael Fischer v. Mollard.
+Source: Mutopia Project, Mutopia-2015/09/02-2047.
+https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2047
+Licensed score edition: Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+Full license is distributed in mutopia-2047/CC-BY-4.0.txt.
+
+Game adaptation / 本游戏改编说明：
+First-violin measures 3–22 are retained in order and divided into five four-bar
+sections. MIDI pitches and onset times are preserved; note durations are
+articulated to 90% with the original durations retained in the data. The game
+tempo is 84 quarter notes per minute. The eight-note source bass pattern guides
+new drum, bass and electric-piano accompaniment choices. This is a short game
+arrangement, not the complete composition or the original three-violin texture.
+
+The score is used as symbolic note data. All game sound is synthesized locally;
+no third-party performance recording, sample library or downloaded audio is used.
+No endorsement by the composer, typesetter or Mutopia Project is implied.
+
+The earlier Mutopia-1700 single-violin edition was evaluated but is not used in
+the playable score. Its reference files are retained only for source research.
+
+The licensed score and derived symbolic excerpt are available without added
+restrictions in this directory and content/scores/canon-in-d.json. General game
+code/art terms must not restrict the CC BY 4.0 material. Retain this attribution,
+license link, source notices and adaptation notice when distributing it.
+
+Disclaimer supplied by source: material is provided as-is, without warranty,
+including accuracy or fitness for a particular purpose.

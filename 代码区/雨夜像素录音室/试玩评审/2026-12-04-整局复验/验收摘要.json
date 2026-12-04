@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-04",
+  "scope": "Current web demo; actual UI operation, not external human playtest",
+  "actualSongId": "rain-night-walk",
+  "themeId": "sugar-plum",
+  "startedFrom": "Existing first-section save with zero score and no accompaniment",
+  "state": "completed",
+  "totalScore": 956,
+  "sectionScores": [
+    184,
+    196,
+    155,
+    202,
+    219
+  ],
+  "replayListenMs": 40052,
+  "replayNaturalEndObserved": true,
+  "reloadRestoredThemeAndScore": true,
+  "jsonExportViaUI": true,
+  "consoleErrors": 0,
+  "automaticChecks": {
+    "failed": 0,
+    "skipped": 0,
+    "passed": 164
+  },
+  "deterministicSimulationRuns": 750,
+  "deterministicSimulationMatchesPriorEvidence": true,
+  "classicSongsPlayable": 0,
+  "themes": 10,
+  "pngFiles": 30,
+  "originalSceneResolution": [
+    1672,
+    941
+  ],
+  "screenshotResolution": [
+    1920,
+    1080
+  ],
+  "overallInternalScore": 71.4,
+  "limitation": "No audio listening quality review; no Godot native acceptance in this run. Existing save contains idle time, so elapsed and first-choice durations are not valid player-learning measures.",
+  "rawExports": "Downloads only; raw telemetry not copied into repository"
+}

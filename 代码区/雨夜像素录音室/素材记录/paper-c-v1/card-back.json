@@ -1,0 +1,8 @@
+{
+  "generator": "built-in image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-823ff21b-3b5b-42cf-bef0-e32a6056e5b1.png",
+  "destination": "D:/casual/off-center-record/代码区/雨夜像素录音室/dist/assets/paper-c-v1/card-back.png",
+  "reference": "D:/casual/off-center-record/美术参考/游玩界面三风格-2026-12-02/03-C-paper-score.png",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit. Input image 1 is exact visual reference. Generate ONLY an independent SINGLE card BACK matching the black vinyl artwork on the bottom-left card stack in this image. One flat front-facing portrait-ish card with ratio1:1.10, rough-cut warm cream paper edge, dark indigo printed surface, centered BLACK VINYL DISC with coral/red small center label and a tiny cream spindle hole, subtle short concentric groove arcs. Printed hand-cut paper illustration same as reference. No stack, no perspective, no text, no numbers, no shiny bevel, no shadow. Real transparent outside the card, card occupies92–96% of canvas. High quality single independent PNG."
+}

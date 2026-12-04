@@ -1,0 +1,654 @@
+{
+  "schema": "rainy-night/visual-integration-qa-plan/v1",
+  "date": "2026-12-04",
+  "reviewer": "dedicated AI QA agent /root/dedicated_visual_qa",
+  "status": "PASS_FINAL_ART_INTEGRATION",
+  "github_gate": "OPEN",
+  "scope": "Godot完整UI独立素材接入及11唱片有意义动态；视觉对照参考，功能状态保真",
+  "reference_policy": "Reference concept text, counters, card notes and covers are illustrative. Validate real state values and approved visual hierarchy, not literal generated glyph matching. Latest per-song motion reviews supersede shared rainy background in UI concepts.",
+  "reference_images": [
+    {
+      "file": "资源区/美术/Godot完整UI-v1-20261204/01-main-menu.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "3d91773b8a8d96058fb82f4d5211cfb020e31b204c6583c372360f77096e5598",
+      "visually_inspected": true,
+      "role": "approved composition/style concept, not literal gameplay values and not native 1080 production asset"
+    },
+    {
+      "file": "资源区/美术/Godot完整UI-v1-20261204/02-album-select.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "ca8fbe6cf0cced04d6544057d7d354a508a54e98b0238e8a7be0e49f34f5bd6f",
+      "visually_inspected": true,
+      "role": "approved composition/style concept, not literal gameplay values and not native 1080 production asset"
+    },
+    {
+      "file": "资源区/美术/Godot完整UI-v1-20261204/03-studio-two-tracks-v2.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "afe2ced1cce5aba0beea2c9fd81d1a80323aceb3071649457817bbdb100dc67a",
+      "visually_inspected": true,
+      "role": "approved composition/style concept, not literal gameplay values and not native 1080 production asset"
+    },
+    {
+      "file": "资源区/美术/Godot完整UI-v1-20261204/04-studio-three-tracks-v3.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "8a491ddcfc750e43e7575a11d1b45bf423acdbe15eef864c29c60bc110ba13e3",
+      "visually_inspected": true,
+      "role": "approved composition/style concept, not literal gameplay values and not native 1080 production asset"
+    },
+    {
+      "file": "资源区/美术/Godot完整UI-v1-20261204/05-workshop-v2.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "bb0831b3fa266fb32908f3b01908e1b9d7541d4cd0123dfdcb3c99d1cde4bb98",
+      "visually_inspected": true,
+      "role": "approved composition/style concept, not literal gameplay values and not native 1080 production asset"
+    },
+    {
+      "file": "资源区/美术/Godot完整UI-v1-20261204/06-result-replay.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "96ae1988516b188fcdcb16bf84e1bad2210eedd5f8779b961631c27c434d7ad0",
+      "visually_inspected": true,
+      "role": "approved composition/style concept, not literal gameplay values and not native 1080 production asset"
+    },
+    {
+      "file": "资源区/美术/Godot完整UI-v1-20261204/07-system-ui-v2.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "bf86f85b903a7d617dc9ed106e4e1cfe18c3c1746306c8015de6b442881af233",
+      "visually_inspected": true,
+      "role": "approved composition/style concept, not literal gameplay values and not native 1080 production asset"
+    },
+    {
+      "file": "资源区/美术/Godot完整UI-v1-20261204/09-card-exchange-detail-v2.png",
+      "size": [
+        1671,
+        941
+      ],
+      "sha256": "db70dc0776b194c176d187b30af0131fddace83bc63f74f19d20a92d36876dca",
+      "visually_inspected": true,
+      "role": "approved composition/style concept, not literal gameplay values and not native 1080 production asset"
+    }
+  ],
+  "minimum_canvas": [
+    1920,
+    1080
+  ],
+  "acceptance_gate": {
+    "required_checks": "Every required check PASS; FAIL or PENDING keeps GitHub gate CLOSED",
+    "waiver_policy": "QA cannot silently waive user native-resolution, per-song uniqueness, or reference visual requirements. A documented scope adjustment needs user direction.",
+    "independence": "QA does not write implementation code or turn test completion into visual approval.",
+    "claimed_scope": "AI image/state review, not a claim of independent human playtesting or measured enjoyment."
+  },
+  "evidence_bundle": {
+    "suggested_root": "代码区/雨夜录音室Godot/verification/art-integration-20261204",
+    "manifest_fields": [
+      "build/content_sha256",
+      "capture_path",
+      "canvas",
+      "song_id",
+      "scene",
+      "state",
+      "timestamp",
+      "capture_source",
+      "fixture_or_player_flow"
+    ],
+    "required_stills": [
+      "main-menu-empty",
+      "main-menu-continue",
+      "album-page1",
+      "album-page2",
+      "commission-select",
+      "studio-two-empty",
+      "studio-two-pending",
+      "studio-two-audible",
+      "studio-three-pair",
+      "workshop-can-buy",
+      "workshop-insufficient",
+      "exchange-selected",
+      "settings",
+      "guide",
+      "replace-main-tail",
+      "save-error",
+      "result-saved-no-contract",
+      "result-contract",
+      "library-empty",
+      "library-replay"
+    ]
+  },
+  "checks": [
+    {
+      "id": "V01",
+      "category": "visual",
+      "title": "主菜单实体店门",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "1080p native viewport PNG; empty-save and continue variants",
+      "pass_criteria": [
+        "店门/招牌主导构图，右侧门内单一主入口，底部或近门区四个清晰实体入口",
+        "不退化为封面列表+长说明；入口与可点击物件一致；继续/入店依据真实存档",
+        "暖店内与冷街景有真实空间关系，灯光不覆盖图标"
+      ],
+      "references": [
+        "01-main-menu.png"
+      ],
+      "review_evidence": "pages 01/18; physical warm lights, short labels, real empty/continue entry",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "V02",
+      "category": "visual",
+      "title": "A 唱片墙与选中听音角",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "1080p PNG for both pages and selected album",
+      "pass_criteria": [
+        "左侧四列两行封套，右侧选中唱片与唱机；封套是已有11曲内容，不使用参考图生成示例替代",
+        "11首可达，页码/页点为真实2页或等价清晰分页；不靠滚动截断关键选项",
+        "自由录音、委托录音语义清楚，曲名/节奏/时长不挤压按钮"
+      ],
+      "references": [
+        "02-album-select.png"
+      ],
+      "review_evidence": "pages 02/03/04; eleven records, two pages, separate preview/free/commission",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "V03",
+      "category": "visual",
+      "title": "两轨录音桌主次关系",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "1080p PNG initial/pending/audible states",
+      "pass_criteria": [
+        "中央谱面优先，参考逻辑区约x328–1580 y176–794；左三设备与右录音机支撑谱面",
+        "主旋律锁定+2伴奏，未拥有键盘锁定；容量不含主旋律",
+        "手牌区约y830–1030，5张总宽不超过920；悬浮不盖谱面",
+        "未接入、待生效、正在发声设备清晰区分"
+      ],
+      "references": [
+        "03-studio-two-tracks-v2.png"
+      ],
+      "review_evidence": "pages 05/06/07 plus supplemental devices; two empty tracks, pending and audible states",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "V04",
+      "category": "visual",
+      "title": "三轨主尾关系",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "1080p PNG three lanes + paired bass phrase",
+      "pass_criteria": [
+        "主旋律+3伴奏；主/尾同一乐器轮廓与颜色；尾句仅实际末完整小节",
+        "主尾时间区清晰，不整段着色误导；已有尾句或无轨位时接尾不可提交",
+        "卡牌/轨道均不溢出外壳，不使用参考图音型冒充实际音符"
+      ],
+      "references": [
+        "04-studio-three-tracks-v3.png"
+      ],
+      "review_evidence": "pages 13/14; actual round04 regression samples of complementary main/tail",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "V05",
+      "category": "visual",
+      "title": "工坊实体器材而非表格",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "1080p PNG normal/insufficient/owned",
+      "pass_criteria": [
+        "以维修抽屉承托键盘、扩轨接线板、专精印章、保留钱包；独立部件有接触关系",
+        "价格由真值驱动12/10/8/0；余额不足、已购、可买形状可区分",
+        "只能选择一项进入下一段；键盘只解锁对应4张牌"
+      ],
+      "references": [
+        "05-workshop-v2.png"
+      ],
+      "review_evidence": "pages 11/12 plus round04 supplemental15 physical free-growth and real keys release",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "V06",
+      "category": "visual",
+      "title": "结果与连续回放",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "1080p PNG result/replay/empty library",
+      "pass_criteria": [
+        "封套、唱机、保存记录、五段播放进度形成实体听音角",
+        "保存成功与委托达标分别表达；不把参考图5个章位当4枚目标",
+        "回放连续只读；无声/暂停时唱盘与唱臂状态可信；不伪承诺拖动跳段"
+      ],
+      "references": [
+        "06-result-replay.png"
+      ],
+      "review_evidence": "pages 15/16/17/20; saved five-part record, collection, read-only replay",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "V07",
+      "category": "visual",
+      "title": "成套系统弹窗",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "1080p PNG settings/guide/replacement/save-error",
+      "pass_criteria": [
+        "设置为调音盒、引导为手册、替换为托盘、错误为便笺；不能全部同一默认面板",
+        "保存失败原因、重试/返回、替换主尾后果保留必要文字",
+        "所有关闭/返回入口和焦点可见，不被高层背景拦截"
+      ],
+      "references": [
+        "07-system-ui-v2.png"
+      ],
+      "review_evidence": "pages 09/10/14/19 and supplemental pause/manual/credits/overwrite",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "V08",
+      "category": "visual",
+      "title": "换句抽屉",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "1080p PNG selectable/selected/disabled",
+      "pass_criteria": [
+        "付出卡、候选卡、费用、剩余次数与所选音型清晰",
+        "尾句面板只读；未接入牌合法才允许换句",
+        "选中卡框与确认键明确，无长段教程常驻"
+      ],
+      "references": [
+        "09-card-exchange-detail-v2.png"
+      ],
+      "review_evidence": "pages 08/08b/08c/08d; explicit confirmation and single payment, cancellation unchanged",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "V09",
+      "category": "visual",
+      "title": "材质、图标与字体统一",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "native-size crops from pages",
+      "pass_criteria": [
+        "胡桃木/黄铜/深蓝/奶油纸维持参考质感，无黑边/白框/半透明脏边/拉伸失真",
+        "主icon约48–72px、乐器64–84px；最小命中区52px；装饰不冒充交互",
+        "沿用三套字体；常态短名与数字为主，关键说明22px级且不截字；无乱码/内部ID/调试文案"
+      ],
+      "references": [],
+      "review_evidence": "27 page states plus18 supplemental; source/control rectangles in manifests; clipping/contrast/hitbox issues closed",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "V10",
+      "category": "visual",
+      "title": "真实设备结构与装配",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "device and card close-up PNGs",
+      "pass_criteria": [
+        "机架/支脚承托设备，线从插孔接出；无穿壳、悬空插头、双重旋钮",
+        "录音卷轴对齐磁带仓；唱臂绕真实pivot，唱针与唱片接触，非整臂飞转",
+        "卡牌为独立底纹/icon/音型/状态层，3D轻倾不扭曲读数"
+      ],
+      "references": [],
+      "review_evidence": "actual render physical rack/jacks/cords/cassette/turntable; source layering and modular asset manifest",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "V11",
+      "category": "visual",
+      "title": "原生1080与可替换资源",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "viewport metadata plus asset placement/size report",
+      "pass_criteria": [
+        "最终游戏与验收静帧原生>=1920x1080",
+        "背景按源像素分层组合，不能把1672x941整体放大称原生；模块可按用途有较小源尺寸",
+        "截图尺寸达标不自动代表源素材达标；须检查每层展示尺寸和来源",
+        "源纹理有稳定ID、原始来源、alpha/pivot/区域信息，运行时文字/音符不烘焙"
+      ],
+      "references": [],
+      "review_evidence": "133 final native1920x1080 PNG dimensions and SHA independently verified; source per-layer dimensions recorded, no concept screenshot presented as runtime",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "I01",
+      "category": "interaction",
+      "title": "悬浮/按下/移出释放/键盘焦点",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "real input interaction capture and relevant harness report",
+      "pass_criteria": [
+        "按钮与卡牌悬浮有局部反馈；按住不提交；移出释放取消无业务副作用",
+        "合法释放仅提交一次；禁用不提交且有原因；长按无重复音",
+        "焦点形状可辨；Enter/Space/Escape路径正确；热区与实体对齐"
+      ],
+      "references": [],
+      "review_evidence": "record hover/down/cancel actual visuals; real input release/disabled/focus/Escape assertions; shared state feedback and feedback67",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "I02",
+      "category": "interaction",
+      "title": "真实音频提交与状态",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "capture pending->audible with actual audio clock log",
+      "pass_criteria": [
+        "待接入显示时钟/虚线，实际可听边界后才亮设备状态并转实线",
+        "不是用固定延迟或TIME伪同步；弱起和3/8、9/8、12/8、6/4适配实际bar_map",
+        "暂停提交不伪示音符已发声；连续改牌/换曲无旧状态残留"
+      ],
+      "references": [],
+      "review_evidence": "pending/audible actual transport captures and runtime assertions; phrase/score regression; no human listening claim",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "I03",
+      "category": "interaction",
+      "title": "保存、回放与错误恢复",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "full five-section flow plus save-failure scenario",
+      "pass_criteria": [
+        "录制重复点击不重复收入/存档；写入成功后才有保存成功反馈",
+        "未达标也可保存；回放不重复发奖/盖章",
+        "失败可重试且不损坏旧存档；改造不破坏旧四段作品可读性"
+      ],
+      "references": [],
+      "review_evidence": "actual archive/replay/error retry/overwrite/legacy captures and protected save assertions",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "I04",
+      "category": "interaction",
+      "title": "减少动态/暂停/失焦",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "continuous on-off-pause-resume capture",
+      "pass_criteria": [
+        "减弱动态现场生效，不要求重进场景；环境/倾斜/强扫光停止，必要信息保留",
+        "暂停和模态时环境保持姿态且冻结，恢复不跳相位或补播",
+        "失焦不积压装饰事件；换曲清理旧Tween/材质/信号"
+      ],
+      "references": [],
+      "review_evidence": "11 pause and11 reduced pairs pixel-equal; actual state samples; clock121 covers continuity/focus/size",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "E_rain-night-walk",
+      "category": "environment",
+      "title": "雨夜行记独立场景与动态",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "full-UI native PNG + >=15s native capture or equivalent real rendered timed sequence",
+      "pass_criteria": [
+        "保留独立空间：城市雨夜录音室，窗外冷色街巷与室内暖木材质",
+        "唯一主动态：窗外细雨",
+        "意义：隔开湿冷城市与安静录音桌，建立原作独有天气",
+        "在满配设备/卡牌后仍可见；不能单独裸背景通过。",
+        "遵守位置/幅度/周期：实际窗玻璃外，优先顶部和两侧可见窗格；窗框、花叶、桌面、设备、UI排除；雨丝长6–16 px，宽1 px，速度90–140 px/s，斜度0–5°；可见区域同时约12–20条，alpha 0.06–0.12；随机错相连续下降；无同屏闪变",
+        "实际mask只作用相应材质，窗框/岸线/UI静止，无原静态物件重影；没有未经评审的粒子或随拍闪光"
+      ],
+      "references": [],
+      "review_evidence": "package-round04-themes-review.json + pixel-audit: rain-night-walk",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "E_canon-in-d",
+      "category": "environment",
+      "title": "D大调卡农独立场景与动态",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "full-UI native PNG + >=15s native capture or equivalent real rendered timed sequence",
+      "pass_criteria": [
+        "保留独立空间：蜂蜜金暮色花园回廊，重复拱框与茉莉",
+        "唯一主动态：边角茉莉枝叶轻摆",
+        "意义：以缓慢生长般的层次呼应安定与陪伴，保留重复拱廊的静定",
+        "在满配设备/卡牌后仍可见；不能单独裸背景通过。",
+        "遵守位置/幅度/周期：上左/上右叶簇，x<0.18或x>0.82，y<0.16；枝干根部固定；末端2–4 px，旋转±1.2°，每簇不同相位；白花本体最多1 px；7–11 s",
+        "实际mask只作用相应材质，窗框/岸线/UI静止，无原静态物件重影；没有未经评审的粒子或随拍闪光"
+      ],
+      "references": [],
+      "review_evidence": "package-round04-themes-review.json + pixel-audit: canon-in-d",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "E_fur-elise",
+      "category": "environment",
+      "title": "致爱丽丝独立场景与动态",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "full-UI native PNG + >=15s native capture or equivalent real rendered timed sequence",
+      "pass_criteria": [
+        "保留独立空间：旧宅阁楼秋日书写角、灰粉屋顶与米色帘",
+        "唯一主动态：左上帘角轻拂",
+        "意义：亲密空间中的犹豫与停顿；以柔软布料给静止屋顶少量生命",
+        "在满配设备/卡牌后仍可见；不能单独裸背景通过。",
+        "遵守位置/幅度/周期：左上帘边x<0.13、y<0.20；吊灯与窗框固定；自由边2–4 px，旋转≤1°；不得整幅平移；10–14 s，摆后有短停",
+        "实际mask只作用相应材质，窗框/岸线/UI静止，无原静态物件重影；没有未经评审的粒子或随拍闪光"
+      ],
+      "references": [],
+      "review_evidence": "package-round04-themes-review.json + pixel-audit: fur-elise",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "E_turkish-march",
+      "category": "environment",
+      "title": "土耳其进行曲独立场景与动态",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "full-UI native PNG + >=15s native capture or equivalent real rendered timed sequence",
+      "pass_criteria": [
+        "保留独立空间：日间明亮拱廊、红陶屋檐与几何花砖",
+        "唯一主动态：卷帘下缘轻动",
+        "意义：日间开敞工坊的轻快空气感，不把进行曲直译为军事装饰",
+        "在满配设备/卡牌后仍可见；不能单独裸背景通过。",
+        "遵守位置/幅度/周期：右上卷帘自由下缘，x0.80–0.98/y0.08–0.20；卷轴与挂带固定；下缘2–3 px，轻微弧形变形≤1.5 px；4–7 s，非每拍弹跳",
+        "实际mask只作用相应材质，窗框/岸线/UI静止，无原静态物件重影；没有未经评审的粒子或随拍闪光"
+      ],
+      "references": [],
+      "review_evidence": "package-round04-themes-review.json + pixel-audit: turkish-march",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "E_sugar-plum",
+      "category": "environment",
+      "title": "糖梅仙子之舞独立场景与动态",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "full-UI native PNG + >=15s native capture or equivalent real rendered timed sequence",
+      "pass_criteria": [
+        "保留独立空间：午夜纸艺玩具工坊、蓝紫屋顶与小糖晶",
+        "唯一主动态：有吊点的纸星轻摆",
+        "意义：用可理解的微型纸艺机关表现童话与轻盈，避免无源魔法粒子",
+        "在满配设备/卡牌后仍可见；不能单独裸背景通过。",
+        "遵守位置/幅度/周期：优先右上x0.86–0.96/y0.15–0.27；左星若被机架遮挡则保持静态；旋转±1.5°，尖端位移2–3 px；吊点固定；8–12 s，缓慢衰减式摆动",
+        "实际mask只作用相应材质，窗框/岸线/UI静止，无原静态物件重影；没有未经评审的粒子或随拍闪光"
+      ],
+      "references": [],
+      "review_evidence": "package-round04-themes-review.json + pixel-audit: sugar-plum",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "E_nocturne-op9-2",
+      "category": "environment",
+      "title": "降E大调夜曲独立场景与动态",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "full-UI native PNG + >=15s native capture or equivalent real rendered timed sequence",
+      "pass_criteria": [
+        "保留独立空间：临河咖啡馆二层深夜、酒红帘与紫色河岸",
+        "唯一主动态：现有岸灯的低亮倒影轻扰",
+        "意义：远处真实灯与水之间的柔和关系支撑深夜独白；不增加新的热闹灯串",
+        "在满配设备/卡牌后仍可见；不能单独裸背景通过。",
+        "遵守位置/幅度/周期：仅河面且仅现有亮窗正下方；当前y0.61–0.74大部分被UI遮，须保留一块侧边可见水域；水平扰动0.4–1.2 px；倒影明暗差≤3%，无尖锐高光；8–13 s，连续缓变",
+        "实际mask只作用相应材质，窗框/岸线/UI静止，无原静态物件重影；没有未经评审的粒子或随拍闪光",
+        "必须展示满配UI外可见水域约64×40px或更大；不许缩主UI/把河抬天空来凑效果。若改其他动效须主美策划复审。"
+      ],
+      "references": [],
+      "review_evidence": "package-round04-themes-review.json + pixel-audit: nocturne-op9-2",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "E_clair-de-lune",
+      "category": "environment",
+      "title": "月光独立场景与动态",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "full-UI native PNG + >=15s native capture or equivalent real rendered timed sequence",
+      "pass_criteria": [
+        "保留独立空间：湖畔宽窗、银月、低山与大块天空留白",
+        "唯一主动态：极轻湖面细纹",
+        "意义：通过近乎静止的水纹保留空灵与距离，月亮和山脊提供稳定锚点",
+        "在满配设备/卡牌后仍可见；不能单独裸背景通过。",
+        "遵守位置/幅度/周期：只在真实湖面；当前y约0.64–0.74且UI高度遮挡，需要小块侧边湖水可见；水平偏移0.3–0.7 px，亮度差≤2%，不改山与窗框轮廓；12–18 s",
+        "实际mask只作用相应材质，窗框/岸线/UI静止，无原静态物件重影；没有未经评审的粒子或随拍闪光",
+        "必须展示满配UI外可见水域约64×40px或更大；不许缩主UI/把河抬天空来凑效果。若改其他动效须主美策划复审。"
+      ],
+      "references": [],
+      "review_evidence": "package-round04-themes-review.json + pixel-audit: clair-de-lune",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "E_spring",
+      "category": "environment",
+      "title": "春独立场景与动态",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "full-UI native PNG + >=15s native capture or equivalent real rendered timed sequence",
+      "pass_criteria": [
+        "保留独立空间：明亮温室、浅绿窗框、远丘和白花",
+        "唯一主动态：顶部藤叶轻摇",
+        "意义：开放通风温室中的新生与活力；由自然风体现春而非全屏花瓣",
+        "在满配设备/卡牌后仍可见；不能单独裸背景通过。",
+        "遵守位置/幅度/周期：顶部两侧叶簇x<0.20或x>0.80，避开顶部状态栏；茎部固定；叶尖3–5 px，旋转≤1.8°；白花位移≤2 px；5–8 s，各簇轻微错相",
+        "实际mask只作用相应材质，窗框/岸线/UI静止，无原静态物件重影；没有未经评审的粒子或随拍闪光"
+      ],
+      "references": [],
+      "review_evidence": "package-round04-themes-review.json + pixel-audit: spring",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "E_the-swan",
+      "category": "environment",
+      "title": "天鹅独立场景与动态",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "full-UI native PNG + >=15s native capture or equivalent real rendered timed sequence",
+      "pass_criteria": [
+        "保留独立空间：无雨黎明半开放湖亭，顶部薄纱、灰粉天空和平静湖面",
+        "唯一主动态：顶部薄纱角慢拂",
+        "意义：半开放湖亭微风的柔软质感，呼应优雅与脆弱；水面保持静定",
+        "在满配设备/卡牌后仍可见；不能单独裸背景通过。",
+        "遵守位置/幅度/周期：顶部左右角x<0.20或x>0.80/y<0.13；支柱与纱布固定点不动；自由下缘2–3 px，布纹变形≤1 px；11–16 s",
+        "实际mask只作用相应材质，窗框/岸线/UI静止，无原静态物件重影；没有未经评审的粒子或随拍闪光"
+      ],
+      "references": [],
+      "review_evidence": "package-round04-themes-review.json + pixel-audit: the-swan",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "E_blue-danube",
+      "category": "environment",
+      "title": "蓝色多瑙河独立场景与动态",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "full-UI native PNG + >=15s native capture or equivalent real rendered timed sequence",
+      "pass_criteria": [
+        "保留独立空间：蓝金日暮临河工作间、三联拱与深青帘",
+        "唯一主动态：顺河道方向的细流纹",
+        "意义：缓慢舒展的流向对应优雅旋转，但河水不直接跟三拍子抽动",
+        "在满配设备/卡牌后仍可见；不能单独裸背景通过。",
+        "遵守位置/幅度/周期：水域mask内沿河道局部方向流动；现图y0.62–0.74大多遮挡，须保留侧边窄水域；纹理速度0.5–1.0 px/s，UV扰动≤0.8 px，明暗差≤3%；无缝长周期16–24 s",
+        "实际mask只作用相应材质，窗框/岸线/UI静止，无原静态物件重影；没有未经评审的粒子或随拍闪光",
+        "必须展示满配UI外可见水域约64×40px或更大；不许缩主UI/把河抬天空来凑效果。若改其他动效须主美策划复审。"
+      ],
+      "references": [],
+      "review_evidence": "package-round04-themes-review.json + pixel-audit: blue-danube",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "E_the-entertainer",
+      "category": "environment",
+      "title": "演艺人独立场景与动态",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "full-UI native PNG + >=15s native capture or equivalent real rendered timed sequence",
+      "pass_criteria": [
+        "保留独立空间：复古街角咖啡馆、条纹遮阳篷、暖棕砖楼",
+        "唯一主动态：条纹遮阳篷自由下缘微颤",
+        "意义：街角午后风带来松弛俏皮感，保留机械/建筑固定结构的可信度",
+        "在满配设备/卡牌后仍可见；不能单独裸背景通过。",
+        "遵守位置/幅度/周期：上沿两端篷边x0.08–0.21及x0.79–0.92/y0.08–0.16；挂架不动；自由边2–4 px，短促但柔和的弧度回弹≤1 px；6–10 s内一次微风，余时静止；不是每拍弹跳",
+        "实际mask只作用相应材质，窗框/岸线/UI静止，无原静态物件重影；没有未经评审的粒子或随拍闪光"
+      ],
+      "references": [],
+      "review_evidence": "package-round04-themes-review.json + pixel-audit: the-entertainer",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    },
+    {
+      "id": "R01",
+      "category": "regression",
+      "title": "必要运行回归与可重复证据",
+      "required": true,
+      "status": "PASS",
+      "evidence_required": "Godot import/parse + relevant test runners + capture manifest",
+      "pass_criteria": [
+        "无parse/runtime错误、丢贴图和shader报错",
+        "保留核心规则/曲库/五段流程/量化播放/主尾/输入释放/存档回放回归",
+        "每个截图/录屏标记构建内容摘要、场景、song_id、状态、生成时间；不能把旧截图用于新实现通过"
+      ],
+      "references": [],
+      "review_evidence": "final exported pack133 captures/571 checks, actual EXE startup, protected saves, authenticated runtime delta, regression logs",
+      "acceptance_scope": "Approved captured states with supporting runtime/code assertions; not every possible hardware/resolution/input combination."
+    }
+  ],
+  "baseline_observation": {
+    "file": "代码区/雨夜录音室Godot/verification/studio-1920x1080.png",
+    "role": "existing old baseline only; not current change evidence",
+    "observed_gaps": [
+      "default solid buttons cover recorder and top toolbar",
+      "device labels/counters float on background",
+      "device rack and physical connections absent",
+      "card titles and short glyphs low contrast",
+      "background clear but visually much flatter than approved material/structure hierarchy"
+    ]
+  },
+  "recommended_existing_test_groups": [
+    "tests/test_classic_catalog.gd",
+    "tests/test_song_music.gd",
+    "tests/test_ui_feedback.gd",
+    "tests/test_phrase_resolver.gd",
+    "tests/phrase_flow_runner.tscn",
+    "tests/session_flow_runner.tscn",
+    "tests/quantized_interaction_runner.tscn",
+    "tests/native_release_runner.tscn"
+  ],
+  "current_page_review": "package-round03-pages-review.json",
+  "current_theme_review": "package-round04-themes-review.json",
+  "accepted_package_sha256": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90",
+  "accepted_source_runtime_sha256": "7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224",
+  "current_supplemental_review": "package-round04-supplemental-delta-review.json",
+  "final_review": "final-acceptance.json",
+  "review_method_note": "Round03主页面27个状态、次级18个状态已实际看图（主页面02继承已看round02完全相同SHA）；11曲各实际看00/15帧。最终round04只改自由成长，定向实看修复页、2张主页面回归和2张环境状态；独立237文件摘要认证未变范围，最终包完整重跑采集。动态PNG不冒称全部重新看过或逐像素相同。实际最终EXE启动图已独立看过。",
+  "history_note": "Intermediate FAIL reports retained; all blockers closed in final reports."
+}

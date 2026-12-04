@@ -1,0 +1,93 @@
+{
+  "generator": "built-in image_gen",
+  "file": "home-near.png",
+  "promptFile": "home-near.prompt.txt",
+  "referenceSource": "C:/Users/Brook/AppData/Local/Temp/codex-clipboard-3fd6dd83-bfcd-40e8-a356-000fde19be6b.png",
+  "generatedSource": "D:\\CodexData\\home\\generated_images\\01a230f2-0098-7860-9434-ad62559540b1\\exec-8d6eca85-d1d2-4cbb-af61-18c79919fa43.png",
+  "actualWidth": 1672,
+  "actualHeight": 941,
+  "requestedNativeResolution": ">=1920x1080",
+  "nativeResolutionRequirementMet": false,
+  "upscaled": false,
+  "transparent_background": true,
+  "alphaThresholdForBounds": 16,
+  "subjectBBoxPx": [
+    296,
+    0,
+    1672,
+    812
+  ],
+  "subjectBBoxNormalized": [
+    0.177033,
+    0,
+    1,
+    0.862912
+  ],
+  "alphaScan": {
+    "zero": 1402685,
+    "partial": 170535,
+    "opaque": 132,
+    "samplesLeft": 0,
+    "samplesBottom": 0,
+    "samplesShop": 0
+  },
+  "compositionRegionsPx": {
+    "mainPotAndBlooms": [
+      296,
+      570,
+      579,
+      812
+    ],
+    "leftVine": [
+      305,
+      157,
+      617,
+      579
+    ],
+    "upperRightVine": [
+      1273,
+      0,
+      1672,
+      280
+    ],
+    "fallenPetals": [
+      485,
+      770,
+      656,
+      812
+    ]
+  },
+  "compositionRegionsNormalized": {
+    "mainPotAndBlooms": [
+      0.177033,
+      0.605739,
+      0.346292,
+      0.862912
+    ],
+    "leftVine": [
+      0.182416,
+      0.166844,
+      0.369019,
+      0.615303
+    ],
+    "upperRightVine": [
+      0.761364,
+      0,
+      1,
+      0.297556
+    ],
+    "fallenPetals": [
+      0.290072,
+      0.818278,
+      0.392344,
+      0.862912
+    ]
+  },
+  "inspection": [
+    "True alpha foreground overlay; most canvas empty, no opaque backdrop.",
+    "Only original-position flowers, leaves, main pot, a few fallen petals and small pot base retained.",
+    "No rain, text, UI, lights, architecture or full ground plane.",
+    "Low neutral diffuse material colors; pink remains readable without amber glow."
+  ],
+  "coordinates": "Each layer occupies same complete1672x941 canvas; place top-left(0,0), equal width and height. Do not trim alpha margins or use object-fit cover. Regions visually estimated; bbox and alpha scanned. No programmatic image edits performed."
+}

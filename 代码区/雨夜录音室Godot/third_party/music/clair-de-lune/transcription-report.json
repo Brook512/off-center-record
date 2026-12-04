@@ -1,0 +1,450 @@
+{
+  "song_id": "clair-de-lune",
+  "sections": 5,
+  "notes_checked": 647,
+  "quarter_bpm": 60,
+  "seconds": 45.0,
+  "score_sha256": "6037431d6a250c521a6b64a8fdc898f2a011fdae9e4f3e451fa23837a6c42f3f",
+  "metadata": {
+    "id": "clair-de-lune",
+    "name": "月光",
+    "subtitle": "主题节选 · 9/8 · 60 BPM",
+    "status": "playable_prototype",
+    "bpm": 60,
+    "meter": [
+      9,
+      8
+    ],
+    "key": "D♭ 大调",
+    "target": 900,
+    "steps_per_beat": 4,
+    "pulse_steps": 6,
+    "score_provider": "MusicScore",
+    "score_file": "res://content/scores/clair-de-lune.json",
+    "description": "月光五段主题节选，约45.0秒；主旋律据公共领域数字谱转录，伴奏为游戏改编。",
+    "attribution": "Claude Debussy; Mutopia Project #1778; Keith O'Hara; Public Domain edition. Theme excerpt and accompaniment adaptation by Rainy Night Records project.",
+    "license_url": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credits_path": "res://third_party/music/clair-de-lune/CREDITS.txt",
+    "sections": [
+      {
+        "id": "clair-de-lune-1",
+        "name": "月光初现",
+        "bars": 2,
+        "steps": 36.0,
+        "source_bars": [
+          1,
+          2
+        ],
+        "bar_map": [
+          {
+            "source_bar": 1,
+            "source_start_tick": 0,
+            "source_end_tick": 1728,
+            "meter": [
+              9,
+              8
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 18.0
+          },
+          {
+            "source_bar": 2,
+            "source_start_tick": 1728,
+            "source_end_tick": 3456,
+            "meter": [
+              9,
+              8
+            ],
+            "pickup": false,
+            "start_step": 18.0,
+            "length_steps": 18.0
+          }
+        ]
+      },
+      {
+        "id": "clair-de-lune-2",
+        "name": "水面轻颤",
+        "bars": 2,
+        "steps": 36.0,
+        "source_bars": [
+          3,
+          4
+        ],
+        "bar_map": [
+          {
+            "source_bar": 3,
+            "source_start_tick": 3456,
+            "source_end_tick": 5184,
+            "meter": [
+              9,
+              8
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 18.0
+          },
+          {
+            "source_bar": 4,
+            "source_start_tick": 5184,
+            "source_end_tick": 6912,
+            "meter": [
+              9,
+              8
+            ],
+            "pickup": false,
+            "start_step": 18.0,
+            "length_steps": 18.0
+          }
+        ]
+      },
+      {
+        "id": "clair-de-lune-3",
+        "name": "夜色低语",
+        "bars": 2,
+        "steps": 36.0,
+        "source_bars": [
+          5,
+          6
+        ],
+        "bar_map": [
+          {
+            "source_bar": 5,
+            "source_start_tick": 6912,
+            "source_end_tick": 8640,
+            "meter": [
+              9,
+              8
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 18.0
+          },
+          {
+            "source_bar": 6,
+            "source_start_tick": 8640,
+            "source_end_tick": 10368,
+            "meter": [
+              9,
+              8
+            ],
+            "pickup": false,
+            "start_step": 18.0,
+            "length_steps": 18.0
+          }
+        ]
+      },
+      {
+        "id": "clair-de-lune-4",
+        "name": "柔光渐落",
+        "bars": 2,
+        "steps": 36.0,
+        "source_bars": [
+          7,
+          8
+        ],
+        "bar_map": [
+          {
+            "source_bar": 7,
+            "source_start_tick": 10368,
+            "source_end_tick": 12096,
+            "meter": [
+              9,
+              8
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 18.0
+          },
+          {
+            "source_bar": 8,
+            "source_start_tick": 12096,
+            "source_end_tick": 13824,
+            "meter": [
+              9,
+              8
+            ],
+            "pickup": false,
+            "start_step": 18.0,
+            "length_steps": 18.0
+          }
+        ]
+      },
+      {
+        "id": "clair-de-lune-5",
+        "name": "月影重现",
+        "bars": 2,
+        "steps": 36.0,
+        "source_bars": [
+          9,
+          10
+        ],
+        "bar_map": [
+          {
+            "source_bar": 9,
+            "source_start_tick": 13824,
+            "source_end_tick": 15552,
+            "meter": [
+              9,
+              8
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 18.0
+          },
+          {
+            "source_bar": 10,
+            "source_start_tick": 15552,
+            "source_end_tick": 17280,
+            "meter": [
+              9,
+              8
+            ],
+            "pickup": false,
+            "start_step": 18.0,
+            "length_steps": 18.0
+          }
+        ]
+      }
+    ]
+  },
+  "source": {
+    "catalog_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778",
+    "title": "月光",
+    "composer": "Claude Debussy",
+    "typesetter": "Keith O'Hara",
+    "edition": "E. Fromont, Paris, 1905",
+    "license": "Public Domain",
+    "license_url": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "midi_sha256": "4eee9a1546ffde1ff74cb9824ba0e57cbc821185a15185bfea9faed97820bf8c",
+    "source_midi_quarter_bpm": 60.0,
+    "written_tempo": "Andante très expressif; no numeric MIDI tempo; source MIDI quarter = 60, retained. Rubato not reconstructed from a recording.",
+    "part": "Opening printed bars 1-10 only. Complete upper staff (MIDI track 1), including right-hand inner-voice dyads/ties. Restore the first-bar right-hand cross-staff F4/Ab4 at source tick 192 from track 2; source.ly line 58 gives an eighth duration (192 ticks), while the MIDI merges these pitches with the sustained left hand (1536 ticks). All other lower-staff accompaniment is excluded from the fixed theme. Source bar 9 cross-staff notation has been compared against both tracks; upper events correspond to the right-hand theme; no entire lower staff is mixed in.",
+    "lilypond_evidence": "source.ly:54-109; four parallelMusic voices are rhUpRed/rhDownGreen/lhUpBlue/lhDownGrey. Line 58 is the first cross-staff phrase. Lines 98-109 explicitly mark bar 9 and its return.",
+    "bar_mapping_kind": "Performed source excerpt bars; explicit pickup is bar 0. Fur Elise removes first ending; all raw note ticks remain auditable.",
+    "source_ppq": 384,
+    "source_metadata": {
+      "ppq": 384,
+      "tempos": [
+        {
+          "tick": 0,
+          "quarter_bpm": 60.0,
+          "microseconds_per_quarter": 1000000
+        }
+      ],
+      "meters": [
+        {
+          "tick": 0,
+          "meter": [
+            9,
+            8
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "tick": 0,
+          "sharps": -5,
+          "minor": false,
+          "track": 1
+        },
+        {
+          "tick": 62208,
+          "sharps": 4,
+          "minor": true,
+          "track": 1
+        },
+        {
+          "tick": 72576,
+          "sharps": -5,
+          "minor": false,
+          "track": 1
+        },
+        {
+          "tick": 0,
+          "sharps": -5,
+          "minor": false,
+          "track": 2
+        },
+        {
+          "tick": 62208,
+          "sharps": 4,
+          "minor": true,
+          "track": 2
+        },
+        {
+          "tick": 72576,
+          "sharps": -5,
+          "minor": false,
+          "track": 2
+        }
+      ]
+    }
+  },
+  "adaptation": {
+    "tempo_bpm": 60,
+    "tempo_unit": "quarter_note",
+    "melody_gate": 1,
+    "description": "Five contiguous performed sections, theme excerpt (not complete work). Source pitches/durations retained except explicit cross-staff split in Clair de lune. Twelve source-harmony, meter-aware arranged accompaniment patterns per section; no sampled recordings.",
+    "selection": "Opening printed bars 1-10 only. Complete upper staff (MIDI track 1), including right-hand inner-voice dyads/ties. Restore the first-bar right-hand cross-staff F4/Ab4 at source tick 192 from track 2; source.ly line 58 gives an eighth duration (192 ticks), while the MIDI merges these pitches with the sustained left hand (1536 ticks). All other lower-staff accompaniment is excluded from the fixed theme. Source bar 9 cross-staff notation has been compared against both tracks; upper events correspond to the right-hand theme; no entire lower staff is mixed in.",
+    "removed_source_ranges": [],
+    "accompaniment_method": "Pulse pitch pools taken from source lower staff, falling back to same-bar upper staff only during empty/unaccompanied material. Bass/keys octave placement is arranged; no chord qualities or melody are fabricated. Percussion follows real bar_map and compound-meter pulse groups."
+  },
+  "source_ranges": [
+    {
+      "id": "clair-de-lune-1",
+      "source_start_tick": 0,
+      "source_end_tick": 3456,
+      "bar_map": [
+        {
+          "source_bar": 1,
+          "source_start_tick": 0,
+          "source_end_tick": 1728,
+          "meter": [
+            9,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 18.0
+        },
+        {
+          "source_bar": 2,
+          "source_start_tick": 1728,
+          "source_end_tick": 3456,
+          "meter": [
+            9,
+            8
+          ],
+          "pickup": false,
+          "start_step": 18.0,
+          "length_steps": 18.0
+        }
+      ]
+    },
+    {
+      "id": "clair-de-lune-2",
+      "source_start_tick": 3456,
+      "source_end_tick": 6912,
+      "bar_map": [
+        {
+          "source_bar": 3,
+          "source_start_tick": 3456,
+          "source_end_tick": 5184,
+          "meter": [
+            9,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 18.0
+        },
+        {
+          "source_bar": 4,
+          "source_start_tick": 5184,
+          "source_end_tick": 6912,
+          "meter": [
+            9,
+            8
+          ],
+          "pickup": false,
+          "start_step": 18.0,
+          "length_steps": 18.0
+        }
+      ]
+    },
+    {
+      "id": "clair-de-lune-3",
+      "source_start_tick": 6912,
+      "source_end_tick": 10368,
+      "bar_map": [
+        {
+          "source_bar": 5,
+          "source_start_tick": 6912,
+          "source_end_tick": 8640,
+          "meter": [
+            9,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 18.0
+        },
+        {
+          "source_bar": 6,
+          "source_start_tick": 8640,
+          "source_end_tick": 10368,
+          "meter": [
+            9,
+            8
+          ],
+          "pickup": false,
+          "start_step": 18.0,
+          "length_steps": 18.0
+        }
+      ]
+    },
+    {
+      "id": "clair-de-lune-4",
+      "source_start_tick": 10368,
+      "source_end_tick": 13824,
+      "bar_map": [
+        {
+          "source_bar": 7,
+          "source_start_tick": 10368,
+          "source_end_tick": 12096,
+          "meter": [
+            9,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 18.0
+        },
+        {
+          "source_bar": 8,
+          "source_start_tick": 12096,
+          "source_end_tick": 13824,
+          "meter": [
+            9,
+            8
+          ],
+          "pickup": false,
+          "start_step": 18.0,
+          "length_steps": 18.0
+        }
+      ]
+    },
+    {
+      "id": "clair-de-lune-5",
+      "source_start_tick": 13824,
+      "source_end_tick": 17280,
+      "bar_map": [
+        {
+          "source_bar": 9,
+          "source_start_tick": 13824,
+          "source_end_tick": 15552,
+          "meter": [
+            9,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 18.0
+        },
+        {
+          "source_bar": 10,
+          "source_start_tick": 15552,
+          "source_end_tick": 17280,
+          "meter": [
+            9,
+            8
+          ],
+          "pickup": false,
+          "start_step": 18.0,
+          "length_steps": 18.0
+        }
+      ]
+    }
+  ]
+}

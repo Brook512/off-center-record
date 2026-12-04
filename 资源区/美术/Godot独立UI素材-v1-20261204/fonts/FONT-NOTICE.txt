@@ -1,0 +1,34 @@
+雨夜录音室 / Rainy Night Records — 本地字体与许可
+
+1. 标题、纸签与卡名：霞鹜文楷 LXGW WenKai Medium，字重 500。
+   官方：https://github.com/lxgw/LxgwWenKai
+   本项目 Web 派生族名：Rainy Paper Title
+   许可见 OFL-LXGW-WenKai.txt。
+
+2. 正文、说明、按钮：Noto Sans SC，变量字重 400–700。
+   官方分发：https://github.com/google/fonts/tree/main/ofl/notosanssc
+   本项目 Web 派生族名：Rainy UI Sans
+   许可见 OFL-Noto-Sans-SC.txt。
+
+3. 分数、BPM、轨道容量和阶段数字：Barlow Semi Condensed SemiBold，字重 600。
+   官方：https://github.com/jpt/barlow
+   官方分发：https://github.com/google/fonts/tree/main/ofl/barlowsemicondensed
+   本项目 Web 派生族名：Rainy Meter
+   许可见 OFL-Barlow-Semi-Condensed.txt。
+
+三套字体均按 SIL Open Font License 1.1 分发。字体可随游戏/软件捆绑和嵌入；
+再分发字体时应保留对应版权声明与 OFL 文件，不单独出售字体文件。
+上游原始 TTF 未修改，保存在 art-source/fonts，适合后续引擎移植。
+dist/assets/fonts 中仅包含为网页重新命名、转换为 WOFF2 的子集，不作为桌面安装字体发布。
+标题及正文子集覆盖 GB2312 的全部 6763 个汉字，并保留现有网页文案、ASCII、
+Latin-1 与常见标点中上游支持的字符；图标/罕见符号可由系统字体回退。
+精确来源提交、SHA-256、字重、覆盖信息见 sources.json 和 font-manifest.json。
+
+重新生成：
+  安装 Python 依赖：python -m pip install -r scripts/requirements-fonts.txt。
+  在项目目录执行 python scripts/build-fonts.py。
+  只有需要重新下载固定版本上游文件时使用 --fetch。
+  默认不联网，不改变任何 CSS 或游戏逻辑；新增文案后再次运行即可补入支持字符。
+
+派生变更：只做字符子集、压缩转换、Noto 变量字重范围裁剪及字体内部家族名称替换；
+字形轮廓设计不变。保留上游版权、许可证元数据和独立许可文件。

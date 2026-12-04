@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "createdDate": "2026-12-02",
+  "assetId": "icon-help",
+  "file": "icon-help.png",
+  "source": "builtin image_gen",
+  "sourcePath": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-fcef586d-816b-449b-a2dd-7a32486f1787.png",
+  "promptFile": "icon-help.prompt.txt",
+  "reference": "D:\\casual\\off-center-record\\美术参考\\主菜单五风格-2026-12-02\\03-pixel-record-shop.png",
+  "path": "D:\\casual\\.site-artifacts\\record-shop-v1\\icon-help.png",
+  "width": 1254,
+  "height": 1254,
+  "alphaThreshold": 8,
+  "transparentPixels": 617766,
+  "dominantAlpha": [
+    {
+      "alpha": 254,
+      "pixels": 881392
+    },
+    {
+      "alpha": 0,
+      "pixels": 617766
+    },
+    {
+      "alpha": 253,
+      "pixels": 53734
+    },
+    {
+      "alpha": 255,
+      "pixels": 2924
+    },
+    {
+      "alpha": 1,
+      "pixels": 2209
+    }
+  ],
+  "pixelFormat": "Format32bppArgb",
+  "bytes": 929459,
+  "transparentBackground": true,
+  "generationCount": 1,
+  "editedAfterGeneration": false,
+  "interpolated": false,
+  "subject": "One open book with a small light bulb above on a deep purple square pixel button",
+  "contentBounds": {
+    "method": "Exact alpha >8 scan; x,y,width,height",
+    "pixels": {
+      "x": 132,
+      "y": 130,
+      "width": 990,
+      "height": 997
+    },
+    "normalized": {
+      "x": 0.10526315789473684,
+      "y": 0.10366826156299841,
+      "width": 0.7894736842105263,
+      "height": 0.7950558213716108
+    }
+  },
+  "qualityReview": {
+    "visuallyInspected": true,
+    "noTextOrNumbers": true,
+    "frontFacing": true,
+    "transparentExteriorVerified": true,
+    "clearSteppedPixelEdges": true
+  },
+  "integrationNotes": [
+    "Keep external alpha; apparent black outside the button in some viewers is transparency.",
+    "Original source preserved without compositing, resizing or alpha normalization.",
+    "The two independently generated button silhouettes differ slightly in canvas occupancy. Use contentBounds for optional display normalization to match other menu icons.",
+    "Only generated art files, prompts and metadata were written; no checkout or source code changes."
+  ]
+}

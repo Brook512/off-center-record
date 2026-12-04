@@ -1,0 +1,22 @@
+月光 — Claude Debussy
+Public-domain composition and Mutopia digital edition.
+Catalog: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778
+Edition: E. Fromont, Paris, 1905
+Typesetter/maintainer: Keith O'Hara
+Edition license: Public Domain (as stated by Mutopia source page and LilyPond header).
+License evidence: https://www.mutopiaproject.org/legal.html#publicdomain (retained locally as license.html).
+Original source files and download URLs/SHA-256: source-manifest.json.
+This package uses symbolic score data, not a third-party recorded performance or sample.
+
+EXCERPT / VOICE SELECTION
+Opening printed bars 1-10 only. Complete upper staff (MIDI track 1), including right-hand inner-voice dyads/ties. Restore the first-bar right-hand cross-staff F4/Ab4 at source tick 192 from track 2; source.ly line 58 gives an eighth duration (192 ticks), while the MIDI merges these pitches with the sustained left hand (1536 ticks). All other lower-staff accompaniment is excluded from the fixed theme. Source bar 9 cross-staff notation has been compared against both tracks; upper events correspond to the right-hand theme; no entire lower staff is mixed in.
+LilyPond evidence: source.ly:54-109; four parallelMusic voices are rhUpRed/rhDownGreen/lhUpBlue/lhDownGrey. Line 58 is the first cross-staff phrase. Lines 98-109 explicitly mark bar 9 and its return.
+Tempo: Andante très expressif; no numeric MIDI tempo; source MIDI quarter = 60, retained. Rubato not reconstructed from a recording.
+Runtime tempo: quarter=60; original source MIDI quarter=60.000000000.
+Meter: 9/8; initial pickup: 0 quarter notes.
+This is an arranged theme excerpt, not the full work and not an authentic historical performance.
+The three instruments' four patterns use source-derived pitch pools and the work's own meter.
+Arrangement/extraction changes: transcription-report.json and source_ranges in runtime score.
+Rebuild: python tools/import_classics_a.py
+Runtime: content/scores/clair-de-lune.json
+Validation: python tools/test_classics_a.py

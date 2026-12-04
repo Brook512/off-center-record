@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 2,
+  "createdDate": "2026-12-02",
+  "purpose": "Image-generated independent instrument device shells; icon, label, status and plugged cable are runtime overlays.",
+  "coordinateSystem": {
+    "pixels": "Original PNG pixels, x right and y down, origin top-left.",
+    "normalized": "Relative to complete original PNG canvas, not alpha content bounds.",
+    "normalizedToContent": "Relative to alpha >8 content bbox, for consumers that present a cropped display viewport.",
+    "overlayCalibration": "Regions and jack centers visually calibrated on original generated images; safe regions inset from decorative edges and screws. Alpha content bounds are exact. Interactive hit areas may be expanded by the consumer."
+  },
+  "qualityNotes": [
+    "All 3 are genuinely alpha-backed, separate image assets, never SVG/CSS shell substitutes.",
+    "Bodies have predominant alpha 252/253 (98.8–99.2% coverage); image generator source is retained without alpha postprocessing.",
+    "Actual generated dimensions are recorded and are below 1920×1080; these are device sprites intended to occupy only a fraction of the native 1920×1080 game viewport.",
+    "Bass deliberately uses a shorter chassis and larger transparent vertical padding. Do not apply one identical pixel crop to all three.",
+    "No text, numbers, logo, instrument icons, extended cables or background scenes are painted into these sprites.",
+    "Fixed controls are baked into the images; dynamic icon, name, status and optional plug overlays use the published regions."
+  ],
+  "assets": [
+    {
+      "id": "drums",
+      "file": "drums-module-v2.png",
+      "path": "D:\\casual\\.site-artifacts\\reference-v2-assets\\drums-module-v2.png",
+      "source": "builtin image_gen",
+      "sourcePath": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-4b1a9f6a-002a-4857-89cb-aab800bc55a3.png",
+      "width": 1659,
+      "height": 948,
+      "promptFile": "drums-module-v2.prompt.txt",
+      "sourceReference": [
+        "C:\\Users\\Brook\\AppData\\Local\\Temp\\codex-clipboard-4c425ba1-e869-4798-af09-0a2b1185bd1e.png"
+      ],
+      "transparentBackground": true,
+      "alpha": {
+        "transparentPixels": 376331,
+        "partiallyTransparentPixels": 1196185,
+        "fullyOpaquePixels": 216,
+        "dominantBodyAlpha": [
+          252,
+          253
+        ]
+      },
+      "contentBounds": {
+        "method": "Exact scan of alpha > 8; bbox in [x,y,width,height], inclusive minimum, exclusive maximum",
+        "pixels": {
+          "x": 75,
+          "y": 34,
+          "width": 1501,
+          "height": 886
+        },
+        "normalized": {
+          "x": 0.045208,
+          "y": 0.035865,
+          "width": 0.904762,
+          "height": 0.934599
+        }
+      },
+      "overlayRegions": {
+        "iconWindow": {
+          "pixels": {
+            "x": 239,
+            "y": 226,
+            "width": 531,
+            "height": 235
+          },
+          "normalized": {
+            "x": 0.144063,
+            "y": 0.238397,
+            "width": 0.320072,
+            "height": 0.24789
+          },
+          "normalizedToContent": {
+            "x": 0.10926,
+            "y": 0.216704,
+            "width": 0.353764,
+            "height": 0.265237
+          }
+        },
+        "iconSafe": {
+          "pixels": {
+            "x": 264,
+            "y": 251,
+            "width": 481,
+            "height": 185
+          },
+          "normalized": {
+            "x": 0.159132,
+            "y": 0.264768,
+            "width": 0.289934,
+            "height": 0.195148
+          },
+          "normalizedToContent": {
+            "x": 0.125916,
+            "y": 0.244921,
+            "width": 0.320453,
+            "height": 0.208804
+          }
+        },
+        "paperLabel": {
+          "pixels": {
+            "x": 350,
+            "y": 44,
+            "width": 455,
+            "height": 128
+          },
+          "normalized": {
+            "x": 0.21097,
+            "y": 0.046414,
+            "width": 0.274262,
+            "height": 0.135021
+          },
+          "normalizedToContent": {
+            "x": 0.183211,
+            "y": 0.011287,
+            "width": 0.303131,
+            "height": 0.14447
+          }
+        },
+        "labelSafe": {
+          "pixels": {
+            "x": 397,
+            "y": 61,
+            "width": 356,
+            "height": 91
+          },
+          "normalized": {
+            "x": 0.239301,
+            "y": 0.064346,
+            "width": 0.214587,
+            "height": 0.095992
+          },
+          "normalizedToContent": {
+            "x": 0.214524,
+            "y": 0.030474,
+            "width": 0.237175,
+            "height": 0.102709
+          }
+        },
+        "statusWindow": {
+          "pixels": {
+            "x": 1205,
+            "y": 222,
+            "width": 224,
+            "height": 79
+          },
+          "normalized": {
+            "x": 0.726341,
+            "y": 0.234177,
+            "width": 0.135021,
+            "height": 0.083333
+          },
+          "normalizedToContent": {
+            "x": 0.752831,
+            "y": 0.21219,
+            "width": 0.149234,
+            "height": 0.089165
+          }
+        }
+      },
+      "outputJack": {
+        "pixels": {
+          "x": 1337,
+          "y": 417,
+          "radius": 31
+        },
+        "normalized": {
+          "x": 0.805907,
+          "y": 0.439873,
+          "radiusX": 0.018686,
+          "radiusY": 0.0327
+        },
+        "normalizedToContent": {
+          "x": 0.840773,
+          "y": 0.43228,
+          "radiusX": 0.020653,
+          "radiusY": 0.034989
+        }
+      }
+    },
+    {
+      "id": "bass",
+      "file": "bass-module-v2.png",
+      "path": "D:\\casual\\.site-artifacts\\reference-v2-assets\\bass-module-v2.png",
+      "source": "builtin image_gen",
+      "sourcePath": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-3c2b78fe-2ef9-4086-9fb7-36dbffc10dbb.png",
+      "width": 1672,
+      "height": 941,
+      "promptFile": "bass-module-v2.prompt.txt",
+      "sourceReference": [
+        "C:\\Users\\Brook\\AppData\\Local\\Temp\\codex-clipboard-4c425ba1-e869-4798-af09-0a2b1185bd1e.png",
+        "D:\\casual\\.site-artifacts\\reference-v2-assets\\drums-module-v2.png"
+      ],
+      "transparentBackground": true,
+      "alpha": {
+        "transparentPixels": 686824,
+        "partiallyTransparentPixels": 885620,
+        "fullyOpaquePixels": 908,
+        "dominantBodyAlpha": [
+          253,
+          252
+        ]
+      },
+      "contentBounds": {
+        "method": "Exact scan of alpha > 8; bbox in [x,y,width,height], inclusive minimum, exclusive maximum",
+        "pixels": {
+          "x": 58,
+          "y": 151,
+          "width": 1556,
+          "height": 636
+        },
+        "normalized": {
+          "x": 0.034689,
+          "y": 0.160468,
+          "width": 0.930622,
+          "height": 0.675877
+        }
+      },
+      "overlayRegions": {
+        "iconWindow": {
+          "pixels": {
+            "x": 217,
+            "y": 341,
+            "width": 513,
+            "height": 279
+          },
+          "normalized": {
+            "x": 0.129785,
+            "y": 0.36238,
+            "width": 0.306818,
+            "height": 0.296493
+          },
+          "normalizedToContent": {
+            "x": 0.102185,
+            "y": 0.298742,
+            "width": 0.329692,
+            "height": 0.438679
+          }
+        },
+        "iconSafe": {
+          "pixels": {
+            "x": 245,
+            "y": 368,
+            "width": 455,
+            "height": 225
+          },
+          "normalized": {
+            "x": 0.146531,
+            "y": 0.391073,
+            "width": 0.272129,
+            "height": 0.239107
+          },
+          "normalizedToContent": {
+            "x": 0.12018,
+            "y": 0.341195,
+            "width": 0.292416,
+            "height": 0.353774
+          }
+        },
+        "paperLabel": {
+          "pixels": {
+            "x": 307,
+            "y": 164,
+            "width": 467,
+            "height": 119
+          },
+          "normalized": {
+            "x": 0.183612,
+            "y": 0.174283,
+            "width": 0.279306,
+            "height": 0.126461
+          },
+          "normalizedToContent": {
+            "x": 0.160026,
+            "y": 0.02044,
+            "width": 0.300129,
+            "height": 0.187107
+          }
+        },
+        "labelSafe": {
+          "pixels": {
+            "x": 353,
+            "y": 182,
+            "width": 370,
+            "height": 85
+          },
+          "normalized": {
+            "x": 0.211124,
+            "y": 0.193411,
+            "width": 0.221292,
+            "height": 0.090329
+          },
+          "normalizedToContent": {
+            "x": 0.189589,
+            "y": 0.048742,
+            "width": 0.237789,
+            "height": 0.133648
+          }
+        },
+        "statusWindow": {
+          "pixels": {
+            "x": 1242,
+            "y": 342,
+            "width": 226,
+            "height": 77
+          },
+          "normalized": {
+            "x": 0.742823,
+            "y": 0.363443,
+            "width": 0.135167,
+            "height": 0.081828
+          },
+          "normalizedToContent": {
+            "x": 0.760925,
+            "y": 0.300314,
+            "width": 0.145244,
+            "height": 0.121069
+          }
+        }
+      },
+      "outputJack": {
+        "pixels": {
+          "x": 1427,
+          "y": 544,
+          "radius": 32
+        },
+        "normalized": {
+          "x": 0.853469,
+          "y": 0.578108,
+          "radiusX": 0.019139,
+          "radiusY": 0.034006
+        },
+        "normalizedToContent": {
+          "x": 0.87982,
+          "y": 0.617925,
+          "radiusX": 0.020566,
+          "radiusY": 0.050314
+        }
+      }
+    },
+    {
+      "id": "keys",
+      "file": "keys-module-v2.png",
+      "path": "D:\\casual\\.site-artifacts\\reference-v2-assets\\keys-module-v2.png",
+      "source": "builtin image_gen",
+      "sourcePath": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-79b33a30-025e-4805-81fb-51f6fa034830.png",
+      "width": 1672,
+      "height": 941,
+      "promptFile": "keys-module-v2.prompt.txt",
+      "sourceReference": [
+        "C:\\Users\\Brook\\AppData\\Local\\Temp\\codex-clipboard-4c425ba1-e869-4798-af09-0a2b1185bd1e.png",
+        "D:\\casual\\.site-artifacts\\reference-v2-assets\\drums-module-v2.png"
+      ],
+      "transparentBackground": true,
+      "alpha": {
+        "transparentPixels": 434916,
+        "partiallyTransparentPixels": 1137315,
+        "fullyOpaquePixels": 1121,
+        "dominantBodyAlpha": [
+          253,
+          252
+        ]
+      },
+      "contentBounds": {
+        "method": "Exact scan of alpha > 8; bbox in [x,y,width,height], inclusive minimum, exclusive maximum",
+        "pixels": {
+          "x": 73,
+          "y": 34,
+          "width": 1521,
+          "height": 844
+        },
+        "normalized": {
+          "x": 0.04366,
+          "y": 0.036132,
+          "width": 0.909689,
+          "height": 0.896918
+        }
+      },
+      "overlayRegions": {
+        "iconWindow": {
+          "pixels": {
+            "x": 254,
+            "y": 232,
+            "width": 739,
+            "height": 321
+          },
+          "normalized": {
+            "x": 0.151914,
+            "y": 0.246546,
+            "width": 0.441986,
+            "height": 0.341126
+          },
+          "normalizedToContent": {
+            "x": 0.119001,
+            "y": 0.234597,
+            "width": 0.485865,
+            "height": 0.380332
+          }
+        },
+        "iconSafe": {
+          "pixels": {
+            "x": 289,
+            "y": 266,
+            "width": 667,
+            "height": 255
+          },
+          "normalized": {
+            "x": 0.172847,
+            "y": 0.282678,
+            "width": 0.398923,
+            "height": 0.270988
+          },
+          "normalizedToContent": {
+            "x": 0.142012,
+            "y": 0.274882,
+            "width": 0.438527,
+            "height": 0.302133
+          }
+        },
+        "paperLabel": {
+          "pixels": {
+            "x": 347,
+            "y": 45,
+            "width": 462,
+            "height": 122
+          },
+          "normalized": {
+            "x": 0.207536,
+            "y": 0.047821,
+            "width": 0.276316,
+            "height": 0.129649
+          },
+          "normalizedToContent": {
+            "x": 0.180145,
+            "y": 0.013033,
+            "width": 0.303748,
+            "height": 0.14455
+          }
+        },
+        "labelSafe": {
+          "pixels": {
+            "x": 397,
+            "y": 65,
+            "width": 359,
+            "height": 84
+          },
+          "normalized": {
+            "x": 0.23744,
+            "y": 0.069075,
+            "width": 0.214713,
+            "height": 0.089267
+          },
+          "normalizedToContent": {
+            "x": 0.213018,
+            "y": 0.03673,
+            "width": 0.236029,
+            "height": 0.099526
+          }
+        },
+        "statusWindow": {
+          "pixels": {
+            "x": 1257,
+            "y": 400,
+            "width": 217,
+            "height": 86
+          },
+          "normalized": {
+            "x": 0.751794,
+            "y": 0.42508,
+            "width": 0.129785,
+            "height": 0.091392
+          },
+          "normalizedToContent": {
+            "x": 0.778435,
+            "y": 0.433649,
+            "width": 0.142669,
+            "height": 0.101896
+          }
+        }
+      },
+      "outputJack": {
+        "pixels": {
+          "x": 1404,
+          "y": 617,
+          "radius": 31
+        },
+        "normalized": {
+          "x": 0.839713,
+          "y": 0.655685,
+          "radiusX": 0.018541,
+          "radiusY": 0.032944
+        },
+        "normalizedToContent": {
+          "x": 0.875082,
+          "y": 0.690758,
+          "radiusX": 0.020381,
+          "radiusY": 0.03673
+        }
+      }
+    }
+  ]
+}

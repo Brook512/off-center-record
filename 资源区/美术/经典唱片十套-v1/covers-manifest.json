@@ -1,0 +1,109 @@
+{
+  "created": "2026-12-03",
+  "generation": "builtin-image_gen",
+  "count": 9,
+  "nativeResolution": "1254x1254",
+  "upscaled": false,
+  "includesCanon": false,
+  "assets": [
+    {
+      "slug": "fur-elise",
+      "file": "fur-elise/cover.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3153475,
+      "sha256": "e2732079714ef1e402b51d283d4166792c02c4a3df57c3e83a0074995323b6da",
+      "prompt": "fur-elise/cover.prompt.txt",
+      "source": "fur-elise/cover.source.json",
+      "visualReview": "passed: coherent paper-cut material, blank letter, no text; recognizable intimate motif"
+    },
+    {
+      "slug": "turkish-march",
+      "file": "turkish-march/cover.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3298308,
+      "sha256": "d13280afe71e5e41390f14509d7f0ae4e5af1a581eb7ec9a8c03c0d4933ac673",
+      "prompt": "turkish-march/cover.prompt.txt",
+      "source": "turkish-march/cover.source.json",
+      "visualReview": "passed: rising arches and playful pennants, no text, matching paper material"
+    },
+    {
+      "slug": "sugar-plum",
+      "file": "sugar-plum/cover.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3045044,
+      "sha256": "baa6d2c49edbbdb6b1adeb32e79d5b34819de24baae6ad39e4c4cdc2addc2b9a",
+      "prompt": "sugar-plum/cover.prompt.txt",
+      "source": "sugar-plum/cover.source.json",
+      "visualReview": "passed: paper sugar crystal and coherent miniature music box, no typography"
+    },
+    {
+      "slug": "nocturne-op9-2",
+      "file": "nocturne-op9-2/cover.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2923336,
+      "sha256": "6a3481fe6bfecacbc07d4d8b17b9e492928bf7624ad06ca8e4dd7686b341e9be",
+      "prompt": "nocturne-op9-2/cover.prompt.txt",
+      "source": "nocturne-op9-2/cover.source.json",
+      "visualReview": "passed: intimate paper-craft cup/window/river, no typography"
+    },
+    {
+      "slug": "clair-de-lune",
+      "file": "clair-de-lune/cover.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2755138,
+      "sha256": "29b0e72f017db0c37451e4ec294887f6fbb607af40d725ccd75d6097d0ac54d8",
+      "prompt": "clair-de-lune/cover.prompt.txt",
+      "source": "clair-de-lune/cover.source.json",
+      "visualReview": "passed: minimal silver moon and three mountain layers, quiet water reflection, no text"
+    },
+    {
+      "slug": "spring",
+      "file": "spring/cover.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2694385,
+      "sha256": "743057b67ad86a051e80658c488d5b3a1abef930202be61a884853e29b4832c7",
+      "prompt": "spring/cover.prompt.txt",
+      "source": "spring/cover.source.json",
+      "visualReview": "passed: fresh green shoot, three ivory flowers, coherent single swallow silhouette, no type"
+    },
+    {
+      "slug": "the-swan",
+      "file": "the-swan/cover.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2736500,
+      "sha256": "3877f03d90ef190e48530a128bada773ebedcff762ac63f88af704f1c2ddb66d",
+      "prompt": "the-swan/cover.prompt.txt",
+      "source": "the-swan/cover.source.json",
+      "visualReview": "passed: single anatomically coherent swan, paper feathers, mist rose and grey-green palette, no typography"
+    },
+    {
+      "slug": "blue-danube",
+      "file": "blue-danube/cover.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2960817,
+      "sha256": "ae418e565ff028077ac0de7c033669de89044d94f9b512d4b935bbdf1fb76650",
+      "prompt": "blue-danube/cover.prompt.txt",
+      "source": "blue-danube/cover.source.json",
+      "visualReview": "passed: sweeping sapphire river ribbons, gold bridge, quiet paper relief, no typography"
+    },
+    {
+      "slug": "the-entertainer",
+      "file": "the-entertainer/cover.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 3014077,
+      "sha256": "7be3dcd73575c89893279560e37a6eb7a1c680a9fa9afad4c966ecdc12ebe878",
+      "prompt": "the-entertainer/cover.prompt.txt",
+      "source": "the-entertainer/cover.source.json",
+      "visualReview": "passed: paper bowler hat and deliberately abstract syncopated key blocks, no typography"
+    }
+  ]
+}

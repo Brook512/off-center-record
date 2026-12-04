@@ -1,0 +1,8 @@
+{
+  "generator": "built-in image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-52ce7341-8754-4f04-b1fd-f82c2d87d9f2.png",
+  "destination": "D:/casual/off-center-record/代码区/雨夜像素录音室/dist/assets/paper-c-v1/card-front.png",
+  "reference": "D:/casual/off-center-record/美术参考/游玩界面三风格-2026-12-02/03-C-paper-score.png",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit. Input image 1 is the exact style/reference target. Extract/recreate ONLY one reusable blank card front matching the three cards at the bottom of this C concept. Portrait-ish near-square aspect 1:1.10, slight handmade uneven cut cream cardboard outer edge, deep indigo screen printed cardstock interior, subtle paper grain. Front-facing and UNROTATED so runtime can rotate it. Paper should fill 92–96% of canvas with narrow real transparent edge. Include small blank cream torn-paper name tab at top like reference, and a very subtle thin lower compartment outline for rhythm diagram taking bottom 34%. REMOVE ALL text, musical instruments, notes, marks, icons and patterns; leave upper illustration area and lower rhythm area blank deep indigo. No ornate gold filigree, no shiny frame, no bevel, no large shadows, no background objects. Match muted flat indigo and warm cream of the reference, cut-paper illustration. Genuine alpha outside card. One independent single asset, portrait 1024x1120 or higher."
+}

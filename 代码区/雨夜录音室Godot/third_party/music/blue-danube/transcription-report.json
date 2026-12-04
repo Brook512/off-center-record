@@ -1,0 +1,367 @@
+{
+  "song_id": "blue-danube",
+  "sections": 5,
+  "notes_checked": 1091,
+  "quarter_bpm": 150,
+  "seconds": 24.4,
+  "score_sha256": "b5ba4f86d1ab06d2c0f212a49da38bb082e9e279d99e701d21af6f162b50b988",
+  "metadata": {
+    "ppq": 384,
+    "tempos": [
+      {
+        "tick": 0,
+        "quarter_bpm": 150.0,
+        "microseconds_per_quarter": 400000
+      }
+    ],
+    "meters": [
+      {
+        "tick": 0,
+        "meter": [
+          3,
+          4
+        ]
+      }
+    ],
+    "keys": [
+      {
+        "tick": 0,
+        "sharps": 0,
+        "minor": false,
+        "track": 1
+      },
+      {
+        "tick": 0,
+        "sharps": 0,
+        "minor": false,
+        "track": 2
+      }
+    ]
+  },
+  "source": {
+    "catalog_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=519",
+    "title": "The Blue Danube Waltz (main theme), Op.314",
+    "composer": "Johann Strauss II",
+    "copyright_notice": "Copyright (c) The Mutopia Project and Nikos Kouremenos, 2005-2014. Mutopia-2014/03/24-519",
+    "typesetter": "Nikos Kouremenos",
+    "edition": "Mutopia-2014/03/24-519; simplified C-major main theme, based on Christian Mondrup's four-hand reduction (WIMA)",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_file": "source.mid",
+    "source_sha256": "9de3cb52a3ef8a118369d22d49c33896080afd1113749e4c07c559a1502c4df4",
+    "part": "Complete upper piano staff of the C-major simplified main-theme arrangement, including chord pairs",
+    "selected_tracks": [
+      1
+    ],
+    "harmony_tracks": [
+      2
+    ],
+    "source_bars": [
+      0,
+      20
+    ]
+  },
+  "adaptation": {
+    "tempo_bpm": 150,
+    "bpm_unit": "quarter_note",
+    "melody_gate": 1,
+    "description": "Five contiguous source-score excerpts; full selected voice retained. Twelve newly arranged patterns follow source accompaniment pitch pools and real meter; no recorded performance used.",
+    "adapter": "Rainy Night Records project / Codex-assisted score pipeline",
+    "data_license": "CC-BY-SA-4.0",
+    "changes": [
+      "Theme excerpt split into five contiguous sections",
+      "Source voice reassigned to synthesized game instrument",
+      "Three instruments with four selectable accompaniment textures each",
+      "Uniform notated durations; expressive rubato and dynamic variation are not simulated"
+    ]
+  },
+  "source_ranges": [
+    {
+      "id": "blue-danube-1",
+      "source_start_tick": 0,
+      "source_end_tick": 4992,
+      "bar_map": [
+        {
+          "source_bar": 0,
+          "source_start_tick": 0,
+          "source_end_tick": 384,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": true,
+          "start_step": 0.0,
+          "length_steps": 4.0
+        },
+        {
+          "source_bar": 1,
+          "source_start_tick": 384,
+          "source_end_tick": 1536,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 4.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 2,
+          "source_start_tick": 1536,
+          "source_end_tick": 2688,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 3,
+          "source_start_tick": 2688,
+          "source_end_tick": 3840,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 28.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 4,
+          "source_start_tick": 3840,
+          "source_end_tick": 4992,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 40.0,
+          "length_steps": 12.0
+        }
+      ]
+    },
+    {
+      "id": "blue-danube-2",
+      "source_start_tick": 4992,
+      "source_end_tick": 9600,
+      "bar_map": [
+        {
+          "source_bar": 5,
+          "source_start_tick": 4992,
+          "source_end_tick": 6144,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 6,
+          "source_start_tick": 6144,
+          "source_end_tick": 7296,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 12.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 7,
+          "source_start_tick": 7296,
+          "source_end_tick": 8448,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 8,
+          "source_start_tick": 8448,
+          "source_end_tick": 9600,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 36.0,
+          "length_steps": 12.0
+        }
+      ]
+    },
+    {
+      "id": "blue-danube-3",
+      "source_start_tick": 9600,
+      "source_end_tick": 14208,
+      "bar_map": [
+        {
+          "source_bar": 9,
+          "source_start_tick": 9600,
+          "source_end_tick": 10752,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 10,
+          "source_start_tick": 10752,
+          "source_end_tick": 11904,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 12.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 11,
+          "source_start_tick": 11904,
+          "source_end_tick": 13056,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 12,
+          "source_start_tick": 13056,
+          "source_end_tick": 14208,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 36.0,
+          "length_steps": 12.0
+        }
+      ]
+    },
+    {
+      "id": "blue-danube-4",
+      "source_start_tick": 14208,
+      "source_end_tick": 18816,
+      "bar_map": [
+        {
+          "source_bar": 13,
+          "source_start_tick": 14208,
+          "source_end_tick": 15360,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 14,
+          "source_start_tick": 15360,
+          "source_end_tick": 16512,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 12.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 15,
+          "source_start_tick": 16512,
+          "source_end_tick": 17664,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 16,
+          "source_start_tick": 17664,
+          "source_end_tick": 18816,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 36.0,
+          "length_steps": 12.0
+        }
+      ]
+    },
+    {
+      "id": "blue-danube-5",
+      "source_start_tick": 18816,
+      "source_end_tick": 23424,
+      "bar_map": [
+        {
+          "source_bar": 17,
+          "source_start_tick": 18816,
+          "source_end_tick": 19968,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 18,
+          "source_start_tick": 19968,
+          "source_end_tick": 21120,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 12.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 19,
+          "source_start_tick": 21120,
+          "source_end_tick": 22272,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 12.0
+        },
+        {
+          "source_bar": 20,
+          "source_start_tick": 22272,
+          "source_end_tick": 23424,
+          "meter": [
+            3,
+            4
+          ],
+          "pickup": false,
+          "start_step": 36.0,
+          "length_steps": 12.0
+        }
+      ]
+    }
+  ]
+}

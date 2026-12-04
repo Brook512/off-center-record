@@ -1,0 +1,23 @@
+{
+  "slug": "the-swan",
+  "asset": "cards",
+  "mode": "builtin-image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a23b8e-7620-77c3-b713-2e3b18d7a384\\exec-ac1fad3f-494b-49a8-9a75-a22b235dc492.png",
+  "width": 1671,
+  "height": 941,
+  "format": "Format32bppArgb",
+  "cornerAlpha": 0,
+  "centerGapAlpha": 0,
+  "layout": {
+    "front": "left half",
+    "back": "right half",
+    "preciseSpriteBounds": "Use full left/right half boxes to preserve transparent padding."
+  },
+  "qualityReview": {
+    "textAbsent": true,
+    "emptyInstrumentArea": true,
+    "emptyNotePreviewArea": true,
+    "consistentStyle": true,
+    "iteration": "Removed reeds overlapping front preview frame via image-generation edit."
+  }
+}

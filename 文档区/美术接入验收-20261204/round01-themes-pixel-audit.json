@@ -1,0 +1,521 @@
+{
+  "build_sha256": "0d840e38b229867803ad6a1085246af40b56e71041270fc13378fa3ef41092b9",
+  "method": "Read-only RGB pixel comparisons; not visual approval or continuity evidence",
+  "rows": [
+    {
+      "song": "blue-danube",
+      "00_15": {
+        "changed_pixels": 10382,
+        "max_channel_difference": 24,
+        "mean_abs_difference": 0.005964,
+        "bbox_xywh": [
+          1561,
+          253,
+          359,
+          42
+        ]
+      },
+      "paused": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "reduced": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "15_pause": {
+        "changed_pixels": 2073593,
+        "max_channel_difference": 254,
+        "mean_abs_difference": 55.86132,
+        "bbox_xywh": [
+          0,
+          0,
+          1920,
+          1080
+        ]
+      },
+      "motion_rects": []
+    },
+    {
+      "song": "canon-in-d",
+      "00_15": {
+        "changed_pixels": 107846,
+        "max_channel_difference": 183,
+        "mean_abs_difference": 0.626094,
+        "bbox_xywh": [
+          0,
+          0,
+          1920,
+          862
+        ]
+      },
+      "paused": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "reduced": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "15_pause": {
+        "changed_pixels": 2073592,
+        "max_channel_difference": 254,
+        "mean_abs_difference": 57.758766,
+        "bbox_xywh": [
+          0,
+          0,
+          1920,
+          1080
+        ]
+      },
+      "motion_rects": [
+        {
+          "name": "Ambient_jasmine_left",
+          "rect": [
+            0.0,
+            -10.0,
+            1774.0,
+            887.0
+          ]
+        },
+        {
+          "name": "Ambient_jasmine_right",
+          "rect": [
+            1509.59106445313,
+            -13.1748399734497,
+            1773.99987792969,
+            887.0
+          ]
+        }
+      ]
+    },
+    {
+      "song": "clair-de-lune",
+      "00_15": {
+        "changed_pixels": 12257,
+        "max_channel_difference": 5,
+        "mean_abs_difference": 0.003563,
+        "bbox_xywh": [
+          1555,
+          209,
+          365,
+          84
+        ]
+      },
+      "paused": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "reduced": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "15_pause": {
+        "changed_pixels": 2073594,
+        "max_channel_difference": 254,
+        "mean_abs_difference": 54.368723,
+        "bbox_xywh": [
+          0,
+          0,
+          1920,
+          1080
+        ]
+      },
+      "motion_rects": []
+    },
+    {
+      "song": "fur-elise",
+      "00_15": {
+        "changed_pixels": 42483,
+        "max_channel_difference": 135,
+        "mean_abs_difference": 0.225814,
+        "bbox_xywh": [
+          23,
+          171,
+          1028,
+          909
+        ]
+      },
+      "paused": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "reduced": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "15_pause": {
+        "changed_pixels": 2073594,
+        "max_channel_difference": 254,
+        "mean_abs_difference": 60.804918,
+        "bbox_xywh": [
+          0,
+          0,
+          1920,
+          1080
+        ]
+      },
+      "motion_rects": [
+        {
+          "name": "Ambient_curtain",
+          "rect": [
+            -7.11713933944702,
+            -10.5696668624878,
+            1086.0,
+            1448.0
+          ]
+        }
+      ]
+    },
+    {
+      "song": "nocturne-op9-2",
+      "00_15": {
+        "changed_pixels": 13949,
+        "max_channel_difference": 58,
+        "mean_abs_difference": 0.011958,
+        "bbox_xywh": [
+          1615,
+          218,
+          244,
+          70
+        ]
+      },
+      "paused": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "reduced": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "15_pause": {
+        "changed_pixels": 2073568,
+        "max_channel_difference": 254,
+        "mean_abs_difference": 48.98206,
+        "bbox_xywh": [
+          0,
+          0,
+          1920,
+          1080
+        ]
+      },
+      "motion_rects": []
+    },
+    {
+      "song": "rain-night-walk",
+      "00_15": {
+        "changed_pixels": 330,
+        "max_channel_difference": 21,
+        "mean_abs_difference": 0.00124,
+        "bbox_xywh": [
+          226,
+          76,
+          1648,
+          205
+        ]
+      },
+      "paused": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "reduced": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "15_pause": {
+        "changed_pixels": 2073594,
+        "max_channel_difference": 255,
+        "mean_abs_difference": 51.94184,
+        "bbox_xywh": [
+          0,
+          0,
+          1920,
+          1080
+        ]
+      },
+      "motion_rects": []
+    },
+    {
+      "song": "spring",
+      "00_15": {
+        "changed_pixels": 75802,
+        "max_channel_difference": 179,
+        "mean_abs_difference": 0.20207,
+        "bbox_xywh": [
+          6,
+          0,
+          1914,
+          879
+        ]
+      },
+      "paused": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "reduced": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "15_pause": {
+        "changed_pixels": 2073594,
+        "max_channel_difference": 254,
+        "mean_abs_difference": 66.981324,
+        "bbox_xywh": [
+          0,
+          0,
+          1920,
+          1080
+        ]
+      },
+      "motion_rects": [
+        {
+          "name": "Ambient_vine_left",
+          "rect": [
+            -2.98563289642334,
+            -5.1883659362793,
+            1773.99987792969,
+            886.999938964844
+          ]
+        },
+        {
+          "name": "Ambient_vine_right",
+          "rect": [
+            1542.09753417969,
+            -9.24547004699707,
+            1774.0,
+            886.999938964844
+          ]
+        }
+      ]
+    },
+    {
+      "song": "sugar-plum",
+      "00_15": {
+        "changed_pixels": 12,
+        "max_channel_difference": 1,
+        "mean_abs_difference": 2e-06,
+        "bbox_xywh": [
+          1689,
+          254,
+          195,
+          765
+        ]
+      },
+      "paused": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "reduced": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "15_pause": {
+        "changed_pixels": 2073593,
+        "max_channel_difference": 254,
+        "mean_abs_difference": 55.076817,
+        "bbox_xywh": [
+          0,
+          0,
+          1920,
+          1080
+        ]
+      },
+      "motion_rects": [
+        {
+          "name": "Ambient_star",
+          "rect": [
+            1695.4833984375,
+            60.9279174804688,
+            1085.99987792969,
+            1447.99987792969
+          ]
+        }
+      ]
+    },
+    {
+      "song": "the-entertainer",
+      "00_15": {
+        "changed_pixels": 116891,
+        "max_channel_difference": 139,
+        "mean_abs_difference": 0.36822,
+        "bbox_xywh": [
+          0,
+          63,
+          1920,
+          119
+        ]
+      },
+      "paused": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "reduced": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "15_pause": {
+        "changed_pixels": 2073594,
+        "max_channel_difference": 255,
+        "mean_abs_difference": 57.841701,
+        "bbox_xywh": [
+          0,
+          0,
+          1920,
+          1080
+        ]
+      },
+      "motion_rects": [
+        {
+          "name": "Ambient_awning",
+          "rect": [
+            -127.0,
+            -250.0,
+            2172.0,
+            724.0
+          ]
+        }
+      ]
+    },
+    {
+      "song": "the-swan",
+      "00_15": {
+        "changed_pixels": 85903,
+        "max_channel_difference": 41,
+        "mean_abs_difference": 0.041128,
+        "bbox_xywh": [
+          10,
+          55,
+          1910,
+          756
+        ]
+      },
+      "paused": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "reduced": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "15_pause": {
+        "changed_pixels": 2073594,
+        "max_channel_difference": 254,
+        "mean_abs_difference": 66.527714,
+        "bbox_xywh": [
+          0,
+          0,
+          1920,
+          1080
+        ]
+      },
+      "motion_rects": [
+        {
+          "name": "Ambient_gauze_left",
+          "rect": [
+            -8.49024105072021,
+            -3.70838117599487,
+            1774.0,
+            887.0
+          ]
+        },
+        {
+          "name": "Ambient_gauze_right",
+          "rect": [
+            1541.509765625,
+            -3.70838117599487,
+            1774.0,
+            887.0
+          ]
+        }
+      ]
+    },
+    {
+      "song": "turkish-march",
+      "00_15": {
+        "changed_pixels": 13421,
+        "max_channel_difference": 164,
+        "mean_abs_difference": 0.048365,
+        "bbox_xywh": [
+          1553,
+          674,
+          367,
+          216
+        ]
+      },
+      "paused": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "reduced": {
+        "changed_pixels": 0,
+        "max_channel_difference": 0,
+        "mean_abs_difference": 0.0,
+        "bbox_xywh": null
+      },
+      "15_pause": {
+        "changed_pixels": 2073594,
+        "max_channel_difference": 254,
+        "mean_abs_difference": 61.78883,
+        "bbox_xywh": [
+          0,
+          0,
+          1920,
+          1080
+        ]
+      },
+      "motion_rects": [
+        {
+          "name": "Ambient_blind",
+          "rect": [
+            1545.5830078125,
+            95.6525115966797,
+            1774.0,
+            887.0
+          ]
+        }
+      ]
+    }
+  ]
+}

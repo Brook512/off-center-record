@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0-native-music-slice",
+  "exe_sha256": "549814d18310cb27662d148631d8281a96f84e960a6c57c99f4a5fe0d6940fef",
+  "exe_matches_manifest": true,
+  "zip_matches_exe": true,
+  "external_notices_present": true,
+  "zip_bytes": 85241368,
+  "screenshots": {
+    "native-v2-windows-1920x1080.png": {
+      "size": [
+        1920,
+        1080
+      ],
+      "native_capture_at_least_1080p": true,
+      "sha256": "927b821abc6a988fde11db34b90454ffa56e5c6f25ccba7869646b4145a339fa"
+    },
+    "menu-1920x1080.png": {
+      "size": [
+        1920,
+        1080
+      ],
+      "native_capture_at_least_1080p": true,
+      "sha256": "4b3f77e61d2e55d5c3aa04fdaf116622d5aa57b4725c75f535a6f174b6c70b95"
+    }
+  },
+  "source_backgrounds_remain_draft_1672x941": true,
+  "signed": false,
+  "steam_install_tested": false
+}

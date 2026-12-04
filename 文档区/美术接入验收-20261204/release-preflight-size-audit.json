@@ -1,0 +1,351 @@
+{
+  "scopes": [
+    {
+      "path": "代码区/雨夜录音室Godot",
+      "files": 2277,
+      "mb": 1993.29,
+      "areas": {
+        "[root]": {
+          "files": 11,
+          "mb": 0.03
+        },
+        ".godot": {
+          "files": 431,
+          "mb": 232.91
+        },
+        "assets": {
+          "files": 371,
+          "mb": 320.03
+        },
+        "audio": {
+          "files": 8,
+          "mb": 0.05
+        },
+        "builds": {
+          "files": 185,
+          "mb": 888.9
+        },
+        "content": {
+          "files": 18,
+          "mb": 3.36
+        },
+        "core": {
+          "files": 12,
+          "mb": 0.11
+        },
+        "framework": {
+          "files": 7,
+          "mb": 0.01
+        },
+        "scenes": {
+          "files": 3,
+          "mb": 0.0
+        },
+        "services": {
+          "files": 2,
+          "mb": 0.01
+        },
+        "shaders": {
+          "files": 16,
+          "mb": 0.01
+        },
+        "tests": {
+          "files": 65,
+          "mb": 0.26
+        },
+        "third_party": {
+          "files": 289,
+          "mb": 17.19
+        },
+        "tools": {
+          "files": 21,
+          "mb": 0.23
+        },
+        "ui": {
+          "files": 18,
+          "mb": 0.13
+        },
+        "verification": {
+          "files": 820,
+          "mb": 530.04
+        }
+      }
+    },
+    {
+      "path": "代码区/雨夜像素录音室",
+      "files": 939,
+      "mb": 530.67,
+      "areas": {
+        "[root]": {
+          "files": 29,
+          "mb": 0.24
+        },
+        ".git": {
+          "files": 557,
+          "mb": 246.96
+        },
+        ".openai": {
+          "files": 1,
+          "mb": 0.0
+        },
+        "art-source": {
+          "files": 8,
+          "mb": 41.68
+        },
+        "dist": {
+          "files": 158,
+          "mb": 211.35
+        },
+        "output": {
+          "files": 17,
+          "mb": 5.06
+        },
+        "scripts": {
+          "files": 3,
+          "mb": 0.01
+        },
+        "素材记录": {
+          "files": 88,
+          "mb": 2.56
+        },
+        "设计参考": {
+          "files": 7,
+          "mb": 6.22
+        },
+        "试玩评审": {
+          "files": 55,
+          "mb": 12.41
+        },
+        "验收截图": {
+          "files": 3,
+          "mb": 0.94
+        },
+        "验收记录": {
+          "files": 13,
+          "mb": 3.23
+        }
+      }
+    },
+    {
+      "path": "资源区/美术/Godot完整UI-v1-20261204",
+      "files": 17,
+      "mb": 25.36,
+      "areas": {
+        "[root]": {
+          "files": 17,
+          "mb": 25.36
+        }
+      }
+    },
+    {
+      "path": "资源区/美术/Godot独立UI素材-v1-20261204",
+      "files": 127,
+      "mb": 160.72,
+      "areas": {
+        "[root]": {
+          "files": 5,
+          "mb": 0.16
+        },
+        "cards": {
+          "files": 4,
+          "mb": 7.76
+        },
+        "components": {
+          "files": 18,
+          "mb": 27.61
+        },
+        "covers": {
+          "files": 11,
+          "mb": 31.16
+        },
+        "decor": {
+          "files": 9,
+          "mb": 14.43
+        },
+        "devices": {
+          "files": 14,
+          "mb": 26.11
+        },
+        "docs": {
+          "files": 3,
+          "mb": 0.06
+        },
+        "fonts": {
+          "files": 8,
+          "mb": 3.39
+        },
+        "icons": {
+          "files": 32,
+          "mb": 32.16
+        },
+        "records": {
+          "files": 16,
+          "mb": 2.7
+        },
+        "scenes": {
+          "files": 7,
+          "mb": 15.18
+        }
+      }
+    },
+    {
+      "path": "资源区/美术/Godot接入补充-v1-20261204",
+      "files": 4,
+      "mb": 1.88,
+      "areas": {
+        "[root]": {
+          "files": 4,
+          "mb": 1.88
+        }
+      }
+    },
+    {
+      "path": "资源区/美术/歌曲动态场景-v1-20261204",
+      "files": 36,
+      "mb": 32.3,
+      "areas": {
+        "[root]": {
+          "files": 6,
+          "mb": 0.15
+        },
+        "generated": {
+          "files": 18,
+          "mb": 32.03
+        },
+        "records": {
+          "files": 9,
+          "mb": 0.07
+        },
+        "reviews": {
+          "files": 3,
+          "mb": 0.05
+        }
+      }
+    },
+    {
+      "path": "资源区/美术/经典唱片十套-v1",
+      "files": 106,
+      "mb": 82.01,
+      "areas": {
+        "[root]": {
+          "files": 8,
+          "mb": 0.1
+        },
+        "blue-danube": {
+          "files": 9,
+          "mb": 7.86
+        },
+        "canon-in-d": {
+          "files": 9,
+          "mb": 8.75
+        },
+        "clair-de-lune": {
+          "files": 9,
+          "mb": 7.57
+        },
+        "fonts": {
+          "files": 4,
+          "mb": 3.3
+        },
+        "fur-elise": {
+          "files": 9,
+          "mb": 8.24
+        },
+        "nocturne-op9-2": {
+          "files": 9,
+          "mb": 7.57
+        },
+        "review": {
+          "files": 4,
+          "mb": 0.64
+        },
+        "spring": {
+          "files": 9,
+          "mb": 7.46
+        },
+        "sugar-plum": {
+          "files": 9,
+          "mb": 7.83
+        },
+        "the-entertainer": {
+          "files": 9,
+          "mb": 7.74
+        },
+        "the-swan": {
+          "files": 9,
+          "mb": 6.95
+        },
+        "turkish-march": {
+          "files": 9,
+          "mb": 7.98
+        }
+      }
+    },
+    {
+      "path": "资源区/音乐/经典曲库-v1",
+      "files": 1,
+      "mb": 0.03,
+      "areas": {
+        "[root]": {
+          "files": 1,
+          "mb": 0.03
+        }
+      }
+    },
+    {
+      "path": "文档区/UI美术升级-20261204",
+      "files": 6,
+      "mb": 0.11,
+      "areas": {
+        "[root]": {
+          "files": 6,
+          "mb": 0.11
+        }
+      }
+    },
+    {
+      "path": "文档区/歌曲动态场景评审-20261204",
+      "files": 3,
+      "mb": 0.05,
+      "areas": {
+        "[root]": {
+          "files": 3,
+          "mb": 0.05
+        }
+      }
+    },
+    {
+      "path": "文档区/美术接入验收-20261204",
+      "files": 7,
+      "mb": 0.37,
+      "areas": {
+        "[root]": {
+          "files": 6,
+          "mb": 0.11
+        },
+        "analysis-crops": {
+          "files": 1,
+          "mb": 0.26
+        }
+      }
+    }
+  ],
+  "large_files": [
+    {
+      "path": "代码区/雨夜录音室Godot/builds/RainyNightRecords-Windows-x64.zip",
+      "mb": 141.96
+    },
+    {
+      "path": "代码区/雨夜录音室Godot/builds/releases/RainyNightRecords-0.4.0-classic-library.zip",
+      "mb": 141.92
+    },
+    {
+      "path": "代码区/雨夜录音室Godot/builds/releases/RainyNightRecords-0.5.0-commissions.zip",
+      "mb": 141.94
+    },
+    {
+      "path": "代码区/雨夜录音室Godot/builds/windows64/RainyNightRecords.exe",
+      "mb": 199.2
+    }
+  ]
+}

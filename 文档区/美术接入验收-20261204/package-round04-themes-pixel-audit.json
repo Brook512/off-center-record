@@ -1,0 +1,1951 @@
+{
+  "schema": "rainy-night/independent-theme-pixel-audit/v2",
+  "reviewer": "independent_theme_qa",
+  "final_manifest_sha256": "d5332b1fe64a848d3ac5028043ee6f4527a141f68e88da5b34dd26fd4fc956c1",
+  "package_sha256": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90",
+  "source_runtime_sha256": "7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224",
+  "images": [
+    {
+      "id": "theme-rain-night-walk-00",
+      "sha256": "b4c5eb4d8f19bfdfeefaa15d2444fe894c39c763a59aabaaaf499f186bbdadb9",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-rain-night-walk-05",
+      "sha256": "7d958168c40106d9aab0f593655b052e9cdf287e3f0be31ba536df50eb7a9140",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-rain-night-walk-10",
+      "sha256": "b1e4a1a9557593cf86a0f55c3c29572a938bfc36b6eeba06a057e2ee5d8281e9",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-rain-night-walk-15",
+      "sha256": "af07992806b819a48d58991405b196b8d87f3d639791666e4b3caaf3c0c30025",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-rain-night-walk-paused-a",
+      "sha256": "935b3b7947684645aa747274c9eb8501c771eb0eb12f1f6eb597f5e880c2cda3",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-rain-night-walk-paused-b",
+      "sha256": "935b3b7947684645aa747274c9eb8501c771eb0eb12f1f6eb597f5e880c2cda3",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-rain-night-walk-reduced-a",
+      "sha256": "6dd18177fc34ca70cd3aeb4e399266e81e182e71c20dab240f4a3cd61296ad13",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-rain-night-walk-reduced-b",
+      "sha256": "6dd18177fc34ca70cd3aeb4e399266e81e182e71c20dab240f4a3cd61296ad13",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-canon-in-d-00",
+      "sha256": "7b8d26ac8c69f934514548a64ef2da25312cd61a57d154e30363abcd1bee057c",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-canon-in-d-05",
+      "sha256": "4cd8d7a3fa464eedb58d385bc0050b7c37eb800254820d2e93e2cd98efcb1d08",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-canon-in-d-10",
+      "sha256": "2bec76e5ff059191692f916521f3f479be8058ab8062f357cfddb0b7caf64bb5",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-canon-in-d-15",
+      "sha256": "98e0d1738a15837ee2d15f54bcc585d0b174142e0491eef25d289855d03e67e9",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-canon-in-d-paused-a",
+      "sha256": "c9f9b46163163cc128d00666e5f51cc26b736d73b3a8eb198eafeac9b60cd3b3",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-canon-in-d-paused-b",
+      "sha256": "c9f9b46163163cc128d00666e5f51cc26b736d73b3a8eb198eafeac9b60cd3b3",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-canon-in-d-reduced-a",
+      "sha256": "09a3b1cdf9383c61576e185a20ab66f8ceb2148330b242970092e936f6a2de6b",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-canon-in-d-reduced-b",
+      "sha256": "09a3b1cdf9383c61576e185a20ab66f8ceb2148330b242970092e936f6a2de6b",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-fur-elise-00",
+      "sha256": "335b63c32d32cf53523fea9e4f3a3090d9904538f93dab17815887d3c56d3048",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-fur-elise-05",
+      "sha256": "dc7ffd89dc6cba1ddabf83fd03590c90f18ea6242aa89ad9f6bb8197536dded5",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-fur-elise-10",
+      "sha256": "d89935609e5560f32412006cab6b232d697762ade9cce3903f10d07de14b97a3",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-fur-elise-15",
+      "sha256": "4bcc644c8c1b169d33af030b8f97858bc53af13b44f7b39ca042589c0a3d236e",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-fur-elise-paused-a",
+      "sha256": "795d642b4b620f2a55af8027135a7004233b5dc68b85ab203306951748e474ce",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-fur-elise-paused-b",
+      "sha256": "795d642b4b620f2a55af8027135a7004233b5dc68b85ab203306951748e474ce",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-fur-elise-reduced-a",
+      "sha256": "d2da6097d096024d96255a4a5e217389834e7f66a5a8e69914fc1aa72da40f81",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-fur-elise-reduced-b",
+      "sha256": "d2da6097d096024d96255a4a5e217389834e7f66a5a8e69914fc1aa72da40f81",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-turkish-march-00",
+      "sha256": "6eb17ae2c4b3d5d5578ffbf7a6192a60acd99a7508ca7c5d3dc42fe167bd22dc",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-turkish-march-05",
+      "sha256": "bf495379b5db9209619263ff8d5781bdc522dcd47db600e4c3d3cc2ed38f8158",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-turkish-march-10",
+      "sha256": "381afc78e9ef3c92b0fd65b5f4b20294bb86764b5b766e333e23a89db6342316",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-turkish-march-15",
+      "sha256": "67569ed44fc3f5845e30b33101f8a87b6edd04d4d1d1dcaeada91b0cd56b33a6",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-turkish-march-paused-a",
+      "sha256": "b701c678c49b30e92f2f95f256d6535339c8e524d5b9f6f108bd9790ced484bb",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-turkish-march-paused-b",
+      "sha256": "b701c678c49b30e92f2f95f256d6535339c8e524d5b9f6f108bd9790ced484bb",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-turkish-march-reduced-a",
+      "sha256": "279a51a832c1a0483a758d83f21f4363b44256fdbdf319942233e850cc408382",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-turkish-march-reduced-b",
+      "sha256": "279a51a832c1a0483a758d83f21f4363b44256fdbdf319942233e850cc408382",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-clair-de-lune-00",
+      "sha256": "e36d1a4d65993f98947706ffc0eae8b29c2043fc2aa26f931c5d8142d06ba925",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-clair-de-lune-05",
+      "sha256": "bd54dc08970cfec5c4f59d032d1f8710e43eb814c1f7e0312a8eb6079ac4b072",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-clair-de-lune-10",
+      "sha256": "e4fa74a02bd03b2025db57cc83458a259a6e4d93357c36979d15b48653ab3a1a",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-clair-de-lune-15",
+      "sha256": "76ac90ce5af6be8bf4b77c8b3ae1d08c4e7cffa711a8d5b0c202d4a3984a47f9",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-clair-de-lune-paused-a",
+      "sha256": "16169ded411ce39f1d7975548e25c54a83dbbefc9bb34e9fc0974eba0e90199d",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-clair-de-lune-paused-b",
+      "sha256": "16169ded411ce39f1d7975548e25c54a83dbbefc9bb34e9fc0974eba0e90199d",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-clair-de-lune-reduced-a",
+      "sha256": "075f8e843acae30829469b85aac5a0b6ca8d83f551b3e7beda780fd8801787d7",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-clair-de-lune-reduced-b",
+      "sha256": "075f8e843acae30829469b85aac5a0b6ca8d83f551b3e7beda780fd8801787d7",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-entertainer-00",
+      "sha256": "a2c9e76570680df4e22bafd6440572ffbea9216f4347244a825431ed5fce5e39",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-entertainer-05",
+      "sha256": "b913f5ca7442bf04a291fe146b15b848a99a3b67164fe9bff98c4ff97e6b08a0",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-entertainer-10",
+      "sha256": "93f5a6791f11bcd5ed294e718800aee74e5b6513399217c1d499aaa25343448e",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-entertainer-15",
+      "sha256": "22c21eb2543370723d5ddaed0d30c27947e948521c059b2b2e5297f2935f53c9",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-entertainer-paused-a",
+      "sha256": "982eb9212283b69a7cf28aaaa56e963db4e868e6ce7ae051fe309c2fac4c9ffb",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-entertainer-paused-b",
+      "sha256": "982eb9212283b69a7cf28aaaa56e963db4e868e6ce7ae051fe309c2fac4c9ffb",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-entertainer-reduced-a",
+      "sha256": "004c2074d76fda91c50b3570f14ed7e27c5f60e85cd33f05b594f616d33cd99a",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-entertainer-reduced-b",
+      "sha256": "004c2074d76fda91c50b3570f14ed7e27c5f60e85cd33f05b594f616d33cd99a",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-nocturne-op9-2-00",
+      "sha256": "05362c8176b83149babe6b113acd4a6deed45ca805061a54496be4a4b4083762",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-nocturne-op9-2-05",
+      "sha256": "b73abea0b3d253dec6693aff1add1f1f943723d7fa104621e08c12d9a3e4f632",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-nocturne-op9-2-10",
+      "sha256": "aca77de1fde02b8e46d6e335519e9d9347b5a969e87158ee147f48384b33eb30",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-nocturne-op9-2-15",
+      "sha256": "81367b83b5b7c5e47cbd97e11ecaf80ba6a3d3cfdda5b7b2180643316217effc",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-nocturne-op9-2-paused-a",
+      "sha256": "985ed4d4c23aae5dbb604f7ea6a666ca58b3230f04a309d4d32adcb2cedb0256",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-nocturne-op9-2-paused-b",
+      "sha256": "985ed4d4c23aae5dbb604f7ea6a666ca58b3230f04a309d4d32adcb2cedb0256",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-nocturne-op9-2-reduced-a",
+      "sha256": "0cae8f84d29b00a5176a7c64924ed85c9a4fbeab3eaecddf138cb15205bc13e9",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-nocturne-op9-2-reduced-b",
+      "sha256": "0cae8f84d29b00a5176a7c64924ed85c9a4fbeab3eaecddf138cb15205bc13e9",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-spring-00",
+      "sha256": "8cbfd025a50cb803490aa96d5b9b555f17e92b4a98318ac96679200920a4a7e1",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-spring-05",
+      "sha256": "78c8d247455ab18fd2caba5a7fc6d7feb7abdbfd27ba0e0a6bf425df7709c1c7",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-spring-10",
+      "sha256": "4e927e2dd9ebbd323380162189fbfc17701c6079d6c1888d6b43e493f1114612",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-spring-15",
+      "sha256": "75ca3abf449be85e2a1fb044644b024e64514a1f623790032b3fb8a6e07bafc8",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-spring-paused-a",
+      "sha256": "0c49353d62c54bbf17b40ef4d184ea75657adad001b3c2dcfb4212bffab80141",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-spring-paused-b",
+      "sha256": "0c49353d62c54bbf17b40ef4d184ea75657adad001b3c2dcfb4212bffab80141",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-spring-reduced-a",
+      "sha256": "2d5325df9bfe9ac45d48bf6fc41b935bbafb8f56a6d9d00ac0f3287b69c1a92c",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-spring-reduced-b",
+      "sha256": "2d5325df9bfe9ac45d48bf6fc41b935bbafb8f56a6d9d00ac0f3287b69c1a92c",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-blue-danube-00",
+      "sha256": "86250201c2f673a03967bea556cd8946c3a7a202159afc6f4e90aa6fe0a29b92",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-blue-danube-05",
+      "sha256": "3c817423ad7b4c503b53fcab076c81046a2e58e0069bf96bc6f22176d2559881",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-blue-danube-10",
+      "sha256": "ba4743e0996c83ae4cd1c18396f46ff8a74a87071aecbb7dd2bced094b286a23",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-blue-danube-15",
+      "sha256": "75ba8ecf784e5220810640b22498bddb798740929317362bb6a83db68532ce5c",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-blue-danube-paused-a",
+      "sha256": "06bfc32b4a79c8b7b11e689f43f5d65aaac79f7377b50f291610426f76cf1faf",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-blue-danube-paused-b",
+      "sha256": "06bfc32b4a79c8b7b11e689f43f5d65aaac79f7377b50f291610426f76cf1faf",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-blue-danube-reduced-a",
+      "sha256": "bb89e5a72f468cb2a75649d1e021ad3e6aae4fbb5673f5189c89e2ca0a8d2dd1",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-blue-danube-reduced-b",
+      "sha256": "bb89e5a72f468cb2a75649d1e021ad3e6aae4fbb5673f5189c89e2ca0a8d2dd1",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-swan-00",
+      "sha256": "f962b521bb05e5b39c17b524c73e5af4ed61009b7c59805740ab44a56f66732e",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-swan-05",
+      "sha256": "e3249c957d45310ae6a1a8fd023aa22dfdc300b853509c4b2a869e4b3874fd26",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-swan-10",
+      "sha256": "92153252bf5131ce5b71d9a79f59260ecf0aac6495925fa52439df16adfe37a2",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-swan-15",
+      "sha256": "8884d05f558be20f7eaecb79e7c962ac28cb539b86a517f71bbca1733afb3033",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-swan-paused-a",
+      "sha256": "e5f6f4d330f8a3ba63405f44bcce3f1c4a3e55ab0b4e210fe651635cb068e0fa",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-swan-paused-b",
+      "sha256": "e5f6f4d330f8a3ba63405f44bcce3f1c4a3e55ab0b4e210fe651635cb068e0fa",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-swan-reduced-a",
+      "sha256": "fcc9ce7696168e53017a2e9cf11827abff1ffb587f2a2eb93d560f78df38bfcb",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-the-swan-reduced-b",
+      "sha256": "fcc9ce7696168e53017a2e9cf11827abff1ffb587f2a2eb93d560f78df38bfcb",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-sugar-plum-00",
+      "sha256": "a32a99ff15219aa3fb987bdc8075a4ade4cd75363d3286fa2db47087bf769f62",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-sugar-plum-05",
+      "sha256": "134b52da95feaa5a3ecf8517955873d4c49297976164f0f095d4d50fdd0827c6",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-sugar-plum-10",
+      "sha256": "99f29e0ac6b34462ba1309f759fa8c9ca769fc266f1aff6f8f112d23bce50815",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-sugar-plum-15",
+      "sha256": "b49425664fbbdc597db65d2c03983d922687a7a214e362a7400e8922f0f8e768",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-sugar-plum-paused-a",
+      "sha256": "48ccafc4183c19813c430e2fd8c04604782c87ba182beac3beb19c07a55f9a01",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-sugar-plum-paused-b",
+      "sha256": "48ccafc4183c19813c430e2fd8c04604782c87ba182beac3beb19c07a55f9a01",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-sugar-plum-reduced-a",
+      "sha256": "aea555eca1a16db13f62a64b6ba231c26b9e7bf3b797962915794d846bcd0b93",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "theme-sugar-plum-reduced-b",
+      "sha256": "aea555eca1a16db13f62a64b6ba231c26b9e7bf3b797962915794d846bcd0b93",
+      "manifest_match": true,
+      "canvas": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "same_build_pairs": [
+    {
+      "song": "rain-night-walk",
+      "pair": [
+        "00",
+        "05"
+      ],
+      "changed_pixels": 361,
+      "max_channel_difference": 21,
+      "bbox_xywh": [
+        226,
+        76,
+        1648,
+        204
+      ]
+    },
+    {
+      "song": "rain-night-walk",
+      "pair": [
+        "05",
+        "10"
+      ],
+      "changed_pixels": 318,
+      "max_channel_difference": 22,
+      "bbox_xywh": [
+        226,
+        77,
+        1648,
+        213
+      ]
+    },
+    {
+      "song": "rain-night-walk",
+      "pair": [
+        "10",
+        "15"
+      ],
+      "changed_pixels": 246,
+      "max_channel_difference": 22,
+      "bbox_xywh": [
+        226,
+        83,
+        1648,
+        207
+      ]
+    },
+    {
+      "song": "rain-night-walk",
+      "pair": [
+        "00",
+        "15"
+      ],
+      "changed_pixels": 346,
+      "max_channel_difference": 21,
+      "bbox_xywh": [
+        226,
+        76,
+        1648,
+        204
+      ]
+    },
+    {
+      "song": "rain-night-walk",
+      "pair": [
+        "paused-a",
+        "paused-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "rain-night-walk",
+      "pair": [
+        "reduced-a",
+        "reduced-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "canon-in-d",
+      "pair": [
+        "00",
+        "05"
+      ],
+      "changed_pixels": 30953,
+      "max_channel_difference": 204,
+      "bbox_xywh": [
+        0,
+        0,
+        1920,
+        191
+      ]
+    },
+    {
+      "song": "canon-in-d",
+      "pair": [
+        "05",
+        "10"
+      ],
+      "changed_pixels": 31446,
+      "max_channel_difference": 205,
+      "bbox_xywh": [
+        0,
+        0,
+        1920,
+        191
+      ]
+    },
+    {
+      "song": "canon-in-d",
+      "pair": [
+        "10",
+        "15"
+      ],
+      "changed_pixels": 31650,
+      "max_channel_difference": 200,
+      "bbox_xywh": [
+        0,
+        0,
+        1920,
+        191
+      ]
+    },
+    {
+      "song": "canon-in-d",
+      "pair": [
+        "00",
+        "15"
+      ],
+      "changed_pixels": 31142,
+      "max_channel_difference": 200,
+      "bbox_xywh": [
+        0,
+        0,
+        1920,
+        191
+      ]
+    },
+    {
+      "song": "canon-in-d",
+      "pair": [
+        "paused-a",
+        "paused-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "canon-in-d",
+      "pair": [
+        "reduced-a",
+        "reduced-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "fur-elise",
+      "pair": [
+        "00",
+        "05"
+      ],
+      "changed_pixels": 5809,
+      "max_channel_difference": 126,
+      "bbox_xywh": [
+        0,
+        21,
+        158,
+        206
+      ]
+    },
+    {
+      "song": "fur-elise",
+      "pair": [
+        "05",
+        "10"
+      ],
+      "changed_pixels": 4899,
+      "max_channel_difference": 96,
+      "bbox_xywh": [
+        0,
+        23,
+        154,
+        204
+      ]
+    },
+    {
+      "song": "fur-elise",
+      "pair": [
+        "10",
+        "15"
+      ],
+      "changed_pixels": 5537,
+      "max_channel_difference": 130,
+      "bbox_xywh": [
+        0,
+        21,
+        120,
+        206
+      ]
+    },
+    {
+      "song": "fur-elise",
+      "pair": [
+        "00",
+        "15"
+      ],
+      "changed_pixels": 5534,
+      "max_channel_difference": 126,
+      "bbox_xywh": [
+        0,
+        21,
+        158,
+        206
+      ]
+    },
+    {
+      "song": "fur-elise",
+      "pair": [
+        "paused-a",
+        "paused-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "fur-elise",
+      "pair": [
+        "reduced-a",
+        "reduced-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "turkish-march",
+      "pair": [
+        "00",
+        "05"
+      ],
+      "changed_pixels": 11131,
+      "max_channel_difference": 118,
+      "bbox_xywh": [
+        1599,
+        225,
+        283,
+        50
+      ]
+    },
+    {
+      "song": "turkish-march",
+      "pair": [
+        "05",
+        "10"
+      ],
+      "changed_pixels": 10299,
+      "max_channel_difference": 114,
+      "bbox_xywh": [
+        1598,
+        225,
+        284,
+        50
+      ]
+    },
+    {
+      "song": "turkish-march",
+      "pair": [
+        "10",
+        "15"
+      ],
+      "changed_pixels": 10669,
+      "max_channel_difference": 117,
+      "bbox_xywh": [
+        1598,
+        225,
+        284,
+        50
+      ]
+    },
+    {
+      "song": "turkish-march",
+      "pair": [
+        "00",
+        "15"
+      ],
+      "changed_pixels": 10980,
+      "max_channel_difference": 124,
+      "bbox_xywh": [
+        1600,
+        225,
+        281,
+        50
+      ]
+    },
+    {
+      "song": "turkish-march",
+      "pair": [
+        "paused-a",
+        "paused-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "turkish-march",
+      "pair": [
+        "reduced-a",
+        "reduced-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "clair-de-lune",
+      "pair": [
+        "00",
+        "05"
+      ],
+      "changed_pixels": 15966,
+      "max_channel_difference": 7,
+      "bbox_xywh": [
+        1555,
+        209,
+        365,
+        82
+      ]
+    },
+    {
+      "song": "clair-de-lune",
+      "pair": [
+        "05",
+        "10"
+      ],
+      "changed_pixels": 14461,
+      "max_channel_difference": 6,
+      "bbox_xywh": [
+        1555,
+        208,
+        365,
+        85
+      ]
+    },
+    {
+      "song": "clair-de-lune",
+      "pair": [
+        "10",
+        "15"
+      ],
+      "changed_pixels": 16047,
+      "max_channel_difference": 6,
+      "bbox_xywh": [
+        1555,
+        208,
+        365,
+        85
+      ]
+    },
+    {
+      "song": "clair-de-lune",
+      "pair": [
+        "00",
+        "15"
+      ],
+      "changed_pixels": 12280,
+      "max_channel_difference": 5,
+      "bbox_xywh": [
+        1555,
+        209,
+        365,
+        84
+      ]
+    },
+    {
+      "song": "clair-de-lune",
+      "pair": [
+        "paused-a",
+        "paused-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "clair-de-lune",
+      "pair": [
+        "reduced-a",
+        "reduced-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "the-entertainer",
+      "pair": [
+        "00",
+        "05"
+      ],
+      "changed_pixels": 104278,
+      "max_channel_difference": 163,
+      "bbox_xywh": [
+        0,
+        63,
+        1920,
+        119
+      ]
+    },
+    {
+      "song": "the-entertainer",
+      "pair": [
+        "05",
+        "10"
+      ],
+      "changed_pixels": 102515,
+      "max_channel_difference": 144,
+      "bbox_xywh": [
+        0,
+        63,
+        1920,
+        120
+      ]
+    },
+    {
+      "song": "the-entertainer",
+      "pair": [
+        "10",
+        "15"
+      ],
+      "changed_pixels": 100033,
+      "max_channel_difference": 126,
+      "bbox_xywh": [
+        0,
+        64,
+        1920,
+        119
+      ]
+    },
+    {
+      "song": "the-entertainer",
+      "pair": [
+        "00",
+        "15"
+      ],
+      "changed_pixels": 102865,
+      "max_channel_difference": 140,
+      "bbox_xywh": [
+        0,
+        63,
+        1920,
+        119
+      ]
+    },
+    {
+      "song": "the-entertainer",
+      "pair": [
+        "paused-a",
+        "paused-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "the-entertainer",
+      "pair": [
+        "reduced-a",
+        "reduced-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "nocturne-op9-2",
+      "pair": [
+        "00",
+        "05"
+      ],
+      "changed_pixels": 14018,
+      "max_channel_difference": 101,
+      "bbox_xywh": [
+        1615,
+        219,
+        244,
+        69
+      ]
+    },
+    {
+      "song": "nocturne-op9-2",
+      "pair": [
+        "05",
+        "10"
+      ],
+      "changed_pixels": 13807,
+      "max_channel_difference": 113,
+      "bbox_xywh": [
+        1615,
+        219,
+        244,
+        69
+      ]
+    },
+    {
+      "song": "nocturne-op9-2",
+      "pair": [
+        "10",
+        "15"
+      ],
+      "changed_pixels": 13818,
+      "max_channel_difference": 82,
+      "bbox_xywh": [
+        1615,
+        218,
+        244,
+        69
+      ]
+    },
+    {
+      "song": "nocturne-op9-2",
+      "pair": [
+        "00",
+        "15"
+      ],
+      "changed_pixels": 13958,
+      "max_channel_difference": 58,
+      "bbox_xywh": [
+        1615,
+        218,
+        244,
+        70
+      ]
+    },
+    {
+      "song": "nocturne-op9-2",
+      "pair": [
+        "paused-a",
+        "paused-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "nocturne-op9-2",
+      "pair": [
+        "reduced-a",
+        "reduced-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "spring",
+      "pair": [
+        "00",
+        "05"
+      ],
+      "changed_pixels": 29803,
+      "max_channel_difference": 199,
+      "bbox_xywh": [
+        0,
+        0,
+        1920,
+        173
+      ]
+    },
+    {
+      "song": "spring",
+      "pair": [
+        "05",
+        "10"
+      ],
+      "changed_pixels": 23155,
+      "max_channel_difference": 216,
+      "bbox_xywh": [
+        0,
+        0,
+        1920,
+        173
+      ]
+    },
+    {
+      "song": "spring",
+      "pair": [
+        "10",
+        "15"
+      ],
+      "changed_pixels": 28360,
+      "max_channel_difference": 202,
+      "bbox_xywh": [
+        0,
+        0,
+        1920,
+        173
+      ]
+    },
+    {
+      "song": "spring",
+      "pair": [
+        "00",
+        "15"
+      ],
+      "changed_pixels": 20961,
+      "max_channel_difference": 215,
+      "bbox_xywh": [
+        0,
+        0,
+        1920,
+        161
+      ]
+    },
+    {
+      "song": "spring",
+      "pair": [
+        "paused-a",
+        "paused-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "spring",
+      "pair": [
+        "reduced-a",
+        "reduced-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "blue-danube",
+      "pair": [
+        "00",
+        "05"
+      ],
+      "changed_pixels": 10504,
+      "max_channel_difference": 14,
+      "bbox_xywh": [
+        1556,
+        253,
+        364,
+        41
+      ]
+    },
+    {
+      "song": "blue-danube",
+      "pair": [
+        "05",
+        "10"
+      ],
+      "changed_pixels": 9904,
+      "max_channel_difference": 19,
+      "bbox_xywh": [
+        1556,
+        253,
+        364,
+        42
+      ]
+    },
+    {
+      "song": "blue-danube",
+      "pair": [
+        "10",
+        "15"
+      ],
+      "changed_pixels": 10697,
+      "max_channel_difference": 13,
+      "bbox_xywh": [
+        1556,
+        253,
+        364,
+        42
+      ]
+    },
+    {
+      "song": "blue-danube",
+      "pair": [
+        "00",
+        "15"
+      ],
+      "changed_pixels": 10429,
+      "max_channel_difference": 25,
+      "bbox_xywh": [
+        1561,
+        253,
+        359,
+        42
+      ]
+    },
+    {
+      "song": "blue-danube",
+      "pair": [
+        "paused-a",
+        "paused-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "blue-danube",
+      "pair": [
+        "reduced-a",
+        "reduced-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "the-swan",
+      "pair": [
+        "00",
+        "05"
+      ],
+      "changed_pixels": 18971,
+      "max_channel_difference": 77,
+      "bbox_xywh": [
+        0,
+        8,
+        1920,
+        166
+      ]
+    },
+    {
+      "song": "the-swan",
+      "pair": [
+        "05",
+        "10"
+      ],
+      "changed_pixels": 15399,
+      "max_channel_difference": 78,
+      "bbox_xywh": [
+        0,
+        8,
+        1920,
+        166
+      ]
+    },
+    {
+      "song": "the-swan",
+      "pair": [
+        "10",
+        "15"
+      ],
+      "changed_pixels": 19543,
+      "max_channel_difference": 76,
+      "bbox_xywh": [
+        0,
+        8,
+        1920,
+        166
+      ]
+    },
+    {
+      "song": "the-swan",
+      "pair": [
+        "00",
+        "15"
+      ],
+      "changed_pixels": 16286,
+      "max_channel_difference": 71,
+      "bbox_xywh": [
+        0,
+        8,
+        1920,
+        166
+      ]
+    },
+    {
+      "song": "the-swan",
+      "pair": [
+        "paused-a",
+        "paused-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "the-swan",
+      "pair": [
+        "reduced-a",
+        "reduced-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "sugar-plum",
+      "pair": [
+        "00",
+        "05"
+      ],
+      "changed_pixels": 3917,
+      "max_channel_difference": 188,
+      "bbox_xywh": [
+        1733,
+        74,
+        105,
+        201
+      ]
+    },
+    {
+      "song": "sugar-plum",
+      "pair": [
+        "05",
+        "10"
+      ],
+      "changed_pixels": 3812,
+      "max_channel_difference": 178,
+      "bbox_xywh": [
+        1734,
+        74,
+        104,
+        201
+      ]
+    },
+    {
+      "song": "sugar-plum",
+      "pair": [
+        "10",
+        "15"
+      ],
+      "changed_pixels": 3683,
+      "max_channel_difference": 162,
+      "bbox_xywh": [
+        1722,
+        74,
+        118,
+        201
+      ]
+    },
+    {
+      "song": "sugar-plum",
+      "pair": [
+        "00",
+        "15"
+      ],
+      "changed_pixels": 3812,
+      "max_channel_difference": 180,
+      "bbox_xywh": [
+        1722,
+        74,
+        118,
+        201
+      ]
+    },
+    {
+      "song": "sugar-plum",
+      "pair": [
+        "paused-a",
+        "paused-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    },
+    {
+      "song": "sugar-plum",
+      "pair": [
+        "reduced-a",
+        "reduced-b"
+      ],
+      "changed_pixels": 0,
+      "max_channel_difference": 0,
+      "bbox_xywh": null
+    }
+  ],
+  "round03_to_round04_pairs": [
+    {
+      "song": "rain-night-walk",
+      "suffix": "00",
+      "changed_pixels": 312,
+      "max_channel_difference": 21,
+      "bbox_xywh": [
+        226,
+        78,
+        1648,
+        207
+      ]
+    },
+    {
+      "song": "rain-night-walk",
+      "suffix": "15",
+      "changed_pixels": 190,
+      "max_channel_difference": 21,
+      "bbox_xywh": [
+        325,
+        83,
+        1549,
+        194
+      ]
+    },
+    {
+      "song": "canon-in-d",
+      "suffix": "00",
+      "changed_pixels": 2110,
+      "max_channel_difference": 2,
+      "bbox_xywh": [
+        3,
+        0,
+        1910,
+        179
+      ]
+    },
+    {
+      "song": "canon-in-d",
+      "suffix": "15",
+      "changed_pixels": 6767,
+      "max_channel_difference": 8,
+      "bbox_xywh": [
+        3,
+        0,
+        1914,
+        187
+      ]
+    },
+    {
+      "song": "fur-elise",
+      "suffix": "00",
+      "changed_pixels": 879,
+      "max_channel_difference": 2,
+      "bbox_xywh": [
+        0,
+        31,
+        49,
+        196
+      ]
+    },
+    {
+      "song": "fur-elise",
+      "suffix": "15",
+      "changed_pixels": 883,
+      "max_channel_difference": 2,
+      "bbox_xywh": [
+        0,
+        32,
+        36,
+        195
+      ]
+    },
+    {
+      "song": "turkish-march",
+      "suffix": "00",
+      "changed_pixels": 354,
+      "max_channel_difference": 1,
+      "bbox_xywh": [
+        1602,
+        227,
+        264,
+        44
+      ]
+    },
+    {
+      "song": "turkish-march",
+      "suffix": "15",
+      "changed_pixels": 5408,
+      "max_channel_difference": 13,
+      "bbox_xywh": [
+        1600,
+        226,
+        272,
+        48
+      ]
+    },
+    {
+      "song": "clair-de-lune",
+      "suffix": "00",
+      "changed_pixels": 98,
+      "max_channel_difference": 1,
+      "bbox_xywh": [
+        1574,
+        211,
+        346,
+        75
+      ]
+    },
+    {
+      "song": "clair-de-lune",
+      "suffix": "15",
+      "changed_pixels": 93,
+      "max_channel_difference": 1,
+      "bbox_xywh": [
+        1579,
+        209,
+        340,
+        78
+      ]
+    },
+    {
+      "song": "the-entertainer",
+      "suffix": "00",
+      "changed_pixels": 2138,
+      "max_channel_difference": 1,
+      "bbox_xywh": [
+        1,
+        69,
+        1919,
+        104
+      ]
+    },
+    {
+      "song": "the-entertainer",
+      "suffix": "15",
+      "changed_pixels": 7834,
+      "max_channel_difference": 1,
+      "bbox_xywh": [
+        0,
+        72,
+        1920,
+        102
+      ]
+    },
+    {
+      "song": "nocturne-op9-2",
+      "suffix": "00",
+      "changed_pixels": 605,
+      "max_channel_difference": 1,
+      "bbox_xywh": [
+        1617,
+        223,
+        233,
+        65
+      ]
+    },
+    {
+      "song": "nocturne-op9-2",
+      "suffix": "15",
+      "changed_pixels": 1251,
+      "max_channel_difference": 2,
+      "bbox_xywh": [
+        1619,
+        219,
+        236,
+        68
+      ]
+    },
+    {
+      "song": "spring",
+      "suffix": "00",
+      "changed_pixels": 4590,
+      "max_channel_difference": 11,
+      "bbox_xywh": [
+        1,
+        0,
+        1915,
+        154
+      ]
+    },
+    {
+      "song": "spring",
+      "suffix": "15",
+      "changed_pixels": 11311,
+      "max_channel_difference": 51,
+      "bbox_xywh": [
+        0,
+        0,
+        1919,
+        191
+      ]
+    },
+    {
+      "song": "blue-danube",
+      "suffix": "00",
+      "changed_pixels": 242,
+      "max_channel_difference": 1,
+      "bbox_xywh": [
+        1573,
+        254,
+        347,
+        39
+      ]
+    },
+    {
+      "song": "blue-danube",
+      "suffix": "15",
+      "changed_pixels": 626,
+      "max_channel_difference": 1,
+      "bbox_xywh": [
+        1574,
+        254,
+        345,
+        39
+      ]
+    },
+    {
+      "song": "the-swan",
+      "suffix": "00",
+      "changed_pixels": 823,
+      "max_channel_difference": 2,
+      "bbox_xywh": [
+        0,
+        14,
+        1920,
+        135
+      ]
+    },
+    {
+      "song": "the-swan",
+      "suffix": "15",
+      "changed_pixels": 650,
+      "max_channel_difference": 2,
+      "bbox_xywh": [
+        0,
+        13,
+        1916,
+        137
+      ]
+    },
+    {
+      "song": "sugar-plum",
+      "suffix": "00",
+      "changed_pixels": 824,
+      "max_channel_difference": 2,
+      "bbox_xywh": [
+        1733,
+        77,
+        95,
+        197
+      ]
+    },
+    {
+      "song": "sugar-plum",
+      "suffix": "15",
+      "changed_pixels": 2494,
+      "max_channel_difference": 13,
+      "bbox_xywh": [
+        1722,
+        82,
+        109,
+        192
+      ]
+    }
+  ],
+  "failures": [],
+  "scope": "Read-only pixel calculations, not a substitute for visual review. Cross-build local ambient phase may differ."
+}

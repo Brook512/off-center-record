@@ -1,0 +1,6 @@
+本轮独立美术接入验收已完成：27/27 PASS，GitHub门槛OPEN。
+批准对象仅限final-acceptance.json记录的最终EXE与运行时摘要。
+
+先读《最终验收结论.txt》，矩阵见qa-plan.json，证据和差异继承范围见final-acceptance.json。中间轮次FAIL报告保留为历史问题记录，闭环以最终报告为准。
+
+本验收包含实际看图和真实输入/运行时状态检查，不以脚本通过替代视觉；未声明真人听音、连续视频观感或Steam正式发行验收。

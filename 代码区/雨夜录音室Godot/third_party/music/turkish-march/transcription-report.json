@@ -1,0 +1,720 @@
+{
+  "song_id": "turkish-march",
+  "sections": 5,
+  "notes_checked": 859,
+  "quarter_bpm": 120,
+  "seconds": 20.5,
+  "score_sha256": "8be7e188d37340cb9b94de4a211f85e58c17b4b792bcc0be18a0e0c26263d35e",
+  "metadata": {
+    "id": "turkish-march",
+    "name": "土耳其进行曲",
+    "subtitle": "主题节选 · 2/4 · 120 BPM",
+    "status": "playable_prototype",
+    "bpm": 120,
+    "meter": [
+      2,
+      4
+    ],
+    "key": "A 小调",
+    "target": 900,
+    "steps_per_beat": 4,
+    "pulse_steps": 4,
+    "score_provider": "MusicScore",
+    "score_file": "res://content/scores/turkish-march.json",
+    "description": "土耳其进行曲五段主题节选，约20.5秒；主旋律据公共领域数字谱转录，伴奏为游戏改编。",
+    "attribution": "Wolfgang Amadeus Mozart; Mutopia Project #108; Rune Zedeler and Chris Sawer; Public Domain edition. Theme excerpt and accompaniment adaptation by Rainy Night Records project.",
+    "license_url": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credits_path": "res://third_party/music/turkish-march/CREDITS.txt",
+    "sections": [
+      {
+        "id": "turkish-march-1",
+        "name": "踮步登场",
+        "bars": 5,
+        "steps": 36.0,
+        "source_bars": [
+          0,
+          4
+        ],
+        "bar_map": [
+          {
+            "source_bar": 0,
+            "source_start_tick": 0,
+            "source_end_tick": 384,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": true,
+            "start_step": 0.0,
+            "length_steps": 4.0
+          },
+          {
+            "source_bar": 1,
+            "source_start_tick": 384,
+            "source_end_tick": 1152,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 4.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 2,
+            "source_start_tick": 1152,
+            "source_end_tick": 1920,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 12.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 3,
+            "source_start_tick": 1920,
+            "source_end_tick": 2688,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 20.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 4,
+            "source_start_tick": 2688,
+            "source_end_tick": 3456,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 28.0,
+            "length_steps": 8.0
+          }
+        ]
+      },
+      {
+        "id": "turkish-march-2",
+        "name": "清脆脚步",
+        "bars": 4,
+        "steps": 32.0,
+        "source_bars": [
+          5,
+          8
+        ],
+        "bar_map": [
+          {
+            "source_bar": 5,
+            "source_start_tick": 3456,
+            "source_end_tick": 4224,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 6,
+            "source_start_tick": 4224,
+            "source_end_tick": 4992,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 8.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 7,
+            "source_start_tick": 4992,
+            "source_end_tick": 5760,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 16.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 8,
+            "source_start_tick": 5760,
+            "source_end_tick": 6528,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 24.0,
+            "length_steps": 8.0
+          }
+        ]
+      },
+      {
+        "id": "turkish-march-3",
+        "name": "旋转回廊",
+        "bars": 4,
+        "steps": 32.0,
+        "source_bars": [
+          9,
+          12
+        ],
+        "bar_map": [
+          {
+            "source_bar": 9,
+            "source_start_tick": 6528,
+            "source_end_tick": 7296,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 10,
+            "source_start_tick": 7296,
+            "source_end_tick": 8064,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 8.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 11,
+            "source_start_tick": 8064,
+            "source_end_tick": 8832,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 16.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 12,
+            "source_start_tick": 8832,
+            "source_end_tick": 9600,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 24.0,
+            "length_steps": 8.0
+          }
+        ]
+      },
+      {
+        "id": "turkish-march-4",
+        "name": "行进回声",
+        "bars": 4,
+        "steps": 32.0,
+        "source_bars": [
+          13,
+          16
+        ],
+        "bar_map": [
+          {
+            "source_bar": 13,
+            "source_start_tick": 9600,
+            "source_end_tick": 10368,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 14,
+            "source_start_tick": 10368,
+            "source_end_tick": 11136,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 8.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 15,
+            "source_start_tick": 11136,
+            "source_end_tick": 11904,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 16.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 16,
+            "source_start_tick": 11904,
+            "source_end_tick": 12672,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 24.0,
+            "length_steps": 8.0
+          }
+        ]
+      },
+      {
+        "id": "turkish-march-5",
+        "name": "主题归来",
+        "bars": 4,
+        "steps": 32.0,
+        "source_bars": [
+          17,
+          20
+        ],
+        "bar_map": [
+          {
+            "source_bar": 17,
+            "source_start_tick": 12672,
+            "source_end_tick": 13440,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 18,
+            "source_start_tick": 13440,
+            "source_end_tick": 14208,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 8.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 19,
+            "source_start_tick": 14208,
+            "source_end_tick": 14976,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 16.0,
+            "length_steps": 8.0
+          },
+          {
+            "source_bar": 20,
+            "source_start_tick": 14976,
+            "source_end_tick": 15744,
+            "meter": [
+              2,
+              4
+            ],
+            "pickup": false,
+            "start_step": 24.0,
+            "length_steps": 8.0
+          }
+        ]
+      }
+    ]
+  },
+  "source": {
+    "catalog_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=108",
+    "title": "土耳其进行曲",
+    "composer": "Wolfgang Amadeus Mozart",
+    "typesetter": "Rune Zedeler and Chris Sawer",
+    "edition": "Source edition identified as IMSLP by Mutopia",
+    "license": "Public Domain",
+    "license_url": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "midi_sha256": "c14299cbdd34c8b2081da84dc06519ef8a52a0d589ee53c758d28b8e3d727d1c",
+    "source_midi_quarter_bpm": 60.0,
+    "written_tempo": "No numeric MIDI tempo in source; exported MIDI defaults to quarter = 60. Game excerpt deliberately adapts to quarter = 120.",
+    "part": "Complete right staff (MIDI track 1) including simultaneous chord notes and all MIDI-rendered grace notes. No highest-note reduction. First quarter-note pickup retained; the unexpanded source's closing and following pickup half-bars are paired into complete performed 2/4 bars.",
+    "lilypond_evidence": "lilypond/KV331_3_RondoAllaTurcaNotes.ly:33-67,262-267; partial quarter at line 265. Main score sets 2/4 at line 29.",
+    "bar_mapping_kind": "Performed source excerpt bars; explicit pickup is bar 0. Fur Elise removes first ending; all raw note ticks remain auditable.",
+    "source_ppq": 384,
+    "source_metadata": {
+      "ppq": 384,
+      "tempos": [
+        {
+          "tick": 0,
+          "quarter_bpm": 60.0,
+          "microseconds_per_quarter": 1000000
+        }
+      ],
+      "meters": [
+        {
+          "tick": 0,
+          "meter": [
+            2,
+            4
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "tick": 0,
+          "sharps": 0,
+          "minor": true,
+          "track": 1
+        },
+        {
+          "tick": 18432,
+          "sharps": 3,
+          "minor": false,
+          "track": 1
+        },
+        {
+          "tick": 49152,
+          "sharps": 0,
+          "minor": true,
+          "track": 1
+        },
+        {
+          "tick": 67584,
+          "sharps": 3,
+          "minor": false,
+          "track": 1
+        },
+        {
+          "tick": 18432,
+          "sharps": 3,
+          "minor": false,
+          "track": 2
+        },
+        {
+          "tick": 49152,
+          "sharps": 0,
+          "minor": true,
+          "track": 2
+        },
+        {
+          "tick": 67584,
+          "sharps": 3,
+          "minor": false,
+          "track": 2
+        }
+      ]
+    }
+  },
+  "adaptation": {
+    "tempo_bpm": 120,
+    "tempo_unit": "quarter_note",
+    "melody_gate": 1,
+    "description": "Five contiguous performed sections, theme excerpt (not complete work). Source pitches/durations retained except explicit cross-staff split in Clair de lune. Twelve source-harmony, meter-aware arranged accompaniment patterns per section; no sampled recordings.",
+    "selection": "Complete right staff (MIDI track 1) including simultaneous chord notes and all MIDI-rendered grace notes. No highest-note reduction. First quarter-note pickup retained; the unexpanded source's closing and following pickup half-bars are paired into complete performed 2/4 bars.",
+    "removed_source_ranges": [],
+    "accompaniment_method": "Pulse pitch pools taken from source lower staff, falling back to same-bar upper staff only during empty/unaccompanied material. Bass/keys octave placement is arranged; no chord qualities or melody are fabricated. Percussion follows real bar_map and compound-meter pulse groups."
+  },
+  "source_ranges": [
+    {
+      "id": "turkish-march-1",
+      "source_start_tick": 0,
+      "source_end_tick": 3456,
+      "bar_map": [
+        {
+          "source_bar": 0,
+          "source_start_tick": 0,
+          "source_end_tick": 384,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": true,
+          "start_step": 0.0,
+          "length_steps": 4.0
+        },
+        {
+          "source_bar": 1,
+          "source_start_tick": 384,
+          "source_end_tick": 1152,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 4.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 2,
+          "source_start_tick": 1152,
+          "source_end_tick": 1920,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 12.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 3,
+          "source_start_tick": 1920,
+          "source_end_tick": 2688,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 20.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 4,
+          "source_start_tick": 2688,
+          "source_end_tick": 3456,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 28.0,
+          "length_steps": 8.0
+        }
+      ]
+    },
+    {
+      "id": "turkish-march-2",
+      "source_start_tick": 3456,
+      "source_end_tick": 6528,
+      "bar_map": [
+        {
+          "source_bar": 5,
+          "source_start_tick": 3456,
+          "source_end_tick": 4224,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 6,
+          "source_start_tick": 4224,
+          "source_end_tick": 4992,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 7,
+          "source_start_tick": 4992,
+          "source_end_tick": 5760,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 8,
+          "source_start_tick": 5760,
+          "source_end_tick": 6528,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    },
+    {
+      "id": "turkish-march-3",
+      "source_start_tick": 6528,
+      "source_end_tick": 9600,
+      "bar_map": [
+        {
+          "source_bar": 9,
+          "source_start_tick": 6528,
+          "source_end_tick": 7296,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 10,
+          "source_start_tick": 7296,
+          "source_end_tick": 8064,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 11,
+          "source_start_tick": 8064,
+          "source_end_tick": 8832,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 12,
+          "source_start_tick": 8832,
+          "source_end_tick": 9600,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    },
+    {
+      "id": "turkish-march-4",
+      "source_start_tick": 9600,
+      "source_end_tick": 12672,
+      "bar_map": [
+        {
+          "source_bar": 13,
+          "source_start_tick": 9600,
+          "source_end_tick": 10368,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 14,
+          "source_start_tick": 10368,
+          "source_end_tick": 11136,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 15,
+          "source_start_tick": 11136,
+          "source_end_tick": 11904,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 16,
+          "source_start_tick": 11904,
+          "source_end_tick": 12672,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    },
+    {
+      "id": "turkish-march-5",
+      "source_start_tick": 12672,
+      "source_end_tick": 15744,
+      "bar_map": [
+        {
+          "source_bar": 17,
+          "source_start_tick": 12672,
+          "source_end_tick": 13440,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 18,
+          "source_start_tick": 13440,
+          "source_end_tick": 14208,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 19,
+          "source_start_tick": 14208,
+          "source_end_tick": 14976,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 20,
+          "source_start_tick": 14976,
+          "source_end_tick": 15744,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    }
+  ]
+}

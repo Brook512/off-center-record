@@ -1,15 +1,85 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171b2a"><meta name="description" content="在雨声里，编排属于你的旋律。像素风编曲肉鸽原型。"><title>雨夜录音室 · Rainy Night Records</title><link rel="icon" href="./assets/synth.png"><link rel="stylesheet" href="./style.css"></head>
-<body><main id="stage" aria-label="雨夜录音室编曲游戏">
-<div class="rain" aria-hidden="true"></div><div class="ambient" aria-hidden="true"></div>
-<header class="topbar"><div class="brand"><span class="brand-mark">♫</span><div><h1>雨夜录音室</h1><span class="eyebrow">RAINY NIGHT RECORDS</span></div></div><div class="session-meta"><span class="tiny">SIDE A · 雨落之前</span><div class="segment-name"><span id="segment">01</span><span class="muted">/ 04</span><b id="segment-title">序曲</b></div></div><div class="currency"><span class="coin">◈</span><span class="tiny">金币</span><b id="coins">24</b></div><div class="capacity"><div><span class="tiny">编配容量</span><strong id="capacity">6 <i>/ 6</i></strong></div><div id="capacity-pips"></div></div><div class="header-controls"><button class="icon-button" id="audio-button" title="开启声音" aria-label="开启声音">♪</button><button class="icon-button" id="help-button" title="玩法说明" aria-label="玩法说明">?</button><button class="icon-button" id="settings-button" title="设置" aria-label="设置">⚙</button></div></header>
-<div class="workspace">
-<aside class="instruments panel"><div class="section-title"><h2>音源收藏</h2><span>05</span></div><div id="instruments"></div><div class="instrument-note"><span class="status-light"></span>基础音源始终可用<br><small>选中声部，再切换音源</small></div></aside>
-<section class="arranger panel" aria-label="编曲台"><div class="arranger-heading"><div><span class="tiny">NOW ARRANGING</span><h2>雨落之前 <span>·</span> <small id="arranger-segment">序曲</small></h2></div><div class="tempo"><b>120</b> BPM <span>4/4</span><span>C MINOR</span></div></div><div class="timeline-ruler"><span>声部 / 音源</span><div><b>01</b><b>02</b><b>03</b><b>04</b></div><span>FX</span></div><div class="track-area"><div id="track-labels"></div><div class="shader-wrap"><canvas id="track-canvas" aria-label="实时音乐声部谱线"></canvas><div id="track-targets"></div><div id="shader-error" hidden></div></div><div id="track-fx"></div></div><div class="arranger-footer"><span id="edit-hint">点击声部编辑 · 点击已用卡牌撤回</span><span class="live-indicator"><i></i><span id="play-status">静音预览</span></span></div></section>
-<aside class="right-column"><section class="score-panel panel"><div class="section-title"><h2>唱片进度</h2><span>SIDE A</span></div><div class="score-row"><div><span class="tiny">已得分</span><strong id="score">0000</strong></div><div class="target-label">整首目标<br><b id="target">1600</b></div></div><div class="score-progress"><i id="score-bar"></i></div><div class="estimate">本段预计 <b id="estimate">+ 000</b></div><div id="bonus-summary"></div></section><section class="effects-panel panel"><div class="section-title"><h2>效果器</h2><span id="fx-status">2 / 6 接入</span></div><div id="effects"></div><div class="effect-help" id="effect-help">每个效果器占 1 格容量</div></section><section class="record-panel"><div class="segment-pips" id="segment-pips"></div><button id="record-button" class="record-button"><span class="record-dot"></span><b>录制本段</b><span>锁定并推进</span></button><p>让这一刻，留在唱片里。</p></section></aside>
-</div>
-<section class="hand-tray" aria-label="乐句手牌"><div class="hand-heading"><h2>本段乐句 <span id="hand-count">05</span></h2><span id="hand-hint">把灵感放进旋律里</span><span>已用弃置 · 未用留手</span></div><div class="hand-content"><button class="pile" id="draw-pile" aria-label="查看抽牌堆"><div class="pile-visual"><img src="./assets/card-back.png" alt="抽牌堆卡背"></div><b>抽牌堆 <span id="deck-count">12</span></b></button><div id="hand"></div><button class="pile discard-pile" id="discard-pile" aria-label="查看弃牌堆"><div class="pile-visual"><img src="./assets/card-back.png" alt="弃牌堆卡背"></div><b>弃牌堆 <span id="discard-count">0</span></b></button></div></section>
-<footer class="bottom-line"><span>♫ OFF-CENTER RECORD</span><span id="footer-hint">雨声很轻，你的灵感可以很响。</span><span>编曲实验 · VOL. 01</span></footer>
-<div class="toast" id="toast" role="status" aria-live="polite"></div><div class="recording-overlay" id="recording-overlay" hidden><div class="recording-reel">◉</div><b>正在刻录这一段旋律</b><span>REC <i></i></span></div>
-<div class="modal-backdrop" id="modal" hidden><section class="modal panel" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close icon-button" id="modal-close" aria-label="关闭窗口">×</button><div id="modal-content"></div></section></div>
-</main><script type="module" src="./app.js"></script></body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#303344">
+  <meta name="description" content="雨夜录音室：纸艺音乐工作台、实时 Shader 乐轨、立体乐句卡与可替换贴图。">
+  <title>雨夜录音室 · 编曲工作台</title><link rel="icon" href="./assets/synth.png">
+  <link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./validation.css"><link rel="stylesheet" href="./workbench.css"><link rel="stylesheet" href="./textures.css"><link rel="stylesheet" href="./reference-art.css"><link rel="stylesheet" href="./menus.css"><link rel="stylesheet" href="./shop-menu.css"><link rel="stylesheet" href="./paper-workbench.css">
+  <link rel="stylesheet" href="./feedback.css"><link rel="stylesheet" href="./revision-ui.css"><link rel="stylesheet" href="./typography.css">
+  <link rel="stylesheet" href="./classic-albums.css">
+  <link rel="preload" href="./assets/fonts/rainy-paper-title-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/rainy-ui-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/rainy-meter-600.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body><main id="stage" class="workbench reference-art paper-workbench" aria-label="雨夜录音室编曲工作台">
+  <div class="room-layer" aria-hidden="true"></div><div class="rain" aria-hidden="true"></div><div class="ambient" aria-hidden="true"></div><div class="desk-surface" aria-hidden="true"></div><div class="paper-foreground" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">♫</span><div><h1>雨夜录音室</h1><span class="eyebrow">RAINY NIGHT RECORDS</span></div></div>
+    <div class="paper-session-strip">
+      <div class="segment-pips" id="segment-pips" aria-label="五段音乐进度"></div>
+      <div class="session-meta"><span class="tiny" id="song-name">SIDE A · 雨夜行记</span><div class="segment-name"><span id="segment">01</span><span class="muted">/ 05</span><b id="segment-title">雨滴初落</b></div></div>
+      <div class="screen-meta"><div class="tempo" title="每分钟 120 拍，4/4 拍"><span class="paper-tempo-icon" aria-hidden="true">♩</span><b>120</b><span class="paper-unit">BPM</span><span class="paper-unit">4/4</span></div><div class="capacity" title="已用伴奏轨 / 当前伴奏容量"><span class="paper-capacity-icon" aria-hidden="true">≋</span><strong id="capacity">0 <i>/ 2</i></strong><div id="capacity-pips"></div></div></div>
+    </div>
+    <div class="header-controls">
+      <button class="icon-button" id="audio-button" title="开始试听" aria-label="开始试听">♪</button>
+      <button class="icon-button transport-key" id="hardware-play" aria-label="播放或暂停" title="播放试听"><span class="paper-play-symbol" aria-hidden="true">▶</span><span class="paper-pause-symbol" aria-hidden="true">Ⅱ</span></button>
+      <button class="icon-button paper-record-key" id="paper-record-button" aria-label="录制本段" title="录制本段"><span aria-hidden="true"></span></button>
+      <button class="icon-button" id="settings-button" title="设置" aria-label="设置">⚙</button>
+    </div>
+    <nav class="paper-secondary-controls" aria-label="工作台辅助功能">
+      <button class="icon-button" id="pause-button" aria-label="暂停菜单" title="暂停菜单">☰</button>
+      <button class="icon-button" id="preview-button" aria-pressed="false" aria-label="满配预览" title="满配预览">▦</button>
+      <button class="icon-button" id="skin-button" aria-label="贴图工坊" title="贴图工坊">◈</button>
+      <button class="icon-button" id="help-button" title="玩法说明" aria-label="玩法说明">?</button>
+      <button class="icon-button" id="records-button" title="试玩记录" aria-label="试玩记录">▤</button>
+    </nav>
+  </header>
+  <div class="preview-notice" id="preview-notice" hidden>满配展台 <span>独立试听，不写入进度</span></div>
+  <button id="album-theme-label" data-action="library" aria-label="选择美术主题" title="选择美术主题"></button>
+<button id="score-change" data-action="score-details" aria-label="查看换牌分差与全部搭配得分" hidden><b class="score-change-total" role="status"></b><span class="score-change-details"></span></button>
+  <div id="interaction-status" role="status" aria-live="polite">已暂停</div>
+  <div id="segment-objective"><span class="objective-symbol" aria-hidden="true"></span><b class="objective-title"></b><span class="specialization-chip" hidden></span></div>
+  <aside id="guide-card" data-step="choose" hidden aria-label="首次编曲引导"><span id="guide-message" role="status"></span><button id="guide-next">选牌</button><button id="guide-dismiss" aria-label="跳过引导" title="跳过引导">×</button></aside>
+  <svg class="patch-cables" id="patch-cables" viewBox="0 0 1920 1080" aria-hidden="true"></svg>
+  <div class="workspace">
+    <aside class="instruments" aria-label="乐器设备机架">
+      <div class="paper-rack-frame" aria-hidden="true"></div><div class="rack-crossbar"><span>音源模块</span><span id="equipment-count">2 / 3</span></div><div id="instruments"></div><div class="rack-foot foot-left" aria-hidden="true"></div><div class="rack-foot foot-right" aria-hidden="true"></div><div class="instrument-note" id="mixer-state"></div>
+    </aside>
+    <section class="arranger hardware-body" aria-label="编曲主机">
+      <i class="corner-screw screw-tl"></i><i class="corner-screw screw-tr"></i><i class="corner-screw screw-bl"></i><i class="corner-screw screw-br"></i><div class="screen-stand stand-left"></div><div class="screen-stand stand-right"></div>
+      <div class="arranger-heading"><div class="song-tape"><span class="binder-clip"></span><h2>雨夜行记</h2><small id="arranger-segment">雨滴初落</small></div></div>
+      <div class="screen-glass">
+        <div class="timeline-ruler"><span>声部 / 乐句</span><div><b>01</b><b>02</b><b>03</b><b>04</b></div><span></span></div>
+        <div class="track-area"><div id="track-labels"></div><div class="shader-wrap"><canvas id="track-canvas" aria-label="实时 Shader 音乐谱线"></canvas><div id="track-targets"></div><div id="shader-error" hidden></div></div><div id="track-fx"></div>
+        </div><div class="screen-sheen"></div>
+      </div>
+      <div class="arranger-footer"><span id="edit-hint">选牌自动接入</span><span class="live-indicator"><i></i><span id="play-status">等待试听</span></span></div><div class="input-sockets" id="input-sockets" aria-hidden="true"></div>
+    </section>
+    <aside class="right-column" aria-label="录音与监听设备">
+      <div class="score-panel" aria-label="唱片得分"><div class="score-row"><span class="tiny">唱片得分</span><strong id="score">0000</strong><span class="target-label">/ <b id="target">900</b></span></div><div class="score-progress"><i id="score-bar"></i></div></div>
+      <section class="recorder-shell hardware-body" aria-label="磁带录音机">
+        <div class="recorder-handle"></div><i class="corner-screw screw-tl"></i><i class="corner-screw screw-tr"></i><i class="corner-screw screw-bl"></i><i class="corner-screw screw-br"></i><div class="recorder-brand">OFF-CENTER <span>PORTABLE RECORDER</span></div><div class="progress-row"><b id="tape-segment">01 / 05</b></div>
+        <div class="cassette-door" aria-label="磁带仓"><div class="cassette-label"><span>SIDE A</span><span>C-40 · NORMAL</span></div><div class="cassette-shell"><div class="tape-roll roll-left"><div class="spool"><i></i><i></i><i></i></div></div><div class="tape-bridge"></div><div class="tape-roll roll-right"><div class="spool"><i></i><i></i><i></i></div></div><div class="tape-guide"></div><div class="capstan"></div><div class="pinch-roller"></div><div class="magnetic-head"></div></div><div class="cassette-window"></div></div>
+        <div class="recorder-monitor"><div class="level-unit"><span>OUTPUT LEVEL</span><div class="level-bars" id="level-bars" aria-label="实际音频输出电平"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><label class="volume-unit" title="监听音量"><span class="volume-knob" id="volume-knob"></span><input type="range" id="hardware-volume" min="0" max="1" step=".01" value=".55" aria-label="监听音量"><span>VOLUME</span></label></div>
+        <div class="transport"><button class="transport-key" id="hardware-stop" aria-label="停止试听" title="停止试听">■</button><button id="record-button" class="record-button" aria-label="录制本段" title="录制本段"><span class="record-dot"></span><b>录制本段</b><span>01 / 05</span></button></div><div class="recorder-feet"></div>
+      </section>
+      <div class="pedalboard" aria-label="监听效果器">
+        <button class="effect-pedal delay-pedal" id="pedal-delay" aria-pressed="false" aria-label="开启延迟效果" title="延迟效果"><span class="pedal-power"></span><span class="pedal-knobs"><i></i><i></i><i></i></span><span class="pedal-led"></span><b>延迟</b><small>DELAY</small><span class="pedal-hinge"></span><span class="pedal-tread"></span><span class="pedal-jack jack-in"></span><span class="pedal-jack jack-out"></span></button>
+        <button class="effect-pedal reverb-pedal" id="pedal-reverb" aria-pressed="false" aria-label="开启混响效果" title="混响效果"><span class="pedal-power"></span><span class="pedal-knobs"><i></i><i></i><i></i></span><span class="pedal-led"></span><b>混响</b><small>REVERB</small><span class="pedal-hinge"></span><span class="pedal-tread"></span><span class="pedal-jack jack-in"></span><span class="pedal-jack jack-out"></span></button>
+      </div>
+      <p id="record-help">先让一件乐器加入雨声。</p><div class="estimate"><b id="estimate">+000</b><button id="combos-button" aria-label="查看搭配得分" title="查看搭配得分"><span aria-hidden="true">♬</span> <span id="combo-count">00</span></button></div><div id="bonus-summary" class="sr-only"></div><div id="combos" class="sr-only"></div>
+    </aside>
+  </div>
+  <section class="hand-tray" aria-label="乐句手牌">
+    <div class="hand-heading"><h2>待选乐句 <span id="hand-count">05</span></h2><span id="hand-hint">选牌自动演奏 · 同乐器替换</span></div>
+    <div class="hand-content">
+      <button class="pile" id="draw-pile" aria-label="查看抽牌堆" title="查看抽牌堆"><div class="pile-visual"><img data-texture="deck-stack" src="./assets/paper-c-v1/deck-stack.png" alt="抽牌堆卡背"></div><b><span class="pile-name">抽牌堆</span> <span id="deck-count">3</span></b></button>
+      <div id="hand"></div>
+      <button class="pile discard-pile" id="discard-pile" aria-label="查看弃牌堆" title="查看弃牌堆"><div class="pile-visual"><img data-texture="deck-stack" src="./assets/paper-c-v1/deck-stack.png" alt="弃牌堆卡背"></div><b><span class="pile-name">弃牌堆</span> <span id="discard-count">0</span></b></button>
+    </div>
+  </section>
+  <footer class="bottom-line"><span>♫ OFF-CENTER RECORD</span><span id="footer-hint">试玩行为仅保存在本机，可随时导出。</span><button id="footer-records" title="查看试玩记录" aria-label="查看试玩记录">▤</button></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div><div class="recording-overlay" id="recording-overlay" hidden><div class="recording-reel">◉</div><b aria-label="本段已保存">本段已保存</b><span>REC <i></i></span></div>
+  <div class="modal-backdrop" id="modal" hidden><section class="modal panel" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close icon-button" id="modal-close" aria-label="关闭窗口">×</button><div id="modal-content"></div></section></div>
+</main><script type="module" src="./app.js"></script></body>
+</html>

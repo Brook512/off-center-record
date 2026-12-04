@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "createdDate": "2026-12-02",
+  "generator": "builtin image_gen",
+  "styleReference": "D:\\casual\\off-center-record\\代码区\\雨夜像素录音室\\dist\\assets\\workbench\\rain-room.png",
+  "assetRole": "Independent square album sleeve menu images",
+  "qualityChecks": {
+    "separateGenerationCalls": true,
+    "atlas": false,
+    "square": true,
+    "noTextOrNumbersOrBadges": true,
+    "fullPaperSleeveVisible": true,
+    "allFilesVerified": true,
+    "opaque": true
+  },
+  "assets": [
+    {
+      "id": "rain",
+      "title": "雨夜蓝窗",
+      "availability": "playable-five-sections",
+      "description": "Cobalt rain-streaked window, amber lanterns, pink flowers and a winding wet lane.",
+      "file": "album-rain-v1.png",
+      "path": "D:\\casual\\.site-artifacts\\menus-v1\\album-rain-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "pixelFormat": "RGB 24-bit",
+      "transparentBackground": false,
+      "source": "builtin image_gen",
+      "sourcePath": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-67d54965-6f88-412a-8654-4054fc2c5e87.png",
+      "promptFile": "album-rain-v1.prompt.txt",
+      "prompt": "Use case: stylized-concept.\nAsset type: one square illustrated vinyl-album paper sleeve front, used as a music-game menu image.\nInput image 1 is STYLE AND MATERIAL REFERENCE ONLY. Make a new composition. Faithfully match its detailed hand-painted pixel-art language: visible tiny square strokes, rich textured wood and paper, confident pixel clusters, layered light and shadow, luminous small highlights, painterly but distinctly pixel-rendered. No smooth vector gradients, no plastic 3D render, no photography.\nComposition: a complete SQUARE aged record sleeve viewed straight on, perfectly square, not tilted, filling the whole square image. Illustration occupies almost all of the cover, surrounded only by a restrained thin worn paper edge with subtle scuffed corners and faint printed-paper grain. Keep all four edges intact within the canvas. 2048x2048 preferred, at least 1024x1024. Opaque image, no transparent areas. No external scene around the sleeve. This is one standalone cover asset, not an atlas or gallery.\nSTRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LABELS, NO LOGOS, NO BADGES, NO WATERMARKS, NO UI, NO BUTTONS, NO CAPTIONS. No readable shop signs. No graphic musical-note symbols. The scene itself conveys the album identity.\nPrimary request: the playable rainy-night album, inviting and intimate. A deep cobalt blue rain-streaked old wooden window with warm amber lantern glow, clusters of small pink flowers, and a narrow wet lane winding away through the rainy night. View from just inside the recording-room window toward the path, blue rain outside and a cozy amber lamp near the window. Retain the reference's saturated midnight blue rain, warm worn dark walnut, glowing small amber windows, pink petals. The wet path is clearly visible near the center leading into depth, reflecting just a little amber light. Strong, readable central composition even at small thumbnail size. The image should feel like a beloved old record sleeve about a rainy walk home, calm and musical without drawing any instrument."
+    },
+    {
+      "id": "dawn",
+      "title": "晨雾河岸",
+      "availability": "future-locked",
+      "description": "Mint riverside mist, warm golden sunrise and a welcoming timber music cottage.",
+      "file": "album-dawn-v1.png",
+      "path": "D:\\casual\\.site-artifacts\\menus-v1\\album-dawn-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "pixelFormat": "RGB 24-bit",
+      "transparentBackground": false,
+      "source": "builtin image_gen",
+      "sourcePath": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-8782dd9e-2d13-4f20-9f5d-52650a484ee7.png",
+      "promptFile": "album-dawn-v1.prompt.txt",
+      "prompt": "Use case: stylized-concept.\nAsset type: one square illustrated vinyl-album paper sleeve front, used as a music-game menu image.\nInput image 1 is STYLE AND MATERIAL REFERENCE ONLY. Make a new composition. Faithfully match its detailed hand-painted pixel-art language: visible tiny square strokes, rich textured wood and paper, confident pixel clusters, layered light and shadow, luminous small highlights, painterly but distinctly pixel-rendered. No smooth vector gradients, no plastic 3D render, no photography.\nComposition: a complete SQUARE aged record sleeve viewed straight on, perfectly square, not tilted, filling the whole square image. Illustration occupies almost all of the cover, surrounded only by a restrained thin worn paper edge with subtle scuffed corners and faint printed-paper grain. Keep all four edges intact within the canvas. 2048x2048 preferred, at least 1024x1024. Opaque image, no transparent areas. No external scene around the sleeve. This is one standalone cover asset, not an atlas or gallery.\nSTRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LABELS, NO LOGOS, NO BADGES, NO WATERMARKS, NO UI, NO BUTTONS, NO CAPTIONS. No readable shop signs. No graphic musical-note symbols. The scene itself conveys the album identity.\nPrimary request: a future album set at a misty riverside dawn. Soft mint-green riverbank and layered pale jade morning mist, a mellow warm yellow sunrise, and one small welcoming wooden music cottage beside the water. The cottage has a modest warmly lit studio window, a pitched roof, rich timber texture and a little path at the river edge. Show gentle reflections and reeds in the quiet foreground. The scene is distinct from the nighttime album while keeping exactly the same dense small-pixel hand-painted quality and vintage sleeve texture. Mint, sage and pale teal dominate, with warm golden dawn light as the focal accent. No instruments outside, no people, no text."
+    },
+    {
+      "id": "neon",
+      "title": "霓虹电车",
+      "availability": "future-locked",
+      "description": "Purple and magenta rainy street corner, vintage tram, overhead wires and wet rails.",
+      "file": "album-neon-v1.png",
+      "path": "D:\\casual\\.site-artifacts\\menus-v1\\album-neon-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "pixelFormat": "RGB 24-bit",
+      "transparentBackground": false,
+      "source": "builtin image_gen",
+      "sourcePath": "D:\\CodexData\\home\\generated_images\\01a234d1-3b79-7250-9a5f-926b40693188\\exec-3b49d9f4-5db6-4898-bf2f-8a5154c8e19a.png",
+      "promptFile": "album-neon-v1.prompt.txt",
+      "prompt": "Use case: stylized-concept.\nAsset type: one square illustrated vinyl-album paper sleeve front, used as a music-game menu image.\nInput image 1 is STYLE AND MATERIAL REFERENCE ONLY. Make a new composition. Faithfully match its detailed hand-painted pixel-art language: visible tiny square strokes, rich textured wood and paper, confident pixel clusters, layered light and shadow, luminous small highlights, painterly but distinctly pixel-rendered. No smooth vector gradients, no plastic 3D render, no photography.\nComposition: a complete SQUARE aged record sleeve viewed straight on, perfectly square, not tilted, filling the whole square image. Illustration occupies almost all of the cover, surrounded only by a restrained thin worn paper edge with subtle scuffed corners and faint printed-paper grain. Keep all four edges intact within the canvas. 2048x2048 preferred, at least 1024x1024. Opaque image, no transparent areas. No external scene around the sleeve. This is one standalone cover asset, not an atlas or gallery.\nSTRICTLY NO TEXT, NO LETTERS, NO NUMBERS, NO LABELS, NO LOGOS, NO BADGES, NO WATERMARKS, NO UI, NO BUTTONS, NO CAPTIONS. No readable shop signs. No graphic musical-note symbols. The scene itself conveys the album identity.\nPrimary request: a future album of a purple and pink rainy-night tram street corner. A charming single vintage electric tram rounds a street corner on clearly visible steel rails, its warm windows reflected on wet paving. Real overhead electric wires and an overhead trolley connection, believable compact street architecture, tiny rain strokes. Rich violet, dark plum and magenta neon lighting with cyan accents. Shopfront neon consists only of abstract light strips or solid glowing rectangular panes, absolutely no symbols or text. Strong readable silhouette of the tram against the violet rainy street, luminous puddles, intimate nighttime city atmosphere. Keep the same finely textured hand-painted pixel style and aged paper sleeve border as the supplied reference; do not make a glossy 3D cyberpunk photograph. No people."
+    }
+  ]
+}

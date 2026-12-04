@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-03",
+  "title": "雨夜录音室 · 十首经典器乐曲库与情绪美术索引",
+  "scope": "选曲及美术制作目录；尚未制作或接入这十首曲目的可播放音频。",
+  "rightsPolicy": {
+    "assessment": "所选历史原作均为公有领域候选；此目录核对的是作品身份与具体谱源的许可标注，不构成全球所有地域、所有版本的清权保证。",
+    "intendedMarkets": [
+      "中国大陆小游戏",
+      "Steam 按实际开放地区复核"
+    ],
+    "separateRights": [
+      "原作",
+      "具体改编或校订版",
+      "数字排版/谱文件",
+      "表演与录音",
+      "音源或采样库"
+    ],
+    "productionApproach": "从核定原谱自行转录、改编和制作分轨；不下载商用平台的演奏录音，不把任意 MIDI 视为无版权。",
+    "attribution": "所有曲目均保留原作曲家及所用谱源署名。CC BY 版遵循署名、许可链接、改编标记；CC BY-SA 版如实际使用，另落实适用的相同方式共享条件。",
+    "releaseGate": "音频接入前保存确定谱本、下载日期、文件哈希、许可副本和音源商用条款；按实际发行地区复核。",
+    "sources": [
+      "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+      "https://www.copyright.gov/engage/musicians/",
+      "https://creativecommons.org/licenses/by/3.0/",
+      "https://creativecommons.org/licenses/by-sa/3.0/",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  "designPolicy": {
+    "sharedLayout": true,
+    "noBakedText": true,
+    "noBakedRainOrBloom": true,
+    "componentRoles": [
+      "record_cover",
+      "game_background",
+      "card_front_back_atlas"
+    ],
+    "stableSemanticIcons": "乐器图标、卡牌名称、音符与数值由现有 UI 独立叠加，不随场景皮肤改变含义。",
+    "temporalStructure": "每首仍设计五段连续游戏章节，但按完整乐句、和声周期和各曲拍号切分，不统一硬切为五个八秒。",
+    "resolution": {
+      "gameBackgroundMinimum": [
+        1920,
+        1080
+      ],
+      "coverPreferred": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "songs": [
+    {
+      "slug": "canon-in-d",
+      "titleZh": "D 大调卡农",
+      "titleEn": "Canon in D",
+      "composerZh": "约翰·帕赫贝尔",
+      "composerEn": "Johann Pachelbel",
+      "composerLife": [
+        1653,
+        1706
+      ],
+      "work": "Canon for three violins and basso continuo",
+      "date": {
+        "composition": "具体年代不确定，17 世纪后期",
+        "firstPublication": 1919
+      },
+      "meter": "4/4",
+      "emotions": [
+        "温暖",
+        "重逢",
+        "希望"
+      ],
+      "sceneConcept": "蜂蜜金暮色中的花园回廊音乐角；宽而重复的木质拱框，外侧鼠尾草绿叶与茉莉白花，远处重复回廊，桌面为空。保持现有C版平正桌面位置。",
+      "palette": [
+        "#294A42",
+        "#91A283",
+        "#F1DDB0",
+        "#C69B53"
+      ],
+      "motifs": [
+        "以根已生成cover.png为准：蜂蜜金与鼠尾草绿的重复回廊，茉莉白花；循环构图表达安定和层次生长。",
+        "重复回廊的细弧线与茉莉叶，装饰仅在边缘；背面茉莉叶环围绕黑胶圆环。"
+      ],
+      "scoreSources": [
+        {
+          "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1700",
+          "provider": "Mutopia Project",
+          "edition": "Jim Paterson / mfiles.co.uk，经许可重新排版",
+          "license": "CC-BY-3.0",
+          "attribution": "Jim Paterson; Mutopia Project, Mutopia-2009/09/07-1700",
+          "verification": "catalog_metadata_checked",
+          "downloaded": false,
+          "notes": [
+            "不是无条件公版排版文件；使用时署名、附许可并说明改编。"
+          ]
+        }
+      ],
+      "historySources": [
+        "https://www.chambermusicsociety.org/about-the-music/compositions/pachelbel-canon"
+      ],
+      "gameNotes": [
+        "作为首个制作关；完整保留循环低音的和声周期。",
+        "从原作多声部中选定主旋律；五段是游戏改编章节，不声称原作天然分为五段。",
+        "主旋律固定，伴奏卡随所在和弦改变音高。"
+      ],
+      "index": 1,
+      "emotionsAre": "art_direction_interpretation",
+      "rightsStatus": "public_domain_composition_candidate_with_identified_score_source",
+      "finalTerritoryAndAssetReviewRequired": true,
+      "audioStatus": "planned",
+      "recordingSource": null,
+      "gameArrangementStatus": "planned",
+      "sourceFilesDownloaded": false
+    },
+    {
+      "slug": "fur-elise",
+      "titleZh": "致爱丽丝",
+      "titleEn": "Für Elise",
+      "composerZh": "路德维希·范·贝多芬",
+      "composerEn": "Ludwig van Beethoven",
+      "composerLife": [
+        1770,
+        1827
+      ],
+      "work": "Bagatelle in A minor, WoO 59",
+      "date": {
+        "composition": 1810,
+        "firstPublication": 1867
+      },
+      "meter": "3/8",
+      "emotions": [
+        "思念",
+        "亲密",
+        "犹疑"
+      ],
+      "sceneConcept": "旧宅阁楼的书写与音乐工作桌，秋叶窗框与远处屋顶，暖米色窗帘收在左上边缘；灰粉环境色，桌面为空，无文字信件无实体钢琴。",
+      "palette": [
+        "#493548",
+        "#9A6F7D",
+        "#F0DDC2",
+        "#CB9367"
+      ],
+      "motifs": [
+        "一封未封口的素色信封、轻绕的丝带和一朵压干蔷薇；柔软留白。",
+        "压花、信封折线与细丝带只装饰边缘；背面折叠信封的对称几何环绕黑胶圆环。"
+      ],
+      "scoreSources": [
+        {
+          "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931",
+          "provider": "Mutopia Project",
+          "edition": "Breitkopf & Härtel, 1888",
+          "license": "Public-Domain",
+          "attribution": "Stelios Samelis; Mutopia Project, Mutopia-2015/08/18-931",
+          "verification": "catalog_metadata_checked",
+          "downloaded": false,
+          "notes": []
+        }
+      ],
+      "historySources": [
+        "https://www.beethoven.de/de/work/view/5327609864912896/Bagatelle%2Bf%C3%BCr%2BKlavier%2B%28a-Moll%29%2BWoO%2B59"
+      ],
+      "gameNotes": [
+        "拍号需按 3/8 配置；保留弱起及主题的呼吸。",
+        "适合回应、留白、分解和弦；不可直接套用当前 4/4 鼓模板。"
+      ],
+      "index": 2,
+      "emotionsAre": "art_direction_interpretation",
+      "rightsStatus": "public_domain_composition_candidate_with_identified_score_source",
+      "finalTerritoryAndAssetReviewRequired": true,
+      "audioStatus": "planned",
+      "recordingSource": null,
+      "gameArrangementStatus": "planned",
+      "sourceFilesDownloaded": false
+    },
+    {
+      "slug": "turkish-march",
+      "titleZh": "土耳其进行曲",
+      "titleEn": "Rondo Alla Turca",
+      "composerZh": "沃尔夫冈·阿马德乌斯·莫扎特",
+      "composerEn": "Wolfgang Amadeus Mozart",
+      "composerLife": [
+        1756,
+        1791
+      ],
+      "work": "Piano Sonata in A major, K.331, III",
+      "date": {
+        "composition": "约 1783",
+        "firstPublication": 1784
+      },
+      "meter": "2/4",
+      "emotions": [
+        "俏皮",
+        "昂扬",
+        "轻快"
+      ],
+      "sceneConcept": "明亮拱廊工作间，庭院与红陶屋檐，顶部几何纸艺花砖和小段卷帘；中央空墙低对比，浅胡桃木台。无军事或宗教物件。",
+      "palette": [
+        "#234A53",
+        "#5E9A98",
+        "#F3DEAD",
+        "#D77B51"
+      ],
+      "motifs": [
+        "三道逐次升高的拱门与折纸旗带，表达有弹性的行进步伐；无人物无国旗。",
+        "菱形、阶梯和成组短条；背面黑胶圆环配四角对称几何。"
+      ],
+      "scoreSources": [
+        {
+          "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=108",
+          "provider": "Mutopia Project",
+          "edition": "谱源目录记为 IMSLP；具体底本仍需在制作时核定",
+          "license": "Public-Domain",
+          "attribution": "Rune Zedeler and Chris Sawer; Mutopia Project, Mutopia-2015/08/13-108",
+          "verification": "catalog_metadata_checked",
+          "downloaded": false,
+          "notes": [
+            "Mutopia 未列底本出版信息，正式音符转录时保留其源文件并补底本核验。"
+          ]
+        }
+      ],
+      "historySources": [
+        "https://www.henle.de/en/Piano-Sonata-A-major-K.-331-Alla-Turca/HN-1300"
+      ],
+      "gameNotes": [
+        "用 2/4 拍的短奏、节奏推进和过门构筑。",
+        "原旋律密度高，伴奏需控制音域与密度。"
+      ],
+      "index": 3,
+      "emotionsAre": "art_direction_interpretation",
+      "rightsStatus": "public_domain_composition_candidate_with_identified_score_source",
+      "finalTerritoryAndAssetReviewRequired": true,
+      "audioStatus": "planned",
+      "recordingSource": null,
+      "gameArrangementStatus": "planned",
+      "sourceFilesDownloaded": false
+    },
+    {
+      "slug": "sugar-plum",
+      "titleZh": "糖梅仙子之舞",
+      "titleEn": "Dance of the Sugar Plum Fairy",
+      "composerZh": "彼得·伊里奇·柴可夫斯基",
+      "composerEn": "Pyotr Ilyich Tchaikovsky",
+      "composerLife": [
+        1840,
+        1893
+      ],
+      "work": "The Nutcracker Suite, Op.71a, II.b",
+      "date": {
+        "composition": 1892,
+        "firstPublication": 1892
+      },
+      "meter": "2/4",
+      "emotions": [
+        "神秘",
+        "奇幻",
+        "灵巧"
+      ],
+      "sceneConcept": "午夜纸艺玩具工坊，顶部浅弧窗框，蓝紫屋顶与小颗星形剪纸，左右角小巧糖晶轮廓，桌面为空。月色只有冷色材质基底，无发光晕。",
+      "palette": [
+        "#25264C",
+        "#7568A2",
+        "#EDDFD3",
+        "#C98FAF"
+      ],
+      "motifs": [
+        "紫色纸艺糖晶悬于迷你音乐盒之上，星形切片绕行；无人物或仙女。",
+        "小晶面与细星形在边框；背面八角晶花环绕黑胶圆环。"
+      ],
+      "scoreSources": [
+        {
+          "url": "https://imslp.org/wiki/The_Nutcracker_(suite),_Op.71a_(Tchaikovsky,_Pyotr)",
+          "provider": "IMSLP / Sibley Mirroring Project",
+          "fileId": "231707",
+          "edition": "P. Jurgenson, n.d.[1892], plate 17668; D. Rahter early reprint, plate 319",
+          "license": "Public-Domain (catalog label)",
+          "verification": "catalog_metadata_checked",
+          "downloaded": false,
+          "notes": [
+            "只选已识别的首版早期重印，不选择同页现代 CC BY-NC-SA 重排版。",
+            "选用组曲版本；它与完整芭蕾版本长度不同，不能混接。"
+          ]
+        }
+      ],
+      "historySources": [
+        "https://www.laphil.com/works/the-nutcracker-act-ii",
+        "https://www.tchaikovsky-research.net/files/tchaikovskydisc-2022-03.pdf"
+      ],
+      "gameNotes": [
+        "保留钢片琴式清脆主旋律辨识音色。",
+        "适合拨奏、点状节奏、延迟回应；避免厚重低鼓。"
+      ],
+      "index": 4,
+      "emotionsAre": "art_direction_interpretation",
+      "rightsStatus": "public_domain_composition_candidate_with_identified_score_source",
+      "finalTerritoryAndAssetReviewRequired": true,
+      "audioStatus": "planned",
+      "recordingSource": null,
+      "gameArrangementStatus": "planned",
+      "sourceFilesDownloaded": false
+    },
+    {
+      "slug": "nocturne-op9-2",
+      "titleZh": "降 E 大调夜曲",
+      "titleEn": "Nocturne in E-flat major, Op.9 No.2",
+      "composerZh": "弗里德里克·肖邦",
+      "composerEn": "Frédéric Chopin",
+      "composerLife": [
+        1810,
+        1849
+      ],
+      "work": "Nocturnes, Op.9, No.2",
+      "date": {
+        "composition": "约 1830–1832",
+        "firstPublication": 1832
+      },
+      "meter": "12/8",
+      "emotions": [
+        "温柔",
+        "孤独",
+        "沉思"
+      ],
+      "sceneConcept": "临河咖啡馆二层的深夜工作桌，酒红布帘收在左右角，宽窗外深紫河岸与低饱和建筑窗格，深酒红胡桃木台；灯罩可见不烘焙光晕。",
+      "palette": [
+        "#372B46",
+        "#765567",
+        "#E9D5BD",
+        "#C88F5D"
+      ],
+      "motifs": [
+        "临河窗边的一只素色杯与安静月影，窗框剪影和水面弧线带出柔情。",
+        "细腻水波和弯曲窗影压纹只在边缘；背面弧形窗框包围黑胶圆环。"
+      ],
+      "scoreSources": [
+        {
+          "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590",
+          "provider": "Mutopia Project",
+          "edition": "G. Schirmer, New York, 1881",
+          "license": "CC-BY-SA-3.0",
+          "attribution": "Renato Biolcati Rinaldi; Mutopia Project, Mutopia-2014/12/18-1590",
+          "verification": "catalog_metadata_checked",
+          "downloaded": false,
+          "notes": [
+            "此版有署名及相同方式共享要求，不可把重排版写为无条件公版。",
+            "目录作曲年写 1833，与首版 1832 的馆藏资料不符；本清单采用首版资料。",
+            "正式制作优先另核对 1881 或更早公版底本独立转录；若使用此数字版则记录并履行 CC BY-SA。"
+          ]
+        }
+      ],
+      "historySources": [
+        "https://www.gov.pl/web/kultura/unikatowe-paryskie-wydanie-nokturnow-chopina-trafilo-do-polskich-zbiorow",
+        "https://chopin.lib.uchicago.edu/chopin-catalog/descriptions/09.pdf"
+      ],
+      "gameNotes": [
+        "按 12/8 复合拍编排，保留装饰音和呼吸感。",
+        "先做稳定的段内节拍，段落间安排延音；不要随机伸缩速度导致卡牌接入不同步。"
+      ],
+      "index": 5,
+      "emotionsAre": "art_direction_interpretation",
+      "rightsStatus": "public_domain_composition_candidate_with_identified_score_source",
+      "finalTerritoryAndAssetReviewRequired": true,
+      "audioStatus": "planned",
+      "recordingSource": null,
+      "gameArrangementStatus": "planned",
+      "sourceFilesDownloaded": false
+    },
+    {
+      "slug": "clair-de-lune",
+      "titleZh": "月光",
+      "titleEn": "Clair de lune",
+      "composerZh": "克洛德·德彪西",
+      "composerEn": "Claude Debussy",
+      "composerLife": [
+        1862,
+        1918
+      ],
+      "work": "Suite bergamasque, III, L.75",
+      "date": {
+        "composition": "早期稿 1890，出版前修订",
+        "firstPublication": 1905
+      },
+      "meter": "9/8",
+      "emotions": [
+        "宁静",
+        "朦胧",
+        "超然"
+      ],
+      "sceneConcept": "湖畔小屋宽窗工作桌；低矮纸艺山脊、静水、留白天空，右上角一轮平面浅银月；灰蓝窗框与灰褐木台，无月光束无反射闪光。",
+      "palette": [
+        "#29334D",
+        "#73849B",
+        "#E4E6DF",
+        "#B8B3D2"
+      ],
+      "motifs": [
+        "一轮银月与三层低矮山脊投在静湖中，大面积空灵留白。",
+        "柔和月弧与细水纹边缘；背面弯月和黑胶圆环形成同心轮廓。"
+      ],
+      "scoreSources": [
+        {
+          "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778",
+          "provider": "Mutopia Project",
+          "edition": "E. Fromont, 1905",
+          "license": "Public-Domain",
+          "attribution": "Keith O'Hara; Mutopia Project, Mutopia-2010/12/21-1778",
+          "verification": "catalog_metadata_checked",
+          "downloaded": false,
+          "notes": []
+        }
+      ],
+      "historySources": [
+        "https://www.henle.de/media/b8/d2/f2/1690886063/0381-1690886063-sync.pdf"
+      ],
+      "gameNotes": [
+        "按 9/8 配置；允许乐句跨越当前演示版的固定八秒长度。",
+        "留白、柔和和声和宽音域织体优先，避免持续强鼓。"
+      ],
+      "index": 6,
+      "emotionsAre": "art_direction_interpretation",
+      "rightsStatus": "public_domain_composition_candidate_with_identified_score_source",
+      "finalTerritoryAndAssetReviewRequired": true,
+      "audioStatus": "planned",
+      "recordingSource": null,
+      "gameArrangementStatus": "planned",
+      "sourceFilesDownloaded": false
+    },
+    {
+      "slug": "spring",
+      "titleZh": "四季·春",
+      "titleEn": "The Four Seasons — Spring, I. Allegro",
+      "composerZh": "安东尼奥·维瓦尔第",
+      "composerEn": "Antonio Vivaldi",
+      "composerLife": [
+        1678,
+        1741
+      ],
+      "work": "Violin Concerto in E major, RV 269, Op.8 No.1, I",
+      "date": {
+        "composition": "约 1723",
+        "firstPublication": 1725
+      },
+      "meter": "4/4",
+      "emotions": [
+        "欢欣",
+        "生机",
+        "清新"
+      ],
+      "sceneConcept": "春日温室音乐桌，顶部藤叶，两侧浅绿窗框，远处青绿山丘与白色纸花，明亮天空，浅蜂蜜木台；花丛仅边角，中央浅青低对比。",
+      "palette": [
+        "#284D48",
+        "#79A77B",
+        "#F2E8BB",
+        "#D9B95C"
+      ],
+      "motifs": [
+        "展开绿芽、一只小纸燕与三朵白花围成向上打开的构图，奶黄底。",
+        "新芽与白花边缘；背面枝条围绕种子般黑胶中心。"
+      ],
+      "scoreSources": [
+        {
+          "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=301",
+          "provider": "Mutopia Project",
+          "edition": "Performers' Facsimiles",
+          "license": "CC-BY-SA-3.0",
+          "attribution": "Mutopia Project, Mutopia-2010/02/08-301; maintainer smailliw",
+          "verification": "catalog_metadata_checked",
+          "downloaded": false,
+          "notes": [
+            "取第一乐章，不把整部协奏曲混写为同一拍号。",
+            "数字排版含相同方式共享条件；正式制作优先核对 1725 年公版底本独立转录，或明确履行该数字版许可。"
+          ]
+        }
+      ],
+      "historySources": [
+        "https://imslp.org/wiki/Violin_Concerto_in_E_major,_RV_269_(Vivaldi,_Antonio)"
+      ],
+      "gameNotes": [
+        "可从 4/4 引擎扩展；用短句反复、鸟鸣式回应和织体密度变化做五段。",
+        "选取主题与插部时保留转调映射，伴奏不能始终只用同一和弦。"
+      ],
+      "index": 7,
+      "emotionsAre": "art_direction_interpretation",
+      "rightsStatus": "public_domain_composition_candidate_with_identified_score_source",
+      "finalTerritoryAndAssetReviewRequired": true,
+      "audioStatus": "planned",
+      "recordingSource": null,
+      "gameArrangementStatus": "planned",
+      "sourceFilesDownloaded": false
+    },
+    {
+      "slug": "the-swan",
+      "titleZh": "天鹅",
+      "titleEn": "Le Cygne / The Swan",
+      "composerZh": "卡米耶·圣桑",
+      "composerEn": "Camille Saint-Saëns",
+      "composerLife": [
+        1835,
+        1921
+      ],
+      "work": "Le Carnaval des animaux, XIII; composer's cello and piano version",
+      "date": {
+        "composition": 1886,
+        "firstPublication": 1887
+      },
+      "meter": "6/4",
+      "emotions": [
+        "优雅",
+        "平和",
+        "惜别"
+      ],
+      "sceneConcept": "清晨湖畔半开放木工作间，细芦苇位于两侧，远景粉灰云与平静湖泊，上缘柔白布幔，浅灰玫瑰木台；不用屏幕中央被遮挡区域放天鹅主体。",
+      "palette": [
+        "#354850",
+        "#92A4A2",
+        "#F1E8DD",
+        "#CCADAE"
+      ],
+      "motifs": [
+        "一只白色剪纸天鹅舒展完整颈部曲线，浮在极淡涟漪上，雾粉与青灰背景。",
+        "羽毛般圆润曲线边框；背面双羽环绕黑胶圆环。"
+      ],
+      "scoreSources": [
+        {
+          "url": "https://imslp.org/wiki/Le_carnaval_des_animaux_(Saint-Sa%C3%ABns,_Camille)",
+          "provider": "IMSLP / Bibliothèque nationale de France",
+          "fileId": "526290",
+          "edition": "Composer arrangement for cello and piano; Durand & Schoenewerk, n.d.[1887], plate D.S.3767",
+          "license": "Public-Domain (catalog label)",
+          "verification": "catalog_metadata_checked",
+          "downloaded": false,
+          "notes": [
+            "原作大提琴与钢琴版本；不要误用 2015 年或其他当代改编版。",
+            "目录指向 BnF 扫描；游戏中自行转录音符，不捆绑扫描图像，若需再分发扫描图像另核实馆藏使用条件。"
+          ]
+        }
+      ],
+      "historySources": [
+        "https://imslp.org/wiki/Le_carnaval_des_animaux_(Saint-Sa%C3%ABns,_Camille)",
+        "https://www.henle.de/media/9a/da/c8/1704977225/2023-2024_VV.pdf"
+      ],
+      "gameNotes": [
+        "按 6/4 编排，不误作 6/8。",
+        "长线主旋律搭配流动琶音，卡牌重点是音域、呼吸和渐进变化。"
+      ],
+      "index": 8,
+      "emotionsAre": "art_direction_interpretation",
+      "rightsStatus": "public_domain_composition_candidate_with_identified_score_source",
+      "finalTerritoryAndAssetReviewRequired": true,
+      "audioStatus": "planned",
+      "recordingSource": null,
+      "gameArrangementStatus": "planned",
+      "sourceFilesDownloaded": false
+    },
+    {
+      "slug": "blue-danube",
+      "titleZh": "蓝色多瑙河",
+      "titleEn": "An der schönen blauen Donau / The Blue Danube",
+      "composerZh": "小约翰·施特劳斯",
+      "composerEn": "Johann Strauss II",
+      "composerLife": [
+        1825,
+        1899
+      ],
+      "work": "Waltz, Op.314; instrumental game arrangement",
+      "date": {
+        "composition": 1867,
+        "firstPublication": 1867
+      },
+      "meter": "3/4（选用圆舞曲主题；原作引子另有拍号）",
+      "emotions": [
+        "舒展",
+        "华丽",
+        "浪漫"
+      ],
+      "sceneConcept": "临河典雅工作间，顶部简化金色拱线，两侧深青布帘收起，远景浅蓝河流与少量典雅屋顶，中深胡桃木台；重复弧线暗示三拍。",
+      "palette": [
+        "#193E5B",
+        "#467EA4",
+        "#ECDAB3",
+        "#C6A36C"
+      ],
+      "motifs": [
+        "三道蓝河湾像丝带转出圆舞曲弧线，远处一座简化金色拱桥；无舞者。",
+        "三联弧线与流动水纹边缘；背面三扇形层纸围绕黑胶圆环。"
+      ],
+      "scoreSources": [
+        {
+          "url": "https://www.digital.wienbibliothek.at/wbrobv/content/titleinfo/2606471",
+          "provider": "Wienbibliothek im Rathaus",
+          "edition": "Spina, Vienna, [1867], piano first edition",
+          "catalogId": "Mc-58069",
+          "license": "Public-Domain-Mark-1.0",
+          "attribution": "Wienbibliothek im Rathaus, Mc-58069; https://resolver.obvsg.at/urn:nbn:at:AT-WBR-133203",
+          "verification": "institution_catalog_metadata_checked",
+          "downloaded": false,
+          "notes": [
+            "馆藏明确标注 Public Domain Mark 1.0，保留来源署名。",
+            "只制作器乐版，不引入任何现代歌词或电影改编。"
+          ]
+        },
+        {
+          "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=519",
+          "provider": "Mutopia Project",
+          "edition": "Nikos Kouremenos 的主主题钢琴改编，来源 Werner Icking Music Archive",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "Nikos Kouremenos; Mutopia Project, Mutopia-2014/03/24-519",
+          "verification": "catalog_metadata_checked",
+          "downloaded": false,
+          "notes": [
+            "仅为备选比对，不作为本次优先制作底本。"
+          ]
+        }
+      ],
+      "historySources": [
+        "https://enc.piano.or.jp/en/musics/322"
+      ],
+      "gameNotes": [
+        "采用明确的三拍重心与低音—和弦交替卡。",
+        "单独处理引子和圆舞曲主题的拍号；选关封面只写曲名，谱本信息放资料页。"
+      ],
+      "index": 9,
+      "emotionsAre": "art_direction_interpretation",
+      "rightsStatus": "public_domain_composition_candidate_with_identified_score_source",
+      "finalTerritoryAndAssetReviewRequired": true,
+      "audioStatus": "planned",
+      "recordingSource": null,
+      "gameArrangementStatus": "planned",
+      "sourceFilesDownloaded": false
+    },
+    {
+      "slug": "the-entertainer",
+      "titleZh": "娱乐者",
+      "titleEn": "The Entertainer",
+      "composerZh": "斯科特·乔普林",
+      "composerEn": "Scott Joplin",
+      "composerLife": [
+        1868,
+        1917
+      ],
+      "work": "A Rag Time Two Step",
+      "date": {
+        "composition": 1902,
+        "firstPublication": 1902
+      },
+      "meter": "2/4",
+      "emotions": [
+        "幽默",
+        "松弛",
+        "热闹"
+      ],
+      "sceneConcept": "复古街角咖啡馆纸艺工作桌，顶部条纹遮阳篷，远景暖棕砖楼与简化街灯，两侧少量黄铜框，焦糖木台；无人物、文字招牌或设备。",
+      "palette": [
+        "#27434C",
+        "#668B87",
+        "#EED5A6",
+        "#CE7551"
+      ],
+      "motifs": [
+        "小礼帽与阶梯状抽象键盘纸块错位排列，一枚暖珊瑚圆片增添切分感。",
+        "错位方格、短条与双色纸边；背面黑胶圆环搭配轻微不对称角标。"
+      ],
+      "scoreSources": [
+        {
+          "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=263",
+          "provider": "Mutopia Project",
+          "edition": "1902 年初版的复制本",
+          "license": "Public-Domain",
+          "attribution": "Chris Sawer; Mutopia Project, Mutopia-2016/11/25-263",
+          "verification": "catalog_metadata_checked",
+          "downloaded": false,
+          "notes": []
+        }
+      ],
+      "historySources": [
+        "https://www.loc.gov/item/2023864238/"
+      ],
+      "gameNotes": [
+        "按 2/4 配置，重视拉格泰姆切分与稳定低音的对比。",
+        "可用来验证反拍、回应卡的可听差异；不复刻任何电影录音或后来的知名改编。"
+      ],
+      "index": 10,
+      "emotionsAre": "art_direction_interpretation",
+      "rightsStatus": "public_domain_composition_candidate_with_identified_score_source",
+      "finalTerritoryAndAssetReviewRequired": true,
+      "audioStatus": "planned",
+      "recordingSource": null,
+      "gameArrangementStatus": "planned",
+      "sourceFilesDownloaded": false
+    }
+  ]
+}

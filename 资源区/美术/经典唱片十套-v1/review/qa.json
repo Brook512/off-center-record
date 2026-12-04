@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-03",
+  "scope": "Ten album covers, scene composition drafts, and transparent card front/back atlases",
+  "browserPreview": "http://127.0.0.1:4186/",
+  "imageCount": 30,
+  "themeCount": 10,
+  "missingAssets": 0,
+  "screenshotResolution": [
+    1920,
+    1080
+  ],
+  "screenshots": [
+    "01-唱片封面总览.jpg",
+    "02-游戏场景总览.jpg",
+    "03-卡牌正背总览.jpg"
+  ],
+  "visualChecks": [
+    "All ten themes appear in each contact sheet",
+    "Captions remain readable and unclipped",
+    "Card content regions stay blank for runtime overlays",
+    "Main gallery reports 30 of 30 files"
+  ],
+  "limitations": [
+    "Scene source images are 1672x941 and remain drafts below required native 1920x1080",
+    "New music recordings and stems are not produced",
+    "No gameplay theme integration or public site deployment performed in this artwork task"
+  ]
+}

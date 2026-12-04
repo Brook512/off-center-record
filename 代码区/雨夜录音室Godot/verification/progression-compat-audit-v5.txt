@@ -1,0 +1,55 @@
+0.5 构筑玩法兼容边界审查
+日期：2026-12-04；审查者：AI 子代理 progression_compat_audit。
+范围：读取当前生产代码与0.4既有证据，未修改生产文件、未启动正式存档、未声称新增运行测试通过。
+结论：本轮适合新增显式 v3/rules_version 路径；v1/v2 的计分、历史重建和成长规则必须冻结。单纯改现代计分函数再兼容读取旧version=2会破坏旧档。
+
+一、现有存档与收藏的实际边界
+1. core/arrangement_run.gd:413，现代 to_dict() 固定 version=2；v1用于 before_rain 四段。from_dict() 先建 detached candidate 再校验，失败不改变当前run，此事务边界必须保留。
+2. _validate_modern() 约814–891不仅检查字段，还要求目标900、q为2/3、手牌5、卡池恰为8/12且每key唯一、next_id=卡数+1、level=0、upgrades为空、金币恰为24+已录段数*8。
+3. 成长状态严格绑定段数：首段无keys/q2；第二段只能“keys已解锁、q2”或“未解锁keys、q3”；第三段起必须keys/q3；前3段专精为空，后2段仅space/sync。历史槽数、设备拥有状态与专精也按该固定路径校验。因此消费金币、保留双轨路线、增加永久改装、额外抽牌或不同成长时机，都必须走v3校验。
+4. 约886行用当前 _modern_preview() 重算历史得分，约795行 _apply_modern() 又重建每段完整 score/base/bonuses/events/active_count。services/app.gd:142要求归档history与重建history完全相等，并重新计算history签名。因此不仅改总分，改bonus名称/说明/字段或Score.notes音符也可能让原收藏失效。
+5. services/app.gd 外层 run.json/library.json 的 version=1 与内层run版本是不同层级。保持外层1即可同时容纳内层v1/v2/v3，不能把App.SAVE_VERSION直接改3而拒绝整批旧文件。
+6. _load_library() 约121行用 works.all(_valid_work) 进行整文件验证；一个旧作品失效会使整份主库被拒绝，再退备份，最终可能表现为空架。严禁以过滤掉不认识作品的方式“修复”兼容，原件及备份应保留。
+7. archive_run() 约103行以规范化 history 的JSON哈希去重，当前signature不是防作弊加密。新规则若同样tracks却不同委托/购买路线产生不同结果，其身份应随每段锁定历史进入签名；已有v2历史不能补写新默认字段。
+8. _canonical_cards()只回填当前定义与id/held/discard/level0，保留旧文字不是它的目标。现有key对应instrument/role/pattern等机械字段本轮应保持；更改卡名/描述不影响tracks本身，但不能改变旧档所依赖的音型含义。
+
+二、推荐v3实现边界
+1. 新局显式选v3；读取v1/v2继续原规则、原成长直至完成，不自动把进行中旧局转成v3，也不重新计分旧收藏。可以在界面标明“旧版录音”，不用强迫迁移。
+2. 顶层v3保存 schema version=3、rules_version固定整数或稳定ID、song_id、seed、当前canonical snapshot和accepted action log。新规则集中在独立SessionRules中；不要把现代v2函数原地改成新公式。
+3. 所有会改变游戏状态的接受动作进入日志：路线/委托选择、购买、重抽/保留等新行为，以及选牌替换、撤轨、效果切换、录制、段间继续。未通过校验、需要玩家选替换但尚未确认、取消和纯UI选中不记日志；失败不能花钱、推进RNG、增加ID或留半条历史。
+4. 恢复时在detached candidate中，用已知rules_version、歌曲和seed重建初始状态，逐条严格校验/重放有限日志，最后与保存snapshot比较；未知op、额外/缺失参数、非整数字段、越界row/ID、越阶段购买、预算超支、重复结算、超过上限日志全部拒绝。parent设定max1024事件时要在接受动作前检查容量，并返回明确错误，不能先突变后发现无法保存。
+5. 重放应经过同一真实规则入口，但避免再次嵌套调用from_dict、递归记录或吞掉失败。可设置内部replaying_actions标志，让每个入口在正常运行时记录；重放输入和最终candidate完整比较，既避免复写900行结构校验，也覆盖实际可达性。
+6. 比较不能只看总分或历史长度：必须包含phase、预算/购买、owned、q、specialization/route、hand/deck/discard顺序、rng_state/next_id、当前tracks、history、委托与完成状态。JSON整数/浮点先规范化。需要稳定排序的哈希用独立canonical hash方法；不要改变旧v2签名算法。
+7. v3每段锁定的history须含rules_version、该段委托ID及参数/结果、已生效路线/购买ID与实际tracks。若跨段资源影响该段表现，要能从日志重演且由history取回。奖励只结算一次；保存必须先成功再让UI走下一不可恢复流程。
+8. 这是一套本地数据完整性策略，不等于反作弊安全边界。允许构造另一条合法事件序列并重算合法存档不是本轮需要封堵的威胁。
+
+三、音频兼容不是保存分数就足够
+1. 当前收藏没有冻结音频。audio/studio_audio.gd:184–231的play_sequence()取history.tracks，然后调用当前 MusicScore.notes()；core/music_score.gd:27–43按song_id/segment/role/pattern读取当前content/scores。audio/pcm_renderer.gd再用当前音色函数重新合成。
+2. 因此本轮只增加经济/委托/成长等选择时，可以保持现有谱文件、音符读取、Renderer不变，旧录音保持原音符与PCM。开始修改前留旧完成作品fixture和同引擎PCM SHA；修改后同fixture重渲染应逐字节相同。
+3. 如果未来改音型、乐器音色、时长、混音或效果，必须增加独立score_revision/audio_revision并保留对应旧资源/渲染分支，或为收藏保存可重现的音符/合成参数快照及版本。只加rules_version不会保住已录音频。
+4. 新增会改变音频的track字段（如转位、动态、音区、音色升级）必须纳入所有音频stem cache key。当前studio_audio.gd约220/382/659只包含song、segment、role、pattern、instrument、effects，额外字段会被缓存错误复用；preview总key包含tracks不代表底层stem key已覆盖。
+5. TrackView、PCM、preview评分和委托测量必须读取同一实际事件源；不能用卡牌tag声称“留白达标”而实际音型没有留白。已录history中的音频相关状态不得被后续购买追溯改写。
+
+四、回放预估分残留的最小正确修复
+定位：ui/studio.gd _render_paper() 约691–697无条件调用run.preview()并绘制“+ 分数”。回放使用独立完成run，_load_replay_part()只换segment/tracks/score/target/q，ended仍为true；ArrangementRun.preview()约299直接返回history.back()，所以回放第1段也显示末段分数。
+最小方案：replaying时不创建predicted_back和predicted label。活动编曲仍显示预估，段间/完成页使用自己的结算分。旧布局_build_right()约269–270也加同样回放分支。
+可选展示方案：在回放时从 App.replay_work.history[replay_index].score 取已经锁定的本段分数并标“本段已录”，从而随真实sequence_index更新；不要调用run.preview重新算，也不要把run.ended置false或清空history来适配UI。
+测试只需实际旧v1和新v2/v3作品回放：第一/中/末段不再有预计“+”数；累计得分恒定；切段、暂停/恢复、自然结束不写存档、不追加收藏；编辑中的预估仍正常。
+
+五、需新增的有意义验证
+A. 保留0.4只读金样：verification/native-v4-final-isolated-save/qa_run.json与qa_library.json为实际EXE完成的致爱丽丝v2/798分；再补v1 history-only收藏、v2在第1/2成长待选择/第4编辑中状态。旧版测试必须显式启动v2，不能随默认新局变v3后修改旧断言来“通过”。
+B. v1/v2金样逐个加载→to_dict/重新落盘→再次加载，原历史/得分/签名/曲目/RNG/手牌与旧版本一致；旧完整作品同Renderer同音符的全五段PCM SHA保持。
+C. v3合法多路线：不同委托与预算消费顺序、不同设备解锁/扩轨、段间选择、满轨替换、撤销、效果、失败支付、重复按钮、日志上限；每次变更后重放恢复应得同状态和同下一次抽牌。
+D. v3篡改矩阵：未知rules/op/参数类型、增删调序动作、快照资源或score修改、非法卡ID/锁定设备/超容量、锁段后改轨、伪造委托完成/购买、负余额、重复record、未完成作品进入library。全部失败且原run/原文件字节不变。
+E. 实际App/UI：v3普通入口从首段开始→完整五段→成长/交易→结算前落盘→收藏→返回菜单→继续；与v1/v2在同library共存且冷读取，重复archive不重复，规则差异不误去重。
+F. 真实音频与GPU：新购买/委托状态不会使pending编配提前计分或改动已录声部；旧v2回放只读，新v3选择有效后才允许录制。至少一个新局实际1920×1080窗口全流程，最终EXE hash绑定PCK复验；源码绿色不能直接作为新导出包验收。
+
+当前未执行以上新增测试，本报告为源代码约束审查。0.4既有最终包2109/0及图形流程仍仅证明0.4，不能给尚未实现的v3背书。
+
+后续实施记录（同日；收到主执行者明确分工后）
+本代理随后按授权修改core/arrangement_run.gd并新增core/session_rules.gd；App/UI/独立测试由其他代理负责。
+新增new_session(seed,song,commission)；new_run仍使用原v2规则。存档schema=3、session.rules_version=1、每曲5段中4枚委托印章为目标；单段全部criteria.met才计1枚，fulfillment为最差项fit的0–100反馈，不作为音乐质量评分。
+初始预算12、每录一段+4；keys12、capacity10、focus_乐器8，每个段间一次购买或continue。专精互斥且仅减免换入对应乐器的3币费用；每段仍只可交换一次未上轨手牌，实际牌堆原位互换不消耗RNG或增删卡实例。
+事件日志最多1024，动态预留完成后续段落所需grow/play/record，边缘拒绝额外调整而允许完成整曲；不能仅预留9个record/grow，否则下段空轨无法首次入牌。
+首轮独立验证暴露JSON整数类型和浮点末位问题：事件规范化整数，锁定history使用和磁盘一致的JSON十进制canonical表示。该修复不放宽met判据或历史篡改检查。verification/session-v5-restore-probe-after-reserve.log显示录制前及录制后重放无错误与递归差异。
+新增完整测试与策略结果仍由独立代理/主执行者汇总；本附记不把导入或最小probe通过当作完整验收。

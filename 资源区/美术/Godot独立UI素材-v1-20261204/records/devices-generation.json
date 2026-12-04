@@ -1,0 +1,584 @@
+{
+  "schema_version": 1,
+  "pivot_cleanup": {
+    "prompt": "Use case: background-extraction. Keep this isolated round brass/navy tonearm bearing plate EXACTLY unchanged in shape, style, size, material and position. Clean its transparent-background matte only. All pixels OUTSIDE the actual crisp plate silhouette must be fully transparent alpha=0, including ALL FOUR CORNERS and the entire outer 80-pixel border. No faint haze, no very-low-opacity residual alpha, no glow, no cast shadow, no checkerboard. Preserve real alpha and complete object. Do not paint a white or black rectangle. Only the circular bearing object remains. Return true transparent PNG.",
+    "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-fcbf8546-df78-49a3-b1a3-9cb2b84da7de.png",
+    "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-fcbf8546-df78-49a3-b1a3-9cb2b84da7de.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "original": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-86c46eb0-b29d-42b8-964a-047c2e6f1142.png"
+  },
+  "tool": "built-in image_gen",
+  "scope": "independent device sprites",
+  "status": "generated_pending_engine_assembly",
+  "base_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.",
+  "assembly_notes": {
+    "general": "Coordinates/anchors are first-pass art measurements and must be calibrated in-engine. These files are independent sprites, not a complete assembled UI or tested scene.",
+    "opacity": "Original RGBA preserved. Faint alpha noise beyond visible bounds is reported rather than erased. Use full canvas or metadata visible bounds as appropriate.",
+    "recorder_body": {
+      "reel_left_center_uv": [
+        0.349,
+        0.459
+      ],
+      "reel_right_center_uv": [
+        0.62,
+        0.459
+      ],
+      "record_button_center_uv": [
+        0.646,
+        0.733
+      ],
+      "stop_button_center_uv": [
+        0.401,
+        0.731
+      ],
+      "reel_diameter_uv": 0.14,
+      "note": "Both animated reels use tape-reel; dynamic button caps supplied by UI component pack."
+    },
+    "record_disc": "Front-on circle. Rotate in its own plane, then project/squash vertically to match turntable platter; do not rotate a baked ellipse in screen plane.",
+    "tonearm": "tonearm.png is now static_reference only. Place tonearm-pivot.png beneath tonearm-moving.png, align the two estimated pivot centers, calibrate scale/projection against the turntable, and rotate only tonearm-moving about its upper-right axle. Fixed plate and screws must remain stationary. New split images generated via imagegen; no pixel cropping or extraction.",
+    "modules": "Knobs and pads are baked neutral-state details, not all separately rotatable. UI overlay emission/press effects can be layered, but full knob rotation needs an additional moving-knob asset."
+  },
+  "assets": [
+    {
+      "id": "drum-module",
+      "prompt": "One compact orange-accent DRUM MACHINE module for a wooden rack. Wide low rectangular dark navy front face in walnut cheeks with small brass screws. Exactly EIGHT square amber-orange rubber pads arranged two rows of four on the lower left, exactly THREE round ivory rotary knobs along upper right, one small dark horizontal meter window upper left, one real circular output jack on right edge with no cable connected, one small UNLIT LED. Front panel aspect about 2.5:1. Pads not glowing. Knobs have plain short pointer marks, but no text or numbers. Isolated MODULE ONLY, no rack.",
+      "full_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.\nOne compact orange-accent DRUM MACHINE module for a wooden rack. Wide low rectangular dark navy front face in walnut cheeks with small brass screws. Exactly EIGHT square amber-orange rubber pads arranged two rows of four on the lower left, exactly THREE round ivory rotary knobs along upper right, one small dark horizontal meter window upper left, one real circular output jack on right edge with no cable connected, one small UNLIT LED. Front panel aspect about 2.5:1. Pads not glowing. Knobs have plain short pointer marks, but no text or numbers. Isolated MODULE ONLY, no rack.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-9708534e-f9fd-42af-ba32-6477b01d8c89.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-9708534e-f9fd-42af-ba32-6477b01d8c89.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "file": "devices/drum-module.png",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "sha256": "353b057b19cfc020348e6483cef78795e2fe7014234859348b3298b86c243930",
+      "transparent_ratio": 0.34212265607821357,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        47,
+        24,
+        1736,
+        887
+      ],
+      "visible_bbox_alpha16": [
+        124,
+        113,
+        1652,
+        781
+      ],
+      "alpha_pass": true,
+      "bytes": 2169901,
+      "alpha_low_nonzero_ratio": 0.013629159257672836,
+      "visible_subject_unclipped": true,
+      "status": "generated_base_sprite_not_engine_verified"
+    },
+    {
+      "id": "bass-module",
+      "prompt": "One compact teal BASS PREAMP / SOUND MODULE for a wooden rack, no pictured bass guitar. Wide low rectangular teal enamel front with walnut side cheeks and brass mounting screws. Exactly THREE ivory rotary knobs arranged left across upper half, TWO narrow vertical tone faders on right, small horizontal dark inset meter on lower left, one real circular output jack on RIGHT side edge with no cable, one tiny UNLIT LED. Aspect about 2.5:1 and same scale/construction as companion drum module. No keyboard, no pads, no screen graphics, no glowing light.",
+      "full_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.\nOne compact teal BASS PREAMP / SOUND MODULE for a wooden rack, no pictured bass guitar. Wide low rectangular teal enamel front with walnut side cheeks and brass mounting screws. Exactly THREE ivory rotary knobs arranged left across upper half, TWO narrow vertical tone faders on right, small horizontal dark inset meter on lower left, one real circular output jack on RIGHT side edge with no cable, one tiny UNLIT LED. Aspect about 2.5:1 and same scale/construction as companion drum module. No keyboard, no pads, no screen graphics, no glowing light.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-34d4b78c-cb95-4bc1-a015-620c2537b779.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-34d4b78c-cb95-4bc1-a015-620c2537b779.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "file": "devices/bass-module.png",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "sha256": "42d00aed906af4b6f4679e21a733cd3f3a291f9a52b76ea73a2936c7185685cb",
+      "transparent_ratio": 0.4371257637248036,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        0,
+        6,
+        1760,
+        887
+      ],
+      "visible_bbox_alpha16": [
+        143,
+        145,
+        1626,
+        744
+      ],
+      "alpha_pass": true,
+      "bytes": 1853301,
+      "alpha_low_nonzero_ratio": 0.008245749387685585,
+      "visible_subject_unclipped": true,
+      "status": "generated_base_sprite_not_engine_verified"
+    },
+    {
+      "id": "rack-three-slot",
+      "prompt": "ONE empty THREE-slot vertical wooden desktop instrument rack only. Tall portrait silhouette about1:2.2. Exactly3equalwidehorizontalopenbays stackedvertically. Warmwalnutsideposts,slimseparatorboards,deepnavyfeltbacksurfaceineachbay,smallbrassrackmountscrewholesleftandright,shortsolidfeetrestingontransparentvoid. BaysallEMPTY,noequipment,noports,nocables,nocards,nootherprops. Cameraalmostfrontviewwithsubtlerightsidethickness. Eachbayaspect2.5:1 fitcompanionwideinstrumentmodules. Thinrailsnotmassiveornatecabinet. Neutralambientshade. Portraitcanvasnativeatleast1024x1536.",
+      "full_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.\nONE empty THREE-slot vertical wooden desktop instrument rack only. Tall portrait silhouette about1:2.2. Exactly3equalwidehorizontalopenbays stackedvertically. Warmwalnutsideposts,slimseparatorboards,deepnavyfeltbacksurfaceineachbay,smallbrassrackmountscrewholesleftandright,shortsolidfeetrestingontransparentvoid. BaysallEMPTY,noequipment,noports,nocables,nocards,nootherprops. Cameraalmostfrontviewwithsubtlerightsidethickness. Eachbayaspect2.5:1 fitcompanionwideinstrumentmodules. Thinrailsnotmassiveornatecabinet. Neutralambientshade. Portraitcanvasnativeatleast1024x1536.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-77f3899d-caf9-487c-b66a-0aa3973b1544.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-77f3899d-caf9-487c-b66a-0aa3973b1544.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "file": "devices/rack-three-slot.png",
+      "width": 845,
+      "height": 1860,
+      "mode": "RGBA",
+      "sha256": "6b3e37b73f0c33ed1bd97a69018d847b75c907ae641d0a0598ecbaeba2d8308c",
+      "transparent_ratio": 0.2507176942164535,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        0,
+        8,
+        829,
+        1860
+      ],
+      "visible_bbox_alpha16": [
+        29,
+        146,
+        810,
+        1671
+      ],
+      "alpha_pass": true,
+      "bytes": 2274708,
+      "alpha_low_nonzero_ratio": 0.011554367881911306,
+      "visible_subject_unclipped": true,
+      "status": "generated_base_sprite_not_engine_verified"
+    },
+    {
+      "id": "keys-module",
+      "prompt": "ONE purple MINI ELECTRIC PIANO / KEYBOARD soundmoduleforrack. Wide low faceabout2.5:1. Walnutcheeks, purpleenamelbody, smallbrasscornerscrews. Bottomfrontaseven-white-keykeyboard with EXACTLYFIVEblackkeys aboveinrealisticGROUPof2thenGROUPof3 separatedbyonewidergap. Topthreeivoryrotaryknobsright, one smallunlitmeterleft,realOUTPUTjackonrightside,nocable. Nopianoillustrationorlocksymbol,nonotesorlabels. Consistentdesignwithreferencepaperdevices. Clearcorrectkeyboardgeometry. Keysnotglowing.",
+      "full_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.\nONE purple MINI ELECTRIC PIANO / KEYBOARD soundmoduleforrack. Wide low faceabout2.5:1. Walnutcheeks, purpleenamelbody, smallbrasscornerscrews. Bottomfrontaseven-white-keykeyboard with EXACTLYFIVEblackkeys aboveinrealisticGROUPof2thenGROUPof3 separatedbyonewidergap. Topthreeivoryrotaryknobsright, one smallunlitmeterleft,realOUTPUTjackonrightside,nocable. Nopianoillustrationorlocksymbol,nonotesorlabels. Consistentdesignwithreferencepaperdevices. Clearcorrectkeyboardgeometry. Keysnotglowing.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-47010fbb-d5fe-40c5-8788-846c2eac5971.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-47010fbb-d5fe-40c5-8788-846c2eac5971.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "file": "devices/keys-module.png",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGBA",
+      "sha256": "2aa0434383c0846656bb503b1fb343156a89969b8dc84f29c82849fff56ba03f",
+      "transparent_ratio": 0.3418487510311159,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        0,
+        16,
+        1774,
+        887
+      ],
+      "visible_bbox_alpha16": [
+        117,
+        123,
+        1656,
+        776
+      ],
+      "alpha_pass": true,
+      "bytes": 2279128,
+      "alpha_low_nonzero_ratio": 0.02465272525989204,
+      "visible_subject_unclipped": true,
+      "status": "generated_base_sprite_not_engine_verified"
+    },
+    {
+      "id": "recorder-body",
+      "prompt": "ONE CREAM ENAMEL CASSETTE RECORDER BODY layer. Almostsquarefrontfacewithslimwoodsidecase. Realmechanicalconstruction: upperwideblankdarkmeterwindow; middle horizontalmagnetictapewindow with TWO ROUND DARK EMPTY REELWELLS sidebyside, no reels/spokes/hubs drawn, thoseareanimatedseparateassets. Lowerleft smallhorizontalventslots. Lowerright LARGE EMPTY ROUND DARK button mountingwell with brass bezel, NO redbuttoncap. Lowercenterleft an EMPTY DARK SQUARE stopbuttonrecess withcreamrim, NO stopsymbol. SmallunlitroundstatusLEDbytopmeter. Visiblelittlefootpadsandrightsideminorhousingdepth. Thecassettewindowcanhavefaintneutralglass butnoflare. SINGLEbodyonly,notextraexplodedparts. NOletters/numbers/metermarks/numerals. TransparentPNG,axesandbuttonsdynamicnotbaked.",
+      "full_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.\nONE CREAM ENAMEL CASSETTE RECORDER BODY layer. Almostsquarefrontfacewithslimwoodsidecase. Realmechanicalconstruction: upperwideblankdarkmeterwindow; middle horizontalmagnetictapewindow with TWO ROUND DARK EMPTY REELWELLS sidebyside, no reels/spokes/hubs drawn, thoseareanimatedseparateassets. Lowerleft smallhorizontalventslots. Lowerright LARGE EMPTY ROUND DARK button mountingwell with brass bezel, NO redbuttoncap. Lowercenterleft an EMPTY DARK SQUARE stopbuttonrecess withcreamrim, NO stopsymbol. SmallunlitroundstatusLEDbytopmeter. Visiblelittlefootpadsandrightsideminorhousingdepth. Thecassettewindowcanhavefaintneutralglass butnoflare. SINGLEbodyonly,notextraexplodedparts. NOletters/numbers/metermarks/numerals. TransparentPNG,axesandbuttonsdynamicnotbaked.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-48f0de17-9342-4741-b792-cf041c83688a.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-48f0de17-9342-4741-b792-cf041c83688a.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "file": "devices/recorder-body.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "94fedff446a051dc5e487f2ab95fc3bc004e0da2a372302c6787b1edda7d2c98",
+      "transparent_ratio": 0.37132976707391213,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1232,
+        1254
+      ],
+      "visible_bbox_alpha16": [
+        130,
+        113,
+        1124,
+        1138
+      ],
+      "alpha_pass": true,
+      "bytes": 2044927,
+      "alpha_low_nonzero_ratio": 0.0066034304261451075,
+      "visible_subject_unclipped": true,
+      "status": "generated_base_sprite_not_engine_verified"
+    },
+    {
+      "id": "patchbay-three",
+      "prompt": "ONE smallthree-jackaudio PATCHBAY strip, verticallyoriented slender darknavyenamelpanelwithwalnutedge. ExactlyTHREEcircularquarter-inchoutput/inputsocketsofagedbrass,emptyblackcenters,evenlyspacedverticalcolumn. Twofixingscrewsoneattoponeatbottom. SlotcountEXACTLY3. NOcables,noglow,nolabels,nolines,numbersorletters. Frontviewslightrightdepthmatchotherpaperdevices. Portraitspritewholeobjectwithtransparentmargin.",
+      "full_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.\nONE smallthree-jackaudio PATCHBAY strip, verticallyoriented slender darknavyenamelpanelwithwalnutedge. ExactlyTHREEcircularquarter-inchoutput/inputsocketsofagedbrass,emptyblackcenters,evenlyspacedverticalcolumn. Twofixingscrewsoneattoponeatbottom. SlotcountEXACTLY3. NOcables,noglow,nolabels,nolines,numbersorletters. Frontviewslightrightdepthmatchotherpaperdevices. Portraitspritewholeobjectwithtransparentmargin.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-30acbe82-49b1-4a64-b5f9-df22be6e39d3.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-30acbe82-49b1-4a64-b5f9-df22be6e39d3.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "file": "devices/patchbay-three.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGBA",
+      "sha256": "dfe4424842c59b4a56a736cc124e377af15e64fa51076dc45d0045cad588928c",
+      "transparent_ratio": 0.64410400390625,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        0,
+        47,
+        1004,
+        1536
+      ],
+      "visible_bbox_alpha16": [
+        294,
+        93,
+        721,
+        1391
+      ],
+      "alpha_pass": true,
+      "bytes": 1744038,
+      "alpha_low_nonzero_ratio": 0.00827789306640625,
+      "visible_subject_unclipped": true,
+      "status": "generated_base_sprite_not_engine_verified"
+    },
+    {
+      "id": "tape-reel",
+      "prompt": "ONE isolated CASSETTE REEL / TAPE HUB, perfectly front-on circular sprite. Small warm aged-brass outerhub, cream paper spool edge, dark navy central star-shaped axle hole and SIX evenly-spaced radial teeth/spokes, narrow darkbrowntapebandrings. Radiallybalancedrotationalgraphicforloopinganimationinsidecassettewindow. No mechanicalhousing, no surroundingtape/cable, no text, no light, nocastshadow. Singlecirclecenteredonsquaretransparentcanvas,78%diameter. True front-on, NO perspectiveellipse. Matchcream/brasspaperstyleofreference.",
+      "full_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.\nONE isolated CASSETTE REEL / TAPE HUB, perfectly front-on circular sprite. Small warm aged-brass outerhub, cream paper spool edge, dark navy central star-shaped axle hole and SIX evenly-spaced radial teeth/spokes, narrow darkbrowntapebandrings. Radiallybalancedrotationalgraphicforloopinganimationinsidecassettewindow. No mechanicalhousing, no surroundingtape/cable, no text, no light, nocastshadow. Singlecirclecenteredonsquaretransparentcanvas,78%diameter. True front-on, NO perspectiveellipse. Matchcream/brasspaperstyleofreference.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-4834600c-85f1-4e9c-a836-c7b7ff936f3c.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-4834600c-85f1-4e9c-a836-c7b7ff936f3c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "file": "devices/tape-reel.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "62aa8d7ed9c2fd2de3e45834b749a5cc919912983f6c0bcd13b955ba0303102c",
+      "bytes": 2287416,
+      "transparent_ratio": 0.39232796359464706,
+      "alpha_low_nonzero_ratio": 0.0054524087513259005,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        17,
+        64,
+        1206,
+        1219
+      ],
+      "visible_bbox_alpha16": [
+        84,
+        67,
+        1166,
+        1194
+      ],
+      "alpha_pass": true,
+      "visible_subject_unclipped": true,
+      "status": "generated_base_sprite_not_engine_verified"
+    },
+    {
+      "id": "turntable-base",
+      "prompt": "ONE independent turntable BASE/PLINTH, wide walnut rectangular wooden box with roundedagedbrasscornertrimandfourshortfeet. View fromfrontslightlyabove,symmetricalfront. On top LEFT/CENTER is a darknavycircularplatterSUPPORTsurface inperspectiveellipse, withthinbrassrim but NO BLACKVINYLDISC, no recordgrooves andNO centerlabelart. Tinyrealcentralspindleallowed. UpperRIGHT emptycirculararmmountsocket only, NOtonearm. Front lowerfasciathreeemptycontrolmountrecesses (leftsmallcircle, centerlargecircle, rightsquare), no buttons or playbacksymbols. No speakers, recordsleeves or extraobjects. Mediumwoodgrainpapertexture,neutralambientshade. Wholebase fullyinside transparentcanvas,margin12%. Source native1536x1024 orhigher.",
+      "full_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.\nONE independent turntable BASE/PLINTH, wide walnut rectangular wooden box with roundedagedbrasscornertrimandfourshortfeet. View fromfrontslightlyabove,symmetricalfront. On top LEFT/CENTER is a darknavycircularplatterSUPPORTsurface inperspectiveellipse, withthinbrassrim but NO BLACKVINYLDISC, no recordgrooves andNO centerlabelart. Tinyrealcentralspindleallowed. UpperRIGHT emptycirculararmmountsocket only, NOtonearm. Front lowerfasciathreeemptycontrolmountrecesses (leftsmallcircle, centerlargecircle, rightsquare), no buttons or playbacksymbols. No speakers, recordsleeves or extraobjects. Mediumwoodgrainpapertexture,neutralambientshade. Wholebase fullyinside transparentcanvas,margin12%. Source native1536x1024 orhigher.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-91963148-c996-4400-ae80-bdecd2ef668f.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-91963148-c996-4400-ae80-bdecd2ef668f.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "file": "devices/turntable-base.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "642dbfd5b9644bc377a5b3cf4fde4a3ee32015850bdb40950de954dc9477bf98",
+      "bytes": 2378442,
+      "transparent_ratio": 0.3927141825358073,
+      "alpha_low_nonzero_ratio": 0.008310317993164062,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        0,
+        5,
+        1504,
+        1024
+      ],
+      "visible_bbox_alpha16": [
+        66,
+        133,
+        1471,
+        907
+      ],
+      "alpha_pass": true,
+      "visible_subject_unclipped": true,
+      "status": "generated_base_sprite_not_engine_verified"
+    },
+    {
+      "id": "record-disc",
+      "prompt": "ONE standalone black VINYL RECORD DISC. Perfectcircle deadfront orthographic view, notperspectiveellipse. Fineconcentricgrooves in charcoalblackpaperwithrestrainedmattehighlights, plain deepgreenroundcenterlabel withverythinagedbrassoutline, tinyemptyspindleholeattheexactcenter. No writing,no musicnotes,no logos,nosleeve,noturntable,no arm,no externalshadow. Shape occupies78% ofsquaretransparentcanvas, edgesentirelyvisibleandcrisp. Consistenttactilepapercraftstyle, quietreflectionsnotstronglighting. Willbeprojectedasellipseandrotatedbygameengine.",
+      "full_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.\nONE standalone black VINYL RECORD DISC. Perfectcircle deadfront orthographic view, notperspectiveellipse. Fineconcentricgrooves in charcoalblackpaperwithrestrainedmattehighlights, plain deepgreenroundcenterlabel withverythinagedbrassoutline, tinyemptyspindleholeattheexactcenter. No writing,no musicnotes,no logos,nosleeve,noturntable,no arm,no externalshadow. Shape occupies78% ofsquaretransparentcanvas, edgesentirelyvisibleandcrisp. Consistenttactilepapercraftstyle, quietreflectionsnotstronglighting. Willbeprojectedasellipseandrotatedbygameengine.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-3d5a86f4-0312-4a36-82e6-1a73589c6f90.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-3d5a86f4-0312-4a36-82e6-1a73589c6f90.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "file": "devices/record-disc.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "f7526571aaf32d47a3e104e8ccaa6904c028445cf2e3db91bcd4aa1f027ddbf6",
+      "bytes": 2257096,
+      "transparent_ratio": 0.34075901294486033,
+      "alpha_low_nonzero_ratio": 0.006090876022883074,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        0,
+        53,
+        1226,
+        1254
+      ],
+      "visible_bbox_alpha16": [
+        49,
+        58,
+        1195,
+        1207
+      ],
+      "alpha_pass": true,
+      "visible_subject_unclipped": true,
+      "status": "generated_base_sprite_not_engine_verified"
+    },
+    {
+      "id": "tonearm",
+      "prompt": "ONE standalone record-player TONEARM assembly only. Orthographic TOP VIEW, no perspective so gamecanrotate/projectit. A roundagedbrasspivotbase atUPPERRIGHT; a slendercream/gold slightlycurvedmetalarm extendstowardsLOWERLEFT; smalldarknavyrectangularheadshellandneedlecartridge atlowerleft tip. Clearfunctionalpivotaxiscenter, no extra knobs, nobaseboard, no disc, no wires/cables visible. Armform is simpleandphysicallyplausible withshortcounterweightbehindpivot. Entirearmassemblyinsidecanvaswith12%transparentmargin. Finepaper/brassillustration. SINGLEspritewithtruealpha,no roombackground,nodropshadow,noglow.",
+      "full_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.\nONE standalone record-player TONEARM assembly only. Orthographic TOP VIEW, no perspective so gamecanrotate/projectit. A roundagedbrasspivotbase atUPPERRIGHT; a slendercream/gold slightlycurvedmetalarm extendstowardsLOWERLEFT; smalldarknavyrectangularheadshellandneedlecartridge atlowerleft tip. Clearfunctionalpivotaxiscenter, no extra knobs, nobaseboard, no disc, no wires/cables visible. Armform is simpleandphysicallyplausible withshortcounterweightbehindpivot. Entirearmassemblyinsidecanvaswith12%transparentmargin. Finepaper/brassillustration. SINGLEspritewithtruealpha,no roombackground,nodropshadow,noglow.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-34bb9508-ff12-4b62-8354-a7c20cddbbea.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-34bb9508-ff12-4b62-8354-a7c20cddbbea.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "file": "devices/tonearm.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "6f580daf4820e975fbd885d1b1e4c3460af17ec147a038f850b35d5fe725bb41",
+      "bytes": 1394021,
+      "transparent_ratio": 0.8660513559977213,
+      "alpha_low_nonzero_ratio": 0.007948557535807291,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        0,
+        7,
+        1498,
+        1004
+      ],
+      "visible_bbox_alpha16": [
+        120,
+        140,
+        1416,
+        905
+      ],
+      "alpha_pass": true,
+      "visible_subject_unclipped": true,
+      "status": "static_reference",
+      "superseded_for_animation_by": [
+        "tonearm-moving",
+        "tonearm-pivot"
+      ]
+    },
+    {
+      "id": "pedal-teal",
+      "prompt": "ONE compact TEAL effects pedal. A smallwedge-shapedrectangulartealenameledmetalbox, frontviewslightlyfromabove andright, brasscornerfixingscrews, exactlyTWOblackrotaryknobsattop,ONEroundchromed/brassfootswitchatbottomcenter,ONEtinyUNLITLEDaboveswitch. Realquarter-inchjackconnectorhole visibleonleftsideandrightside, nocablesattached. No names, icons, numbers, text, symbols or decorative stars. Warmneutralshading,noemissionglow. Tactilepapercraftmaterials,completeisolatedpedalwithgeneroustransparentmargins. Samefamilyaspurplepedal. No externalshadowground.",
+      "full_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.\nONE compact TEAL effects pedal. A smallwedge-shapedrectangulartealenameledmetalbox, frontviewslightlyfromabove andright, brasscornerfixingscrews, exactlyTWOblackrotaryknobsattop,ONEroundchromed/brassfootswitchatbottomcenter,ONEtinyUNLITLEDaboveswitch. Realquarter-inchjackconnectorhole visibleonleftsideandrightside, nocablesattached. No names, icons, numbers, text, symbols or decorative stars. Warmneutralshading,noemissionglow. Tactilepapercraftmaterials,completeisolatedpedalwithgeneroustransparentmargins. Samefamilyaspurplepedal. No externalshadowground.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-786c2576-8611-4f3b-8578-df8cc2e9b9b6.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-786c2576-8611-4f3b-8578-df8cc2e9b9b6.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "file": "devices/pedal-teal.png",
+      "width": 1312,
+      "height": 1199,
+      "mode": "RGBA",
+      "sha256": "42cdb142cd24636fb49b358d24f50b8366159776ae071eefd0dd853a91fcf866",
+      "bytes": 1886599,
+      "transparent_ratio": 0.47931774954738704,
+      "alpha_low_nonzero_ratio": 0.009707657804267784,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        0,
+        16,
+        1288,
+        1183
+      ],
+      "visible_bbox_alpha16": [
+        202,
+        84,
+        1077,
+        1114
+      ],
+      "alpha_pass": true,
+      "visible_subject_unclipped": true,
+      "status": "generated_base_sprite_not_engine_verified"
+    },
+    {
+      "id": "pedal-violet",
+      "prompt": "ONE compact VIOLET effects pedal. A smallwedge-shapedrectangularmutedvioletenameledmetalbox, frontviewslightlyfromabove andright, brasscornerfixingscrews, exactlyTWOblackrotaryknobsattop,ONEroundchromed/brassfootswitchatbottomcenter,ONEtinyUNLITLEDaboveswitch. Realquarter-inchjackconnectorhole visibleonleftsideandrightside, nocablesattached. No names, icons, numbers, text, symbols or decorative stars. Warmneutralshading,noemissionglow. Tactilepapercraftmaterials,completeisolatedpedalwithgeneroustransparentmargins. Samefamilyastealpedal. No externalshadowground.",
+      "full_prompt": "Use case: stylized-concept. Deliver ONE isolated game UI device sprite as a true transparent PNG with alpha. The reference establishes material style ONLY; do not reproduce the scene, screen, cards, text, room or other objects. Refined tactile cut-paper/gouache 2.5D illustration, subtly textured cream paper and lacquered walnut, aged brass screws, deep navy enamel accents. Front-facing with a very small top and RIGHT side thickness visible, orthographic-like geometry, consistent neutral soft ambient shading. No dramatic cast shadow outside object, no lighting bloom, no rain, no background, no checkerboard illustration. No letters, numbers, labels, logos or UI symbols. Single object centered, fully visible, uncut, occupies about 78% of the canvas with generous transparent margins. Source native at least 1024px along relevant dimension. Crisp readable silhouette and mechanically plausible construction. NOT a photograph, not flat vector.\nONE compact VIOLET effects pedal. A smallwedge-shapedrectangularmutedvioletenameledmetalbox, frontviewslightlyfromabove andright, brasscornerfixingscrews, exactlyTWOblackrotaryknobsattop,ONEroundchromed/brassfootswitchatbottomcenter,ONEtinyUNLITLEDaboveswitch. Realquarter-inchjackconnectorhole visibleonleftsideandrightside, nocablesattached. No names, icons, numbers, text, symbols or decorative stars. Warmneutralshading,noemissionglow. Tactilepapercraftmaterials,completeisolatedpedalwithgeneroustransparentmargins. Samefamilyastealpedal. No externalshadowground.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-a552e3bf-0787-44e9-8b4b-5aaf46b0aef6.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-a552e3bf-0787-44e9-8b4b-5aaf46b0aef6.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "file": "devices/pedal-violet.png",
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGBA",
+      "sha256": "adb79f4efee69d02d02f56c50ea03b1f769d63f855d2c865c810d25d8964e763",
+      "bytes": 1847860,
+      "transparent_ratio": 0.4615622266522915,
+      "alpha_low_nonzero_ratio": 0.009783305193352184,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        0,
+        37,
+        1193,
+        1312
+      ],
+      "visible_bbox_alpha16": [
+        144,
+        104,
+        1012,
+        1176
+      ],
+      "alpha_pass": true,
+      "visible_subject_unclipped": true,
+      "status": "generated_base_sprite_not_engine_verified"
+    },
+    {
+      "id": "tonearm-moving",
+      "prompt": "Use case: precise-object-edit / game-animation-sprite. The supplied image is the source assembly to SPLIT. Generate ONE separate transparent PNG containing ONLY the movable cream/brass curved tonearm rod and the dark navy headshell/needle cartridge on its LOWER LEFT end. Preserve exactly the source style, proportions, shape and current direction: rod goes from lower left headshell to its pivot point at UPPER RIGHT. At its upper-right end leave only a small plain cylindrical rotating socket collar integral to the rod, with a visible axle center. REMOVE the entire large circular navy/brass mounting plate, its three fixed screws, its large decorative bearing cover, and the counterweight sticking out right. Absolutely NO large round fixed plate or disc behind the rod. This is the moving layer to rotate about the upper-right axle center; the stationary plate is a different asset. Match source papercraft texture, thin right-side depth and original almost-top view. Neutral illumination, no glow, no large shadows, no background, no text. True alpha transparent outside the object, no checkerboard. Canvas approximately1536x1024, full uncropped moving piece with margins. Do NOT return the original complete assembly.",
+      "full_prompt": "Use case: precise-object-edit / game-animation-sprite. The supplied image is the source assembly to SPLIT. Generate ONE separate transparent PNG containing ONLY the movable cream/brass curved tonearm rod and the dark navy headshell/needle cartridge on its LOWER LEFT end. Preserve exactly the source style, proportions, shape and current direction: rod goes from lower left headshell to its pivot point at UPPER RIGHT. At its upper-right end leave only a small plain cylindrical rotating socket collar integral to the rod, with a visible axle center. REMOVE the entire large circular navy/brass mounting plate, its three fixed screws, its large decorative bearing cover, and the counterweight sticking out right. Absolutely NO large round fixed plate or disc behind the rod. This is the moving layer to rotate about the upper-right axle center; the stationary plate is a different asset. Match source papercraft texture, thin right-side depth and original almost-top view. Neutral illumination, no glow, no large shadows, no background, no text. True alpha transparent outside the object, no checkerboard. Canvas approximately1536x1024, full uncropped moving piece with margins. Do NOT return the original complete assembly.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-f0268e2a-5b87-494c-a2ef-40daedd61796.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-f0268e2a-5b87-494c-a2ef-40daedd61796.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "reference_image": "D:\\casual\\off-center-record\\资源区\\美术\\Godot独立UI素材-v1-20261204\\devices\\tonearm.png",
+      "file": "devices/tonearm-moving.png",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGBA",
+      "sha256": "b22be4c16289e7e285369cd10f7398e2c87bd23536a2ba4f76c13b0318e8cf71",
+      "bytes": 1148267,
+      "transparent_ratio": 0.9197012583414713,
+      "alpha_low_nonzero_ratio": 0.0052572886149088545,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        65,
+        21,
+        1500,
+        999
+      ],
+      "visible_bbox_alpha16": [
+        106,
+        255,
+        1371,
+        963
+      ],
+      "alpha_pass": true,
+      "visible_subject_unclipped": true,
+      "status": "generated_animation_layer_not_engine_verified",
+      "role": "moving_arm",
+      "pivot_uv_estimate": [
+        0.881,
+        0.286
+      ]
+    },
+    {
+      "id": "tonearm-pivot",
+      "prompt": "Use case: precise-object-edit / game-animation-sprite. The supplied image is the source assembly to SPLIT. Generate ONE separate transparent PNG containing ONLY the STATIONARY circular navy/aged-brass bearing mounting plate from the upper-right of the reference. Preserve its same top-view angle, paper material, brass edge, three brass fixing screws and small central fixed bearing cylinder. REMOVE ALL of the curved arm rod, the headshell/needle cartridge, and counterweight to the right; absolutely no projecting arms, rods or stubs outside the circular plate. Reconstruct the small area previously hidden by the arm so the rim is continuous. Single round/very slightly elliptical base plate centered, occupies70–78%ofcanvas, no text, no background, no glow or large cast shadow. True alpha outside its silhouette. This is the stationary underlayer; a separately generated moving arm will pivot on the central bearing. Match exactly cream/brass/navy papercraft look of source. Native1024x1024ormore.",
+      "full_prompt": "Use case: precise-object-edit / game-animation-sprite. The supplied image is the source assembly to SPLIT. Generate ONE separate transparent PNG containing ONLY the STATIONARY circular navy/aged-brass bearing mounting plate from the upper-right of the reference. Preserve its same top-view angle, paper material, brass edge, three brass fixing screws and small central fixed bearing cylinder. REMOVE ALL of the curved arm rod, the headshell/needle cartridge, and counterweight to the right; absolutely no projecting arms, rods or stubs outside the circular plate. Reconstruct the small area previously hidden by the arm so the rim is continuous. Single round/very slightly elliptical base plate centered, occupies70–78%ofcanvas, no text, no background, no glow or large cast shadow. True alpha outside its silhouette. This is the stationary underlayer; a separately generated moving arm will pivot on the central bearing. Match exactly cream/brass/navy papercraft look of source. Native1024x1024ormore.",
+      "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-fcbf8546-df78-49a3-b1a3-9cb2b84da7de.png",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3 as D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-fcbf8546-df78-49a3-b1a3-9cb2b84da7de.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "reference_image": "D:\\casual\\off-center-record\\资源区\\美术\\Godot独立UI素材-v1-20261204\\devices\\tonearm.png",
+      "file": "devices/tonearm-pivot.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "e5ef157fcc1a8b216932fb916efb786f167880606a823f06eaecd4b8abfa3e08",
+      "bytes": 1816748,
+      "transparent_ratio": 0.4926938740209956,
+      "alpha_low_nonzero_ratio": 0.004156396500894109,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox": [
+        0,
+        110,
+        1164,
+        1222
+      ],
+      "visible_bbox_alpha16": [
+        115,
+        112,
+        1114,
+        1131
+      ],
+      "alpha_pass": true,
+      "visible_subject_unclipped": true,
+      "status": "generated_animation_layer_not_engine_verified",
+      "role": "stationary_pivot",
+      "pivot_uv_estimate": [
+        0.5,
+        0.507
+      ],
+      "superseded_attempts": [
+        {
+          "source": "D:\\CodexData\\home\\generated_images\\01a23e4b-8eb6-79a1-ba86-ee78df8663a3\\exec-86c46eb0-b29d-42b8-964a-047c2e6f1142.png",
+          "sha256": "cacd82856dc280e2d5dbce82373578f3f037b6e6500304a0ce2a0520dd8390db",
+          "reason": "top-left alpha 1/255; strict corner transparency failed",
+          "corners_alpha": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "final_prompt": "Use case: background-extraction. Keep this isolated round brass/navy tonearm bearing plate EXACTLY unchanged in shape, style, size, material and position. Clean its transparent-background matte only. All pixels OUTSIDE the actual crisp plate silhouette must be fully transparent alpha=0, including ALL FOUR CORNERS and the entire outer 80-pixel border. No faint haze, no very-low-opacity residual alpha, no glow, no cast shadow, no checkerboard. Preserve real alpha and complete object. Do not paint a white or black rectangle. Only the circular bearing object remains. Return true transparent PNG."
+    }
+  ],
+  "validation": {
+    "count": 14,
+    "alpha_pass_count": 14,
+    "visible_subject_unclipped_count": 14,
+    "static_reference_count": 1,
+    "engine_verified": false,
+    "pixel_editing": false
+  }
+}

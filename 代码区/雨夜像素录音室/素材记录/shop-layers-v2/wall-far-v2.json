@@ -1,0 +1,42 @@
+{
+  "file": "wall-far-v2.png",
+  "generator": "built-in image_gen",
+  "generationCount": 1,
+  "generatedSource": "D:\\CodexData\\home\\generated_images\\01a230f2-0098-7860-9434-ad62559540b1\\exec-69a9da26-3ad7-4981-922f-df297485c693.png",
+  "references": [
+    "D:/casual/off-center-record/美术参考/选唱片三布局-2026-12-02/01-record-wall.png",
+    "D:/casual/.site-artifacts/shop-layers-v2/wall-far.png"
+  ],
+  "actualWidth": 1672,
+  "actualHeight": 941,
+  "requestedResolution": ">=1920x1080",
+  "upscaled": false,
+  "transparent_background": false,
+  "alphaSamples": {
+    "0,0": 255,
+    "100,500": 255,
+    "1500,500": 255
+  },
+  "purpose": "Dense exterior city plane behind wall-mid apertures; this alternative preserves original wall-far source.",
+  "inspection": {
+    "leftApertureNormalized": [
+      0.03,
+      0.12,
+      0.18,
+      0.74
+    ],
+    "rightApertureNormalized": [
+      0.82,
+      0.12,
+      0.97,
+      0.74
+    ],
+    "bothAperturesContainArchitecture": true,
+    "rainStreaks": false,
+    "lightHalos": false,
+    "strongReflections": false,
+    "interiorOrWindowFrames": false,
+    "comment": "Both lateral aperture areas contain roof eaves, dense brick facade and window grids. Upper central sky remains but will be occluded by cabinet; no large empty lateral sky fields. Muted rose window color is nonemissive."
+  },
+  "checkoutModified": false
+}

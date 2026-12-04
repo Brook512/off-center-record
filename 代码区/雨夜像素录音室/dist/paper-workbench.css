@@ -1,0 +1,225 @@
+/* C / paper score. A 1920 × 1080 stage; artwork supplies the physical surfaces.
+   This file only arranges gameplay components, live controls and motion.
+   All texture variables use the shared TextureManager contract. */
+#stage.paper-workbench{color:#eee1c9;isolation:isolate;background:#303344}
+#stage.paper-workbench .room-layer{z-index:0;background-size:var(--tex-room-size,100% 100%)}
+#stage.paper-workbench .room-layer:after{display:none}
+#stage.paper-workbench .rain,#stage.paper-workbench .ambient,#stage.paper-workbench .desk-surface{display:none}
+#stage.paper-workbench .paper-foreground{position:absolute;inset:0;z-index:7;pointer-events:none;background-image:var(--tex-paper-foreground);background-position:center;background-size:var(--tex-paper-foreground-size,100% 100%);background-repeat:var(--tex-paper-foreground-repeat,no-repeat);opacity:var(--tex-paper-foreground-opacity,1)}
+#stage.paper-workbench .patch-cables{z-index:6}
+
+/* One quiet status strip, with the primary controls kept large. */
+#stage.paper-workbench .topbar{left:0;right:auto;top:0;width:1920px;height:140px;display:block;z-index:12;pointer-events:none}
+#stage.paper-workbench .topbar button{pointer-events:auto}
+#stage.paper-workbench .brand{position:absolute;left:63px;top:23px;width:360px;height:98px;padding:22px 26px;gap:0;background:var(--tex-paper-label) center/var(--tex-paper-label-size,100% 100%) var(--tex-paper-label-repeat,no-repeat);transform:rotate(-3deg);filter:drop-shadow(0 4px 2px #15213240)}
+#stage.paper-workbench .brand h1{font-size:40px;letter-spacing:2px;color:#16233e;text-shadow:none;white-space:nowrap}
+#stage.paper-workbench .brand-mark,#stage.paper-workbench .eyebrow{display:none}
+#stage.paper-workbench .paper-session-strip{position:absolute;left:565px;top:49px;height:66px;display:flex;align-items:center;gap:34px;white-space:nowrap;background:#1c243aee;padding:0 18px 0 10px}
+#stage.paper-workbench .segment-pips{position:relative;left:auto;top:auto;width:225px;height:32px;display:flex;gap:18px;align-items:center;justify-content:center;margin:0}
+#stage.paper-workbench .segment-pips:before{content:'';position:absolute;left:15px;right:15px;top:15px;height:3px;background:#cecaad99;z-index:0}
+#stage.paper-workbench .segment-pips i{position:relative;z-index:1;width:25px;height:25px;flex:0 0 25px;border-radius:50%;border:3px solid #e3d6b4;background:#44484a;box-shadow:1px 3px 2px #13202b66;transform:none}
+#stage.paper-workbench .segment-pips i.done{background:#8de99b;border-color:#e2e2bb;box-shadow:0 0 0 2px #a4cea930,1px 3px 2px #15202c44}
+#stage.paper-workbench .segment-pips i.current{background:#8de99b;border-color:#f9e0ad;box-shadow:0 0 0 3px #a4cea933;animation:paper-status-pulse 2.4s ease-in-out infinite}
+#stage.paper-workbench .session-meta{position:static;min-width:0;width:122px;height:58px;flex:none;margin:0;padding:10px 12px;border:0;background:var(--tex-paper-label) center/100% 100% no-repeat}
+#stage.paper-workbench .segment-name{display:flex;gap:8px;font:28px var(--font-number);color:#213049;align-items:baseline;justify-content:center}
+#stage.paper-workbench .segment-name>span:first-child{font-size:32px}
+#stage.paper-workbench .segment-name .muted{color:#4a525a;font-size:24px}
+#stage.paper-workbench .screen-meta{position:static;height:66px;gap:27px;display:flex;align-items:center;margin:0}
+#stage.paper-workbench .tempo{gap:9px;color:#eedbb3;font:25px var(--font-number);height:45px;padding:2px 35px;border-left:3px solid #ddc99f;background:none}
+#stage.paper-workbench .tempo b{font:bold 40px var(--font-number);color:#eedbb3}
+#stage.paper-workbench .tempo span{border:0;padding:0}
+#stage.paper-workbench .tempo .paper-tempo-icon{font-size:34px;color:#5b625c}
+#stage.paper-workbench .capacity{gap:11px;height:45px;padding:2px 35px;color:#eedbb3;border-left:3px solid #ddc99f;background:none}
+#stage.paper-workbench .capacity strong{font:bold 38px var(--font-number);letter-spacing:1px}
+#stage.paper-workbench .capacity strong i{font:bold 32px var(--font-number);color:#eedbb3}
+#stage.paper-workbench .paper-capacity-icon{font-size:35px;color:#5b625c}
+#stage.paper-workbench #capacity-pips,#stage.paper-workbench .paper-unit,#stage.paper-workbench .paper-tempo-icon,#stage.paper-workbench .paper-capacity-icon{display:none}
+#stage.paper-workbench .header-controls{position:absolute;left:1520px;top:46px;height:72px;display:flex;gap:21px;align-items:center}
+#stage.paper-workbench .header-controls .icon-button{position:relative;inset:auto;width:72px;height:65px;padding:0;border:3px solid #d7c9a9;border-radius:10px 8px 12px 9px;background:#273149;color:#e4d6b6;font-size:39px;box-shadow:0 3px 0 #162137,2px 5px 4px #1d202344,inset 0 1px 0 #fff1;transform:rotate(-1deg);transition:translate .15s,filter .15s}
+#stage.paper-workbench .header-controls .icon-button:nth-child(2n){transform:rotate(1deg)}
+#stage.paper-workbench .header-controls .icon-button:hover{filter:brightness(1.09);translate:0 -2px}
+#stage.paper-workbench .header-controls .icon-button:active{translate:0 3px;box-shadow:0 1px 0 #162137}
+#stage.paper-workbench .header-controls .icon-button:disabled{opacity:.48;filter:saturate(.45)}
+#stage.paper-workbench .header-controls .menu-icon{width:42px;height:42px;stroke-width:2.4}
+#stage.paper-workbench #hardware-play{font-size:29px;min-width:0}
+#stage.paper-workbench #settings-button svg{display:none}
+#stage.paper-workbench #settings-button:before{content:'⚙︎';font-size:46px;line-height:1}
+#stage.paper-workbench .paper-pause-symbol{display:none}
+#stage.paper-workbench #hardware-play[aria-pressed="true"] .paper-play-symbol{display:none}
+#stage.paper-workbench #hardware-play[aria-pressed="true"] .paper-pause-symbol{display:inline}
+#stage.paper-workbench .paper-record-key>span{display:block;width:29px;height:29px;margin:auto;background:#e38776;border-radius:50%;box-shadow:inset 0 2px 1px #f6bfa844,0 1px 0 #7b3d3a}
+#stage.paper-workbench.recording .paper-record-key>span{animation:paper-status-pulse .6s ease-in-out infinite}
+#stage.paper-workbench .paper-secondary-controls{position:absolute;left:26px;top:1022px;display:flex;gap:8px;pointer-events:auto;opacity:.55;transition:opacity .15s}
+#stage.paper-workbench .paper-secondary-controls:hover,#stage.paper-workbench .paper-secondary-controls:focus-within{opacity:1}
+#stage.paper-workbench .paper-secondary-controls .icon-button{height:40px;width:42px;border:1px solid #b7a58a55;border-radius:7px;background:#35364099;color:#d9c9aa;box-shadow:0 2px 0 #20242f44;font-size:23px;padding:0;transition:background .16s,translate .16s}
+#stage.paper-workbench .paper-secondary-controls .icon-button:hover{background:#6d615a;translate:0 -2px}
+#stage.paper-workbench .paper-secondary-controls [aria-pressed="true"]{color:#f1dc9f;border-color:#b6a17a}
+#stage.paper-workbench .preview-notice{position:absolute;top:115px;left:600px;right:auto;font-size:11px;color:#ddd2ba;letter-spacing:1px;z-index:8;opacity:.6}
+#stage.paper-workbench .preview-notice span{display:none}
+#stage.paper-workbench .preview-notice span{font-size:12px;margin-left:17px;color:#aea8a6}
+
+/* One shared wood rack. Each sound module has its own swappable face. */
+#stage.paper-workbench .instruments{position:absolute;left:30px;top:220px;width:265px;height:596px;padding:13px 16px 14px;transform:none;z-index:5;filter:drop-shadow(3px 7px 3px #1b222b55)}
+#stage.paper-workbench .paper-rack-frame{position:absolute;inset:0;pointer-events:none;z-index:-1;background-image:var(--tex-paper-rack);background-size:var(--tex-paper-rack-size,100% 100%);background-position:center;background-repeat:var(--tex-paper-rack-repeat,no-repeat);opacity:var(--tex-paper-rack-opacity,1)}
+#stage.paper-workbench #instruments{height:100%;display:grid;grid-template-columns:1fr;grid-template-rows:repeat(6,minmax(0,1fr));gap:5px;align-items:center}
+#stage.paper-workbench .instrument{position:relative;left:auto;top:auto;width:233px;height:88px;min-height:0;flex:none;padding:0;margin:0;border:0;box-shadow:none;background:none;transform:none;translate:none;filter:drop-shadow(1px 3px 1px #18212b55);transition:translate .17s,filter .17s}
+#stage.paper-workbench .instrument:hover{transform:none;translate:2px 0;filter:brightness(1.12) drop-shadow(1px 3px 1px #18212b55)}
+#stage.paper-workbench .instrument.locked{opacity:.49;filter:saturate(.3) drop-shadow(1px 3px 1px #18212b55)}
+#stage.paper-workbench .device-surface{position:absolute;inset:0;z-index:-1;overflow:visible}
+#stage.paper-workbench .device-surface:before{left:0;top:0;width:100%;height:100%;background-image:var(--module-image);background-size:var(--module-size,100% 100%);background-repeat:var(--module-repeat,no-repeat);opacity:var(--module-opacity,1)}
+#stage.paper-workbench .instrument[data-equipment="drums"]{--module-image:var(--tex-module-drums);--module-size:var(--tex-module-drums-size,100% 100%);--module-repeat:var(--tex-module-drums-repeat,no-repeat);--module-opacity:var(--tex-module-drums-opacity,1)}
+#stage.paper-workbench .instrument[data-equipment="bass"]{--module-image:var(--tex-module-bass);--module-size:var(--tex-module-bass-size,100% 100%);--module-repeat:var(--tex-module-bass-repeat,no-repeat);--module-opacity:var(--tex-module-bass-opacity,1)}
+#stage.paper-workbench .instrument[data-equipment="keys"]{--module-image:var(--tex-module-keys);--module-size:var(--tex-module-keys-size,100% 100%);--module-repeat:var(--tex-module-keys-repeat,no-repeat);--module-opacity:var(--tex-module-keys-opacity,1)}
+#stage.paper-workbench .instrument[data-equipment="guitar"]{--module-image:var(--tex-module-guitar);--module-size:var(--tex-module-guitar-size,100% 100%);--module-repeat:var(--tex-module-guitar-repeat,no-repeat);--module-opacity:var(--tex-module-guitar-opacity,1)}
+#stage.paper-workbench .instrument[data-equipment="synth"]{--module-image:var(--tex-module-synth);--module-size:var(--tex-module-synth-size,100% 100%);--module-repeat:var(--tex-module-synth-repeat,no-repeat);--module-opacity:var(--tex-module-synth-opacity,1)}
+#stage.paper-workbench .instrument[data-equipment="percussion"]{--module-image:var(--tex-module-percussion);--module-size:var(--tex-module-percussion-size,100% 100%);--module-repeat:var(--tex-module-percussion-repeat,no-repeat);--module-opacity:var(--tex-module-percussion-opacity,1)}
+#stage.paper-workbench .instrument>img{display:none}
+#stage.paper-workbench .device-state{position:absolute;left:auto;right:14px;top:12px;width:9px;height:9px;display:block;font-size:0;line-height:0;color:transparent}
+#stage.paper-workbench .device-led{display:block;width:8px;height:8px;border:1px solid #403d3a;border-radius:50%;background:#6d6656;box-shadow:0 1px 2px #10172288}
+#stage.paper-workbench .instrument.selected .device-led{background:#cae295;box-shadow:0 0 4px #d6efa350}
+#stage.paper-workbench .instrument.owned:not(.selected) .device-led{background:#b69d65;box-shadow:none}
+#stage.paper-workbench .module-port{left:var(--jack-x,88%);right:auto;top:var(--jack-y,51%);width:11px;height:8px;border:0;border-radius:2px;transform:translate(-50%,-50%);background:#242a30;box-shadow:inset 0 1px 0 #938b72}
+#stage.paper-workbench .instrument[data-equipment="drums"]{--jack-x:85.059%;--jack-y:56.38%}
+#stage.paper-workbench .instrument[data-equipment="bass"]{--jack-x:88.267%;--jack-y:50.578%}
+#stage.paper-workbench .instrument[data-equipment="keys"]{--jack-x:90.332%;--jack-y:57.487%}
+#stage.paper-workbench .instrument[data-equipment="guitar"]{--jack-x:87.573%;--jack-y:49.74%}
+#stage.paper-workbench .instrument[data-equipment="synth"]{--jack-x:88.835%;--jack-y:50.587%}
+#stage.paper-workbench .instrument[data-equipment="percussion"]{--jack-x:91.309%;--jack-y:46.615%}
+#stage.paper-workbench .module-port.connected{background:#c1b498;box-shadow:inset 0 -2px 0 #6c6861}
+
+/* Seven rows fit at once; empty/early rows use the same frame and larger spacing. */
+#stage.paper-workbench .arranger{position:absolute;left:360px;top:145px;width:1265px;height:660px;display:block;margin:0;padding:0;transform:none;border:0;border-radius:0;background:none;box-shadow:none;z-index:5;filter:drop-shadow(2px 10px 4px #1e242d55)}
+#stage.paper-workbench .arranger:before{display:block;inset:auto;left:-2.4%;top:-4%;width:104.8%;height:108%;background-image:var(--tex-monitor);background-size:var(--tex-monitor-size,100% 100%);background-position:center;background-repeat:var(--tex-monitor-repeat,no-repeat);opacity:var(--tex-monitor-opacity,1)}
+#stage.paper-workbench .screen-glass{left:24px;right:24px;top:22px;bottom:24px;padding:0;border:0;border-radius:4px;background:#202638;overflow:hidden;box-shadow:none}
+#stage.paper-workbench .timeline-ruler{height:41px;grid-template-columns:132px minmax(0,1fr) 24px;background:none;color:#d1c6aa;border:0}
+#stage.paper-workbench .timeline-ruler>div{border:0}
+#stage.paper-workbench .timeline-ruler b{font:bold 25px var(--font-number);color:#e6d7b5;padding-left:12px;letter-spacing:1px}
+#stage.paper-workbench .track-area{height:calc(100% - 41px);grid-template-columns:132px minmax(0,1fr) 24px;grid-template-rows:minmax(0,1fr);background:none}
+#stage.paper-workbench .track-label{justify-content:center;gap:0;padding:6px;border:0;border-bottom:1px solid #c2bdad20;background:transparent;box-shadow:none;color:var(--track-color)}
+#stage.paper-workbench .track-label img{display:block;width:96px;height:80px;object-fit:contain;image-rendering:auto;filter:drop-shadow(1px 2px 1px #0e172a88)}
+#stage.paper-workbench .track-label .fixed{width:64px;font-size:48px;text-align:center;color:#d2c2a9}
+#stage.paper-workbench .track-label.empty{opacity:.58;background:none}
+#stage.paper-workbench .track-label.selected{background:#e0d9be0c;box-shadow:inset 3px 0 var(--track-color)}
+#stage.paper-workbench .track-target{border-bottom:1px solid #b4b8bf12;transition:background .16s,box-shadow .16s}
+#stage.paper-workbench .track-target.selected{background:#fff5da04;box-shadow:inset 0 0 0 1px #e9d7ad22}
+#stage.paper-workbench .track-target.empty{background:transparent}
+#stage.paper-workbench .track-target.empty span{color:#b2b3b5;font-size:32px}
+#stage.paper-workbench .track-target:hover{background:#f2e1bb0a}
+#stage.paper-workbench .fx-row{background:transparent;border-bottom:1px solid #c2bdad20;color:transparent}
+#stage.paper-workbench .fx-row button{width:28px;min-width:28px;height:32px;border:0;border-radius:5px;background:#cabca510;color:#b1b8be;font-size:24px;opacity:.5;transition:opacity .15s,background .15s}
+#stage.paper-workbench .fx-row button:hover,#stage.paper-workbench .fx-row button:focus-visible{opacity:1;background:#cabca525;color:#f4dfb8}
+#stage.paper-workbench .screen-sheen{display:none}
+#stage.paper-workbench .input-sockets{left:-40px;top:132px;bottom:50px;width:26px;align-items:center}
+#stage.paper-workbench .input-sockets:before{content:'';position:absolute;left:-530%;top:-1%;width:1160%;height:104%;z-index:-1;pointer-events:none;background:var(--tex-paper-patchbay) center/var(--tex-paper-patchbay-size,100% 100%) var(--tex-paper-patchbay-repeat,no-repeat);opacity:var(--tex-paper-patchbay-opacity,1)}
+#stage.paper-workbench .input-port{position:absolute;left:50%;opacity:0;transform:translate(-50%,-50%)}
+#stage.paper-workbench .input-port:nth-child(1){top:10.18%}
+#stage.paper-workbench .input-port:nth-child(2){top:25.31%}
+#stage.paper-workbench .input-port:nth-child(3){top:40.86%}
+#stage.paper-workbench .input-port:nth-child(4){top:56.2%}
+#stage.paper-workbench .input-port:nth-child(5){top:71.5%}
+#stage.paper-workbench .input-port:nth-child(6){top:87%}
+
+/* Compact recorder, a separate score ticket, and two stomp boxes. */
+#stage.paper-workbench .right-column{position:absolute;left:1630px;top:335px;width:275px;height:478px;display:block;transform:none;z-index:5}
+#stage.paper-workbench .right-column:before{content:'';position:absolute;left:-12px;top:250px;width:300px;height:275px;z-index:-1;pointer-events:none;background:var(--tex-paper-recorder-stand) center/var(--tex-paper-recorder-stand-size,100% 100%) var(--tex-paper-recorder-stand-repeat,no-repeat);opacity:var(--tex-paper-recorder-stand-opacity,1)}
+#stage.paper-workbench .score-panel{position:absolute;left:30px;top:0;width:240px;height:65px;margin:0;padding:0;border:3px solid #edd6a9;border-radius:8px;background:#29324a var(--tex-paper-label) center/var(--tex-paper-label-size,100% 100%) var(--tex-paper-label-repeat,no-repeat);background-blend-mode:multiply;box-shadow:1px 4px 0 #111a2d;transform:rotate(-1deg) skewX(-6deg)}
+#stage.paper-workbench .score-row{position:absolute;inset:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;gap:10px;margin:0;padding:0;transform:none}
+#stage.paper-workbench #score{font:bold 43px var(--font-number);letter-spacing:1px;color:#ecddbb;text-shadow:none;margin:0}
+#stage.paper-workbench .target-label,#stage.paper-workbench #target{font:30px var(--font-number);color:#ecddbb}
+#stage.paper-workbench .recorder-shell{position:absolute;left:10px;top:85px;width:260px;height:225px;margin:0;padding:0;transform:none;filter:drop-shadow(3px 6px 2px #22263166)}
+#stage.paper-workbench .recorder-shell:before{left:-37%;right:auto;top:0;width:174%;height:100%;background-image:var(--tex-recorder);background-size:var(--tex-recorder-size,100% 100%);background-position:center;background-repeat:var(--tex-recorder-repeat,no-repeat);opacity:var(--tex-recorder-opacity,1)}
+#stage.paper-workbench .tape-roll{top:38%;width:14%;height:16%;border:0;background:none;overflow:visible}
+#stage.paper-workbench .roll-left{left:26%}
+#stage.paper-workbench .roll-right{left:54.5%;top:38%}
+#stage.paper-workbench .spool{inset:0;background:none;border:2px solid #b0a48c66;opacity:.7;border-radius:50%;box-shadow:none;animation:spool-turn 3.5s linear infinite;animation-play-state:paused}
+#stage.paper-workbench .spool i{display:block;position:absolute;left:46%;top:3%;width:8%;height:43%;background:#d9c7a270;transform-origin:50% 108%}
+#stage.paper-workbench .spool i:nth-child(2){transform:rotate(120deg)}
+#stage.paper-workbench .spool i:nth-child(3){transform:rotate(240deg)}
+#stage.paper-workbench.playing .spool{animation-play-state:running}
+#stage.paper-workbench .recorder-monitor{position:absolute;left:17%;top:10%;width:60%;height:29px;padding:0;margin:0;gap:0}
+#stage.paper-workbench .level-unit{width:100%}
+#stage.paper-workbench .level-bars{height:22px;gap:3px;align-items:end;margin:0}
+#stage.paper-workbench .level-bars i{height:16px;width:12px;border:0;border-radius:1px;background:#373d35;transform:skewX(-5deg)}
+#stage.paper-workbench .level-bars i:nth-child(-n+3){height:9px}
+#stage.paper-workbench .level-bars i:nth-child(n+7){height:22px}
+#stage.paper-workbench .level-bars i.lit{background:#cad59c;box-shadow:0 0 2px #ddeca744}
+#stage.paper-workbench .volume-unit{left:-16px;top:141px;width:80px;height:26px;opacity:0;transition:opacity .15s}
+#stage.paper-workbench .recorder-shell:hover .volume-unit,#stage.paper-workbench .volume-unit:focus-within{opacity:1}
+#stage.paper-workbench #hardware-volume{position:static;width:80px;height:22px;accent-color:#baaa87;opacity:1;cursor:ew-resize}
+#stage.paper-workbench #hardware-stop{left:5%;top:43%;width:9%;height:8%;font-size:0;min-width:0;border:0;background:transparent;color:transparent;box-shadow:none;border-radius:4px}
+#stage.paper-workbench #hardware-stop:hover{outline:2px solid #f5d9a3}
+#stage.paper-workbench #record-button{left:54%;top:62%;width:25%;height:28%;min-height:0;border:0;border-radius:50%;background:transparent;box-shadow:none;padding:0;margin:0;filter:none;transform:none;transition:background .12s,translate .12s}
+#stage.paper-workbench #record-button:hover{background:#e4bda630;filter:none}
+#stage.paper-workbench #record-button .record-dot{display:none}
+#stage.paper-workbench #record-button:disabled{opacity:.6;filter:saturate(.3);background:#25283d66;cursor:not-allowed}
+#stage.paper-workbench #record-button:active{translate:0 2px}
+#stage.paper-workbench .pedalboard{position:absolute;left:0;top:325px;width:265px;height:148px;display:flex;align-items:start;justify-content:space-between;gap:10px;margin:0;padding:0}
+#stage.paper-workbench .pedalboard:after{display:none}
+#stage.paper-workbench .effect-pedal{position:relative;left:auto;top:0;width:123px;height:145px;flex:0 0 123px;margin:0;padding:0;transform:rotate(-3deg);filter:drop-shadow(2px 5px 2px #25263455)}
+#stage.paper-workbench .effect-pedal.reverb-pedal{top:4px;width:125px;height:144px;transform:rotate(4deg)}
+#stage.paper-workbench .delay-pedal{--pedal-image:var(--tex-pedal-delay)}
+#stage.paper-workbench .reverb-pedal{--pedal-image:var(--tex-pedal-reverb)}
+#stage.paper-workbench .effect-pedal>b{left:15%;top:35%;width:70%;height:16%;font-size:18px;font-weight:600;color:#514b47;transform:none}
+#stage.paper-workbench .pedal-led{left:45.912%;top:47.124%;width:10px;height:10px;margin:0;transform:translate(-50%,-50%);background:#d38c45;border:1px solid #493631;box-shadow:none}
+#stage.paper-workbench .reverb-pedal .pedal-led{left:45.814%;top:45.808%}
+#stage.paper-workbench .effect-pedal[aria-pressed="true"] .pedal-led{background:#e8d49a;box-shadow:0 0 5px #dfc99555;animation:paper-status-pulse 2.5s ease-in-out infinite}
+#stage.paper-workbench .effect-pedal:hover{filter:brightness(1.1) drop-shadow(2px 5px 2px #25263455)}
+#stage.paper-workbench .estimate{position:absolute;left:24px;top:489px;width:224px;height:38px;display:flex;justify-content:space-between;align-items:center;margin:0;padding:0;color:#e1d4b9}
+#stage.paper-workbench .estimate b{font:22px var(--font-number);color:#e1d4b9}
+#stage.paper-workbench #combos-button{min-width:74px;min-height:34px;padding:4px 9px;font-size:19px;color:#e3d4b7;border:1px solid #baa98c55;background:#3b3c4055;border-radius:5px}
+#stage.paper-workbench.listening-only .score-panel:after{content:'♫';position:absolute;inset:0;display:grid;place-items:center;font-size:35px;color:#64594c}
+
+/* Three small phrase cards remain the secondary action surface. Five-card draws
+   narrow individual cards rather than cover the score. */
+#stage.paper-workbench .hand-tray{left:155px;right:155px;top:840px;height:220px;padding:0;margin:0;z-index:8;pointer-events:none}
+#stage.paper-workbench .hand-content{display:grid;grid-template-columns:250px minmax(0,1fr) 250px;gap:20px;height:100%;align-items:end;perspective:1400px}
+#stage.paper-workbench #hand{height:220px;min-height:0;display:flex;align-items:flex-end;justify-content:center;gap:13px;padding:0;perspective:1200px;overflow:visible}
+#stage.paper-workbench .card-slot,#stage.paper-workbench #hand.wide-hand .card-slot{width:var(--card-width,232px);height:200px;flex:0 0 var(--card-width,232px);margin:0;transform:translateY(var(--fan-y,0px)) rotate(var(--fan-angle,0deg));transform-origin:50% 95%;pointer-events:auto;transition:transform .22s cubic-bezier(.2,.8,.2,1)}
+#stage.paper-workbench .phrase-card,#stage.paper-workbench #hand.wide-hand .phrase-card{width:100%;height:200px;border:0;border-radius:5px;background:none;box-shadow:none;filter:none;transform:perspective(1200px) rotateX(var(--rx,2deg)) rotateY(var(--ry,0deg));transition:transform .16s ease-out,filter .16s;transform-style:preserve-3d}
+#stage.paper-workbench .phrase-card:before{inset:4px 4px -2px 5px;border-radius:5px;background:#9b886d;box-shadow:2px 5px 4px #21233055;transform:translateZ(-3px)}
+#stage.paper-workbench .card-front{inset:0;padding:0;border:0;border-radius:3px;background:transparent;box-shadow:none;overflow:hidden;isolation:isolate}
+#stage.paper-workbench .card-front:before{inset:0;background-image:var(--tex-card);background-size:var(--tex-card-size,100% 100%);background-position:center;background-repeat:var(--tex-card-repeat,no-repeat);opacity:var(--tex-card-opacity,1)}
+#stage.paper-workbench .card-front:after{content:'';position:absolute;left:7%;right:7%;top:17%;bottom:7%;z-index:-1;pointer-events:none;background:var(--card-ink);mix-blend-mode:color;opacity:.55;border-radius:5px}
+#stage.paper-workbench .card-name,#stage.paper-workbench #hand.wide-hand .card-name{position:absolute;left:12%;right:12%;top:3%;height:12%;display:flex;align-items:center;justify-content:center;margin:0;font-size:26px;font-weight:600;line-height:1;letter-spacing:2px;color:#26334b;text-shadow:none;white-space:nowrap}
+#stage.paper-workbench .card-art{position:absolute;left:12%;right:12%;top:16%;height:47%;display:flex;align-items:center;justify-content:center;margin:0;background:none;border:0}
+#stage.paper-workbench .card-art img{position:static;width:180px;height:150px;max-width:none;object-fit:contain;image-rendering:auto;opacity:1;transform:translateZ(5px);filter:drop-shadow(1px 2px 1px #55423a33)}
+#stage.paper-workbench.full-preview .estimate{display:none}
+#stage.paper-workbench .effect-pedal>b{display:none}
+#stage.paper-workbench .card-pattern{position:absolute;left:12%;right:12%;top:67%;height:24%;margin:0;border:0;border-radius:2px;background:transparent;overflow:hidden}
+#stage.paper-workbench .card-pattern svg{width:100%;height:100%;display:block}
+#stage.paper-workbench .card-back{border:0;border-radius:4px;background:none}
+#stage.paper-workbench .card-back:before{background-image:var(--tex-cardback);background-size:var(--tex-cardback-size,100% 100%);background-repeat:var(--tex-cardback-repeat,no-repeat)}
+#stage.paper-workbench .card-slot:hover,#stage.paper-workbench .card-slot:focus-within,#stage.paper-workbench #hand.wide-hand .card-slot:hover{transform:translateY(-8px) rotate(0deg);z-index:30}
+#stage.paper-workbench .card-slot:hover .phrase-card,#stage.paper-workbench .card-slot:focus-within .phrase-card{transform:perspective(1200px) rotateX(var(--rx,2deg)) rotateY(var(--ry,0deg));filter:brightness(1.03)}
+#stage.paper-workbench .phrase-card:hover .card-front{box-shadow:none;filter:none}
+#stage.paper-workbench .phrase-card:active{transform:translateY(3px) rotateX(0deg) rotateY(0deg);filter:brightness(.96)}
+#stage.paper-workbench .phrase-card.selected{filter:drop-shadow(0 0 5px #ead39b88)}
+#stage.paper-workbench .phrase-card.flipped{transform:rotateY(180deg)}
+#stage.paper-workbench .card-actions{position:absolute;top:-25px;right:3px;gap:4px;opacity:0;transform:none;pointer-events:none;transition:opacity .15s}
+#stage.paper-workbench .card-slot:hover .card-actions,#stage.paper-workbench .card-slot:focus-within .card-actions{opacity:1;transform:none;pointer-events:auto}
+#stage.paper-workbench .card-actions:has(.marked){opacity:1;pointer-events:auto}
+#stage.paper-workbench .card-actions button{min-width:33px;height:30px;min-height:30px;padding:2px 6px;font-size:14px;border:1px solid #a69276;border-radius:4px;background:#e5d7b9;color:#655447;box-shadow:0 2px 0 #82705a}
+#stage.paper-workbench .card-actions .marked{background:#c3d1aa;color:#465342}
+#stage.paper-workbench .card-slot.entering{animation:paper-card-arrive .32s ease-out both;animation-delay:calc(var(--order)*40ms)}
+#stage.paper-workbench .pile,#stage.paper-workbench .discard-pile{width:220px;height:195px;margin:0;padding:0;align-self:end;justify-self:center;transform:rotate(-5deg);pointer-events:auto;background:none;border:0}
+#stage.paper-workbench .discard-pile{transform:rotate(6deg)}
+#stage.paper-workbench .pile-visual,#stage.paper-workbench .discard-pile .pile-visual{width:205px;height:178px;margin:0;transform:none;border:0;background:none;box-shadow:none}
+#stage.paper-workbench .pile-visual img{width:100%;height:100%;object-fit:contain;image-rendering:auto;transform:none;filter:drop-shadow(2px 4px 2px #24282f55)}
+#stage.paper-workbench .pile:hover .pile-visual{transform:translateY(-4px)}
+#stage.paper-workbench .pile b,#stage.paper-workbench .discard-pile b{position:absolute;left:174px;right:auto;top:133px;bottom:auto;display:block;min-width:55px;min-height:36px;padding:4px 14px;margin:0;transform:none;font-size:25px;background:var(--tex-paper-label) center/100% 100% no-repeat}
+#stage.paper-workbench .pile b span{font:22px var(--font-number);color:#5b5148;margin:0}
+#stage.paper-workbench .pile.empty .pile-visual:after{inset:25px;border-color:#d2c09a44}
+#stage.paper-workbench .empty-hand{font-size:17px;line-height:1.6;color:#dfd3bd;text-shadow:none}
+#stage.paper-workbench .bottom-line{left:34px;right:27px;bottom:11px;height:25px;z-index:9;display:flex;justify-content:flex-end;pointer-events:none}
+#stage.paper-workbench .bottom-line button{pointer-events:auto;font-size:21px;color:#c7b79d;min-width:35px;min-height:30px;background:none}
+#stage.paper-workbench .toast{top:802px;bottom:auto;font-size:16px;background:#3c3b3aeb;border:1px solid #d1c0a4;color:#efe3cd;max-width:1100px;z-index:80}
+
+/* Keep semantic detail in the DOM and accessible names, without busy captions. */
+#stage.paper-workbench .device-name,#stage.paper-workbench .track-label>div,#stage.paper-workbench .arranger-heading,#stage.paper-workbench .arranger-footer,#stage.paper-workbench #song-name,#stage.paper-workbench #segment-title,#stage.paper-workbench #tape-segment,#stage.paper-workbench #record-help,#stage.paper-workbench #record-button>b,#stage.paper-workbench .card-desc,#stage.paper-workbench .card-kind,#stage.paper-workbench .hand-heading,#stage.paper-workbench .pile-name,#stage.paper-workbench .bottom-line>span{position:absolute!important;clip:rect(0,0,0,0)!important;width:1px!important;height:1px!important;overflow:hidden!important;padding:0!important;margin:-1px!important;white-space:nowrap!important}
+#stage.paper-workbench .card-art .rarity,#stage.paper-workbench .card-art:before{display:none}
+#stage.paper-workbench .topbar button:focus-visible,#stage.paper-workbench .instrument:focus-visible,#stage.paper-workbench .track-label:focus-visible,#stage.paper-workbench .track-target:focus-visible,#stage.paper-workbench .effect-pedal:focus-visible,#stage.paper-workbench .phrase-card:focus-visible,#stage.paper-workbench .pile:focus-visible,#stage.paper-workbench #record-button:focus-visible{outline:3px solid #f2d79b;outline-offset:4px}
+@keyframes paper-card-arrive{from{opacity:0;translate:0 16px}to{opacity:1;translate:0 0}}
+@keyframes paper-status-pulse{50%{filter:brightness(1.12)}}
+@media(hover:none){#stage.paper-workbench .card-actions{opacity:1;pointer-events:auto}}
+#stage.paper-workbench.reduced-motion .card-slot,#stage.paper-workbench.reduced-motion .phrase-card,#stage.paper-workbench.reduced-motion .instrument,#stage.paper-workbench.reduced-motion .effect-pedal{transform:none;translate:none}
+@media(prefers-reduced-motion:reduce){#stage.paper-workbench .topbar *,#stage.paper-workbench .workspace *,#stage.paper-workbench .hand-tray *,#stage.paper-workbench .workspace *:before,#stage.paper-workbench .hand-tray *:before{animation:none!important;transition:none!important}#stage.paper-workbench .card-slot,#stage.paper-workbench .phrase-card,#stage.paper-workbench .card-slot:hover,#stage.paper-workbench .card-slot:focus-within,#stage.paper-workbench #hand.wide-hand .card-slot,#stage.paper-workbench #hand.wide-hand .card-slot:hover{transform:none;translate:none}}

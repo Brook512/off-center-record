@@ -1,0 +1,20 @@
+{
+  "id": "icons.icon-exit",
+  "path": "icons/icon-exit.png",
+  "category": "icons",
+  "width": 1254,
+  "height": 1254,
+  "visible_bbox_alpha16": [
+    167,
+    230,
+    1111,
+    1061
+  ],
+  "sha256": "1423a74ee9dc63e18b81dc2b9155571f2457dcd26eebe1a80e95af8cc4008a0c",
+  "status": "qa_revision",
+  "pixels_edited": false,
+  "source_path": "D:/CodexData/home/generated_images/01a230e6-9983-7852-a132-5bb487b8ebd2/exec-86ceb096-e7e0-4b0a-a777-956d8cfc833a.png",
+  "tool": "built-in image_gen",
+  "reference": "icons/icon-tail-v2.png",
+  "prompt": "Independent game UI exit icon, tactile ivory cut-paper face with narrow antique gold rim. ONE simple bold open doorway and one right-pointing arrow crossing out through the doorway. Conventional EXIT APPLICATION pictogram, distinct from return/undo. Thick shapes readable at 32px. No words, letters, numbers, button backing, scattered objects, glow or outside shadows. Genuine transparent background. Frontal 2.5D paper relief, ivory/gold only."
+}

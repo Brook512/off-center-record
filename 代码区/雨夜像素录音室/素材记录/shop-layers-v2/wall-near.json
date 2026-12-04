@@ -1,0 +1,78 @@
+{
+  "asset": "wall-near.png",
+  "role": "柜台与两侧花盆近景，透明",
+  "date": "2026-12-02",
+  "generation": {
+    "tool": "built-in image_gen",
+    "mode": "edit/reference-guided",
+    "requestedWidth": 2560,
+    "requestedHeight": 1440,
+    "actualWidth": 1671,
+    "actualHeight": 941,
+    "native1080RequirementMet": false,
+    "resampled": false,
+    "transparentBackgroundRequested": true,
+    "originalFile": "D:/CodexData/home/generated_images/01a232b1-8934-77f2-b5f7-07d11830fae1/exec-ef17dc38-9f44-4c50-8187-8b427a3935d6.png",
+    "referenceImages": [
+      "D:/casual/off-center-record/美术参考/选唱片三布局-2026-12-02/01-record-wall.png",
+      "D:/casual/.site-artifacts/shop-layers-v2/wall-mid.png"
+    ]
+  },
+  "alphaCheck": {
+    "method": "System.Drawing LockBits read-only pixel scan",
+    "asset": "wall-near.png",
+    "width": 1671,
+    "height": 941,
+    "pixelFormat": "Format32bppArgb",
+    "minAlpha": 0,
+    "maxAlpha": 255,
+    "fullyTransparentPixels": 1176817,
+    "opaquePixels": 82,
+    "upperHalfMaxAlpha": 1,
+    "alphaSamples": {
+      "counter": 253,
+      "center": 0,
+      "front": 253,
+      "topCenter": 0,
+      "flowerLeft": 254,
+      "flowerRight": 253
+    },
+    "note": "真RGBA；透明区局部残余alpha1/255，实体采样253–254；未用代码阈值抠图或修改。"
+  },
+  "composition": {
+    "coordinateType": "视觉估算百分比，原点为左上角",
+    "counterTopY": [
+      78.1,
+      90
+    ],
+    "counterFrontY": [
+      90,
+      100
+    ],
+    "leftFlowerRect": [
+      0,
+      60,
+      10,
+      22
+    ],
+    "rightFlowerRect": [
+      90,
+      60,
+      10,
+      22
+    ],
+    "note": "整画幅叠放，不裁切；柜台比中层79%终止线略高，可覆盖接缝。工具原生宽1671，另外两层1672，保留原样。"
+  },
+  "review": {
+    "centralUpperRegionTransparent": true,
+    "onlyCounterAndTwoFlowerPots": true,
+    "emptyCounter": true,
+    "noUI": true,
+    "noText": true,
+    "noRainStreaks": true,
+    "noLightHalos": true,
+    "assessment": "构图与A参考保持；柜台已移除原稿橙色灯光池，保留固有木色和材质高光。"
+  },
+  "promptFile": "wall-near.prompt.txt",
+  "constraints": "未修改checkout；未使用代码裁切、抠图、填充或插值。"
+}

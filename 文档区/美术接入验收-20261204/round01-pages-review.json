@@ -1,0 +1,618 @@
+{
+  "schema": "rainy-night/independent-page-qa/v1",
+  "date": "2026-12-04",
+  "reviewer": "/root/dedicated_visual_qa",
+  "status": "FAIL",
+  "github_gate": "CLOSED",
+  "build_sha256": "0d840e38b229867803ad6a1085246af40b56e71041270fc13378fa3ef41092b9",
+  "evidence_manifest_sha256": "6e41c28e397baeab5def6bc819fda3c7e56a2b94ec28ed90dea7d82db6308873",
+  "method": "All 24 native 1920x1080 original PNGs were actually viewed individually and compared to the eight approved reference concepts and detailed UI flow. Screenshot existence or runtime checks were not used as visual approval.",
+  "runtime_evidence": {
+    "manifest_checks_before_cleanup": 142,
+    "final_log_checks": 149,
+    "failures": 0,
+    "source_frozen_during_capture": true,
+    "note": "Runtime success is independent from the visual FAIL conclusion."
+  },
+  "limitations": [
+    "Capture master audio is muted; this is not an auditory mix evaluation or a human player usability study.",
+    "All-theme scene review is separate and pending from independent_theme_qa.",
+    "Single snapshots and hover/down/cancel snapshots do not prove every continuous animation transition.",
+    "Only the visible captured state is approved where PASS_FOR_VISIBLE_STATE is recorded; this does not approve absent modes/states."
+  ],
+  "issues": [
+    {
+      "id": "R01-01",
+      "priority": "P1",
+      "screens": [
+        "01-main-menu-empty",
+        "18-main-menu-continue"
+      ],
+      "rects": [
+        [
+          500,
+          320,
+          1350,
+          570
+        ]
+      ],
+      "reference": "01-main-menu",
+      "finding": "The storefront has no visible lamp emission or warm local illumination. Its display-window upper panes and open door read as cold dark empty space, losing the approved warm open record-shop identity.",
+      "fix": "Restore physically sourced, localized steady warm light from the two actual lamps and interior. Keep cold exterior contrast; do not add full-screen glow, beat flashes or breathing light."
+    },
+    {
+      "id": "R01-02",
+      "priority": "P1",
+      "screens": [
+        "05-studio-two-empty",
+        "06-studio-two-pending",
+        "07-studio-two-audible",
+        "13-studio-three-pair"
+      ],
+      "rects": [
+        [
+          550,
+          848,
+          92,
+          26
+        ],
+        [
+          734,
+          848,
+          92,
+          26
+        ],
+        [
+          918,
+          848,
+          92,
+          26
+        ],
+        [
+          1102,
+          848,
+          92,
+          26
+        ],
+        [
+          1286,
+          848,
+          92,
+          26
+        ]
+      ],
+      "reference": "03-studio-two-tracks-v2 / 04-studio-three-tracks-v3",
+      "finding": "Every hand-card title has its lower glyph strokes clipped or printed past the paper label lower boundary. Confirmed by a read-only 1:1 crop of the captured evidence.",
+      "fix": "Align the real Label baseline to the valid paper-label interior; provide adequate label height/padding and maintain a readable font. Do not solve by shrinking text below the visual specification."
+    },
+    {
+      "id": "R01-03",
+      "priority": "P1",
+      "screens": [
+        "08-exchange-open"
+      ],
+      "rects": [
+        [
+          490,
+          220,
+          760,
+          400
+        ],
+        [
+          490,
+          620,
+          875,
+          220
+        ]
+      ],
+      "reference": "09-card-exchange-detail-v2 and UI flow section 09",
+      "finding": "Exchange is still a generic panel of instrument/name tiles. Candidates have no actual note-pattern previews, current wallet and remaining amount are not visible, and no selected outgoing/incoming review or final cost confirmation is presented. Same-instrument card differences cannot be assessed; the lower half is largely empty.",
+      "fix": "Use the generated drawer and shared card visuals; show actual note data for outgoing/selected incoming cards, budget/cost/remaining uses, specialization discount and explicit final activation after selection. Preserve game rules and actual audio."
+    },
+    {
+      "id": "R01-04",
+      "priority": "P1",
+      "screens": [
+        "14-replacement-main-tail"
+      ],
+      "rects": [
+        [
+          575,
+          450,
+          800,
+          253
+        ]
+      ],
+      "reference": "07-system-ui-v2 and UI flow section 07",
+      "finding": "The full-lane replacement modal retains four flat default text buttons and no instrument/card previews or before/after musical time windows. It is visually inconsistent with the integrated UI and does not show the two distinct main/tail consequences.",
+      "fix": "Compose the approved physical tray with old/new card and mini-score previews; retain concise explicit consequences for main replacement (two returned cards) and tail replacement (main restored across the full section). Use the same interactive material states as other UI."
+    },
+    {
+      "id": "R01-05",
+      "priority": "P2",
+      "screens": [
+        "13-studio-three-pair"
+      ],
+      "rects": [
+        [
+          529,
+          566,
+          32,
+          22
+        ],
+        [
+          898,
+          989,
+          52,
+          47
+        ]
+      ],
+      "reference": "04-studio-three-tracks-v3",
+      "finding": "The current tail symbol scales to a tiny thin horizontal object. It is not legible as a tail/last-bar action next to the large instrument icon or on the card button.",
+      "fix": "Use a compact legible tail symbol at >=32 px or an explicit last-bar filled glyph with a 52 px hit target; preserve the real complementary main/tail time windows."
+    },
+    {
+      "id": "R01-06",
+      "priority": "P2",
+      "screens": [
+        "05-studio-two-empty",
+        "07-studio-two-audible",
+        "13-studio-three-pair"
+      ],
+      "rects": [
+        [
+          1670,
+          616,
+          170,
+          30
+        ]
+      ],
+      "reference": "03/04 and accessibility/material contrast specification",
+      "finding": "The short weakest-condition feedback (for example sparse accompaniment / excessive onsets) is pale text directly over detailed light foliage and is difficult to read.",
+      "fix": "Place it on a small consistent dark instrument readout or cream paper label with sufficient text contrast; do not add a long permanent explanation."
+    },
+    {
+      "id": "R01-07",
+      "priority": "P2",
+      "screens": [
+        "11-workshop-can-buy"
+      ],
+      "rects": [
+        [
+          226,
+          390,
+          371,
+          154
+        ]
+      ],
+      "reference": "05-workshop-v2 and actual card-data specification",
+      "finding": "The four keyboard unlock cards are identical placeholders with blank name strips and blank note-preview slots. This hides which four different phrases are unlocked.",
+      "fix": "Render the actual four keyboard card names and note patterns with the shared card component or provide a real focused detail showing all four; retain the same compact workshop composition."
+    },
+    {
+      "id": "R01-08",
+      "priority": "P2",
+      "screens": [
+        "01-main-menu-empty",
+        "18-main-menu-continue"
+      ],
+      "rects": [
+        [
+          1795,
+          35,
+          90,
+          90
+        ]
+      ],
+      "reference": "01-main-menu and UI flow section 01",
+      "finding": "The root-menu QuitButton is drawn as the same curved Back arrow used for navigation. There is no parent page at this location, and activating it exits the application.",
+      "fix": "Use an unambiguous exit/door symbol or a short visible exit label. Tooltip-only explanation is insufficient for this potentially surprising root-menu action."
+    },
+    {
+      "id": "R01-09",
+      "priority": "P2",
+      "screens": [
+        "01-main-menu-empty",
+        "10-guidance"
+      ],
+      "rects": [
+        [
+          30,
+          1005,
+          180,
+          45
+        ],
+        [
+          1480,
+          802,
+          43,
+          34
+        ]
+      ],
+      "reference": "minimum 52 px control hit target",
+      "finding": "CreditsButton is only 45 px high; SkipGuideButton is 43 x 34 px. Real hit rectangles were read from the captured manifest, and the small guidance close mark was visibly inspected.",
+      "fix": "Expand actual hit regions to at least 52 px on the short dimension without overlapping hand cards. The close glyph itself may remain small."
+    }
+  ],
+  "coverage_pending": [
+    "Pause modal",
+    "New recording overwrite confirmation",
+    "Draw/discard tray browser",
+    "Instrument detail before/after unlock",
+    "Commission detailed metrics",
+    "Paged graphic manual",
+    "Credits/licenses",
+    "Keyboard focus",
+    "Old free-recording HUD",
+    "Old four-section work replay",
+    "Exchange selected/cost/free/insufficient states after redesign"
+  ],
+  "round00_recheck": [
+    {
+      "id": "R00-01",
+      "status": "PASS",
+      "note": "Crowded five phase names removed from permanent header."
+    },
+    {
+      "id": "R00-02",
+      "status": "PARTIAL_FAIL",
+      "note": "Remove hit areas enlarged; tail icon remains illegible (R01-05)."
+    },
+    {
+      "id": "R00-03",
+      "status": "PASS",
+      "note": "Empty discard tray is physically empty; nonempty state has cards and true count."
+    },
+    {
+      "id": "R00-04",
+      "status": "PASS",
+      "note": "Pedal names now below bodies; knobs unobscured."
+    },
+    {
+      "id": "R00-05",
+      "status": "PARTIAL_FAIL",
+      "note": "Card group width and height are improved, but title label clipping is still a blocker (R01-02)."
+    },
+    {
+      "id": "R00-06",
+      "status": "PASS",
+      "note": "Bar numbers inside dark score area rather than gold edge."
+    },
+    {
+      "id": "R00-07",
+      "status": "PASS",
+      "note": "Device leads visibly meet physical jacks and terminate behind display; no obvious floating cable ends in captured states."
+    },
+    {
+      "id": "R00-08",
+      "status": "PENDING",
+      "note": "Current captures are session-v2; old free-mode wide score plate requires supplemental evidence."
+    }
+  ],
+  "observed_positive": [
+    "Eight-slot/two-page album wall with clear active/free/commission entrances.",
+    "Main score area remains visually dominant and hand cards no longer cover it.",
+    "Pending phrase has a clock/dashed muted notes; audible phase changes to solid bright notes and device activity marker.",
+    "Record button has visibly distinct hover and pressed material states; release outside retains section state in real input test.",
+    "Workshop wallet, price and disabled expansion are visually distinguishable.",
+    "Saved unsuccessful work, completed contract and actual archive error have different readable status text; retry actually succeeds.",
+    "Independent physical device/card/turntable materials are coherent and much closer to references."
+  ],
+  "captures": [
+    {
+      "id": "01-main-menu-empty",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\01-main-menu-empty.png",
+      "sha256": "27c45f0c04c498b4ad0eb39b94d058d6e5e36820e934e34b022aa34cf25ccd3b",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "FAIL",
+      "issues": [
+        "R01-01",
+        "R01-08",
+        "R01-09"
+      ]
+    },
+    {
+      "id": "01b-library-empty",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\01b-library-empty.png",
+      "sha256": "cf945b4b4ca079920cc0ae4e47f4b63ad1a1b284e93024483bd26238fbb7b7f8",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "02-album-page1",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\02-album-page1.png",
+      "sha256": "0c493805fe20c66cdaefc4ca97237aa7a1e71ed93f0e798482ae6d92292ee453",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "03-album-page2",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\03-album-page2.png",
+      "sha256": "aeebeb6bc21561477048eb6220d49c105a6f920bd7a942338bb31a87e762508a",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "04-commission-select",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\04-commission-select.png",
+      "sha256": "60f96ad4f0338393194be4e07f314d9caef09f660a6bc7bd2a716ea493da135f",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "05-studio-two-empty",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\05-studio-two-empty.png",
+      "sha256": "b36c82bfb42be1aff6500772f208b519e7576b5f7192a15665180e74c91aedd8",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "FAIL",
+      "issues": [
+        "R01-02",
+        "R01-06"
+      ]
+    },
+    {
+      "id": "06-studio-two-pending",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\06-studio-two-pending.png",
+      "sha256": "a99ac519d2d3c967a0aa327aaabeae8d75bd093f0dc0ae1762a27bac3defd506",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "FAIL",
+      "issues": [
+        "R01-02"
+      ]
+    },
+    {
+      "id": "07-studio-two-audible",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\07-studio-two-audible.png",
+      "sha256": "4e7fb7c48e41c5b5b622211c0152bff2823cccfcb6ff44be57081b64c4cd1680",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "FAIL",
+      "issues": [
+        "R01-02",
+        "R01-06"
+      ]
+    },
+    {
+      "id": "state-record-hover",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\state-record-hover.png",
+      "sha256": "9be775a27d060689a4abd3721ac292007343a44bedb15f34effcd5edd887ea1c",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "state-record-pressed",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\state-record-pressed.png",
+      "sha256": "96702725f425bb14340ecf72a06d2ff097cf3ec3d7c75f3632542e1922d0649b",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "state-record-cancelled",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\state-record-cancelled.png",
+      "sha256": "596d1e36c9adb9d1f34b2d3f374cf2a8e3925c86b0892a9150d56e996509b6b1",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "08-exchange-open",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\08-exchange-open.png",
+      "sha256": "1ecb1e4a265c1e1d3f3475e1246d84ca94f157e0b94bc9baf2295d4069de8bf3",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "FAIL",
+      "issues": [
+        "R01-03"
+      ]
+    },
+    {
+      "id": "09-settings",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\09-settings.png",
+      "sha256": "b79b35767f6c565b70f008e2f71b498156d934c7ad3c38ad81837041bf5f7f1a",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "10-guidance",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\10-guidance.png",
+      "sha256": "c50f170f92bd19cd217d5c923105e15a64111d352de621b430ed9b303c3d8171",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "FAIL",
+      "issues": [
+        "R01-09"
+      ]
+    },
+    {
+      "id": "11-workshop-can-buy",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\11-workshop-can-buy.png",
+      "sha256": "76f1acd5b4c9ec04d5a772477c5dde3fd851b8fc8df638ca85e84b152df24662",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "FAIL",
+      "issues": [
+        "R01-07"
+      ]
+    },
+    {
+      "id": "12-workshop-insufficient",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\12-workshop-insufficient.png",
+      "sha256": "9a1f7ec42aa20c230e4e645f4f46c898eae16806c23f1382a7c9b4c022f88e65",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "13-studio-three-pair",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\13-studio-three-pair.png",
+      "sha256": "713e8877c1b67b4fd6d36df09dfe5cd02dc945ab00550eb8c2b4db1bcef71957",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "FAIL",
+      "issues": [
+        "R01-02",
+        "R01-05",
+        "R01-06"
+      ]
+    },
+    {
+      "id": "14-replacement-main-tail",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\14-replacement-main-tail.png",
+      "sha256": "e15633957db37ddbfcad800c09fa626f223e5276188880efe753532c7f140c59",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "FAIL",
+      "issues": [
+        "R01-04"
+      ]
+    },
+    {
+      "id": "15-result",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\15-result.png",
+      "sha256": "63d212707fc701e314f84b9822441069274fe785e05b9266e9ff2064fe7835e0",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "16-library",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\16-library.png",
+      "sha256": "7e3493e3d7a3bae32e70590d876fa75a75fdf287b4bbb6b40eafab5b951d6e23",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "17-replay",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\17-replay.png",
+      "sha256": "9aef5c31a07baaf0f60151b11b0d5ebd3b86587deb71eaa2ae42a63b2e6818f2",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "18-main-menu-continue",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\18-main-menu-continue.png",
+      "sha256": "63c78d2297b734a07456db8dd6c9dfc0a6b8d7cb287adafa09db95b51df6a8a7",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "FAIL",
+      "issues": [
+        "R01-01",
+        "R01-08"
+      ]
+    },
+    {
+      "id": "19-save-error",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\19-save-error.png",
+      "sha256": "975498db0a8e44ef925333d986ec23c79293d6d6dc57a27c7bc97478ad970b44",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    },
+    {
+      "id": "20-result-contract",
+      "file": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\art-integration-20261204\\round01-pages\\20-result-contract.png",
+      "sha256": "e46d283d19d2bbf1669f45912fcdcb74e5146771970936290e9890aab0281ed4",
+      "actually_viewed": true,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "page_visual_status": "PASS_FOR_VISIBLE_STATE",
+      "issues": []
+    }
+  ]
+}

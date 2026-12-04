@@ -1,0 +1,39 @@
+{
+  "song_id": "the-entertainer",
+  "retrieved_utc": "2026-12-04",
+  "edition_license": "Public Domain",
+  "maintainer": "Chris Sawer",
+  "catalog_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=263",
+  "files": [
+    {
+      "file": "source-page.html",
+      "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=263",
+      "bytes": 5937,
+      "sha256": "27025530b16ec6f96ea14ff46365eeba6c9e75a0c67965370124d0a014fc3403"
+    },
+    {
+      "file": "license.html",
+      "url": "https://www.mutopiaproject.org/legal.html",
+      "bytes": 6786,
+      "sha256": "21dd9566f45b2b238be3e79c449d03fb964854e85e5d1d6e6c244d3352136aa3"
+    },
+    {
+      "file": "source.mid",
+      "url": "https://www.mutopiaproject.org/ftp/JoplinS/entertainer/entertainer.mid",
+      "bytes": 22084,
+      "sha256": "33e4e81ee64ffb2edf90d1c6a1ddee7276507296bfb915c2bb775231a467f066"
+    },
+    {
+      "file": "source.pdf",
+      "url": "https://www.mutopiaproject.org/ftp/JoplinS/entertainer/entertainer-a4.pdf",
+      "bytes": 255142,
+      "sha256": "c1371e0827ee8ec5df5f1a56483bc826035c2608e2f3e5f35cd43fc12fe292f7"
+    },
+    {
+      "file": "source.ly",
+      "url": "https://www.mutopiaproject.org/ftp/JoplinS/entertainer/entertainer.ly",
+      "bytes": 11100,
+      "sha256": "3a07fcf4f47b6000ced3e6579ef74bebb3c15af82d542a3aa42271f797544f7d"
+    }
+  ]
+}

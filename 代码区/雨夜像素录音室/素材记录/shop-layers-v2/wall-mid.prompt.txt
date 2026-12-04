@@ -1,0 +1,17 @@
+Use case: precise-object-edit
+Asset type: wall-mid.png, a transparent RGBA middle layer for a 2.5D pixel-art game scene.
+Edit target: the supplied complete record-wall menu reference. Preserve its exact straight-on camera, architectural silhouette, overall framing and relative screen coordinates. This is layer separation by image editing, not a new illustration or a new layout.
+Output: one 16:9 PNG at native 2560x1440, at least native 1920x1080, with TRUE TRANSPARENT ALPHA. Keep the whole original canvas. Do not crop, zoom, recenter, resize objects, make a contact sheet, add a background color, or paint a checkerboard.
+KEEP ONLY THESE MIDDLE-LAYER OBJECTS:
+- The full dark wooden shop wall and structural posts, predominantly x=20%..80%, y=0%..79%, preserving the reference's plum/walnut pixel woodgrain and joinery.
+- The top-center wooden sign and its copper edging at x~35%..65%, y~4%..14%, but make its face completely blank: REMOVE ALL LETTERING.
+- All THREE hanging copper lamp housings at x~31%, 50%, 69%, y~17%..21%. They are switched OFF: visible dull copper material and a dark inner underside, NO shining bulb, NO emission, NO golden cone, NO halo, NO bloom or colored light spill.
+- The original central THREE-COLUMN, TWO-ROW record rack, with its physical horizontal ledges and vertical structure aligned with the original six cover positions. REMOVE ALL SIX ALBUM SLEEVES COMPLETELY and replace each sleeve area with an EMPTY dark muted-purple wooden/velvet backing. Exactly six empty backing areas, three top and three bottom. Keep each empty cell simple, dark, uniform and unobstructed so album DOM artwork can later be overlaid. Do not leave stacks, paper edges, cover shadows, selection borders, locks or symbols.
+- The left and right window FRAMES and all structural mullions at the exact original positions. Cut every GLASS PANE INTERIOR out to fully transparent alpha so a separate outdoor layer can show through. No city, mountains, glass tint, reflections, raindrops or rain streaks remain in these transparent window openings. Keep the physical frames opaque.
+REMOVE TO TRUE ALPHA:
+- The entire foreground countertop and counter front from y=79% down to y=100%; this complete bottom band must be transparent for a separate foreground layer.
+- ALL flowers, leaves, vines and plant pots at every corner and side, leaving only the underlying wooden structure or transparent windows where appropriate.
+- ALL UI: back button, gear, play button, arrows, progress dots, title text, selection highlights, locked icons.
+LIGHTING: neutral low-light diffuse environment only. The wood and copper retain natural material colors and small ambient construction shadows, but REMOVE every warm lamp pool, orange reflection and glow. Shadows should be restrained and baked only into the solid architecture, not translucent effects across empty holes.
+STYLE: faithfully preserve the reference's crisp hand-crafted pixel clusters and sharp intentional pixels. No painterly smoothing, no photographic surfaces, no new ornamentation.
+Important alpha contract: central empty record cells stay OPAQUE dark purple; both side window panes and the ENTIRE bottom 21% are fully transparent. Three lamps remain visible but unlit. The central header is blank. Absolutely no text, numbers, icons, covers, records, people, particles, rain, lighting halos or watermark.

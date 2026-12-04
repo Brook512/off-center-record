@@ -1,0 +1,335 @@
+{
+  "song_id": "sugar-plum",
+  "sections": 5,
+  "notes_checked": 913,
+  "quarter_bpm": 80,
+  "seconds": 30.0,
+  "score_sha256": "1063d9491ffce25c407a61e2586a935e1eb8dd2ee376a3066a25d99f793bdf84",
+  "metadata": {
+    "ppq": 960,
+    "tempos": [],
+    "meters": [],
+    "keys": []
+  },
+  "source": {
+    "catalog_url": "https://sibleydigitalscores.lib.rochester.edu/s/sibley-digital-scores/item/430472",
+    "title": "Danse de la Fée-Dragée, Op.71a, II(b)",
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "copyright_notice": "Historical composition/edition; scan credited to Sibley Music Library",
+    "typesetter": "Historical score: P. I. Tchaikovsky / D. Rahter; new manual transcription: Rainy Night Records / Codex",
+    "edition": "D. Rahter early full-score reprint, plate 319, printed pages 48–51; Sibley Music Library scan, hdl:1802/18390",
+    "license": "Public-domain historical composition/edition; Sibley NoC-US-1.0 statement is US-specific",
+    "license_url": "https://rightsstatements.org/page/NoC-US/1.0/",
+    "source_file": "source-transcription.json",
+    "source_sha256": "595b9e982873bb7ff4fe895620648141eee292d518f49c45f11c28f48e349580",
+    "part": "Complete notated right-hand celesta staff, source bars 5–24; all chord tones and rests retained. Concert rendering uses written piano-option pitches, without the celesta octave transposition. Accompaniment pitch pools are taken from those actual right-hand sonorities, not a claimed transcription of the orchestral bass.",
+    "selected_tracks": [
+      1
+    ],
+    "harmony_tracks": [
+      1
+    ],
+    "source_bars": [
+      5,
+      24
+    ],
+    "source_type": "manual_notation_transcription; source_tick is computed from printed bar and notated onset, not a downloaded MIDI tick",
+    "source_scan_sha256": "29de8eace207f3cc1521fb4da198249b581f4798e5f28a17d3de8b1736ee12d6",
+    "scan_url": "https://sibleydigitalscores.lib.rochester.edu/files/original/430472/39087009433006score.pdf"
+  },
+  "adaptation": {
+    "tempo_bpm": 80,
+    "bpm_unit": "quarter_note",
+    "melody_gate": 1,
+    "description": "Five contiguous source-score excerpts; full selected voice retained. Twelve newly arranged patterns follow source accompaniment pitch pools and real meter; no recorded performance used.",
+    "adapter": "Rainy Night Records project / Codex-assisted score pipeline",
+    "data_license": "CC-BY-4.0",
+    "changes": [
+      "Theme excerpt split into five contiguous sections",
+      "Source voice reassigned to synthesized game instrument",
+      "Three instruments with four selectable accompaniment textures each",
+      "Uniform notated durations; expressive rubato and dynamic variation are not simulated",
+      "80 quarter BPM chosen for the source Andante non troppo marking, which has no numeric metronome indication",
+      "Written pitches retained as the printed piano substitute; no additional celesta octave shift",
+      "Right-hand rests in bars 23–24 remain rests; accompaniment uses only source right-hand pitch pools and stays silent there except designed drum patterns",
+      "Manual transcription and new arrangement data CC BY 4.0; this does not relabel the historical composition or scan as CC BY"
+    ]
+  },
+  "source_ranges": [
+    {
+      "id": "sugar-plum-1",
+      "source_start_tick": 7680,
+      "source_end_tick": 15360,
+      "bar_map": [
+        {
+          "source_bar": 5,
+          "source_start_tick": 7680,
+          "source_end_tick": 9600,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 6,
+          "source_start_tick": 9600,
+          "source_end_tick": 11520,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 7,
+          "source_start_tick": 11520,
+          "source_end_tick": 13440,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 8,
+          "source_start_tick": 13440,
+          "source_end_tick": 15360,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    },
+    {
+      "id": "sugar-plum-2",
+      "source_start_tick": 15360,
+      "source_end_tick": 23040,
+      "bar_map": [
+        {
+          "source_bar": 9,
+          "source_start_tick": 15360,
+          "source_end_tick": 17280,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 10,
+          "source_start_tick": 17280,
+          "source_end_tick": 19200,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 11,
+          "source_start_tick": 19200,
+          "source_end_tick": 21120,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 12,
+          "source_start_tick": 21120,
+          "source_end_tick": 23040,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    },
+    {
+      "id": "sugar-plum-3",
+      "source_start_tick": 23040,
+      "source_end_tick": 30720,
+      "bar_map": [
+        {
+          "source_bar": 13,
+          "source_start_tick": 23040,
+          "source_end_tick": 24960,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 14,
+          "source_start_tick": 24960,
+          "source_end_tick": 26880,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 15,
+          "source_start_tick": 26880,
+          "source_end_tick": 28800,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 16,
+          "source_start_tick": 28800,
+          "source_end_tick": 30720,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    },
+    {
+      "id": "sugar-plum-4",
+      "source_start_tick": 30720,
+      "source_end_tick": 38400,
+      "bar_map": [
+        {
+          "source_bar": 17,
+          "source_start_tick": 30720,
+          "source_end_tick": 32640,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 18,
+          "source_start_tick": 32640,
+          "source_end_tick": 34560,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 19,
+          "source_start_tick": 34560,
+          "source_end_tick": 36480,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 20,
+          "source_start_tick": 36480,
+          "source_end_tick": 38400,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    },
+    {
+      "id": "sugar-plum-5",
+      "source_start_tick": 38400,
+      "source_end_tick": 46080,
+      "bar_map": [
+        {
+          "source_bar": 21,
+          "source_start_tick": 38400,
+          "source_end_tick": 40320,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 22,
+          "source_start_tick": 40320,
+          "source_end_tick": 42240,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 23,
+          "source_start_tick": 42240,
+          "source_end_tick": 44160,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 16.0,
+          "length_steps": 8.0
+        },
+        {
+          "source_bar": 24,
+          "source_start_tick": 44160,
+          "source_end_tick": 46080,
+          "meter": [
+            2,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 8.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "song_id": "nocturne-op9-2",
+  "sections": 5,
+  "notes_checked": 973,
+  "quarter_bpm": 66,
+  "seconds": 55.0,
+  "score_sha256": "7d32b80cbf2aa0561573dfd43aaebabc66fe7dadaa6952ea276aa10b91546cb7",
+  "metadata": {
+    "ppq": 384,
+    "tempos": [
+      {
+        "tick": 0,
+        "quarter_bpm": 66.000066000066,
+        "microseconds_per_quarter": 909090
+      }
+    ],
+    "meters": [
+      {
+        "tick": 0,
+        "meter": [
+          12,
+          8
+        ]
+      }
+    ],
+    "keys": [
+      {
+        "tick": 0,
+        "sharps": -3,
+        "minor": false,
+        "track": 1
+      },
+      {
+        "tick": 0,
+        "sharps": -3,
+        "minor": false,
+        "track": 2
+      }
+    ]
+  },
+  "source": {
+    "catalog_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590",
+    "title": "Nocturne, Op.9 No.2",
+    "composer": "Frédéric Chopin",
+    "copyright_notice": "Typeset using LilyPond by Renato Biolcati Rinaldi. Copyright © 2014. Mutopia-2014/12/18-1590",
+    "typesetter": "Renato Biolcati Rinaldi",
+    "edition": "Mutopia-2014/12/18-1590; G. Schirmer, New York, 1881",
+    "license": "CC-BY-SA-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_file": "source.mid",
+    "source_sha256": "e202d3941ce5f26397f57f59f0e2e4e3ad9e19061fa3c4dc596c5ee6a6a2548e",
+    "part": "Complete upper piano staff, including source ornaments and polyphony; no top-note reduction",
+    "selected_tracks": [
+      1
+    ],
+    "harmony_tracks": [
+      2
+    ],
+    "source_bars": [
+      0,
+      10
+    ]
+  },
+  "adaptation": {
+    "tempo_bpm": 66,
+    "bpm_unit": "quarter_note",
+    "melody_gate": 1,
+    "description": "Five contiguous source-score excerpts; full selected voice retained. Twelve newly arranged patterns follow source accompaniment pitch pools and real meter; no recorded performance used.",
+    "adapter": "Rainy Night Records project / Codex-assisted score pipeline",
+    "data_license": "CC-BY-SA-3.0",
+    "changes": [
+      "Theme excerpt split into five contiguous sections",
+      "Source voice reassigned to synthesized game instrument",
+      "Three instruments with four selectable accompaniment textures each",
+      "Uniform notated durations; expressive rubato and dynamic variation are not simulated"
+    ]
+  },
+  "source_ranges": [
+    {
+      "id": "nocturne-op9-2-1",
+      "source_start_tick": 0,
+      "source_end_tick": 4800,
+      "bar_map": [
+        {
+          "source_bar": 0,
+          "source_start_tick": 0,
+          "source_end_tick": 192,
+          "meter": [
+            12,
+            8
+          ],
+          "pickup": true,
+          "start_step": 0.0,
+          "length_steps": 2.0
+        },
+        {
+          "source_bar": 1,
+          "source_start_tick": 192,
+          "source_end_tick": 2496,
+          "meter": [
+            12,
+            8
+          ],
+          "pickup": false,
+          "start_step": 2.0,
+          "length_steps": 24.0
+        },
+        {
+          "source_bar": 2,
+          "source_start_tick": 2496,
+          "source_end_tick": 4800,
+          "meter": [
+            12,
+            8
+          ],
+          "pickup": false,
+          "start_step": 26.0,
+          "length_steps": 24.0
+        }
+      ]
+    },
+    {
+      "id": "nocturne-op9-2-2",
+      "source_start_tick": 4800,
+      "source_end_tick": 9408,
+      "bar_map": [
+        {
+          "source_bar": 3,
+          "source_start_tick": 4800,
+          "source_end_tick": 7104,
+          "meter": [
+            12,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 24.0
+        },
+        {
+          "source_bar": 4,
+          "source_start_tick": 7104,
+          "source_end_tick": 9408,
+          "meter": [
+            12,
+            8
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 24.0
+        }
+      ]
+    },
+    {
+      "id": "nocturne-op9-2-3",
+      "source_start_tick": 9408,
+      "source_end_tick": 14016,
+      "bar_map": [
+        {
+          "source_bar": 5,
+          "source_start_tick": 9408,
+          "source_end_tick": 11712,
+          "meter": [
+            12,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 24.0
+        },
+        {
+          "source_bar": 6,
+          "source_start_tick": 11712,
+          "source_end_tick": 14016,
+          "meter": [
+            12,
+            8
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 24.0
+        }
+      ]
+    },
+    {
+      "id": "nocturne-op9-2-4",
+      "source_start_tick": 14016,
+      "source_end_tick": 18624,
+      "bar_map": [
+        {
+          "source_bar": 7,
+          "source_start_tick": 14016,
+          "source_end_tick": 16320,
+          "meter": [
+            12,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 24.0
+        },
+        {
+          "source_bar": 8,
+          "source_start_tick": 16320,
+          "source_end_tick": 18624,
+          "meter": [
+            12,
+            8
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 24.0
+        }
+      ]
+    },
+    {
+      "id": "nocturne-op9-2-5",
+      "source_start_tick": 18624,
+      "source_end_tick": 23232,
+      "bar_map": [
+        {
+          "source_bar": 9,
+          "source_start_tick": 18624,
+          "source_end_tick": 20928,
+          "meter": [
+            12,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 24.0
+        },
+        {
+          "source_bar": 10,
+          "source_start_tick": 20928,
+          "source_end_tick": 23232,
+          "meter": [
+            12,
+            8
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 24.0
+        }
+      ]
+    }
+  ]
+}

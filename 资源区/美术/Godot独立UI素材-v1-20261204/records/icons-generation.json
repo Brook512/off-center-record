@@ -1,0 +1,1327 @@
+{
+  "tool": "built-in image_gen",
+  "status": "generated_and_file_audited",
+  "target_count": 32,
+  "items": [
+    {
+      "id": "pause",
+      "subject": "two identical vertical PAUSE bars in warm cream enamel, generous gap",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: two identical vertical PAUSE bars in warm cream enamel, generous gap.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-5f11abeb-8d08-41e2-bd9a-b884a852e125.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-5f11abeb-8d08-41e2-bd9a-b884a852e125.png",
+      "file": "icons/icon-pause.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "fcf21dffdb8fe357086a7c5f1e45393facea2b00363718dfca9fe87b60aaa120",
+      "source_sha256": "fcf21dffdb8fe357086a7c5f1e45393facea2b00363718dfca9fe87b60aaa120",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.695687,
+      "alpha_under16_fraction": 0.716514,
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        274,
+        215,
+        979,
+        1044
+      ],
+      "strict_corners_alpha0": false,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": "Native generator contains extremely low alpha corner noise; recorded without pixel editing."
+    },
+    {
+      "id": "play",
+      "subject": "a right-pointing equilateral PLAY triangle in warm cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: a right-pointing equilateral PLAY triangle in warm cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-64c5b43c-e255-43c9-9a5c-f88ec14a0901.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-64c5b43c-e255-43c9-9a5c-f88ec14a0901.png",
+      "file": "icons/icon-play.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "466c4099a014ea7bf88eedbb93a4b10a07688e93e3d29e754b36ea762617b108",
+      "source_sha256": "466c4099a014ea7bf88eedbb93a4b10a07688e93e3d29e754b36ea762617b108",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.788838,
+      "alpha_under16_fraction": 0.793539,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        279,
+        238,
+        975,
+        1040
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "settings",
+      "subject": "an eight-tooth SETTINGS cogwheel with a large round empty hole, warm cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: an eight-tooth SETTINGS cogwheel with a large round empty hole, warm cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-be9dd533-4733-4d67-80ff-ab305c4e550c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-be9dd533-4733-4d67-80ff-ab305c4e550c.png",
+      "file": "icons/icon-settings.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "7c405e7709ae99ceabcc0a9b61b5450c80898f7562a6e88b769ee77f65f198e8",
+      "source_sha256": "7c405e7709ae99ceabcc0a9b61b5450c80898f7562a6e88b769ee77f65f198e8",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.622586,
+      "alpha_under16_fraction": 0.636488,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        79,
+        91,
+        1174,
+        1162
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "stop",
+      "subject": "one STOP square with gently rounded corners, warm cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: one STOP square with gently rounded corners, warm cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-244d20b0-9053-4c44-88c2-fb9fca1c452f.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-244d20b0-9053-4c44-88c2-fb9fca1c452f.png",
+      "file": "icons/icon-stop.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "17a42cec6042c744fd160c286e17db6e56ee49abfc24d1698ec313221deaaffe",
+      "source_sha256": "17a42cec6042c744fd160c286e17db6e56ee49abfc24d1698ec313221deaaffe",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.539321,
+      "alpha_under16_fraction": 0.554478,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        195,
+        216,
+        1043,
+        1070
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "record",
+      "subject": "one solid RECORD circle, rich coral-red enamel, clean disk silhouette, not a button",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: one solid RECORD circle, rich coral-red enamel, clean disk silhouette, not a button.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-dc534da0-0486-45ed-b595-0d828356ef8d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-dc534da0-0486-45ed-b595-0d828356ef8d.png",
+      "file": "icons/icon-record.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "11c84c114c197b46411e6c978aa43c5912ad68122d146d19d4407020110f1b7a",
+      "source_sha256": "11c84c114c197b46411e6c978aa43c5912ad68122d146d19d4407020110f1b7a",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.516729,
+      "alpha_under16_fraction": 0.52785,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        127,
+        144,
+        1102,
+        1125
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "guide",
+      "subject": "an OPEN BOOK with two cream pages and exactly three simple navy line marks on each page, no letters",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: an OPEN BOOK with two cream pages and exactly three simple navy line marks on each page, no letters.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-925d2f81-591d-4f78-8fe6-b74066076d99.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-925d2f81-591d-4f78-8fe6-b74066076d99.png",
+      "file": "icons/icon-guide.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "198f5ed4d9c42c7eb43de86464a7d3308b163145746b27ad07e25575a58d04ab",
+      "source_sha256": "198f5ed4d9c42c7eb43de86464a7d3308b163145746b27ad07e25575a58d04ab",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.551607,
+      "alpha_under16_fraction": 0.559178,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        98,
+        281,
+        1151,
+        1011
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "home",
+      "subject": "simple HOME house silhouette, peaked roof, one door cutout, warm cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: simple HOME house silhouette, peaked roof, one door cutout, warm cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-a83eee47-02b1-4542-8b00-7452d78818b2.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-a83eee47-02b1-4542-8b00-7452d78818b2.png",
+      "file": "icons/icon-home.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "155be3fd44114904e84925ef08fb0f39c4443904725d5d2460f1984c1952ef3d",
+      "source_sha256": "155be3fd44114904e84925ef08fb0f39c4443904725d5d2460f1984c1952ef3d",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.673777,
+      "alpha_under16_fraction": 0.685443,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        145,
+        216,
+        1105,
+        1051
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "back",
+      "subject": "single broad LEFT-POINTING return arrow, warm cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: single broad LEFT-POINTING return arrow, warm cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-cdde1fa3-4278-4f0a-b61a-b066e182ab10.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-cdde1fa3-4278-4f0a-b61a-b066e182ab10.png",
+      "file": "icons/icon-back.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "920b710211f5f846c997a0f52b6dac831d8f96d365816c940f9a9f1c26b9617c",
+      "source_sha256": "920b710211f5f846c997a0f52b6dac831d8f96d365816c940f9a9f1c26b9617c",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.727175,
+      "alpha_under16_fraction": 0.736608,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        152,
+        216,
+        1068,
+        1075
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "library",
+      "subject": "three slightly staggered RECORD SLEEVES behind one simple vinyl disk, cream sleeves, dark navy disc, small coral label",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: three slightly staggered RECORD SLEEVES behind one simple vinyl disk, cream sleeves, dark navy disc, small coral label.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-32ece543-8eaa-497a-8749-d936fac63f0a.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-32ece543-8eaa-497a-8749-d936fac63f0a.png",
+      "file": "icons/icon-library.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "f2d3cd34b080a6bf44b1c86a09a98c7050282413230d24ac252f537ae70f124c",
+      "source_sha256": "f2d3cd34b080a6bf44b1c86a09a98c7050282413230d24ac252f537ae70f124c",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.553171,
+      "alpha_under16_fraction": 0.563344,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        133,
+        168,
+        1072,
+        1101
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "listen",
+      "subject": "simple HEADPHONES silhouette with generous arch opening, warm cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: simple HEADPHONES silhouette with generous arch opening, warm cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-016c8aeb-fcdf-438a-9621-ab4e73ac3579.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-016c8aeb-fcdf-438a-9621-ab4e73ac3579.png",
+      "file": "icons/icon-listen.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "a45c6731e7dadab3cf9585027ad612091db711c77aa4299d76f339428202e7dd",
+      "source_sha256": "a45c6731e7dadab3cf9585027ad612091db711c77aa4299d76f339428202e7dd",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.269054,
+      "alpha_under16_fraction": 0.73993,
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        112,
+        201,
+        1136,
+        1072
+      ],
+      "strict_corners_alpha0": false,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": "Native generator contains extremely low alpha corner noise; recorded without pixel editing."
+    },
+    {
+      "id": "lock",
+      "subject": "a CLOSED PADLOCK with round arch and simple keyhole cutout, cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: a CLOSED PADLOCK with round arch and simple keyhole cutout, cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-31da1a82-b9d1-4597-a865-db6bd36d9336.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-31da1a82-b9d1-4597-a865-db6bd36d9336.png",
+      "file": "icons/icon-lock.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "dbe145f520897f2be119b8a893d18164e871ae69c6a0a7a10bfa6a4dd5ea99bf",
+      "source_sha256": "dbe145f520897f2be119b8a893d18164e871ae69c6a0a7a10bfa6a4dd5ea99bf",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.460978,
+      "alpha_under16_fraction": 0.647546,
+      "corner_alpha": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        223,
+        139,
+        1020,
+        1126
+      ],
+      "strict_corners_alpha0": false,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": "Native generator contains extremely low alpha corner noise; recorded without pixel editing."
+    },
+    {
+      "id": "return_hand",
+      "subject": "one tilted small CARD above a broad left-curving RETURN arrow, cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: one tilted small CARD above a broad left-curving RETURN arrow, cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-f38e0c75-ddeb-4db8-8b45-5a2a5b206666.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-f38e0c75-ddeb-4db8-8b45-5a2a5b206666.png",
+      "file": "icons/icon-return_hand.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "fc152f3fb2e3c218c245eccd0a90516f2ba1ada6fccfe235dfc3762dfbd4d740",
+      "source_sha256": "fc152f3fb2e3c218c245eccd0a90516f2ba1ada6fccfe235dfc3762dfbd4d740",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.74578,
+      "alpha_under16_fraction": 0.754927,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        236,
+        187,
+        1012,
+        1104
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "exchange",
+      "subject": "two small offset CARD rectangles with two curved arrows pointing in opposite directions, cream enamel, clear exchange symbol",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: two small offset CARD rectangles with two curved arrows pointing in opposite directions, cream enamel, clear exchange symbol.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-f04f0f22-fa1a-4ee3-9dd3-8a7802aa0318.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-f04f0f22-fa1a-4ee3-9dd3-8a7802aa0318.png",
+      "file": "icons/icon-exchange.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "b319c08141682ee2b31e6e6accbe2e1769e64e485f67bbd5fc5912c289f668f0",
+      "source_sha256": "b319c08141682ee2b31e6e6accbe2e1769e64e485f67bbd5fc5912c289f668f0",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.703199,
+      "alpha_under16_fraction": 0.716322,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        234,
+        155,
+        973,
+        1132
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "tail",
+      "subject": "four small horizontal time-cells in a row, last cell filled mint, curved cream arrow entering ONLY that last cell; one compact coherent tail-phrase emblem",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: four small horizontal time-cells in a row, last cell filled mint, curved cream arrow entering ONLY that last cell; one compact coherent tail-phrase emblem.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-5dd0b8da-108c-4435-90db-7d66b1e13f8b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-5dd0b8da-108c-4435-90db-7d66b1e13f8b.png",
+      "file": "records/drafts/icons/icon-tail.png",
+      "copied": true,
+      "selected": false,
+      "superseded": true,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "2e7007aa6c5fa4c5187abaf778845cb0a70b3a99274634a9b9961691e88de29d",
+      "source_sha256": "2e7007aa6c5fa4c5187abaf778845cb0a70b3a99274634a9b9961691e88de29d",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.080627,
+      "alpha_under16_fraction": 0.796442,
+      "corner_alpha": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "visible_bbox_alpha16": [
+        74,
+        370,
+        1179,
+        865
+      ],
+      "strict_corners_alpha0": false,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": "Native generator contains extremely low alpha corner noise; recorded without pixel editing."
+    },
+    {
+      "id": "clock",
+      "subject": "a simple CLOCK face ring with two hands at 10 and 2, cream enamel; no numbers, no tick text",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: a simple CLOCK face ring with two hands at 10 and 2, cream enamel; no numbers, no tick text.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-71e3d4ac-fc2f-4e4c-b402-b4b88bacdf0e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-71e3d4ac-fc2f-4e4c-b402-b4b88bacdf0e.png",
+      "file": "icons/icon-clock.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "f4055275b0f996af6d1315020eeb55e6b36510f89dcb2f7db1f8ee7497095cdd",
+      "source_sha256": "f4055275b0f996af6d1315020eeb55e6b36510f89dcb2f7db1f8ee7497095cdd",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.741412,
+      "alpha_under16_fraction": 0.777483,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        111,
+        117,
+        1125,
+        1157
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "slots",
+      "subject": "three short HORIZONTAL TRACK BARS evenly stacked, warm cream enamel, no perspective",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: three short HORIZONTAL TRACK BARS evenly stacked, warm cream enamel, no perspective.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-c7946369-3501-4783-bb71-aaab99a15175.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-c7946369-3501-4783-bb71-aaab99a15175.png",
+      "file": "icons/icon-slots.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "e6ea7515d367059a63a39d22119ff3ffa344171b1c13588411f703d2e51c6a88",
+      "source_sha256": "e6ea7515d367059a63a39d22119ff3ffa344171b1c13588411f703d2e51c6a88",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.675013,
+      "alpha_under16_fraction": 0.701593,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        155,
+        333,
+        1090,
+        972
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "metronome",
+      "subject": "a simple mechanical METRONOME silhouette: tapered triangular case and visible diagonal swinging arm, cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: a simple mechanical METRONOME silhouette: tapered triangular case and visible diagonal swinging arm, cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-271d3a9d-f42f-46cb-9e0e-cfafcd4298de.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-271d3a9d-f42f-46cb-9e0e-cfafcd4298de.png",
+      "file": "icons/icon-metronome.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "4e208c8b1e8976bf4884e8fa170e8a930ebe65f1f98dd6b304def7bc69abf102",
+      "source_sha256": "4e208c8b1e8976bf4884e8fa170e8a930ebe65f1f98dd6b304def7bc69abf102",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.661156,
+      "alpha_under16_fraction": 0.673067,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        223,
+        132,
+        1004,
+        1155
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "bass",
+      "subject": "one crisp TEAL ELECTRIC BASS silhouette diagonally from lower left body to upper right headstock, 4 tuning pegs, distinct long neck",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: one crisp TEAL ELECTRIC BASS silhouette diagonally from lower left body to upper right headstock, 4 tuning pegs, distinct long neck.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-29dca54d-2be4-4c07-a0cd-be333f5bc50c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-29dca54d-2be4-4c07-a0cd-be333f5bc50c.png",
+      "file": "icons/icon-bass.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "027bcf762e5fbc83d26ebdc28705b3cb0858ca3c82ef0776d99f207754c2c1e3",
+      "source_sha256": "027bcf762e5fbc83d26ebdc28705b3cb0858ca3c82ef0776d99f207754c2c1e3",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.768917,
+      "alpha_under16_fraction": 0.77738,
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        57,
+        53,
+        1209,
+        1214
+      ],
+      "strict_corners_alpha0": false,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": "Native generator contains extremely low alpha corner noise; recorded without pixel editing."
+    },
+    {
+      "id": "drums",
+      "subject": "one crisp ORANGE DRUM KIT silhouette with bass drum, two toms, cymbals on thin stands; recognizable at 64px",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: one crisp ORANGE DRUM KIT silhouette with bass drum, two toms, cymbals on thin stands; recognizable at 64px.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-83cffeb5-5910-47c1-b346-4527e071d07b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-83cffeb5-5910-47c1-b346-4527e071d07b.png",
+      "file": "icons/icon-drums.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "d466e9c2d5a369b32631738ac7d39f5cee897f46ab97afa03eb0e0086525a4de",
+      "source_sha256": "d466e9c2d5a369b32631738ac7d39f5cee897f46ab97afa03eb0e0086525a4de",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.635244,
+      "alpha_under16_fraction": 0.694736,
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        79,
+        173,
+        1162,
+        1096
+      ],
+      "strict_corners_alpha0": false,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": "Native generator contains extremely low alpha corner noise; recorded without pixel editing."
+    },
+    {
+      "id": "coin",
+      "subject": "one small GOLD COIN, shallow antique brass relief, a simple centered music-note stamp; no writing or number",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: one small GOLD COIN, shallow antique brass relief, a simple centered music-note stamp; no writing or number.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-e8916b0c-e734-4137-b964-56a72bbef944.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-e8916b0c-e734-4137-b964-56a72bbef944.png",
+      "file": "icons/icon-coin.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "e30e3f368badf5c744fceb19edfc6b34aa31424e8320c1024a6cfa45d609ebb9",
+      "source_sha256": "e30e3f368badf5c744fceb19edfc6b34aa31424e8320c1024a6cfa45d609ebb9",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.534982,
+      "alpha_under16_fraction": 0.541513,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        142,
+        145,
+        1095,
+        1117
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "contract_groove",
+      "subject": "a syncopation symbol: TWO horizontal rows of FIVE short cream/mint note blocks, lower row shifted halfway between upper blocks, clear interlocking rhythm; no musical instrument",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: a syncopation symbol: TWO horizontal rows of FIVE short cream/mint note blocks, lower row shifted halfway between upper blocks, clear interlocking rhythm; no musical instrument.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-0140b7fd-ebeb-4dbd-ab6a-1cf303977562.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-0140b7fd-ebeb-4dbd-ab6a-1cf303977562.png",
+      "file": "records/drafts/icons/icon-contract_groove.png",
+      "copied": true,
+      "selected": false,
+      "superseded": true,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "4e2951d986ba36f52226860c8a692541d445fb529171ddd643ae9c79b4f0eff3",
+      "source_sha256": "4e2951d986ba36f52226860c8a692541d445fb529171ddd643ae9c79b4f0eff3",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.737147,
+      "alpha_under16_fraction": 0.768642,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        44,
+        331,
+        1176,
+        992
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "keys",
+      "subject": "one crisp PURPLE MINI KEYBOARD silhouette, 7 white keys and a correct 2+3 grouping of black keys, front-on",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: one crisp PURPLE MINI KEYBOARD silhouette, 7 white keys and a correct 2+3 grouping of black keys, front-on.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-30bbaf33-e8b0-42c0-912c-a99cc1d9e7bd.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-30bbaf33-e8b0-42c0-912c-a99cc1d9e7bd.png",
+      "file": "icons/icon-keys.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "da2a4e4b5aa85558665f9a425f2d8e2f0124ac5314c04cea8d364cd5d654989f",
+      "source_sha256": "da2a4e4b5aa85558665f9a425f2d8e2f0124ac5314c04cea8d364cd5d654989f",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.576912,
+      "alpha_under16_fraction": 0.581571,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        115,
+        286,
+        1137,
+        998
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "contract_space",
+      "subject": "a spare rhythm pattern made from FOUR small cream square note blocks, spaced widely along two staggered rows; generous empty gaps are the message; no musical instrument",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: a spare rhythm pattern made from FOUR small cream square note blocks, spaced widely along two staggered rows; generous empty gaps are the message; no musical instrument.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-2ecd7f9a-7560-46b2-8343-573139f5369c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-2ecd7f9a-7560-46b2-8343-573139f5369c.png",
+      "file": "icons/icon-contract_space.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "d363cc029ee1a878013f322df54b82395e8caa4c46a22b0ce6fd13968cebac84",
+      "source_sha256": "d363cc029ee1a878013f322df54b82395e8caa4c46a22b0ce6fd13968cebac84",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.899242,
+      "alpha_under16_fraction": 0.909355,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        117,
+        433,
+        1139,
+        859
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "speaker",
+      "subject": "a generic SPEAKER cone with two curved sound waves, cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: a generic SPEAKER cone with two curved sound waves, cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-05fa1900-3a38-408b-bcae-8916459b0abb.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-05fa1900-3a38-408b-bcae-8916459b0abb.png",
+      "file": "icons/icon-speaker.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "b8c521bb4f619d270791563e6834cef49c49aef7473b6b9512afab111a917b63",
+      "source_sha256": "b8c521bb4f619d270791563e6834cef49c49aef7473b6b9512afab111a917b63",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.692512,
+      "alpha_under16_fraction": 0.729462,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        127,
+        257,
+        1124,
+        1044
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "contract_sustain",
+      "subject": "TWO gently flowing long MINT ribbons parallel, flat bold connected sustained-note silhouette; no musical instrument",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: TWO gently flowing long MINT ribbons parallel, flat bold connected sustained-note silhouette; no musical instrument.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-e8790cb8-01a4-43b2-b740-009dbd3a9a85.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-e8790cb8-01a4-43b2-b740-009dbd3a9a85.png",
+      "file": "icons/icon-contract_sustain.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "95c895a534e61ff956f39c9b8eaaaea4354320dc9f569ad35440fda5f43d93b6",
+      "source_sha256": "95c895a534e61ff956f39c9b8eaaaea4354320dc9f569ad35440fda5f43d93b6",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.757851,
+      "alpha_under16_fraction": 0.771637,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        80,
+        374,
+        1174,
+        967
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "reduced_motion",
+      "subject": "one simple FEATHER silhouette angled diagonally with a few broad vane cuts, cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: one simple FEATHER silhouette angled diagonally with a few broad vane cuts, cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-322be222-0dc6-4fcd-9a29-7a982567e9a3.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-322be222-0dc6-4fcd-9a29-7a982567e9a3.png",
+      "file": "icons/icon-reduced_motion.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "f12cc333391c38de21d275d3cbda6e72f90f140426542a4183326995019acf09",
+      "source_sha256": "f12cc333391c38de21d275d3cbda6e72f90f140426542a4183326995019acf09",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.71765,
+      "alpha_under16_fraction": 0.727112,
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        173,
+        137,
+        1103,
+        1145
+      ],
+      "strict_corners_alpha0": false,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": "Native generator contains extremely low alpha corner noise; recorded without pixel editing."
+    },
+    {
+      "id": "music",
+      "subject": "a single BEAMED PAIR OF MUSICAL NOTES, cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: a single BEAMED PAIR OF MUSICAL NOTES, cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-7ed4a60a-b4af-4091-af7e-ec6b8558d7ee.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-7ed4a60a-b4af-4091-af7e-ec6b8558d7ee.png",
+      "file": "icons/icon-music.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "2874950d3ea3c6c2118dbf9ad7c78e20a17030174df6e5750acb4dc02c97f073",
+      "source_sha256": "2874950d3ea3c6c2118dbf9ad7c78e20a17030174df6e5750acb4dc02c97f073",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.772729,
+      "alpha_under16_fraction": 0.783156,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        148,
+        186,
+        1070,
+        1083
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "display",
+      "subject": "a simple COMPUTER MONITOR outline with broad blank center cutout and short stand, cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: a simple COMPUTER MONITOR outline with broad blank center cutout and short stand, cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-21c68066-6c2e-4bed-a68e-075d9ec8b168.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-21c68066-6c2e-4bed-a68e-075d9ec8b168.png",
+      "file": "icons/icon-display.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "e40b83044fcfe9063db13e1663244747327685245101f541afc70984df320270",
+      "source_sha256": "e40b83044fcfe9063db13e1663244747327685245101f541afc70984df320270",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.730062,
+      "alpha_under16_fraction": 0.77912,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        114,
+        209,
+        1136,
+        1084
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "rain",
+      "subject": "one large WATER DROP surrounded by two much smaller droplet shapes, cream enamel, clear rain setting pictogram",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: one large WATER DROP surrounded by two much smaller droplet shapes, cream enamel, clear rain setting pictogram.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-1d8d6692-7b06-4974-b7b1-792079b00adb.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-1d8d6692-7b06-4974-b7b1-792079b00adb.png",
+      "file": "icons/icon-rain.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "0512750dd6ec57e93bb687ca0979b6e66eb006ac8752b7c06257cec47869b9af",
+      "source_sha256": "0512750dd6ec57e93bb687ca0979b6e66eb006ac8752b7c06257cec47869b9af",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.725886,
+      "alpha_under16_fraction": 0.734215,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        182,
+        168,
+        1073,
+        1113
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "bell",
+      "subject": "a simple BELL notification silhouette with small clapper, cream enamel",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject: a simple BELL notification silhouette with small clapper, cream enamel.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-3e52477e-4ca7-4e77-a2e8-a30cbcd700cc.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-3e52477e-4ca7-4e77-a2e8-a30cbcd700cc.png",
+      "file": "icons/icon-bell.png",
+      "copied": true,
+      "selected": true,
+      "superseded": false,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "a5ba6196126062d35a4ebe640e9ad74a8727c2189a2f7c56ef59430419de3a9c",
+      "source_sha256": "a5ba6196126062d35a4ebe640e9ad74a8727c2189a2f7c56ef59430419de3a9c",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.694128,
+      "alpha_under16_fraction": 0.702928,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        200,
+        140,
+        1048,
+        1144
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "contract_groove",
+      "version": 2,
+      "subject": "syncopation blocks correction",
+      "ref": "D:\\casual\\off-center-record\\资源区\\美术\\Godot独立UI素材-v1-20261204\\icons\\icon-contract_groove.png",
+      "prompt": "Replace the musical-note shapes of this icon with a simpler clearer syncopation diagram. Keep same cream/mint paper enamel and thin brass edges. Exactly TWO horizontal rows of separate SHORT RECTANGLE NOTE BLOCKS, no stems, no beams, no musical-note glyphs. Upper row FOUR equallyspaced cream blocks at x200,440,680,920. Lower row THREE mint blocks at x320,560,800, exactly centered in upperrow gaps. Large gaps and no connecting lines. Two rows form ONE compact emblem. Square transparent PNG, centered 75%width, no panel, no text. Truly zero alpha outside the blocks, no haze or drop shadow.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-e63410ca-4997-4ef5-b830-fb15358a462b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-e63410ca-4997-4ef5-b830-fb15358a462b.png",
+      "file": "icons/icon-contract_groove-v2.png",
+      "selected": true,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "copied": true,
+      "superseded": false,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "b3a063110ae011653ace6bbcd92277b5f15a1f8d98c18e00acc9fd2d8be4888c",
+      "source_sha256": "b3a063110ae011653ace6bbcd92277b5f15a1f8d98c18e00acc9fd2d8be4888c",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.880705,
+      "alpha_under16_fraction": 0.889797,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        88,
+        521,
+        1167,
+        802
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "warning",
+      "subject": "one warm coral WARNING TRIANGLE with large cream exclamation mark cut-in, no words",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject:one warm coral WARNING TRIANGLE with large cream exclamation mark cut-in, no words.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-be5f54f6-9e5c-4299-a9b2-18a314fe7568.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-be5f54f6-9e5c-4299-a9b2-18a314fe7568.png",
+      "file": "icons/icon-warning.png",
+      "selected": true,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "copied": true,
+      "superseded": false,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "b9c794d40cd86b55e343c0b219fe87dafc2777d6c5f0e472daca9ef77128a925",
+      "source_sha256": "b9c794d40cd86b55e343c0b219fe87dafc2777d6c5f0e472daca9ef77128a925",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.628083,
+      "alpha_under16_fraction": 0.646678,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        115,
+        191,
+        1121,
+        1097
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "tail",
+      "version": 2,
+      "subject": "tail marker transparent cleanup",
+      "ref": "D:\\casual\\off-center-record\\资源区\\美术\\Godot独立UI素材-v1-20261204\\icons\\icon-tail.png",
+      "prompt": "Edit this single icon only. Preserve the same four-cell tail symbol and curled arrow and its cream/brass/mint material. Improve semantic clarity: first THREE cells have DARK NAVY interiors, fourth LAST cell is the ONLY mint filled cell. Arrow points only at that lastcell. Remove every trace of diffuse haze, glow, noise, shadow, semitransparent veil outside the clean solid icon silhouette. Set all empty canvas pixels to actual fully transparent alpha ZERO, with only a narrow antialiased silhouette edge. Square1254x1254, keep icon centered and full shape unclipped, no background, no text, no button frame.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-810c8295-a3f7-4481-b85f-2a5574cb57ab.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-810c8295-a3f7-4481-b85f-2a5574cb57ab.png",
+      "file": "icons/icon-tail-v2.png",
+      "selected": true,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "copied": true,
+      "superseded": false,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "f237a3512abe3860788b045803fc54d8c434b0664de17aef3861f3b69fc8be3d",
+      "source_sha256": "f237a3512abe3860788b045803fc54d8c434b0664de17aef3861f3b69fc8be3d",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.7837,
+      "alpha_under16_fraction": 0.792278,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        71,
+        368,
+        1181,
+        866
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    },
+    {
+      "id": "save",
+      "subject": "a simple FLOPPY DISK save silhouette with cream body, navy shutter and blank cream label region, no text",
+      "prompt": "Use case: stylized-concept. Deliver a SINGLE standalone game UI pictogram as a true RGBA transparent PNG, square canvas about1024x1024. Isolated original glyph only, NO surrounding button, NO medallion, NO plaque, NO border frame. Match refined tactile papercraft/enamel style of a cozy rain-night walnut-and-brass music game. Clean solid silhouette with very shallow thickness, subtle paper grain, restrained aged-brass edge only along the glyph itself, soft neutral diffuse shading. Strong legibility at64px. Centered, occupyabout75%widthandheightwith12%transparentpadding. Orthographicfrontview, no extreme perspective. Truly transparent alpha in all empty areas including cutout holes, no opaque backdrop, no checkerboard drawn into pixels. No text, letters, numerals, labels, watermark, gradient rectangle, glow or cast shadow outsideglyph. One icon only; no samples, no sheet.\nSubject:a simple FLOPPY DISK save silhouette with cream body, navy shutter and blank cream label region, no text.",
+      "output_hint": "Generated images are saved to D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65 as D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-da02aed5-ec4b-4642-94ee-95ae7d093a0f.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "source_path": "D:\\CodexData\\home\\generated_images\\01a23e4b-402c-7d83-ac7b-e000d57e7d65\\exec-da02aed5-ec4b-4642-94ee-95ae7d093a0f.png",
+      "file": "icons/icon-save.png",
+      "selected": true,
+      "logical_display_px": [
+        64,
+        96
+      ],
+      "copied": true,
+      "superseded": false,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "de9f6d84c418a12c33a72beaab82f1d36a5a0938b98135055ff6f54b97331a97",
+      "source_sha256": "de9f6d84c418a12c33a72beaab82f1d36a5a0938b98135055ff6f54b97331a97",
+      "byte_exact_copy": true,
+      "alpha_zero_fraction": 0.477261,
+      "alpha_under16_fraction": 0.488366,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox_alpha16": [
+        167,
+        184,
+        1085,
+        1088
+      ],
+      "strict_corners_alpha0": true,
+      "practical_corners_alpha_under16": true,
+      "alpha_notes": ""
+    }
+  ],
+  "selected_count": 32,
+  "source_count": 34,
+  "created_date": "2026-12-04",
+  "image_processing": "Original PNG files copied byte-exact without pixel modification, extraction, resizing or compositing.",
+  "audit": {
+    "selected_count": 32,
+    "raw_file_count": 34,
+    "all_byte_exact": true,
+    "all_rgba": true,
+    "min_alpha_zero_fraction": 0.269054,
+    "fully_transparent_corner_count": 26,
+    "under16_corner_count": 32,
+    "strict_alpha_failures": [
+      "pause",
+      "listen",
+      "lock",
+      "bass",
+      "drums",
+      "reduced_motion"
+    ],
+    "scope": "Filesystem PNG and visual review only; not integrated or validated in engine.",
+    "final_icons_directory_png_count": 32,
+    "archived_draft_count": 2
+  }
+}

@@ -1,0 +1,35 @@
+WorkerThreadPool: 16 threads, 4 max low-priority.
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+TextServer: Added interface "Dummy"
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)"
+Using "default" pen tablet driver...
+
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)".
+.NET: Initializing module...
+Found hostfxr: C:/Program Files/dotnet/host/fxr/10.0.9/hostfxr.dll
+.NET: hostfxr initialized
+.NET: GodotPlugins initialized
+.NET: Failed to load project assembly
+CORE API HASH: 3677103882
+EDITOR API HASH: 1629494564
+Loading resource: res://tests/test_ui_feedback.gd remapped: res://tests/test_ui_feedback.gd
+Completed load for: 'res://tests/test_ui_feedback.gd' remapped 'res://tests/test_ui_feedback.gd' at thread -1
+SceneTreeFTI: traversal method DEFAULT
+Loading resource: res://framework/scene_router.gd remapped: res://framework/scene_router.gd
+Loading resource: res://third_party/ggt/core/config.tres remapped: res://third_party/ggt/core/config.tres
+Loading resource: res://third_party/ggt/core/config.gd remapped: res://third_party/ggt/core/config.gd
+Completed load for: 'res://third_party/ggt/core/config.gd' remapped 'res://third_party/ggt/core/config.gd' at thread -1
+Completed load for: 'res://third_party/ggt/core/config.tres' remapped 'res://third_party/ggt/core/config.tres' at thread -1
+Completed load for: 'res://framework/scene_router.gd' remapped 'res://framework/scene_router.gd' at thread -1
+Loading resource: res://framework/settings.gd remapped: res://framework/settings.gd
+Completed load for: 'res://framework/settings.gd' remapped 'res://framework/settings.gd' at thread -1
+Loading resource: res://services/app.gd remapped: res://services/app.gd
+Completed load for: 'res://services/app.gd' remapped 'res://services/app.gd' at thread -1
+Loaded system CA certificates
+UI_FEEDBACK_TESTS 67 passed 0 failed
+UI_FEEDBACK_EVIDENCE C:/Users/Brook/AppData/Roaming/RainyNightRecords/qa_ui_feedback_verification.json
+Unloading: Disposing tracked instances...
+Unloading: Finished disposing tracked instances.
+XR: Clearing primary interface
+XR: Removed interface "Native mobile"
+XR: Removed interface "OpenXR"

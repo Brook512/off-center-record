@@ -1,0 +1,90 @@
+{
+  "checked": 14,
+  "differences": [],
+  "files": [
+    {
+      "path": "core/music_score.gd",
+      "baseline": "013D8820B3B82035D47F8017F47C5BB5CC1849EC36F7761EDC9B681881E48AB4",
+      "current": "013D8820B3B82035D47F8017F47C5BB5CC1849EC36F7761EDC9B681881E48AB4",
+      "equal": true
+    },
+    {
+      "path": "audio/pcm_renderer.gd",
+      "baseline": "75E14DC4DFF0BAE1884EB612F9CCD0D3842E066FF2470607C627195B37C98F9C",
+      "current": "75E14DC4DFF0BAE1884EB612F9CCD0D3842E066FF2470607C627195B37C98F9C",
+      "equal": true
+    },
+    {
+      "path": "audio/studio_audio.gd",
+      "baseline": "FCF4CCEC01654EEC88F63FE5CA871B16FDF72A47AE9BB1921E9817BEE4649839",
+      "current": "FCF4CCEC01654EEC88F63FE5CA871B16FDF72A47AE9BB1921E9817BEE4649839",
+      "equal": true
+    },
+    {
+      "path": "content/scores/turkish-march.json",
+      "baseline": "8BE7E188D37340CB9B94DE4A211F85E58C17B4B792BCC0BE18A0E0C26263D35E",
+      "current": "8BE7E188D37340CB9B94DE4A211F85E58C17B4B792BCC0BE18A0E0C26263D35E",
+      "equal": true
+    },
+    {
+      "path": "content/scores/the-swan.json",
+      "baseline": "FA8E251A1C9675D392DC32DB7FE7A66B2806373806179122A42C5DD04AE9B31E",
+      "current": "FA8E251A1C9675D392DC32DB7FE7A66B2806373806179122A42C5DD04AE9B31E",
+      "equal": true
+    },
+    {
+      "path": "content/scores/the-entertainer.json",
+      "baseline": "F0814452362F4B6AB40398DC5A6358330564AC01F24F87576D00B5988091819B",
+      "current": "F0814452362F4B6AB40398DC5A6358330564AC01F24F87576D00B5988091819B",
+      "equal": true
+    },
+    {
+      "path": "content/scores/sugar-plum.json",
+      "baseline": "1063D9491FFCE25C407A61E2586A935E1EB8DD2EE376A3066A25D99F793BDF84",
+      "current": "1063D9491FFCE25C407A61E2586A935E1EB8DD2EE376A3066A25D99F793BDF84",
+      "equal": true
+    },
+    {
+      "path": "content/scores/spring.json",
+      "baseline": "6BBFAD67B0A02B32C0767558042516854EBF7D30797A6BBDAEFF620E441A3D14",
+      "current": "6BBFAD67B0A02B32C0767558042516854EBF7D30797A6BBDAEFF620E441A3D14",
+      "equal": true
+    },
+    {
+      "path": "content/scores/rain-night-walk.json",
+      "baseline": "512BF973DC0E1067EBCDB473D35A3B638C1F7446D22141ACFFC73E8330B5A16F",
+      "current": "512BF973DC0E1067EBCDB473D35A3B638C1F7446D22141ACFFC73E8330B5A16F",
+      "equal": true
+    },
+    {
+      "path": "content/scores/nocturne-op9-2.json",
+      "baseline": "7D32B80CBF2AA0561573DFD43AAEBABC66FE7DADAA6952EA276AA10B91546CB7",
+      "current": "7D32B80CBF2AA0561573DFD43AAEBABC66FE7DADAA6952EA276AA10B91546CB7",
+      "equal": true
+    },
+    {
+      "path": "content/scores/fur-elise.json",
+      "baseline": "51E32DD510524E1D2145AC1C4E7F973AF056ABDC69479F2C6CD974BB4EE7DCC6",
+      "current": "51E32DD510524E1D2145AC1C4E7F973AF056ABDC69479F2C6CD974BB4EE7DCC6",
+      "equal": true
+    },
+    {
+      "path": "content/scores/clair-de-lune.json",
+      "baseline": "6037431D6A250C521A6B64A8FDC898F2A011FDAE9E4F3E451FA23837A6C42F3F",
+      "current": "6037431D6A250C521A6B64A8FDC898F2A011FDAE9E4F3E451FA23837A6C42F3F",
+      "equal": true
+    },
+    {
+      "path": "content/scores/canon-in-d.json",
+      "baseline": "22B07CDB5A98348EDDDDB34B5F12D01CB979CE39AFC0E444B6D454A7DE7544DB",
+      "current": "22B07CDB5A98348EDDDDB34B5F12D01CB979CE39AFC0E444B6D454A7DE7544DB",
+      "equal": true
+    },
+    {
+      "path": "content/scores/blue-danube.json",
+      "baseline": "B5BA4F86D1AB06D2C0F212A49DA38BB082E9E279D99E701D21AF6F162B50B988",
+      "current": "B5BA4F86D1AB06D2C0F212A49DA38BB082E9E279D99E701D21AF6F162B50B988",
+      "equal": true
+    }
+  ]
+}

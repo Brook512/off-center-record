@@ -1,0 +1,22 @@
+土耳其进行曲 — Wolfgang Amadeus Mozart
+Public-domain composition and Mutopia digital edition.
+Catalog: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=108
+Edition: Source edition identified as IMSLP by Mutopia
+Typesetter/maintainer: Rune Zedeler and Chris Sawer
+Edition license: Public Domain (as stated by Mutopia source page and LilyPond header).
+License evidence: https://www.mutopiaproject.org/legal.html#publicdomain (retained locally as license.html).
+Original source files and download URLs/SHA-256: source-manifest.json.
+This package uses symbolic score data, not a third-party recorded performance or sample.
+
+EXCERPT / VOICE SELECTION
+Complete right staff (MIDI track 1) including simultaneous chord notes and all MIDI-rendered grace notes. No highest-note reduction. First quarter-note pickup retained; the unexpanded source's closing and following pickup half-bars are paired into complete performed 2/4 bars.
+LilyPond evidence: lilypond/KV331_3_RondoAllaTurcaNotes.ly:33-67,262-267; partial quarter at line 265. Main score sets 2/4 at line 29.
+Tempo: No numeric MIDI tempo in source; exported MIDI defaults to quarter = 60. Game excerpt deliberately adapts to quarter = 120.
+Runtime tempo: quarter=120; original source MIDI quarter=60.000000000.
+Meter: 2/4; initial pickup: 1 quarter notes.
+This is an arranged theme excerpt, not the full work and not an authentic historical performance.
+The three instruments' four patterns use source-derived pitch pools and the work's own meter.
+Arrangement/extraction changes: transcription-report.json and source_ranges in runtime score.
+Rebuild: python tools/import_classics_a.py
+Runtime: content/scores/turkish-march.json
+Validation: python tools/test_classics_a.py

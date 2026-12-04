@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "status": "proposed-not-loaded-by-godot",
+  "base_canvas": [
+    1920,
+    1080
+  ],
+  "safe_margins": {
+    "left": 40,
+    "right": 40,
+    "top": 32,
+    "bottom": 48
+  },
+  "colors": {
+    "night": "#101A2B",
+    "panel": "#202439",
+    "paper": "#F1DAB0",
+    "brass": "#BE8B44",
+    "drums": "#F4AD43",
+    "bass": "#63D8C0",
+    "keys": "#B38BE4",
+    "record": "#E45C48"
+  },
+  "typography": {
+    "paper": "LXGW WenKai",
+    "body": "Noto Sans SC",
+    "meter": "Barlow Semi Condensed",
+    "title_px": [
+      28,
+      40
+    ],
+    "body_px": [
+      22,
+      26
+    ],
+    "secondary_min_px": 20,
+    "meter_px": [
+      32,
+      44
+    ]
+  },
+  "layout": {
+    "top": [
+      40,
+      32,
+      1840,
+      112
+    ],
+    "equipment": [
+      40,
+      204,
+      264,
+      586
+    ],
+    "score": [
+      328,
+      176,
+      1252,
+      618
+    ],
+    "recorder": [
+      1600,
+      210,
+      280,
+      580
+    ],
+    "hand": [
+      360,
+      830,
+      1170,
+      200
+    ],
+    "card": [
+      154,
+      190
+    ],
+    "min_hit": [
+      52,
+      52
+    ]
+  },
+  "effects": {
+    "hover_ms": 120,
+    "press_ms": 75,
+    "hover_offset_y": -4,
+    "pressed_offset_y": 2,
+    "card_hover_y": -22,
+    "card_hover_scale": 1.08,
+    "press_commit": "release_inside_and_enabled",
+    "pending_commit": "actual_audio_boundary_event",
+    "save_success": "only_after_successful_persistence",
+    "reduced_motion": "no_parallax_tilt_flying_shake; preserve static focus and semantic states"
+  },
+  "runtime_layers": [
+    "environment_far",
+    "environment_mid",
+    "environment_near",
+    "device_shells",
+    "score_shader",
+    "card_frames",
+    "icons",
+    "runtime_labels_and_counters",
+    "focus_and_status",
+    "rain_shader_masked_to_window",
+    "emission_light_mask"
+  ],
+  "rules": {
+    "new_commission_instruments": 3,
+    "initial_accompaniment_lanes": 2,
+    "expanded_accompaniment_lanes": 3,
+    "fixed_melody_separate": true,
+    "segments": 5,
+    "target_stamps": 4,
+    "tail_window": "last_complete_bar_from_resolver",
+    "mode_hud_dispatch": "mode_and_rules_version"
+  }
+}

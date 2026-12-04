@@ -1,0 +1,33 @@
+{
+  "suite": "legacy-input",
+  "started": "2026-12-04T02:36:25.3437468+08:00",
+  "finished": "2026-12-04T02:36:28.0143484+08:00",
+  "package": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+  "package_sha256_before": "549814D18310CB27662D148631D8281A96F84E960A6C57C99F4A5FE0D6940FEF",
+  "package_sha256_after": "549814D18310CB27662D148631D8281A96F84E960A6C57C99F4A5FE0D6940FEF",
+  "expected_sha256": "549814D18310CB27662D148631D8281A96F84E960A6C57C99F4A5FE0D6940FEF",
+  "package_bytes": 157023088,
+  "engine": "D:\\Desktop\\Godot_v4.7.2-stable_mono_win64\\Godot_v4.7.2-stable_mono_win64_console.exe",
+  "arguments": [
+    "--headless",
+    "--main-pack",
+    "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+    "--scene",
+    "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-qa-harness/legacy-input/input_pipeline_runner.tscn",
+    "--",
+    "--qa"
+  ],
+  "external_scene": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\exported-qa-harness\\legacy-input\\input_pipeline_runner.tscn",
+  "test_source_sha256": {
+    "integration_runner.gd": "3DA7AC88F84880BFF8A5E24AA6603046FF4F4EFD88DC092EE822B3C3BACC64C9",
+    "input_pipeline_runner.gd": "B4E3B792B08AD2869DD16A1D0B080939AB1528BE3C462FBA31D0A1CD0D55D718",
+    "native_release_runner.gd": "404A1FEF3A7EBBF1DD1386930B2B4F4FA51FF127DEAEFD9D572D74654A52EE6B"
+  },
+  "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-legacy-input-20261204.log",
+  "exit_code": 0,
+  "checks": 18,
+  "failures": 0,
+  "error_lines": [],
+  "natural_playback": [],
+  "scope": "Production EXE PCK resources and real autoloads/scenes; external test harness; headless --qa with isolated saves. This does not certify visual quality or real-device listening."
+}

@@ -1,0 +1,24 @@
+{
+  "song_id": "blue-danube",
+  "source_license": "CC-BY-SA-4.0",
+  "adapted_data_license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Nikos Kouremenos",
+  "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=519",
+  "runtime_score": "content/scores/blue-danube.json",
+  "license_scope": "Source arrangement/engraving and these derived music-data files, not all game program code or unrelated artwork.",
+  "distribution": "Ship this editable source-and-adaptation bundle outside the PCK without additional restrictions",
+  "recorded_performance_used": false,
+  "final_territory_review": "required_before_release",
+  "files": {
+    "adapted-example.mid": "e4e6683e3f11294cc52c7461fef0d7b372861c4539d5ff054ae4836b63504efa",
+    "adapted-score.json": "b5ba4f86d1ab06d2c0f212a49da38bb082e9e279d99e701d21af6f162b50b988",
+    "ATTRIBUTION.txt": "0a5a68eb326d76242d37e663522eeb8cd815190a9d3309ac88f9fa37085f819e",
+    "CC-BY-SA-4.0.txt": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+    "CREDITS.txt": "0a5a68eb326d76242d37e663522eeb8cd815190a9d3309ac88f9fa37085f819e",
+    "SOURCE-NOTES.json": "4f2778ef10ab8a5691ccddf25bf0ca16de82430b5cf1a1061cedf695a2f9cdf9",
+    "source.ly": "c28063f6166eb058c52a2ff9550d532e17de1297709bdf5719a4faf829d4f575",
+    "source.mid": "9de3cb52a3ef8a118369d22d49c33896080afd1113749e4c07c559a1502c4df4",
+    "transcription-report.json": "2222abc249b175334dae0800e00075f5f2312662246b6cb2d834fc8bc389e31c"
+  }
+}

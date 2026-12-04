@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-03",
+  "evidence": "Browser-operated recording, not external player testing",
+  "actualSongId": "rain-night-walk",
+  "state": "completed",
+  "sectionScores": [
+    184,
+    166,
+    204,
+    219,
+    169
+  ],
+  "replayListenMs": 40051,
+  "counts": [
+    {
+      "count": 34,
+      "type": "arrangement_audible"
+    },
+    {
+      "count": 6,
+      "type": "audio_start"
+    },
+    {
+      "count": 6,
+      "type": "audio_stop"
+    },
+    {
+      "count": 5,
+      "type": "card_offered"
+    },
+    {
+      "count": 13,
+      "type": "card_played"
+    },
+    {
+      "count": 1,
+      "type": "card_replaced"
+    },
+    {
+      "count": 1,
+      "type": "equipment_unlock"
+    },
+    {
+      "count": 1,
+      "type": "export"
+    },
+    {
+      "count": 4,
+      "type": "growth_choice"
+    },
+    {
+      "count": 1,
+      "type": "page_hide"
+    },
+    {
+      "count": 1,
+      "type": "replacement_prompt"
+    },
+    {
+      "count": 1,
+      "type": "replay_end"
+    },
+    {
+      "count": 5,
+      "type": "replay_segment"
+    },
+    {
+      "count": 1,
+      "type": "replay_start"
+    },
+    {
+      "count": 1,
+      "type": "resume"
+    },
+    {
+      "count": 1,
+      "type": "run_complete"
+    },
+    {
+      "count": 1,
+      "type": "run_start"
+    },
+    {
+      "count": 14,
+      "type": "score_preview_change"
+    },
+    {
+      "count": 5,
+      "type": "segment_submit"
+    },
+    {
+      "count": 2,
+      "type": "theme_applied"
+    },
+    {
+      "count": 1,
+      "type": "track_expand"
+    },
+    {
+      "count": 32,
+      "type": "visibility"
+    }
+  ],
+  "automaticChecks": {
+    "passed": 164,
+    "failed": 0
+  },
+  "viewports": [
+    [
+      1920,
+      1080
+    ],
+    [
+      1280,
+      720
+    ]
+  ],
+  "originalSceneResolution": [
+    1672,
+    941
+  ],
+  "themes": 10,
+  "classicSongsPlayable": 0,
+  "overallInternalScore": 71.4,
+  "rawExports": "Local only, excluded from source publication"
+}

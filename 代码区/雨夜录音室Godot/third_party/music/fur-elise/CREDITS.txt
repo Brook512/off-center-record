@@ -1,0 +1,22 @@
+致爱丽丝 — Ludwig van Beethoven
+Public-domain composition and Mutopia digital edition.
+Catalog: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931
+Edition: Breitkopf & Härtel, 1888
+Typesetter/maintainer: Stelios Samelis
+Edition license: Public Domain (as stated by Mutopia source page and LilyPond header).
+License evidence: https://www.mutopiaproject.org/legal.html#publicdomain (retained locally as license.html).
+Original source files and download URLs/SHA-256: source-manifest.json.
+This package uses symbolic score data, not a third-party recorded performance or sample.
+
+EXCERPT / VOICE SELECTION
+Complete up: staff (MIDI track 1), retaining every pitch and chord. Skip first alternative ending source ticks [4224,4608); directly take the second ending for an unrepeated opening theme. This is an explicitly edited excerpt, not a full performance.
+LilyPond evidence: source.ly:39-55; partial eighth at line 46; first/second alternatives at line 49.
+Tempo: Poco moto; LilyPond quarter = 72
+Runtime tempo: quarter=72; original source MIDI quarter=72.000028800.
+Meter: 3/8; initial pickup: 0.5 quarter notes.
+This is an arranged theme excerpt, not the full work and not an authentic historical performance.
+The three instruments' four patterns use source-derived pitch pools and the work's own meter.
+Arrangement/extraction changes: transcription-report.json and source_ranges in runtime score.
+Rebuild: python tools/import_classics_a.py
+Runtime: content/scores/fur-elise.json
+Validation: python tools/test_classics_a.py

@@ -1,0 +1,279 @@
+/* InteractionFeedback owns semantic states, expiry and pointer cancellation.
+   CSS owns appearance only; feedback never mutates the game or audio.
+   Hooks: data-press="true", data-feedback-material="paper|wood|metal",
+   data-feedback="pending|applied|error|accepted|arrive|unlock|recorded|number". */
+#stage.paper-workbench,.texture-editor,.feedback-tip{
+  --feedback-paper:#f2dcae;--feedback-pending:#e8bb78;
+  --feedback-success:#b7e2c4;--feedback-error:#e89a89;
+  --feedback-hover:120ms;--feedback-press:70ms;--feedback-release:140ms;
+  --feedback-ease:cubic-bezier(.2,.7,.25,1);
+}
+
+/* The shared rack and its cable endpoints do not move on hover. */
+#stage.paper-workbench .instruments .instrument,
+#stage.paper-workbench .instruments .instrument:hover,
+#stage.paper-workbench .instruments .instrument:active{
+  transform:none;translate:none;
+  transition:filter var(--feedback-hover) ease,outline-color var(--feedback-hover) ease;
+}
+#stage.paper-workbench .instruments .instrument:hover{filter:brightness(1.06) drop-shadow(1px 3px 1px #18212b55)}
+#stage.paper-workbench .instruments .instrument.locked:hover{filter:saturate(.45) brightness(1.08) drop-shadow(1px 3px 1px #18212b55)}
+#stage.paper-workbench .hand-tray .card-slot,
+#stage.paper-workbench .hand-tray #hand.wide-hand .card-slot{transition:transform var(--feedback-hover) var(--feedback-ease)}
+#stage.paper-workbench .hand-tray .card-slot:hover,
+#stage.paper-workbench .hand-tray .card-slot:focus-within,
+#stage.paper-workbench .hand-tray #hand.wide-hand .card-slot:hover{transform:translateY(-6px) rotate(0deg)}
+#stage.paper-workbench .hand-tray .phrase-card,
+#stage.paper-workbench .hand-tray .card-slot:hover .phrase-card,
+#stage.paper-workbench .hand-tray .card-slot:focus-within .phrase-card{
+  transform:perspective(1200px) rotateX(clamp(-2deg,var(--rx,0deg),2deg)) rotateY(clamp(-2deg,var(--ry,0deg),2deg));
+  translate:0 0;
+  transition:translate var(--feedback-release) var(--feedback-ease),transform var(--feedback-release) var(--feedback-ease),filter var(--feedback-hover) ease;
+}
+#stage.paper-workbench .topbar .icon-button,
+#stage.paper-workbench .effect-pedal,
+#stage.paper-workbench .menu-layout button,
+#stage.paper-workbench #record-button{
+  transition:translate var(--feedback-release) var(--feedback-ease),filter var(--feedback-hover) ease,background-color var(--feedback-hover) ease,box-shadow var(--feedback-release) ease;
+}
+#stage.paper-workbench .menu-layout .object-button:hover,
+#stage.paper-workbench .menu-layout .reward-object:hover,
+#stage.paper-workbench .menu-layout .replace-object:hover{transform:translateY(-4px);filter:brightness(1.05)}
+#stage.paper-workbench .shop-square:hover,
+#stage.paper-workbench .shop-round:hover:not(:disabled){transform:translateY(-4px);filter:brightness(1.06) drop-shadow(0 6px 3px #0b0c1766)}
+#stage.paper-workbench .wall-album:hover{transform:translateY(-6px) rotateY(-5deg) rotate(-1deg) scale(1.015)}
+
+/* Independent translation wins over hover tilt. Removing data-press restores
+   the base state for release, cancel, blur and pointer cancellation alike. */
+#stage.paper-workbench .hand-tray .card-slot .phrase-card[data-press="true"]:not(:disabled):not([aria-disabled="true"]){
+  transform:perspective(1200px) rotateX(clamp(-2deg,var(--rx,0deg),2deg)) rotateY(clamp(-2deg,var(--ry,0deg),2deg));
+  translate:0 2px;filter:brightness(.98);transition-duration:var(--feedback-press);
+}
+#stage.paper-workbench .hand-tray .card-slot .phrase-card[data-press="true"]:before{box-shadow:1px 2px 2px #21233055}
+#stage.paper-workbench .topbar .icon-button[data-press="true"]:not(:disabled):not([aria-disabled="true"]),
+#stage.paper-workbench .effect-pedal[data-press="true"]:not(:disabled):not([aria-disabled="true"]),
+#stage.paper-workbench #record-button[data-press="true"]:not(:disabled):not([aria-disabled="true"]),
+#stage.paper-workbench .menu-layout button[data-press="true"]:not(:disabled):not([aria-disabled="true"]){
+  translate:0 2px;filter:brightness(.98);transition-duration:var(--feedback-press);
+}
+#stage.paper-workbench .menu-layout .object-button[data-press="true"],
+#stage.paper-workbench .menu-layout .reward-object[data-press="true"],
+#stage.paper-workbench .menu-layout .replace-object[data-press="true"],
+#stage.paper-workbench .shop-square[data-press="true"],
+#stage.paper-workbench .shop-round[data-press="true"]{transform:none}
+#stage.paper-workbench [data-feedback-material="wood"][data-press="true"]{translate:none;filter:brightness(.97)}
+#stage.paper-workbench .hand-tray .card-slot .phrase-card:active:not([data-press="true"]){
+  transform:perspective(1200px) rotateX(clamp(-2deg,var(--rx,0deg),2deg)) rotateY(clamp(-2deg,var(--ry,0deg),2deg));
+  translate:none;filter:none;
+}
+#stage.paper-workbench .topbar .icon-button:active:not([data-press="true"]),
+#stage.paper-workbench .effect-pedal:active:not([data-press="true"]),
+#stage.paper-workbench #record-button:active:not([data-press="true"]){translate:none}
+
+/* Shape plus color: keep and discard are marks for the coming submission,
+   not a claim that either card has already been consumed or heard. */
+#stage.paper-workbench .track-label.selected{box-shadow:inset 3px 0 var(--track-color);background:#e0d9be09}
+#stage.paper-workbench .instrument[data-card-affinity="true"]:not([data-feedback]){
+  outline:1px solid var(--instrument-color,#e5caa2);outline-offset:-3px;
+}
+#stage.paper-workbench .track-label[data-card-affinity="true"]:not([data-feedback]){
+  outline:1px solid var(--track-color,#e5caa2);outline-offset:-5px;background:#e8dac407;
+}
+#stage.paper-workbench .hand-tray .card-slot:has([data-hold].marked):before{
+  content:'';position:absolute;left:13px;top:-3px;width:19px;height:29px;z-index:35;
+  background:#c1d7b1;clip-path:polygon(0 0,100% 0,100% 100%,50% 77%,0 100%);
+  filter:drop-shadow(1px 2px 1px #243a3044);pointer-events:none;
+}
+#stage.paper-workbench .hand-tray .card-slot:has([data-discard].marked):after{
+  content:'×';position:absolute;right:13px;top:3px;width:25px;height:25px;z-index:35;
+  display:grid;place-items:center;background:#dfab95;color:#523832;
+  clip-path:polygon(0 0,72% 0,100% 28%,100% 100%,0 100%);
+  font:24px/1 var(--font-ui);pointer-events:none;
+}
+#stage.paper-workbench .card-actions [data-hold].marked{background:#c1d7b1;color:#384c39}
+#stage.paper-workbench .card-actions [data-discard].marked{background:#dfab95;color:#523832}
+
+/* Pending keeps the previous audible score. Only onApplied confirms the same
+   target icon. The larger lane is secondary and never flashes white. */
+#stage.paper-workbench .track-label[data-feedback="pending"]{
+  outline:2px dashed var(--feedback-pending);outline-offset:-5px;
+  background:#e8bb7808;box-shadow:inset 3px 0 var(--track-color);
+}
+#stage.paper-workbench .track-label[data-feedback="pending"]:after{
+  content:'◷';position:absolute;right:7px;bottom:6px;width:23px;height:23px;
+  display:grid;place-items:center;border:1px solid #e8bb7866;border-radius:50%;
+  background:#24293c;color:var(--feedback-pending);font:21px/1 var(--font-ui);pointer-events:none;
+}
+#stage.paper-workbench .track-target[data-feedback="pending"]{outline:1px dashed #e8bb7840;outline-offset:-3px;background:#e8bb7803}
+#stage.paper-workbench .track-label[data-feedback="applied"]{outline:2px solid var(--feedback-success);outline-offset:-5px;animation:feedback-applied 180ms ease-out both}
+#stage.paper-workbench .track-target[data-feedback="applied"]{outline:1px solid #b7e2c43d;outline-offset:-3px}
+#stage.paper-workbench [data-feedback="pending"]:not(.track-label):not(.track-target){outline:2px dashed var(--feedback-pending);outline-offset:3px}
+#stage.paper-workbench [data-feedback="accepted"]{animation:feedback-accepted 130ms ease-out both}
+#stage.paper-workbench [data-feedback="unlock"],
+#stage.paper-workbench [data-feedback="recorded"]{outline:2px solid var(--feedback-success);outline-offset:3px;animation:feedback-confirm 240ms ease-out both}
+#stage.paper-workbench [data-feedback="error"]{outline:2px solid var(--feedback-error);outline-offset:3px;animation:feedback-error 240ms ease-out both}
+#stage.paper-workbench .track-label[data-feedback="error"],
+#stage.paper-workbench .track-target[data-feedback="error"]{outline-offset:-5px}
+#stage.paper-workbench .module-port[data-feedback],
+#stage.paper-workbench .input-port[data-feedback]{outline-offset:3px}
+
+/* Real values update immediately; only presentation settles. */
+#stage.paper-workbench #score,#stage.paper-workbench #capacity,
+#stage.paper-workbench #deck-count,#stage.paper-workbench #discard-count,
+#stage.paper-workbench #segment,#stage.paper-workbench #volume-readout{font-variant-numeric:tabular-nums}
+#stage.paper-workbench [data-feedback="number"]{animation:feedback-number 180ms ease-out both}
+#stage.paper-workbench [data-feedback="number"]:has(.feedback-digit){animation:none}
+#stage.paper-workbench .feedback-digit{display:inline-block}
+#stage.paper-workbench .feedback-digit[data-changed="true"]{animation:feedback-number 180ms ease-out both}
+#stage.paper-workbench [data-feedback="arrive"],
+#stage.paper-workbench .hand-tray .card-slot.entering{animation:feedback-arrive 240ms var(--feedback-ease) both;animation-delay:calc(var(--order,0)*30ms)}
+
+/* Helper-owned overlays are placed in stage coordinates and cannot intercept
+   input. At most one local card ghost and one port confirmation should exist. */
+#stage.paper-workbench .feedback-layer{position:absolute;inset:0;z-index:84;pointer-events:none;overflow:visible;isolation:isolate}
+#stage.paper-workbench .feedback-card-ghost{position:absolute;margin:0;pointer-events:none;transform-origin:50% 90%;animation:feedback-card-accept 130ms ease-out both}
+#stage.paper-workbench .feedback-card-ghost .card-actions,
+#stage.paper-workbench .feedback-card-ghost:before,
+#stage.paper-workbench .feedback-card-ghost:after{display:none}
+#stage.paper-workbench .feedback-card-ghost .phrase-card{width:100%;height:100%;pointer-events:none;transform:none;translate:none}
+.feedback-tip{
+  position:fixed;z-index:10000;max-width:360px;min-height:32px;padding:9px 13px;
+  border:1px solid #c5b497;border-radius:4px;background:#252a3bf5;color:#f0e0bd;
+  font:16px/1.55 var(--font-ui);white-space:normal;text-align:left;
+  box-shadow:0 3px 8px #111b2a44;pointer-events:none;animation:feedback-tip-in 100ms ease-out both;
+}
+.feedback-tip[data-feedback="error"]{border-color:var(--feedback-error,#e89a89);outline:none;color:#f4d5c7}
+#stage.paper-workbench .feedback-pulse{position:absolute;width:14px;height:14px;border:2px solid var(--feedback-success);border-radius:50%;pointer-events:none;transform-origin:center;animation:feedback-port-pulse 180ms ease-out both}
+
+/* Menu motion never delays activation/focus/cancellation. The recording lock
+   remains full-stage and transparent; its message is local to the recorder. */
+#stage.paper-workbench #modal[data-menu]>.modal{animation:feedback-menu-in 220ms var(--feedback-ease) both}
+#stage.paper-workbench #modal[data-menu]>.modal[data-feedback="leaving"]{animation:feedback-menu-out 160ms ease-in both}
+#stage.paper-workbench .recording-overlay{display:block;background:transparent;backdrop-filter:none}
+#stage.paper-workbench .recording-overlay>.recording-reel,
+#stage.paper-workbench .recording-overlay>span{display:none}
+#stage.paper-workbench .recording-overlay>b{
+  position:absolute;left:1640px;top:292px;width:260px;padding:11px 10px;
+  border:1px solid var(--feedback-success);border-radius:5px;background:#242c3def;
+  color:#d6e7c4;font-size:18px;line-height:1.45;letter-spacing:1px;text-align:center;
+}
+#stage.paper-workbench #interaction-status{
+  position:absolute;left:1520px;top:118px;width:350px;height:24px;z-index:13;
+  display:flex;align-items:center;justify-content:flex-end;gap:8px;padding:2px 9px;
+  border:1px solid transparent;border-radius:4px;
+  color:#c4c2b6;background:transparent;font:14px/1.3 var(--font-ui);
+  letter-spacing:1px;opacity:.65;pointer-events:none;
+  transition:color var(--feedback-hover) ease,background-color var(--feedback-hover) ease;
+}
+#stage.paper-workbench #interaction-status:before{
+  content:'';width:7px;height:7px;border-radius:50%;background:#a3a59e;flex:none;
+}
+#stage.paper-workbench[data-transport="playing"] #interaction-status:before,
+#stage.paper-workbench[data-transport="replay"] #interaction-status:before{background:#acd8bc}
+#stage.paper-workbench[data-transport="pending"] #interaction-status{
+  color:var(--feedback-pending);opacity:1;background:#252a3bc9;border-color:#e8bb783d;
+}
+#stage.paper-workbench[data-transport="pending"] #interaction-status:before{
+  content:'◷';width:17px;height:17px;display:grid;place-items:center;
+  background:none;color:var(--feedback-pending);font:18px/1 var(--font-ui);
+}
+#stage.paper-workbench[data-transport="recording"] #interaction-status{
+  color:var(--feedback-success);opacity:.9;background:#252a3bc9;border-color:#b7e2c435;
+}
+#stage.paper-workbench[data-transport="recording"] #interaction-status:before{background:var(--feedback-success)}
+
+/* The skin workshop is a sibling of the stage. Share feedback semantics while
+   retaining its existing form geometry and accessible native inputs. */
+.texture-editor button{
+  transition:translate var(--feedback-release) var(--feedback-ease),filter var(--feedback-hover) ease;
+}
+.texture-editor button:hover:not(:disabled):not([aria-disabled="true"]){filter:brightness(1.06)}
+.texture-editor button[data-press="true"]:not(:disabled):not([aria-disabled="true"]){
+  translate:0 2px;filter:brightness(.98);transition-duration:var(--feedback-press);
+}
+.texture-editor button:active:not([data-press="true"]){transform:none;translate:none}
+.texture-editor [data-feedback="pending"]{outline:2px dashed var(--feedback-pending);outline-offset:3px}
+.texture-editor [data-feedback="applied"],
+.texture-editor [data-feedback="accepted"]{outline:2px solid var(--feedback-success);outline-offset:3px;animation:feedback-confirm 180ms ease-out both}
+.texture-editor [data-feedback="error"]{outline:2px solid var(--feedback-error);outline-offset:3px;animation:feedback-error 240ms ease-out both}
+.texture-editor :is(button,input,select,[tabindex="0"]):focus-visible{outline:3px solid var(--feedback-paper);outline-offset:3px}
+.texture-editor button:disabled:hover,
+.texture-editor button[aria-disabled="true"]:hover{transform:none;translate:none;filter:saturate(.4) brightness(.85)}
+.texture-editor .feedback-digit[data-changed="true"]{display:inline-block;animation:feedback-number 180ms ease-out both}
+
+/* Locked-but-inspectable devices/albums are intentionally excluded here. */
+#stage.paper-workbench button:disabled,
+#stage.paper-workbench button[aria-disabled="true"]{cursor:not-allowed}
+#stage.paper-workbench .topbar button:disabled:hover,
+#stage.paper-workbench .topbar button[aria-disabled="true"]:hover,
+#stage.paper-workbench .effect-pedal:disabled:hover,
+#stage.paper-workbench .effect-pedal[aria-disabled="true"]:hover,
+#stage.paper-workbench .menu-layout button:disabled:hover,
+#stage.paper-workbench .menu-layout button[aria-disabled="true"]:hover,
+#stage.paper-workbench .hand-tray .phrase-card:disabled:hover,
+#stage.paper-workbench .hand-tray .phrase-card[aria-disabled="true"]:hover{translate:none;filter:saturate(.35) brightness(.8);animation:none}
+#stage.paper-workbench .menu-layout button:disabled:hover,
+#stage.paper-workbench .menu-layout button[aria-disabled="true"]:hover,
+#stage.paper-workbench .hand-tray .card-slot .phrase-card:disabled,
+#stage.paper-workbench .hand-tray .card-slot .phrase-card[aria-disabled="true"]{transform:none;translate:none}
+#stage.paper-workbench .hand-tray .card-slot:has(.phrase-card:disabled):hover,
+#stage.paper-workbench .hand-tray .card-slot:has(.phrase-card[aria-disabled="true"]):hover{transform:translateY(var(--fan-y,0px)) rotate(var(--fan-angle,0deg))}
+
+/* Keyboard focus remains readable alongside selected/pending/error badges. */
+#stage.paper-workbench :is(button,input,summary,[tabindex="0"]):focus-visible{outline:3px solid var(--feedback-paper);outline-offset:4px}
+#stage.paper-workbench .track-label:focus-visible,
+#stage.paper-workbench .track-target:focus-visible{outline-offset:-3px}
+
+@keyframes feedback-applied{from{background-color:#b7e2c418}to{background-color:#b7e2c405}}
+@keyframes feedback-accepted{from{filter:brightness(1.06)}to{filter:brightness(1)}}
+@keyframes feedback-confirm{from{outline-color:#e8f2d3}to{outline-color:var(--feedback-success)}}
+@keyframes feedback-error{from{outline-color:#ffd6c9}to{outline-color:var(--feedback-error)}}
+@keyframes feedback-number{from{opacity:.65;translate:0 2px}to{opacity:1;translate:0 0}}
+@keyframes feedback-arrive{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
+@keyframes feedback-card-accept{to{opacity:0;translate:0 -6px;scale:.96}}
+@keyframes feedback-tip-in{from{opacity:0}to{opacity:1}}
+@keyframes feedback-port-pulse{from{opacity:.8;scale:.9}to{opacity:0;scale:1.18}}
+@keyframes feedback-menu-in{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
+@keyframes feedback-menu-out{to{opacity:0;translate:0 4px}}
+
+/* Reduced motion retains the truthful static edges, clock and reason. */
+#stage.paper-workbench.reduced-motion [data-feedback],
+#stage.paper-workbench.reduced-motion .feedback-layer *,
+#stage.paper-workbench.reduced-motion .feedback-digit,
+body:has(#stage.paper-workbench.reduced-motion) .feedback-tip,
+.texture-editor.is-reduced-motion [data-feedback],
+.texture-editor.is-reduced-motion [data-press],
+.texture-editor.is-reduced-motion .feedback-digit,
+#stage.paper-workbench.reduced-motion .hand-tray .card-slot.entering{animation:none!important;transition:none!important}
+#stage.paper-workbench.reduced-motion .hand-tray .card-slot,
+#stage.paper-workbench.reduced-motion .hand-tray .card-slot:hover,
+#stage.paper-workbench.reduced-motion .hand-tray .card-slot:focus-within,
+#stage.paper-workbench.reduced-motion .hand-tray #hand.wide-hand .card-slot:hover,
+#stage.paper-workbench.reduced-motion .hand-tray .card-slot .phrase-card,
+#stage.paper-workbench.reduced-motion .hand-tray .card-slot .phrase-card:is(:active,[data-press="true"]),
+#stage.paper-workbench.reduced-motion [data-feedback-material][data-press="true"]{transform:none!important;translate:none!important}
+#stage.paper-workbench.reduced-motion .feedback-card-ghost,
+#stage.paper-workbench.reduced-motion .feedback-pulse{display:none}
+.texture-editor.is-reduced-motion [data-press="true"]{transform:none!important;translate:none!important}
+@media(prefers-reduced-motion:reduce){
+  #stage.paper-workbench [data-feedback],
+  #stage.paper-workbench [data-feedback-material],
+  #stage.paper-workbench .feedback-digit,
+  .texture-editor [data-feedback],
+  .texture-editor [data-press],
+  .texture-editor .feedback-digit,
+  .feedback-tip,
+  #stage.paper-workbench .feedback-layer *,
+  #stage.paper-workbench #modal[data-menu]>.modal,
+  #stage.paper-workbench .hand-tray .card-slot.entering{animation:none!important;transition:none!important}
+  #stage.paper-workbench .hand-tray .card-slot,
+  #stage.paper-workbench .hand-tray .card-slot:hover,
+  #stage.paper-workbench .hand-tray .card-slot:focus-within,
+  #stage.paper-workbench .hand-tray #hand.wide-hand .card-slot,
+  #stage.paper-workbench .hand-tray #hand.wide-hand .card-slot:hover,
+  #stage.paper-workbench .hand-tray .card-slot .phrase-card,
+  #stage.paper-workbench .hand-tray .card-slot .phrase-card:is(:active,[data-press="true"]),
+  #stage.paper-workbench [data-feedback-material][data-press="true"]{transform:none!important;translate:none!important}
+  .texture-editor [data-press="true"]{transform:none!important;translate:none!important}
+  #stage.paper-workbench .feedback-card-ghost,#stage.paper-workbench .feedback-pulse{display:none}
+}

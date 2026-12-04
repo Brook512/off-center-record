@@ -1,0 +1,219 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 Core Profile Context 26.6.1.260520 - Compatibility - Using Device: ATI Technologies Inc. - AMD Radeon RX 6650 XT
+
+PASS: capture run uses a fresh evidence directory
+PASS: evidence directory created
+ART CAPTURE START D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages renderer=Windows content=a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90
+PASS: scene ready: main_menu.tscn
+PASS: native viewport capture 01-main-menu-empty
+PASS: rendered PNG saved 01-main-menu-empty
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/01-main-menu-empty.png
+PASS: scene ready: library.tscn
+PASS: native viewport capture 01b-library-empty
+PASS: rendered PNG saved 01b-library-empty
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/01b-library-empty.png
+PASS: scene ready: main_menu.tscn
+PASS: viewport target available: open album wall
+PASS: mouse down does not activate: open album wall
+PASS: holding the button does not mutate game state: open album wall
+PASS: mouse release activates exactly once: open album wall
+PASS: native viewport capture 02-album-page1
+PASS: rendered PNG saved 02-album-page1
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/02-album-page1.png
+PASS: viewport target available: album page 2
+PASS: mouse down does not activate: album page 2
+PASS: mouse release activates exactly once: album page 2
+PASS: native viewport capture 03-album-page2
+PASS: rendered PNG saved 03-album-page2
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/03-album-page2.png
+PASS: viewport target available: album page 1
+PASS: mouse down does not activate: album page 1
+PASS: mouse release activates exactly once: album page 1
+PASS: viewport target available: select Canon
+PASS: mouse down does not activate: select Canon
+PASS: holding the button does not mutate game state: select Canon
+PASS: mouse release activates exactly once: select Canon
+PASS: viewport target available: commission picker
+PASS: mouse down does not activate: commission picker
+PASS: holding the button does not mutate game state: commission picker
+PASS: mouse release activates exactly once: commission picker
+PASS: native viewport capture 04-commission-select
+PASS: rendered PNG saved 04-commission-select
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/04-commission-select.png
+PASS: capture opening created through public constructor
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture 05-studio-two-empty
+PASS: rendered PNG saved 05-studio-two-empty
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/05-studio-two-empty.png
+PASS: viewport target available: place first phrase
+PASS: mouse down does not activate: place first phrase
+PASS: holding the button does not mutate game state: place first phrase
+PASS: mouse release activates exactly once: place first phrase
+PASS: native viewport capture 06-studio-two-pending
+PASS: rendered PNG saved 06-studio-two-pending
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/06-studio-two-pending.png
+PASS: native viewport capture 07-studio-two-audible
+PASS: rendered PNG saved 07-studio-two-audible
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/07-studio-two-audible.png
+PASS: native viewport capture state-record-hover
+PASS: rendered PNG saved state-record-hover
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/state-record-hover.png
+PASS: native viewport capture state-record-pressed
+PASS: rendered PNG saved state-record-pressed
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/state-record-pressed.png
+PASS: held record does not commit
+PASS: release outside cancels record
+PASS: native viewport capture state-record-cancelled
+PASS: rendered PNG saved state-record-cancelled
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/state-record-cancelled.png
+PASS: viewport target available: exchange drawer
+PASS: mouse down does not activate: exchange drawer
+PASS: holding the button does not mutate game state: exchange drawer
+PASS: mouse release activates exactly once: exchange drawer
+PASS: native viewport capture 08-exchange-open
+PASS: rendered PNG saved 08-exchange-open
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/08-exchange-open.png
+PASS: viewport target available: select incoming exchange candidate
+PASS: mouse down does not activate: select incoming exchange candidate
+PASS: holding the button does not mutate game state: select incoming exchange candidate
+PASS: mouse release activates exactly once: select incoming exchange candidate
+PASS: exchange selection alone does not mutate run or wallet
+PASS: native viewport capture 08b-exchange-selected
+PASS: rendered PNG saved 08b-exchange-selected
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/08b-exchange-selected.png
+PASS: viewport target available: cancel selected exchange
+PASS: mouse down does not activate: cancel selected exchange
+PASS: holding the button does not mutate game state: cancel selected exchange
+PASS: mouse release activates exactly once: cancel selected exchange
+PASS: exchange cancel leaves full run unchanged
+PASS: native viewport capture 08c-exchange-cancelled
+PASS: rendered PNG saved 08c-exchange-cancelled
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/08c-exchange-cancelled.png
+PASS: viewport target available: reopen exchange for real confirmation
+PASS: mouse down does not activate: reopen exchange for real confirmation
+PASS: holding the button does not mutate game state: reopen exchange for real confirmation
+PASS: mouse release activates exactly once: reopen exchange for real confirmation
+PASS: viewport target available: confirm paid exchange exactly once
+PASS: mouse down does not activate: confirm paid exchange exactly once
+PASS: holding the button does not mutate game state: confirm paid exchange exactly once
+PASS: mouse release activates exactly once: confirm paid exchange exactly once
+PASS: ordinary exchange charges exactly three and consumes one use
+PASS: native viewport capture 08d-exchange-committed
+PASS: rendered PNG saved 08d-exchange-committed
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/08d-exchange-committed.png
+PASS: viewport target available: open physical pause controls
+PASS: mouse down does not activate: open physical pause controls
+PASS: holding the button does not mutate game state: open physical pause controls
+PASS: mouse release activates exactly once: open physical pause controls
+PASS: viewport target available: settings from pause
+PASS: mouse down does not activate: settings from pause
+PASS: holding the button does not mutate game state: settings from pause
+PASS: mouse release activates exactly once: settings from pause
+PASS: capture is actual settings, not the pause menu
+PASS: native viewport capture 09-settings
+PASS: rendered PNG saved 09-settings
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/09-settings.png
+PASS: viewport target available: close actual settings
+PASS: mouse down does not activate: close actual settings
+PASS: holding the button does not mutate game state: close actual settings
+PASS: mouse release activates exactly once: close actual settings
+PASS: native viewport capture 10-guidance
+PASS: rendered PNG saved 10-guidance
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/10-guidance.png
+PASS: viewport target available: record actual section
+PASS: mouse down does not activate: record actual section
+PASS: holding the button does not mutate game state: record actual section
+PASS: mouse release activates exactly once: record actual section
+PASS: native viewport capture 11-workshop-can-buy
+PASS: rendered PNG saved 11-workshop-can-buy
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/11-workshop-can-buy.png
+PASS: viewport target available: purchase keyboard
+PASS: mouse down does not activate: purchase keyboard
+PASS: holding the button does not mutate game state: purchase keyboard
+PASS: mouse release activates exactly once: purchase keyboard
+PASS: viewport target available: place unlocked keys
+PASS: mouse down does not activate: place unlocked keys
+PASS: holding the button does not mutate game state: place unlocked keys
+PASS: mouse release activates exactly once: place unlocked keys
+PASS: viewport target available: record keyboard section
+PASS: mouse down does not activate: record keyboard section
+PASS: holding the button does not mutate game state: record keyboard section
+PASS: mouse release activates exactly once: record keyboard section
+PASS: native viewport capture 12-workshop-insufficient
+PASS: rendered PNG saved 12-workshop-insufficient
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/12-workshop-insufficient.png
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture 13-studio-three-pair
+PASS: rendered PNG saved 13-studio-three-pair
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/13-studio-three-pair.png
+PASS: viewport target available: main/tail replacement options
+PASS: mouse down does not activate: main/tail replacement options
+PASS: holding the button does not mutate game state: main/tail replacement options
+PASS: mouse release activates exactly once: main/tail replacement options
+PASS: native viewport capture 14-replacement-main-tail
+PASS: rendered PNG saved 14-replacement-main-tail
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/14-replacement-main-tail.png
+PASS: viewport target available: record final workflow
+PASS: mouse down does not activate: record final workflow
+PASS: holding the button does not mutate game state: record final workflow
+PASS: mouse release activates exactly once: record final workflow
+PASS: viewport target available: retain budget
+PASS: mouse down does not activate: retain budget
+PASS: holding the button does not mutate game state: retain budget
+PASS: mouse release activates exactly once: retain budget
+PASS: viewport target available: place final-stage phrase
+PASS: mouse down does not activate: place final-stage phrase
+PASS: holding the button does not mutate game state: place final-stage phrase
+PASS: mouse release activates exactly once: place final-stage phrase
+PASS: viewport target available: record final workflow
+PASS: mouse down does not activate: record final workflow
+PASS: holding the button does not mutate game state: record final workflow
+PASS: mouse release activates exactly once: record final workflow
+PASS: native viewport capture 15-result
+PASS: rendered PNG saved 15-result
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/15-result.png
+PASS: completed fixture archived through real UI
+PASS: scene ready: library.tscn
+PASS: native viewport capture 16-library
+PASS: rendered PNG saved 16-library
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/16-library.png
+PASS: scene ready: studio.tscn
+PASS: native viewport capture 17-replay
+PASS: rendered PNG saved 17-replay
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/17-replay.png
+PASS: scene ready: main_menu.tscn
+PASS: native viewport capture 18-main-menu-continue
+PASS: rendered PNG saved 18-main-menu-continue
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/18-main-menu-continue.png
+PASS: archive obstruction path is a new isolated fixture
+PASS: real write-failure fixture created
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture 19-save-error
+PASS: rendered PNG saved 19-save-error
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/19-save-error.png
+PASS: remove empty scoped obstruction
+PASS: viewport target available: retry real archive write
+PASS: mouse down does not activate: retry real archive write
+PASS: holding the button does not mutate game state: retry real archive write
+PASS: mouse release activates exactly once: retry real archive write
+PASS: native viewport capture 20-result-contract
+PASS: rendered PNG saved 20-result-contract
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/20-result-contract.png
+PASS: actual exported package SHA256 did not change during capture
+ART EVIDENCE COMPLETE: 27 captures; still requires independent visual review
+AUDIO_SHUTDOWN pending=0 wait_ms=0 timed_out=false
+PASS: native QA restores the pre-test tutorial settings bytes
+NATIVE RELEASE SUMMARY (before real-save protection checks): 178 checks, 0 failures
+PASS: audio playbacks and workers drain before test exit
+PASS: real user file untouched: run.json
+PASS: real user file untouched: run.json.bak
+PASS: real user file untouched: library.json
+PASS: real user file untouched: library.json.bak
+PASS: real user file untouched: settings.cfg
+INTEGRATION RESULT: 184 checks, 0 failures

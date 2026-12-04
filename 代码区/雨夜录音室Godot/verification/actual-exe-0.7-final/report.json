@@ -1,0 +1,18 @@
+{
+  "package_sha256_before": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90",
+  "method": "actual exported Windows executable; native Godot viewport capture",
+  "visual_acceptance": "requires independent review",
+  "human_listening": false,
+  "exit_code": 0,
+  "screenshot_sha256": "5b2babf35efc064bf1f4353f2ac81f91532e32192b2c3d78a7639e43c464684a",
+  "screenshot": "actual-exe-studio.png",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "errors": [],
+  "status": "LAUNCH_AND_CAPTURE_PASSED",
+  "qa_files_restored": true,
+  "player_files_unchanged": true,
+  "package_sha256_after": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90"
+}

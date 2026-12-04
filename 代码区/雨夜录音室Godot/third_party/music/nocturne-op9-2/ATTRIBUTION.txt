@@ -1,0 +1,30 @@
+降E大调夜曲 — Frédéric Chopin
+Original title: Nocturne, Op.9 No.2
+Source edition: Mutopia-2014/12/18-1590; G. Schirmer, New York, 1881
+Engraving / arrangement credit: Renato Biolcati Rinaldi
+Supplied notice: Typeset using LilyPond by Renato Biolcati Rinaldi. Copyright © 2014. Mutopia-2014/12/18-1590
+Source: https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590
+Source data: source.mid (SHA256 e202d3941ce5f26397f57f59f0e2e4e3ad9e19061fa3c4dc596c5ee6a6a2548e)
+Source license/status: CC-BY-SA-3.0
+Adapted music data license: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+
+Changes by Rainy Night Records / Codex-assisted score pipeline, 2026-12-04:
+- Theme excerpt split into five contiguous sections
+- Source voice reassigned to synthesized game instrument
+- Three instruments with four selectable accompaniment textures each
+- Uniform notated durations; expressive rubato and dynamic variation are not simulated
+Voice: Complete upper piano staff, including source ornaments and polyphony; no top-note reduction
+Excerpt: source bars [0, 10]; 66 quarter-note BPM; meter 12/8.
+
+adapted-score.json and adapted-example.mid are offered under CC-BY-SA-3.0.
+The runtime content/scores/nocturne-op9-2.json is byte-identical to adapted-score.json.
+adapted-example.mid demonstrates melody + first pattern per instrument; all twelve
+patterns remain editable in adapted-score.json. No third-party performance recording
+is included. Attribution does not imply the source creator endorses this game.
+
+License scope: Source arrangement/engraving and these derived music-data files, not all game program code or unrelated artwork. Keep this directory and its
+editable JSON/MIDI available beside the distributed game, without additional legal
+or technical restrictions on these licensed music-data files. Preserve supplied
+notices and the full license text. ShareAlike data retain the corresponding license.
+Final release-territory rights review is still required; no worldwide clearance
+warranty is inferred from a catalog's public-domain or Creative Commons label.

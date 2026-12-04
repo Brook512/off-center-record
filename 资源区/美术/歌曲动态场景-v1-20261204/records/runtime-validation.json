@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-04",
+  "test_scene": "res://tests/album_environment_runner.tscn",
+  "engine": "Godot_v4.7.2-stable_mono_win64",
+  "command_flags": "--headless --scene res://tests/album_environment_runner.tscn -- --qa",
+  "checks_passed": 101,
+  "checks_total": 101,
+  "source_plates": 11,
+  "transparent_motion_assets": 7,
+  "source_plates_native_size": [2172, 724],
+  "canvas_size": [1920, 1080],
+  "old_draft_fullscreen_upscale": false,
+  "source_pixels_edited": false,
+  "gpu_visual_acceptance": "pending_independent_QA",
+  "runtime_qa_approved": false
+}

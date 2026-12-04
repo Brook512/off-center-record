@@ -1,0 +1,328 @@
+{
+  "generator": "built-in image_gen",
+  "callCount": 3,
+  "reference": "C:/Users/Brook/AppData/Local/Temp/codex-clipboard-4c425ba1-e869-4798-af09-0a2b1185bd1e.png",
+  "coordinateConvention": "All normalized coordinates relative to complete original PNG canvas, x from left and y from top. Rectangles [left,top,right,bottom]. All alpha bboxes measured exactly at alpha>16; semantic hotzones visually estimated and should receive browser overlay alignment verification.",
+  "assets": {
+    "recorder-v2.png": {
+      "width": 1190,
+      "height": 1322,
+      "alphaThreshold": 16,
+      "subjectBBoxPx": [
+        24,
+        16,
+        1133,
+        1292
+      ],
+      "hotspotsPx": {
+        "scoreWindow": [
+          154,
+          277,
+          944,
+          400
+        ],
+        "segmentWindow": [
+          666,
+          450,
+          917,
+          519
+        ],
+        "cassetteWindow": [
+          184,
+          585,
+          861,
+          865
+        ],
+        "recordButton": [
+          306,
+          947,
+          879,
+          1114
+        ],
+        "recordTextSafe": [
+          359,
+          979,
+          824,
+          1084
+        ]
+      },
+      "pointsPx": {
+        "reelLeft": [
+          406,
+          732
+        ],
+        "reelRight": [
+          685,
+          734
+        ],
+        "progress1": [
+          200,
+          483
+        ],
+        "progress2": [
+          289,
+          483
+        ],
+        "progress3": [
+          377,
+          483
+        ],
+        "progress4": [
+          464,
+          483
+        ],
+        "progress5": [
+          550,
+          483
+        ]
+      },
+      "reelRadiusPx": 64,
+      "subjectBBoxNormalized": [
+        0.02017,
+        0.0121,
+        0.9521,
+        0.97731
+      ],
+      "hotspotsNormalized": {
+        "scoreWindow": [
+          0.12941,
+          0.20953,
+          0.79328,
+          0.30257
+        ],
+        "segmentWindow": [
+          0.55966,
+          0.34039,
+          0.77059,
+          0.39259
+        ],
+        "cassetteWindow": [
+          0.15462,
+          0.44251,
+          0.72353,
+          0.65431
+        ],
+        "recordButton": [
+          0.25714,
+          0.71634,
+          0.73866,
+          0.84266
+        ],
+        "recordTextSafe": [
+          0.30168,
+          0.74054,
+          0.69244,
+          0.81997
+        ]
+      },
+      "pointsNormalized": {
+        "reelLeft": [
+          0.34118,
+          0.55371
+        ],
+        "reelRight": [
+          0.57563,
+          0.55522
+        ],
+        "progress1": [
+          0.16807,
+          0.36536
+        ],
+        "progress2": [
+          0.24286,
+          0.36536
+        ],
+        "progress3": [
+          0.31681,
+          0.36536
+        ],
+        "progress4": [
+          0.38992,
+          0.36536
+        ],
+        "progress5": [
+          0.46218,
+          0.36536
+        ]
+      }
+    },
+    "delay-pedal-v2.png": {
+      "width": 1199,
+      "height": 1312,
+      "alphaThreshold": 16,
+      "subjectBBoxPx": [
+        111,
+        69,
+        1090,
+        1262
+      ],
+      "hotspotsPx": {
+        "label": [
+          293,
+          474,
+          814,
+          621
+        ],
+        "footSwitch": [
+          404,
+          788,
+          631,
+          1038
+        ]
+      },
+      "pointsPx": {
+        "knob1": [
+          349,
+          241
+        ],
+        "knob2": [
+          577,
+          240
+        ],
+        "knob3": [
+          800,
+          234
+        ],
+        "led": [
+          530,
+          726
+        ],
+        "footSwitch": [
+          492,
+          853
+        ]
+      },
+      "subjectBBoxNormalized": [
+        0.09258,
+        0.05259,
+        0.90909,
+        0.96189
+      ],
+      "hotspotsNormalized": {
+        "label": [
+          0.24437,
+          0.36128,
+          0.6789,
+          0.47332
+        ],
+        "footSwitch": [
+          0.33695,
+          0.60061,
+          0.52627,
+          0.79116
+        ]
+      },
+      "pointsNormalized": {
+        "knob1": [
+          0.29108,
+          0.18369
+        ],
+        "knob2": [
+          0.48123,
+          0.18293
+        ],
+        "knob3": [
+          0.66722,
+          0.17835
+        ],
+        "led": [
+          0.44204,
+          0.55335
+        ],
+        "footSwitch": [
+          0.41034,
+          0.65015
+        ]
+      }
+    },
+    "reverb-pedal-v2.png": {
+      "width": 1265,
+      "height": 1244,
+      "alphaThreshold": 16,
+      "subjectBBoxPx": [
+        135,
+        49,
+        1121,
+        1206
+      ],
+      "hotspotsPx": {
+        "label": [
+          352,
+          451,
+          813,
+          582
+        ],
+        "footSwitch": [
+          436,
+          747,
+          636,
+          974
+        ]
+      },
+      "pointsPx": {
+        "knob1": [
+          381,
+          228
+        ],
+        "knob2": [
+          603,
+          237
+        ],
+        "knob3": [
+          819,
+          242
+        ],
+        "led": [
+          550,
+          681
+        ],
+        "footSwitch": [
+          499,
+          804
+        ]
+      },
+      "subjectBBoxNormalized": [
+        0.10672,
+        0.03939,
+        0.88617,
+        0.96945
+      ],
+      "hotspotsNormalized": {
+        "label": [
+          0.27826,
+          0.36254,
+          0.64269,
+          0.46785
+        ],
+        "footSwitch": [
+          0.34466,
+          0.60048,
+          0.50277,
+          0.78296
+        ]
+      },
+      "pointsNormalized": {
+        "knob1": [
+          0.30119,
+          0.18328
+        ],
+        "knob2": [
+          0.47668,
+          0.19051
+        ],
+        "knob3": [
+          0.64743,
+          0.19453
+        ],
+        "led": [
+          0.43478,
+          0.54743
+        ],
+        "footSwitch": [
+          0.39447,
+          0.6463
+        ]
+      }
+    }
+  }
+}

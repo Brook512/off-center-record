@@ -1,0 +1,2262 @@
+{
+  "scope": "Independent exact JSON note enumeration. Does not prove real hand/draw/economy feasibility. Contrast candidate is not production.",
+  "source_sha256": {
+    "blue-danube.json": "b5ba4f86d1ab06d2c0f212a49da38bb082e9e279d99e701d21af6f162b50b988",
+    "canon-in-d.json": "22b07cdb5a98348eddddb34b5f12d01cb979ce39afc0e444b6d454a7de7544db",
+    "clair-de-lune.json": "6037431d6a250c521a6b64a8fdc898f2a011fdae9e4f3e451fa23837a6c42f3f",
+    "fur-elise.json": "51e32dd510524e1d2145ac1c4e7f973af056abdc69479f2c6cd974bb4ee7dcc6",
+    "nocturne-op9-2.json": "7d32b80cbf2aa0561573dfd43aaebabc66fe7dadaa6952ea276aa10b91546cb7",
+    "rain-night-walk.json": "512bf973dc0e1067ebcdb473d35a3b638c1f7446d22141acffc73e8330b5a16f",
+    "spring.json": "6bbfad67b0a02b32c0767558042516854ebf7d30797a6bbdaeff620e441a3d14",
+    "sugar-plum.json": "1063d9491ffce25c407a61e2586a935e1eb8dd2ee376a3066a25d99f793bdf84",
+    "the-entertainer.json": "f0814452362f4b6ab40398dc5a6358330564ac01f24f87576d00b5988091819b",
+    "the-swan.json": "fa8e251a1c9675d392dc32db7fe7a66b2806373806179122a42c5dd04ae9b31e",
+    "turkish-march.json": "8be7e188d37340cb9b94de4a211f85e58c17b4b792bcc0be18a0e0c26263d35e"
+  },
+  "rows": [
+    {
+      "song": "blue-danube",
+      "base": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 7,
+            "groove": 36,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 9,
+            "groove": 34,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 9,
+            "groove": 34,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 9,
+            "groove": 34,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 9,
+            "groove": 34,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 8,
+            "sustain": 3
+          }
+        }
+      ],
+      "unshipped_contrast_candidate": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 3,
+            "groove": 16,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 10,
+            "groove": 49,
+            "sustain": 12
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 9,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 3,
+            "groove": 17,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 10,
+            "groove": 49,
+            "sustain": 12
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 9,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 3,
+            "groove": 17,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        }
+      ]
+    },
+    {
+      "song": "canon-in-d",
+      "base": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 7,
+            "groove": 26,
+            "sustain": 6
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 6,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 7,
+            "groove": 26,
+            "sustain": 6
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 6,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 7,
+            "groove": 26,
+            "sustain": 6
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 6,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 7,
+            "groove": 26,
+            "sustain": 6
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 6,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 7,
+            "groove": 26,
+            "sustain": 6
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 6,
+            "sustain": 1
+          }
+        }
+      ],
+      "unshipped_contrast_candidate": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 4,
+            "groove": 13,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 2,
+            "groove": 2,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 8,
+            "groove": 46,
+            "sustain": 6
+          },
+          "initial24": {
+            "space": 2,
+            "groove": 10,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 4,
+            "groove": 13,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 2,
+            "groove": 2,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 8,
+            "groove": 46,
+            "sustain": 6
+          },
+          "initial24": {
+            "space": 2,
+            "groove": 10,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 4,
+            "groove": 13,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 2,
+            "groove": 2,
+            "sustain": 1
+          }
+        }
+      ]
+    },
+    {
+      "song": "clair-de-lune",
+      "base": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 8,
+            "groove": 31,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 8,
+            "groove": 31,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 8,
+            "groove": 31,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 8,
+            "groove": 31,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 8,
+            "groove": 31,
+            "sustain": 9
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 8,
+            "sustain": 3
+          }
+        }
+      ],
+      "unshipped_contrast_candidate": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 3,
+            "groove": 15,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 2,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 9,
+            "groove": 45,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 10,
+            "sustain": 2
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 3,
+            "groove": 15,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 2,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 9,
+            "groove": 45,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 10,
+            "sustain": 2
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 3,
+            "groove": 15,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 2,
+            "sustain": 1
+          }
+        }
+      ]
+    },
+    {
+      "song": "fur-elise",
+      "base": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 7,
+            "groove": 36,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 9,
+            "groove": 34,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 9,
+            "groove": 34,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 9,
+            "groove": 34,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 9,
+            "groove": 34,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 8,
+            "sustain": 3
+          }
+        }
+      ],
+      "unshipped_contrast_candidate": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 3,
+            "groove": 16,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 10,
+            "groove": 49,
+            "sustain": 12
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 9,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 3,
+            "groove": 17,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 10,
+            "groove": 49,
+            "sustain": 12
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 9,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 3,
+            "groove": 17,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        }
+      ]
+    },
+    {
+      "song": "nocturne-op9-2",
+      "base": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 6,
+            "groove": 26,
+            "sustain": 5
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 6,
+            "sustain": 2
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 11,
+            "groove": 35,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 5,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 11,
+            "groove": 35,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 5,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 11,
+            "groove": 35,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 5,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 11,
+            "groove": 35,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 5,
+            "groove": 8,
+            "sustain": 3
+          }
+        }
+      ],
+      "unshipped_contrast_candidate": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 3,
+            "groove": 13,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 2,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 9,
+            "groove": 38,
+            "sustain": 13
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 6,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 4,
+            "groove": 24,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 6,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 9,
+            "groove": 38,
+            "sustain": 13
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 6,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 4,
+            "groove": 24,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 6,
+            "sustain": 1
+          }
+        }
+      ]
+    },
+    {
+      "song": "rain-night-walk",
+      "base": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 7,
+            "groove": 40,
+            "sustain": 15
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 9,
+            "sustain": 4
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 7,
+            "groove": 40,
+            "sustain": 15
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 9,
+            "sustain": 4
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 7,
+            "groove": 38,
+            "sustain": 15
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 9,
+            "sustain": 4
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 7,
+            "groove": 38,
+            "sustain": 15
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 9,
+            "sustain": 4
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 8,
+            "groove": 37,
+            "sustain": 15
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 9,
+            "sustain": 4
+          }
+        }
+      ],
+      "unshipped_contrast_candidate": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 4,
+            "groove": 21,
+            "sustain": 6
+          },
+          "initial24": {
+            "space": 2,
+            "groove": 4,
+            "sustain": 2
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 8,
+            "groove": 51,
+            "sustain": 14
+          },
+          "initial24": {
+            "space": 2,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 4,
+            "groove": 19,
+            "sustain": 6
+          },
+          "initial24": {
+            "space": 2,
+            "groove": 4,
+            "sustain": 2
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 8,
+            "groove": 51,
+            "sustain": 14
+          },
+          "initial24": {
+            "space": 2,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 5,
+            "groove": 19,
+            "sustain": 6
+          },
+          "initial24": {
+            "space": 2,
+            "groove": 4,
+            "sustain": 2
+          }
+        }
+      ]
+    },
+    {
+      "song": "spring",
+      "base": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 12,
+            "groove": 38,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 6,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 12,
+            "groove": 38,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 6,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 12,
+            "groove": 38,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 6,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 12,
+            "groove": 38,
+            "sustain": 11
+          },
+          "initial24": {
+            "space": 6,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 12,
+            "groove": 38,
+            "sustain": 11
+          },
+          "initial24": {
+            "space": 6,
+            "groove": 8,
+            "sustain": 3
+          }
+        }
+      ],
+      "unshipped_contrast_candidate": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 4,
+            "groove": 27,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 7,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 10,
+            "groove": 41,
+            "sustain": 15
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 5,
+            "sustain": 4
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 4,
+            "groove": 27,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 7,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 10,
+            "groove": 41,
+            "sustain": 17
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 5,
+            "sustain": 4
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 4,
+            "groove": 27,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 7,
+            "sustain": 1
+          }
+        }
+      ]
+    },
+    {
+      "song": "sugar-plum",
+      "base": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 9
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 9
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 9
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 9
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 35,
+            "groove": 64,
+            "sustain": 19
+          },
+          "initial24": {
+            "space": 11,
+            "groove": 11,
+            "sustain": 4
+          }
+        }
+      ],
+      "unshipped_contrast_candidate": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 3,
+            "groove": 18,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 10,
+            "groove": 47,
+            "sustain": 11
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 3,
+            "groove": 18,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 10,
+            "groove": 47,
+            "sustain": 11
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 14,
+            "groove": 47,
+            "sustain": 5
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 9,
+            "sustain": 1
+          }
+        }
+      ]
+    },
+    {
+      "song": "the-entertainer",
+      "base": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 9
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 9
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 9
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 9
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 9
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        }
+      ],
+      "unshipped_contrast_candidate": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 3,
+            "groove": 18,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 10,
+            "groove": 47,
+            "sustain": 11
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 3,
+            "groove": 18,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 10,
+            "groove": 47,
+            "sustain": 11
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 3,
+            "groove": 18,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        }
+      ]
+    },
+    {
+      "song": "the-swan",
+      "base": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 11,
+            "groove": 35,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 5,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 11,
+            "groove": 35,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 5,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 11,
+            "groove": 35,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 5,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 11,
+            "groove": 35,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 5,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 11,
+            "groove": 35,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 5,
+            "groove": 7,
+            "sustain": 3
+          }
+        }
+      ],
+      "unshipped_contrast_candidate": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 4,
+            "groove": 23,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 5,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 7,
+            "groove": 42,
+            "sustain": 11
+          },
+          "initial24": {
+            "space": 2,
+            "groove": 6,
+            "sustain": 2
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 4,
+            "groove": 23,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 5,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 7,
+            "groove": 42,
+            "sustain": 11
+          },
+          "initial24": {
+            "space": 2,
+            "groove": 6,
+            "sustain": 2
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 4,
+            "groove": 23,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 5,
+            "sustain": 1
+          }
+        }
+      ]
+    },
+    {
+      "song": "turkish-march",
+      "base": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 6,
+            "groove": 35,
+            "sustain": 9
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 10
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 9,
+            "groove": 33,
+            "sustain": 9
+          },
+          "initial24": {
+            "space": 4,
+            "groove": 7,
+            "sustain": 3
+          }
+        }
+      ],
+      "unshipped_contrast_candidate": [
+        {
+          "part": 1,
+          "all124": {
+            "space": 3,
+            "groove": 14,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 2,
+          "all124": {
+            "space": 10,
+            "groove": 47,
+            "sustain": 12
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 3,
+          "all124": {
+            "space": 3,
+            "groove": 18,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        },
+        {
+          "part": 4,
+          "all124": {
+            "space": 10,
+            "groove": 47,
+            "sustain": 12
+          },
+          "initial24": {
+            "space": 3,
+            "groove": 8,
+            "sustain": 3
+          }
+        },
+        {
+          "part": 5,
+          "all124": {
+            "space": 3,
+            "groove": 18,
+            "sustain": 2
+          },
+          "initial24": {
+            "space": 1,
+            "groove": 3,
+            "sustain": 1
+          }
+        }
+      ]
+    }
+  ],
+  "triple_intersections": [
+    {
+      "song": "sugar-plum",
+      "part": 5,
+      "combo": [
+        -1,
+        3,
+        0
+      ],
+      "metrics": {
+        "active": 2,
+        "tonal_voices": 2,
+        "density": 1.5,
+        "offpulse": 0.6666666666666666,
+        "coverage": 0.48500000000000004,
+        "sustain": 0.8769230769230769
+      }
+    }
+  ],
+  "repeated_recipe_5_of_5": [
+    {
+      "song": "blue-danube",
+      "repeated_5_of_5": {
+        "space": [
+          "(-1, -1, 2)",
+          "(-1, -1, 3)",
+          "(-1, 2, -1)",
+          "(0, -1, -1)",
+          "(2, -1, -1)",
+          "(2, -1, 2)",
+          "(3, -1, -1)"
+        ],
+        "groove": [
+          "(-1, 0, 3)",
+          "(-1, 1, 2)",
+          "(-1, 1, 3)",
+          "(-1, 2, 0)",
+          "(-1, 2, 1)",
+          "(-1, 2, 2)",
+          "(-1, 2, 3)",
+          "(-1, 3, 0)",
+          "(-1, 3, 2)",
+          "(-1, 3, 3)",
+          "(0, -1, 3)",
+          "(0, 2, -1)",
+          "(0, 2, 2)",
+          "(0, 2, 3)",
+          "(0, 3, -1)",
+          "(1, -1, 0)",
+          "(1, -1, 2)",
+          "(1, -1, 3)",
+          "(1, 0, -1)",
+          "(1, 2, -1)",
+          "(2, -1, 1)",
+          "(2, -1, 3)",
+          "(2, 0, 2)",
+          "(2, 0, 3)",
+          "(2, 1, -1)",
+          "(2, 2, -1)",
+          "(2, 2, 0)",
+          "(2, 2, 2)",
+          "(2, 2, 3)",
+          "(2, 3, -1)",
+          "(3, -1, 2)",
+          "(3, -1, 3)",
+          "(3, 2, -1)",
+          "(3, 2, 2)"
+        ],
+        "sustain": [
+          "(-1, -1, 0)",
+          "(-1, 0, -1)",
+          "(-1, 0, 0)",
+          "(-1, 0, 2)",
+          "(-1, 0, 3)",
+          "(-1, 2, 0)",
+          "(0, -1, 0)",
+          "(0, 0, -1)",
+          "(2, -1, 0)",
+          "(2, 0, -1)"
+        ]
+      },
+      "curve_max_fixed_recipe_stamps": {
+        "space": 3,
+        "groove": 3,
+        "sustain": 3
+      }
+    },
+    {
+      "song": "canon-in-d",
+      "repeated_5_of_5": {
+        "space": [
+          "(-1, -1, 2)",
+          "(-1, -1, 3)",
+          "(-1, 2, -1)",
+          "(-1, 2, 2)",
+          "(-1, 3, -1)",
+          "(-1, 3, 2)",
+          "(2, -1, -1)"
+        ],
+        "groove": [
+          "(-1, 0, 3)",
+          "(-1, 1, 2)",
+          "(-1, 1, 3)",
+          "(-1, 2, 0)",
+          "(-1, 2, 1)",
+          "(-1, 2, 2)",
+          "(-1, 2, 3)",
+          "(-1, 3, 1)",
+          "(-1, 3, 3)",
+          "(0, -1, 2)",
+          "(0, -1, 3)",
+          "(0, 2, -1)",
+          "(0, 3, -1)",
+          "(2, -1, 2)",
+          "(2, -1, 3)",
+          "(2, 2, -1)",
+          "(2, 2, 2)",
+          "(2, 3, 2)",
+          "(2, 3, 3)",
+          "(3, -1, 0)",
+          "(3, -1, 2)",
+          "(3, -1, 3)",
+          "(3, 0, -1)",
+          "(3, 2, -1)",
+          "(3, 3, -1)",
+          "(3, 3, 2)"
+        ],
+        "sustain": [
+          "(-1, -1, 0)",
+          "(-1, 0, -1)",
+          "(-1, 0, 0)",
+          "(-1, 0, 2)",
+          "(-1, 2, 0)",
+          "(-1, 3, 0)"
+        ]
+      },
+      "curve_max_fixed_recipe_stamps": {
+        "space": 3,
+        "groove": 3,
+        "sustain": 3
+      }
+    },
+    {
+      "song": "clair-de-lune",
+      "repeated_5_of_5": {
+        "space": [
+          "(-1, -1, 2)",
+          "(-1, -1, 3)",
+          "(-1, 2, -1)",
+          "(-1, 2, 2)",
+          "(0, -1, -1)",
+          "(0, -1, 2)",
+          "(2, -1, -1)",
+          "(2, -1, 2)"
+        ],
+        "groove": [
+          "(-1, 0, 3)",
+          "(-1, 1, 2)",
+          "(-1, 1, 3)",
+          "(-1, 2, 0)",
+          "(-1, 2, 2)",
+          "(-1, 2, 3)",
+          "(-1, 3, 0)",
+          "(-1, 3, 2)",
+          "(-1, 3, 3)",
+          "(0, -1, 3)",
+          "(0, 2, -1)",
+          "(0, 2, 2)",
+          "(0, 2, 3)",
+          "(0, 3, -1)",
+          "(1, -1, 0)",
+          "(1, -1, 2)",
+          "(1, -1, 3)",
+          "(1, 0, -1)",
+          "(1, 2, -1)",
+          "(2, -1, 3)",
+          "(2, 0, 2)",
+          "(2, 0, 3)",
+          "(2, 1, -1)",
+          "(2, 2, -1)",
+          "(2, 2, 0)",
+          "(2, 2, 2)",
+          "(2, 2, 3)",
+          "(2, 3, -1)",
+          "(3, -1, 2)",
+          "(3, -1, 3)",
+          "(3, 2, -1)"
+        ],
+        "sustain": [
+          "(-1, -1, 0)",
+          "(-1, 0, -1)",
+          "(-1, 0, 0)",
+          "(-1, 0, 2)",
+          "(-1, 2, 0)",
+          "(0, -1, 0)",
+          "(0, 0, -1)",
+          "(2, -1, 0)",
+          "(2, 0, -1)"
+        ]
+      },
+      "curve_max_fixed_recipe_stamps": {
+        "space": 3,
+        "groove": 3,
+        "sustain": 3
+      }
+    },
+    {
+      "song": "fur-elise",
+      "repeated_5_of_5": {
+        "space": [
+          "(-1, -1, 2)",
+          "(-1, -1, 3)",
+          "(-1, 2, -1)",
+          "(0, -1, -1)",
+          "(2, -1, -1)",
+          "(2, -1, 2)",
+          "(3, -1, -1)"
+        ],
+        "groove": [
+          "(-1, 0, 3)",
+          "(-1, 1, 2)",
+          "(-1, 1, 3)",
+          "(-1, 2, 0)",
+          "(-1, 2, 1)",
+          "(-1, 2, 2)",
+          "(-1, 2, 3)",
+          "(-1, 3, 0)",
+          "(-1, 3, 2)",
+          "(-1, 3, 3)",
+          "(0, -1, 3)",
+          "(0, 2, -1)",
+          "(0, 2, 2)",
+          "(0, 2, 3)",
+          "(0, 3, -1)",
+          "(1, -1, 0)",
+          "(1, -1, 2)",
+          "(1, -1, 3)",
+          "(1, 0, -1)",
+          "(1, 2, -1)",
+          "(2, -1, 1)",
+          "(2, -1, 3)",
+          "(2, 0, 2)",
+          "(2, 0, 3)",
+          "(2, 1, -1)",
+          "(2, 2, -1)",
+          "(2, 2, 0)",
+          "(2, 2, 2)",
+          "(2, 2, 3)",
+          "(2, 3, -1)",
+          "(3, -1, 2)",
+          "(3, -1, 3)",
+          "(3, 2, -1)",
+          "(3, 2, 2)"
+        ],
+        "sustain": [
+          "(-1, -1, 0)",
+          "(-1, 0, -1)",
+          "(-1, 0, 0)",
+          "(-1, 0, 2)",
+          "(-1, 0, 3)",
+          "(-1, 2, 0)",
+          "(0, -1, 0)",
+          "(0, 0, -1)",
+          "(2, -1, 0)",
+          "(2, 0, -1)"
+        ]
+      },
+      "curve_max_fixed_recipe_stamps": {
+        "space": 3,
+        "groove": 3,
+        "sustain": 3
+      }
+    },
+    {
+      "song": "nocturne-op9-2",
+      "repeated_5_of_5": {
+        "space": [
+          "(-1, -1, 2)",
+          "(-1, -1, 3)",
+          "(-1, 2, -1)",
+          "(0, -1, -1)",
+          "(2, -1, -1)",
+          "(2, -1, 2)"
+        ],
+        "groove": [
+          "(-1, 0, 3)",
+          "(-1, 1, 2)",
+          "(-1, 2, 0)",
+          "(-1, 2, 2)",
+          "(-1, 2, 3)",
+          "(-1, 3, 2)",
+          "(0, -1, 3)",
+          "(0, 2, -1)",
+          "(0, 2, 2)",
+          "(1, -1, 0)",
+          "(1, -1, 2)",
+          "(1, -1, 3)",
+          "(1, 0, -1)",
+          "(1, 2, -1)",
+          "(2, -1, 3)",
+          "(2, 0, 2)",
+          "(2, 0, 3)",
+          "(2, 1, -1)",
+          "(2, 2, -1)",
+          "(2, 2, 0)",
+          "(2, 2, 2)",
+          "(2, 2, 3)",
+          "(2, 3, -1)",
+          "(3, -1, 2)"
+        ],
+        "sustain": [
+          "(-1, -1, 0)",
+          "(-1, 0, -1)",
+          "(-1, 0, 2)",
+          "(2, -1, 0)",
+          "(2, 0, -1)"
+        ]
+      },
+      "curve_max_fixed_recipe_stamps": {
+        "space": 3,
+        "groove": 3,
+        "sustain": 3
+      }
+    },
+    {
+      "song": "rain-night-walk",
+      "repeated_5_of_5": {
+        "space": [
+          "(-1, -1, 2)",
+          "(-1, -1, 3)",
+          "(-1, 2, -1)",
+          "(-1, 2, 2)",
+          "(-1, 3, -1)",
+          "(-1, 3, 2)",
+          "(2, -1, -1)"
+        ],
+        "groove": [
+          "(-1, 0, 1)",
+          "(-1, 1, 3)",
+          "(-1, 2, 1)",
+          "(-1, 2, 3)",
+          "(-1, 3, 1)",
+          "(-1, 3, 3)",
+          "(0, -1, 0)",
+          "(0, -1, 2)",
+          "(0, -1, 3)",
+          "(0, 0, -1)",
+          "(0, 0, 0)",
+          "(0, 0, 2)",
+          "(0, 2, -1)",
+          "(0, 3, -1)",
+          "(0, 3, 0)",
+          "(1, -1, 0)",
+          "(1, 0, -1)",
+          "(2, -1, 3)",
+          "(2, 0, 3)",
+          "(2, 2, -1)",
+          "(2, 2, 0)",
+          "(2, 2, 2)",
+          "(2, 3, 3)",
+          "(3, -1, 0)",
+          "(3, -1, 2)",
+          "(3, -1, 3)",
+          "(3, 0, -1)",
+          "(3, 0, 0)",
+          "(3, 0, 2)",
+          "(3, 0, 3)",
+          "(3, 1, -1)",
+          "(3, 1, 0)",
+          "(3, 2, -1)",
+          "(3, 2, 0)",
+          "(3, 3, -1)",
+          "(3, 3, 0)",
+          "(3, 3, 2)"
+        ],
+        "sustain": [
+          "(-1, -1, 0)",
+          "(-1, 0, -1)",
+          "(-1, 0, 0)",
+          "(-1, 0, 2)",
+          "(-1, 1, -1)",
+          "(-1, 1, 0)",
+          "(-1, 1, 2)",
+          "(-1, 2, 0)",
+          "(-1, 3, 0)",
+          "(2, -1, 0)",
+          "(2, 0, -1)",
+          "(2, 0, 0)",
+          "(2, 0, 2)",
+          "(3, -1, 0)",
+          "(3, 0, -1)"
+        ]
+      },
+      "curve_max_fixed_recipe_stamps": {
+        "space": 3,
+        "groove": 3,
+        "sustain": 3
+      }
+    },
+    {
+      "song": "spring",
+      "repeated_5_of_5": {
+        "space": [
+          "(-1, -1, 2)",
+          "(-1, -1, 3)",
+          "(-1, 2, -1)",
+          "(-1, 2, 2)",
+          "(0, -1, -1)",
+          "(0, -1, 2)",
+          "(1, -1, -1)",
+          "(2, -1, -1)",
+          "(2, -1, 2)",
+          "(2, -1, 3)",
+          "(2, 2, -1)",
+          "(3, -1, -1)"
+        ],
+        "groove": [
+          "(-1, 0, 3)",
+          "(-1, 1, 2)",
+          "(-1, 1, 3)",
+          "(-1, 2, 0)",
+          "(-1, 2, 1)",
+          "(-1, 2, 2)",
+          "(-1, 2, 3)",
+          "(-1, 3, 0)",
+          "(-1, 3, 2)",
+          "(-1, 3, 3)",
+          "(0, -1, 3)",
+          "(0, 2, -1)",
+          "(0, 2, 2)",
+          "(0, 2, 3)",
+          "(0, 3, -1)",
+          "(1, -1, 0)",
+          "(1, -1, 2)",
+          "(1, -1, 3)",
+          "(1, 0, -1)",
+          "(1, 0, 2)",
+          "(1, 2, -1)",
+          "(1, 2, 2)",
+          "(2, -1, 1)",
+          "(2, -1, 3)",
+          "(2, 0, 2)",
+          "(2, 0, 3)",
+          "(2, 1, -1)",
+          "(2, 1, 2)",
+          "(2, 2, -1)",
+          "(2, 2, 0)",
+          "(2, 2, 2)",
+          "(2, 2, 3)",
+          "(2, 3, -1)",
+          "(2, 3, 2)",
+          "(3, -1, 2)",
+          "(3, -1, 3)",
+          "(3, 2, -1)",
+          "(3, 2, 2)"
+        ],
+        "sustain": [
+          "(-1, -1, 0)",
+          "(-1, 0, -1)",
+          "(-1, 0, 0)",
+          "(-1, 0, 2)",
+          "(-1, 2, 0)",
+          "(0, -1, 0)",
+          "(0, 0, -1)",
+          "(2, -1, 0)",
+          "(2, 0, -1)",
+          "(2, 0, 2)"
+        ]
+      },
+      "curve_max_fixed_recipe_stamps": {
+        "space": 3,
+        "groove": 3,
+        "sustain": 3
+      }
+    },
+    {
+      "song": "sugar-plum",
+      "repeated_5_of_5": {
+        "space": [
+          "(-1, -1, 2)",
+          "(-1, -1, 3)",
+          "(-1, 2, -1)",
+          "(-1, 2, 2)",
+          "(0, -1, -1)",
+          "(0, -1, 2)",
+          "(2, -1, -1)",
+          "(2, -1, 2)",
+          "(3, -1, -1)"
+        ],
+        "groove": [
+          "(-1, 1, 3)",
+          "(-1, 2, 1)",
+          "(-1, 3, 0)",
+          "(-1, 3, 3)",
+          "(0, 2, 2)",
+          "(0, 2, 3)",
+          "(0, 3, -1)",
+          "(1, -1, 2)",
+          "(1, -1, 3)",
+          "(1, 2, -1)",
+          "(2, -1, 1)",
+          "(2, -1, 3)",
+          "(2, 0, 2)",
+          "(2, 0, 3)",
+          "(2, 1, -1)",
+          "(2, 2, -1)",
+          "(2, 2, 0)",
+          "(2, 2, 2)",
+          "(2, 2, 3)",
+          "(2, 3, -1)",
+          "(3, -1, 2)",
+          "(3, -1, 3)",
+          "(3, 2, -1)",
+          "(3, 2, 2)"
+        ],
+        "sustain": [
+          "(-1, -1, 0)",
+          "(-1, 0, -1)",
+          "(-1, 0, 0)",
+          "(-1, 0, 2)",
+          "(-1, 2, 0)",
+          "(0, -1, 0)",
+          "(0, 0, -1)",
+          "(2, -1, 0)",
+          "(2, 0, -1)"
+        ]
+      },
+      "curve_max_fixed_recipe_stamps": {
+        "space": 3,
+        "groove": 3,
+        "sustain": 3
+      }
+    },
+    {
+      "song": "the-entertainer",
+      "repeated_5_of_5": {
+        "space": [
+          "(-1, -1, 2)",
+          "(-1, -1, 3)",
+          "(-1, 2, -1)",
+          "(-1, 2, 2)",
+          "(0, -1, -1)",
+          "(0, -1, 2)",
+          "(2, -1, -1)",
+          "(2, -1, 2)",
+          "(3, -1, -1)"
+        ],
+        "groove": [
+          "(-1, 0, 3)",
+          "(-1, 1, 2)",
+          "(-1, 1, 3)",
+          "(-1, 2, 0)",
+          "(-1, 2, 1)",
+          "(-1, 2, 2)",
+          "(-1, 2, 3)",
+          "(-1, 3, 0)",
+          "(-1, 3, 2)",
+          "(-1, 3, 3)",
+          "(0, -1, 3)",
+          "(0, 2, -1)",
+          "(0, 2, 2)",
+          "(0, 2, 3)",
+          "(0, 3, -1)",
+          "(1, -1, 2)",
+          "(1, -1, 3)",
+          "(1, 2, -1)",
+          "(2, -1, 1)",
+          "(2, -1, 2)",
+          "(2, -1, 3)",
+          "(2, 0, 2)",
+          "(2, 0, 3)",
+          "(2, 1, -1)",
+          "(2, 2, -1)",
+          "(2, 2, 0)",
+          "(2, 2, 2)",
+          "(2, 2, 3)",
+          "(2, 3, -1)",
+          "(3, -1, 2)",
+          "(3, -1, 3)",
+          "(3, 2, -1)",
+          "(3, 2, 2)"
+        ],
+        "sustain": [
+          "(-1, -1, 0)",
+          "(-1, 0, -1)",
+          "(-1, 0, 0)",
+          "(-1, 0, 2)",
+          "(-1, 2, 0)",
+          "(0, -1, 0)",
+          "(0, 0, -1)",
+          "(2, -1, 0)",
+          "(2, 0, -1)"
+        ]
+      },
+      "curve_max_fixed_recipe_stamps": {
+        "space": 3,
+        "groove": 3,
+        "sustain": 3
+      }
+    },
+    {
+      "song": "the-swan",
+      "repeated_5_of_5": {
+        "space": [
+          "(-1, -1, 2)",
+          "(-1, -1, 3)",
+          "(-1, 2, -1)",
+          "(-1, 2, 2)",
+          "(0, -1, -1)",
+          "(0, -1, 2)",
+          "(1, -1, -1)",
+          "(2, -1, -1)",
+          "(2, -1, 2)",
+          "(2, -1, 3)",
+          "(2, 2, -1)"
+        ],
+        "groove": [
+          "(-1, 0, 3)",
+          "(-1, 1, 2)",
+          "(-1, 1, 3)",
+          "(-1, 2, 0)",
+          "(-1, 2, 1)",
+          "(-1, 2, 2)",
+          "(-1, 2, 3)",
+          "(-1, 3, 0)",
+          "(-1, 3, 2)",
+          "(-1, 3, 3)",
+          "(0, -1, 3)",
+          "(0, 2, -1)",
+          "(0, 2, 2)",
+          "(0, 2, 3)",
+          "(0, 3, -1)",
+          "(1, -1, 0)",
+          "(1, -1, 2)",
+          "(1, -1, 3)",
+          "(1, 0, -1)",
+          "(1, 0, 2)",
+          "(1, 2, -1)",
+          "(1, 2, 2)",
+          "(2, -1, 1)",
+          "(2, 0, 2)",
+          "(2, 0, 3)",
+          "(2, 1, -1)",
+          "(2, 1, 2)",
+          "(2, 2, 0)",
+          "(2, 2, 2)",
+          "(2, 2, 3)",
+          "(2, 3, -1)",
+          "(2, 3, 2)",
+          "(3, -1, 2)",
+          "(3, -1, 3)",
+          "(3, 2, -1)"
+        ],
+        "sustain": [
+          "(-1, -1, 0)",
+          "(-1, 0, -1)",
+          "(-1, 0, 0)",
+          "(-1, 0, 2)",
+          "(-1, 2, 0)",
+          "(0, -1, 0)",
+          "(0, 0, -1)",
+          "(2, -1, 0)",
+          "(2, 0, -1)",
+          "(2, 0, 2)"
+        ]
+      },
+      "curve_max_fixed_recipe_stamps": {
+        "space": 3,
+        "groove": 3,
+        "sustain": 3
+      }
+    },
+    {
+      "song": "turkish-march",
+      "repeated_5_of_5": {
+        "space": [
+          "(-1, -1, 2)",
+          "(-1, -1, 3)",
+          "(-1, 2, -1)",
+          "(0, -1, -1)",
+          "(2, -1, -1)",
+          "(3, -1, -1)"
+        ],
+        "groove": [
+          "(-1, 0, 3)",
+          "(-1, 1, 2)",
+          "(-1, 1, 3)",
+          "(-1, 2, 0)",
+          "(-1, 2, 1)",
+          "(-1, 2, 2)",
+          "(-1, 2, 3)",
+          "(-1, 3, 0)",
+          "(-1, 3, 2)",
+          "(-1, 3, 3)",
+          "(0, -1, 3)",
+          "(0, 2, -1)",
+          "(0, 2, 2)",
+          "(0, 2, 3)",
+          "(0, 3, -1)",
+          "(1, -1, 2)",
+          "(1, -1, 3)",
+          "(1, 2, -1)",
+          "(2, -1, 1)",
+          "(2, -1, 2)",
+          "(2, -1, 3)",
+          "(2, 0, 2)",
+          "(2, 0, 3)",
+          "(2, 1, -1)",
+          "(2, 2, -1)",
+          "(2, 2, 0)",
+          "(2, 2, 2)",
+          "(2, 2, 3)",
+          "(2, 3, -1)",
+          "(3, -1, 2)",
+          "(3, -1, 3)",
+          "(3, 2, -1)",
+          "(3, 2, 2)"
+        ],
+        "sustain": [
+          "(-1, -1, 0)",
+          "(-1, 0, -1)",
+          "(-1, 0, 0)",
+          "(-1, 0, 2)",
+          "(-1, 2, 0)",
+          "(0, -1, 0)",
+          "(0, 0, -1)",
+          "(2, -1, 0)",
+          "(2, 0, -1)"
+        ]
+      },
+      "curve_max_fixed_recipe_stamps": {
+        "space": 3,
+        "groove": 3,
+        "sustain": 3
+      }
+    }
+  ]
+}

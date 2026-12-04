@@ -1,0 +1,117 @@
+{
+  "generator": "built-in image_gen",
+  "file": "home-mid.png",
+  "promptFile": "home-mid.prompt.txt",
+  "referenceSource": "C:/Users/Brook/AppData/Local/Temp/codex-clipboard-3fd6dd83-bfcd-40e8-a356-000fde19be6b.png",
+  "generatedSource": "D:\\CodexData\\home\\generated_images\\01a230f2-0098-7860-9434-ad62559540b1\\exec-1ecb697b-00fc-4845-b00e-23aeca9c9569.png",
+  "actualWidth": 1672,
+  "actualHeight": 941,
+  "requestedNativeResolution": ">=1920x1080",
+  "nativeResolutionRequirementMet": false,
+  "upscaled": false,
+  "transparent_background": true,
+  "alphaThresholdForBounds": 16,
+  "subjectBBoxPx": [
+    288,
+    0,
+    1672,
+    777
+  ],
+  "subjectBBoxNormalized": [
+    0.172249,
+    0,
+    1,
+    0.825717
+  ],
+  "alphaScan": {
+    "zero": 570715,
+    "partial": 1002469,
+    "opaque": 168,
+    "samplesLeft": 0,
+    "samplesBottom": 0,
+    "samplesShop": 253
+  },
+  "compositionRegionsPx": {
+    "shopFacade": [
+      381,
+      0,
+      1672,
+      777
+    ],
+    "roof": [
+      288,
+      0,
+      1672,
+      167
+    ],
+    "blankSignBoard": [
+      615,
+      80,
+      1421,
+      270
+    ],
+    "displayWindow": [
+      423,
+      299,
+      980,
+      626
+    ],
+    "door": [
+      984,
+      264,
+      1100,
+      772
+    ],
+    "blankEntrancePlaque": [
+      1122,
+      349,
+      1329,
+      606
+    ]
+  },
+  "compositionRegionsNormalized": {
+    "shopFacade": [
+      0.227871,
+      0,
+      1,
+      0.825717
+    ],
+    "roof": [
+      0.172249,
+      0,
+      1,
+      0.177471
+    ],
+    "blankSignBoard": [
+      0.367823,
+      0.085016,
+      0.84988,
+      0.286929
+    ],
+    "displayWindow": [
+      0.25299,
+      0.317747,
+      0.586124,
+      0.66525
+    ],
+    "door": [
+      0.588517,
+      0.280553,
+      0.657895,
+      0.820404
+    ],
+    "blankEntrancePlaque": [
+      0.671053,
+      0.370882,
+      0.794856,
+      0.643996
+    ]
+  },
+  "inspection": [
+    "True transparent outside shop silhouette, verified left alley and bottom samples alpha=0; shop sample alpha253.",
+    "No full rectangular backdrop; internal shop remains visually opaque.",
+    "Original architecture geometry and shop UI anchor positions closely retained; minor generative deviations possible.",
+    "Rain, water streaks, warm light/glow, flower foreground and all UI text/icons removed. Physical lamps unlit."
+  ],
+  "coordinates": "Each layer occupies same complete1672x941 canvas; place top-left(0,0), equal width and height. Do not trim alpha margins or use object-fit cover. Regions visually estimated; bbox and alpha scanned. No programmatic image edits performed."
+}

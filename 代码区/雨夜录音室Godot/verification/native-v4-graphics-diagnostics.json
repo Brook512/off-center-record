@@ -1,0 +1,33 @@
+{
+  "executable_sha256": "95df01f3d6db459eb1447014fa4c89943e84e2c9b0288e15468dada6906046f8",
+  "capture_method": "actual_exported_window_via_windows_graphics_capture",
+  "screenshots": [
+    "native-v4-final-menu-1920x1080.jpg",
+    "native-v4-final-fur-elise-two-tracks-1920x1080.jpg",
+    "native-v4-final-three-instruments-1920x1080.jpg",
+    "native-v4-final-result-1920x1080.jpg",
+    "native-v4-final-library-1920x1080.jpg",
+    "native-v4-final-replay-1920x1080.jpg",
+    "native-v4-final-replay-finished-1920x1080.jpg"
+  ],
+  "native_window_pixels": [
+    1920,
+    1080
+  ],
+  "gpu": "AMD Radeon RX 6650 XT",
+  "renderer": "native OpenGL 3.3 compatibility; driver 26.6.1.260520",
+  "audio_driver": "WASAPI 48000Hz; QA master muted",
+  "human_listening_review": false,
+  "startup_mode": "exclusive fullscreen from custom user flag -- --qa --fullscreen",
+  "stored_fullscreen_before_and_after": false,
+  "cold_start_menu_and_all_eleven_covers_visible": true,
+  "manual_gui_flow": "Fur Elise: new game, drums/bass, five natural recordings, keys unlock, lane expansion, rest specialization, result 798/900, collection, natural full replay completed, normal Alt-F4 exit.",
+  "audio_shutdown_ok": true,
+  "error_lines": [],
+  "formal_user_files_unchanged": true,
+  "prior_qa_files_restored": true,
+  "windowed_status": "UNRESOLVED: WGC returned clear color while internal viewport rendered UI. Cannot yet distinguish player presentation from capture-chain issue. Exclusive fullscreen verified.",
+  "independent_device_or_min_spec_tested": false,
+  "source_backgrounds_native_hd": false,
+  "log": "native-v4-final-window.log"
+}

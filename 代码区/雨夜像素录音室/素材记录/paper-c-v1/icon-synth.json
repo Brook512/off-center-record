@@ -1,0 +1,8 @@
+{
+  "generator": "built-in image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a230e6-9983-7852-a132-5bb487b8ebd2\\exec-2f8fa158-47af-445d-908f-87577a27af51.png",
+  "destination": "D:/casual/off-center-record/代码区/雨夜像素录音室/dist/assets/paper-c-v1/icon-synth.png",
+  "reference": "D:/casual/off-center-record/美术参考/游玩界面三风格-2026-12-02/03-C-paper-score.png",
+  "transparent_background": true,
+  "prompt": "Use case: precise-object-edit. Asset type: independent game UI pictogram. Input image 1 is a STYLE and SHAPE reference, specifically the LARGE pictograms down the left margin of the central music score. Recreate ONLY simple rectangular hardware synth outline containing a large sine wave and THREE round control dots below, matching the referenced cut-paper/screen-printed silhouette treatment, in a single solid #66c6ef colored paper with subtle printed grain. Icon alone on REAL TRANSPARENT BACKGROUND. No square tile, no surrounding box, no text, no badge, no shadow outside silhouette, no black background, no faux transparency checkerboard. Bold simple legible shape, crisp paper-cut edges, enough internal negative space to distinguish instrument. Large centered icon fills 85–90% of a square 1024x1024 canvas, with a small safe alpha margin. Not pixel art, not shaded 3D, not a tiny realistic instrument photograph. This will render at 64 pixels tall, so avoid fine fiddly details. Use reference icon design as closely as possible. Output a single PNG with true alpha."
+}

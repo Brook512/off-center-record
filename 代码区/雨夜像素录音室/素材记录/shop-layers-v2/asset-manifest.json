@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-02",
+  "generator": "built-in image_gen",
+  "resampled": false,
+  "stage": [
+    1920,
+    1080
+  ],
+  "platesAreIndependent": true,
+  "lightingAndRain": "runtime WebGL passes, separate toggles",
+  "assets": [
+    {
+      "file": "album-autumn.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2642934,
+      "selectedSource": "album-autumn.png",
+      "prompt": "album-autumn.prompt.txt"
+    },
+    {
+      "file": "album-sea.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2094383,
+      "selectedSource": "album-sea.png",
+      "prompt": "album-sea.prompt.txt"
+    },
+    {
+      "file": "album-snow.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2111564,
+      "selectedSource": "album-snow.png",
+      "prompt": "album-snow.prompt.txt"
+    },
+    {
+      "file": "button-round.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1387418,
+      "selectedSource": "button-round.png",
+      "prompt": "button-round.prompt.txt"
+    },
+    {
+      "file": "home-far.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1925205,
+      "selectedSource": "home-far.png",
+      "prompt": "home-far.prompt.txt"
+    },
+    {
+      "file": "home-mid.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1588139,
+      "selectedSource": "home-mid.png",
+      "prompt": "home-mid.prompt.txt"
+    },
+    {
+      "file": "home-near.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 446749,
+      "selectedSource": "home-near.png",
+      "prompt": "home-near.prompt.txt"
+    },
+    {
+      "file": "icon-headphones.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 935894,
+      "selectedSource": "icon-headphones.png",
+      "prompt": "icon-headphones.prompt.txt"
+    },
+    {
+      "file": "icon-help.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 929459,
+      "selectedSource": "icon-help.png",
+      "prompt": "icon-help.prompt.txt"
+    },
+    {
+      "file": "icon-records.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 914098,
+      "selectedSource": "icon-records.png",
+      "prompt": "icon-records.prompt.txt"
+    },
+    {
+      "file": "icon-settings.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 995607,
+      "selectedSource": "icon-settings.png",
+      "prompt": "icon-settings.prompt.txt"
+    },
+    {
+      "file": "wall-far.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2379089,
+      "selectedSource": "wall-far-v2.png",
+      "prompt": "wall-far-v2.prompt.txt"
+    },
+    {
+      "file": "wall-mid.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1641385,
+      "selectedSource": "wall-mid.png",
+      "prompt": "wall-mid.prompt.txt"
+    },
+    {
+      "file": "wall-near.png",
+      "width": 1671,
+      "height": 941,
+      "bytes": 641424,
+      "selectedSource": "wall-near.png",
+      "prompt": "wall-near.prompt.txt"
+    }
+  ]
+}

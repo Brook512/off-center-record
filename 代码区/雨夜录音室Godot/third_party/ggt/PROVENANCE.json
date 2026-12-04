@@ -1,0 +1,11 @@
+{
+  "name": "Crystal Bit Godot Game Template (GGT)",
+  "repository": "https://github.com/crystal-bit/godot-game-template",
+  "version": "2026.06.0",
+  "commit": "ee57355589923b63376019e3ae341e19f3569884",
+  "license": "MIT",
+  "upstream_path": "addons/ggt-core",
+  "imported_on": "2026-12-01",
+  "modules": ["config.gd", "config.tres", "autoload/game_settings_config.gd", "scenes/scene-data.gd", "scenes/scenes-history.gd", "utils/resource_multithread_loader.gd"],
+  "patches": ["Relocate res://addons/ggt-core references to res://third_party/ggt/core and drop stale external-script UID", "Cached loader branch emits resource_loaded", "Loader failure emits null so adapter can recover"]
+}

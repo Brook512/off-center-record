@@ -1,0 +1,24 @@
+{
+  "song_id": "nocturne-op9-2",
+  "source_license": "CC-BY-SA-3.0",
+  "adapted_data_license": "CC-BY-SA-3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "attribution": "Renato Biolcati Rinaldi",
+  "source_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590",
+  "runtime_score": "content/scores/nocturne-op9-2.json",
+  "license_scope": "Source arrangement/engraving and these derived music-data files, not all game program code or unrelated artwork.",
+  "distribution": "Ship this editable source-and-adaptation bundle outside the PCK without additional restrictions",
+  "recorded_performance_used": false,
+  "final_territory_review": "required_before_release",
+  "files": {
+    "adapted-example.mid": "8df5c65810db0569ec0af3c359add31fbaa8e15821ed010bba088e81fd64be99",
+    "adapted-score.json": "7d32b80cbf2aa0561573dfd43aaebabc66fe7dadaa6952ea276aa10b91546cb7",
+    "ATTRIBUTION.txt": "e013b17d561935ab56ce99000a2d258b7fda8ef8ba25dccbff8c0e3346c2fdf2",
+    "CC-BY-SA-3.0.txt": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+    "CREDITS.txt": "e013b17d561935ab56ce99000a2d258b7fda8ef8ba25dccbff8c0e3346c2fdf2",
+    "SOURCE-NOTES.json": "45f0ac5d56c84a805de88bffe190b26db511e8b5fe2167b0741b1e9bbadc40b5",
+    "source.ly": "f35863a752f5b2805cd50272909b06bb8b1b1a8412d2b549fd13969a4481ab65",
+    "source.mid": "e202d3941ce5f26397f57f59f0e2e4e3ad9e19061fa3c4dc596c5ee6a6a2548e",
+    "transcription-report.json": "1c8f4697a69fb6bedd4a4ed1c6ba2510bf77a69588d5c54935e4d5489de50ba6"
+  }
+}

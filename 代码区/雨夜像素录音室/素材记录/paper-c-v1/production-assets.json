@@ -1,0 +1,293 @@
+{
+  "generator": "built-in image_gen",
+  "unchangedOriginalPng": true,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "assets": [
+    {
+      "file": "card-back.png",
+      "width": 1196,
+      "height": 1315,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 2801949
+    },
+    {
+      "file": "card-front.png",
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 2814243
+    },
+    {
+      "file": "deck-stack.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 2291267
+    },
+    {
+      "file": "icon-bass.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 784910
+    },
+    {
+      "file": "icon-drums.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 847501
+    },
+    {
+      "file": "icon-guitar.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 805345
+    },
+    {
+      "file": "icon-keys.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 828472
+    },
+    {
+      "file": "icon-melody.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 763889
+    },
+    {
+      "file": "icon-percussion.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 1113990
+    },
+    {
+      "file": "icon-synth.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 1176396
+    },
+    {
+      "file": "module-bass.png",
+      "width": 2020,
+      "height": 778,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 3157019
+    },
+    {
+      "file": "module-drums.png",
+      "width": 2048,
+      "height": 768,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "bytes": 2831153
+    },
+    {
+      "file": "module-guitar.png",
+      "width": 2048,
+      "height": 768,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "bytes": 2491537
+    },
+    {
+      "file": "module-keys.png",
+      "width": 2048,
+      "height": 768,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "bytes": 3233437
+    },
+    {
+      "file": "module-percussion.png",
+      "width": 2048,
+      "height": 768,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "bytes": 2928279
+    },
+    {
+      "file": "module-synth.png",
+      "width": 2051,
+      "height": 767,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 2733486
+    },
+    {
+      "file": "monitor.png",
+      "width": 1747,
+      "height": 900,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 2344200
+    },
+    {
+      "file": "paper-label.png",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 2220137
+    },
+    {
+      "file": "patchbay-rail.png",
+      "width": 904,
+      "height": 1739,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 384214
+    },
+    {
+      "file": "pedal-delay.png",
+      "width": 1064,
+      "height": 1478,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 2616375
+    },
+    {
+      "file": "pedal-reverb.png",
+      "width": 1063,
+      "height": 1479,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 2934057
+    },
+    {
+      "file": "rack-frame.png",
+      "width": 858,
+      "height": 1834,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 2570141
+    },
+    {
+      "file": "recorder-stand.png",
+      "width": 1429,
+      "height": 1100,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 1761829
+    },
+    {
+      "file": "recorder.png",
+      "width": 1798,
+      "height": 875,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 1888054
+    },
+    {
+      "file": "scene-foreground.png",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "bytes": 204606
+    },
+    {
+      "file": "scene-room.png",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "bytes": 2128458
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "clair-de-lune",
+  "asset": "cover",
+  "mode": "builtin-image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a23b91-99df-75d1-b806-0a55e2ce62ec\\exec-070d6f9a-c2b5-4aa4-a611-c2e747968e04.png",
+  "height": 1254,
+  "width": 1254,
+  "bytes": 2755138,
+  "upscaled": false,
+  "reference": "../canon-in-d/cover.png",
+  "visual_review": "passed: minimal silver moon and three mountain layers, quiet water reflection, no text"
+}

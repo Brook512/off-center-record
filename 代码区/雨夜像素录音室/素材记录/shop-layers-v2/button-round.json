@@ -1,0 +1,10 @@
+{
+  "file": "button-round.png",
+  "source": "D:/CodexData/home/generated_images/01a230e6-9983-7852-a132-5bb487b8ebd2/exec-75d42b7a-03e7-41f9-a70b-448bd9ac636f.png",
+  "tool": "built-in image_gen",
+  "requestedNativeResolution": "2048x2048",
+  "actualWidth": 1254,
+  "actualHeight": 1254,
+  "upscaled": false,
+  "prompt": "button-round.prompt.txt"
+}

@@ -1,0 +1,315 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 Core Profile Context 26.6.1.260520 - Compatibility - Using Device: ATI Technologies Inc. - AMD Radeon RX 6650 XT
+
+PASS: capture run uses a fresh evidence directory
+PASS: evidence directory created
+ART CAPTURE START D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes renderer=Windows content=a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture theme-rain-night-walk-00
+PASS: rendered PNG saved theme-rain-night-walk-00
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-rain-night-walk-00.png
+PASS: native viewport capture theme-rain-night-walk-05
+PASS: rendered PNG saved theme-rain-night-walk-05
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-rain-night-walk-05.png
+PASS: native viewport capture theme-rain-night-walk-10
+PASS: rendered PNG saved theme-rain-night-walk-10
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-rain-night-walk-10.png
+PASS: native viewport capture theme-rain-night-walk-15
+PASS: rendered PNG saved theme-rain-night-walk-15
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-rain-night-walk-15.png
+PASS: native viewport capture theme-rain-night-walk-paused-a
+PASS: rendered PNG saved theme-rain-night-walk-paused-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-rain-night-walk-paused-a.png
+PASS: native viewport capture theme-rain-night-walk-paused-b
+PASS: rendered PNG saved theme-rain-night-walk-paused-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-rain-night-walk-paused-b.png
+PASS: native viewport capture theme-rain-night-walk-reduced-a
+PASS: rendered PNG saved theme-rain-night-walk-reduced-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-rain-night-walk-reduced-a.png
+PASS: native viewport capture theme-rain-night-walk-reduced-b
+PASS: rendered PNG saved theme-rain-night-walk-reduced-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-rain-night-walk-reduced-b.png
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture theme-canon-in-d-00
+PASS: rendered PNG saved theme-canon-in-d-00
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-canon-in-d-00.png
+PASS: native viewport capture theme-canon-in-d-05
+PASS: rendered PNG saved theme-canon-in-d-05
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-canon-in-d-05.png
+PASS: native viewport capture theme-canon-in-d-10
+PASS: rendered PNG saved theme-canon-in-d-10
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-canon-in-d-10.png
+PASS: native viewport capture theme-canon-in-d-15
+PASS: rendered PNG saved theme-canon-in-d-15
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-canon-in-d-15.png
+PASS: native viewport capture theme-canon-in-d-paused-a
+PASS: rendered PNG saved theme-canon-in-d-paused-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-canon-in-d-paused-a.png
+PASS: native viewport capture theme-canon-in-d-paused-b
+PASS: rendered PNG saved theme-canon-in-d-paused-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-canon-in-d-paused-b.png
+PASS: native viewport capture theme-canon-in-d-reduced-a
+PASS: rendered PNG saved theme-canon-in-d-reduced-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-canon-in-d-reduced-a.png
+PASS: native viewport capture theme-canon-in-d-reduced-b
+PASS: rendered PNG saved theme-canon-in-d-reduced-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-canon-in-d-reduced-b.png
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture theme-fur-elise-00
+PASS: rendered PNG saved theme-fur-elise-00
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-fur-elise-00.png
+PASS: native viewport capture theme-fur-elise-05
+PASS: rendered PNG saved theme-fur-elise-05
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-fur-elise-05.png
+PASS: native viewport capture theme-fur-elise-10
+PASS: rendered PNG saved theme-fur-elise-10
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-fur-elise-10.png
+PASS: native viewport capture theme-fur-elise-15
+PASS: rendered PNG saved theme-fur-elise-15
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-fur-elise-15.png
+PASS: native viewport capture theme-fur-elise-paused-a
+PASS: rendered PNG saved theme-fur-elise-paused-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-fur-elise-paused-a.png
+PASS: native viewport capture theme-fur-elise-paused-b
+PASS: rendered PNG saved theme-fur-elise-paused-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-fur-elise-paused-b.png
+PASS: native viewport capture theme-fur-elise-reduced-a
+PASS: rendered PNG saved theme-fur-elise-reduced-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-fur-elise-reduced-a.png
+PASS: native viewport capture theme-fur-elise-reduced-b
+PASS: rendered PNG saved theme-fur-elise-reduced-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-fur-elise-reduced-b.png
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture theme-turkish-march-00
+PASS: rendered PNG saved theme-turkish-march-00
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-turkish-march-00.png
+PASS: native viewport capture theme-turkish-march-05
+PASS: rendered PNG saved theme-turkish-march-05
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-turkish-march-05.png
+PASS: native viewport capture theme-turkish-march-10
+PASS: rendered PNG saved theme-turkish-march-10
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-turkish-march-10.png
+PASS: native viewport capture theme-turkish-march-15
+PASS: rendered PNG saved theme-turkish-march-15
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-turkish-march-15.png
+PASS: native viewport capture theme-turkish-march-paused-a
+PASS: rendered PNG saved theme-turkish-march-paused-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-turkish-march-paused-a.png
+PASS: native viewport capture theme-turkish-march-paused-b
+PASS: rendered PNG saved theme-turkish-march-paused-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-turkish-march-paused-b.png
+PASS: native viewport capture theme-turkish-march-reduced-a
+PASS: rendered PNG saved theme-turkish-march-reduced-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-turkish-march-reduced-a.png
+PASS: native viewport capture theme-turkish-march-reduced-b
+PASS: rendered PNG saved theme-turkish-march-reduced-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-turkish-march-reduced-b.png
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture theme-clair-de-lune-00
+PASS: rendered PNG saved theme-clair-de-lune-00
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-clair-de-lune-00.png
+PASS: native viewport capture theme-clair-de-lune-05
+PASS: rendered PNG saved theme-clair-de-lune-05
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-clair-de-lune-05.png
+PASS: native viewport capture theme-clair-de-lune-10
+PASS: rendered PNG saved theme-clair-de-lune-10
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-clair-de-lune-10.png
+PASS: native viewport capture theme-clair-de-lune-15
+PASS: rendered PNG saved theme-clair-de-lune-15
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-clair-de-lune-15.png
+PASS: native viewport capture theme-clair-de-lune-paused-a
+PASS: rendered PNG saved theme-clair-de-lune-paused-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-clair-de-lune-paused-a.png
+PASS: native viewport capture theme-clair-de-lune-paused-b
+PASS: rendered PNG saved theme-clair-de-lune-paused-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-clair-de-lune-paused-b.png
+PASS: native viewport capture theme-clair-de-lune-reduced-a
+PASS: rendered PNG saved theme-clair-de-lune-reduced-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-clair-de-lune-reduced-a.png
+PASS: native viewport capture theme-clair-de-lune-reduced-b
+PASS: rendered PNG saved theme-clair-de-lune-reduced-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-clair-de-lune-reduced-b.png
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture theme-the-entertainer-00
+PASS: rendered PNG saved theme-the-entertainer-00
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-entertainer-00.png
+PASS: native viewport capture theme-the-entertainer-05
+PASS: rendered PNG saved theme-the-entertainer-05
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-entertainer-05.png
+PASS: native viewport capture theme-the-entertainer-10
+PASS: rendered PNG saved theme-the-entertainer-10
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-entertainer-10.png
+PASS: native viewport capture theme-the-entertainer-15
+PASS: rendered PNG saved theme-the-entertainer-15
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-entertainer-15.png
+PASS: native viewport capture theme-the-entertainer-paused-a
+PASS: rendered PNG saved theme-the-entertainer-paused-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-entertainer-paused-a.png
+PASS: native viewport capture theme-the-entertainer-paused-b
+PASS: rendered PNG saved theme-the-entertainer-paused-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-entertainer-paused-b.png
+PASS: native viewport capture theme-the-entertainer-reduced-a
+PASS: rendered PNG saved theme-the-entertainer-reduced-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-entertainer-reduced-a.png
+PASS: native viewport capture theme-the-entertainer-reduced-b
+PASS: rendered PNG saved theme-the-entertainer-reduced-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-entertainer-reduced-b.png
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture theme-nocturne-op9-2-00
+PASS: rendered PNG saved theme-nocturne-op9-2-00
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-nocturne-op9-2-00.png
+PASS: native viewport capture theme-nocturne-op9-2-05
+PASS: rendered PNG saved theme-nocturne-op9-2-05
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-nocturne-op9-2-05.png
+PASS: native viewport capture theme-nocturne-op9-2-10
+PASS: rendered PNG saved theme-nocturne-op9-2-10
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-nocturne-op9-2-10.png
+PASS: native viewport capture theme-nocturne-op9-2-15
+PASS: rendered PNG saved theme-nocturne-op9-2-15
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-nocturne-op9-2-15.png
+PASS: native viewport capture theme-nocturne-op9-2-paused-a
+PASS: rendered PNG saved theme-nocturne-op9-2-paused-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-nocturne-op9-2-paused-a.png
+PASS: native viewport capture theme-nocturne-op9-2-paused-b
+PASS: rendered PNG saved theme-nocturne-op9-2-paused-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-nocturne-op9-2-paused-b.png
+PASS: native viewport capture theme-nocturne-op9-2-reduced-a
+PASS: rendered PNG saved theme-nocturne-op9-2-reduced-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-nocturne-op9-2-reduced-a.png
+PASS: native viewport capture theme-nocturne-op9-2-reduced-b
+PASS: rendered PNG saved theme-nocturne-op9-2-reduced-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-nocturne-op9-2-reduced-b.png
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture theme-spring-00
+PASS: rendered PNG saved theme-spring-00
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-spring-00.png
+PASS: native viewport capture theme-spring-05
+PASS: rendered PNG saved theme-spring-05
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-spring-05.png
+PASS: native viewport capture theme-spring-10
+PASS: rendered PNG saved theme-spring-10
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-spring-10.png
+PASS: native viewport capture theme-spring-15
+PASS: rendered PNG saved theme-spring-15
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-spring-15.png
+PASS: native viewport capture theme-spring-paused-a
+PASS: rendered PNG saved theme-spring-paused-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-spring-paused-a.png
+PASS: native viewport capture theme-spring-paused-b
+PASS: rendered PNG saved theme-spring-paused-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-spring-paused-b.png
+PASS: native viewport capture theme-spring-reduced-a
+PASS: rendered PNG saved theme-spring-reduced-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-spring-reduced-a.png
+PASS: native viewport capture theme-spring-reduced-b
+PASS: rendered PNG saved theme-spring-reduced-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-spring-reduced-b.png
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture theme-blue-danube-00
+PASS: rendered PNG saved theme-blue-danube-00
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-blue-danube-00.png
+PASS: native viewport capture theme-blue-danube-05
+PASS: rendered PNG saved theme-blue-danube-05
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-blue-danube-05.png
+PASS: native viewport capture theme-blue-danube-10
+PASS: rendered PNG saved theme-blue-danube-10
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-blue-danube-10.png
+PASS: native viewport capture theme-blue-danube-15
+PASS: rendered PNG saved theme-blue-danube-15
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-blue-danube-15.png
+PASS: native viewport capture theme-blue-danube-paused-a
+PASS: rendered PNG saved theme-blue-danube-paused-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-blue-danube-paused-a.png
+PASS: native viewport capture theme-blue-danube-paused-b
+PASS: rendered PNG saved theme-blue-danube-paused-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-blue-danube-paused-b.png
+PASS: native viewport capture theme-blue-danube-reduced-a
+PASS: rendered PNG saved theme-blue-danube-reduced-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-blue-danube-reduced-a.png
+PASS: native viewport capture theme-blue-danube-reduced-b
+PASS: rendered PNG saved theme-blue-danube-reduced-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-blue-danube-reduced-b.png
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture theme-the-swan-00
+PASS: rendered PNG saved theme-the-swan-00
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-swan-00.png
+PASS: native viewport capture theme-the-swan-05
+PASS: rendered PNG saved theme-the-swan-05
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-swan-05.png
+PASS: native viewport capture theme-the-swan-10
+PASS: rendered PNG saved theme-the-swan-10
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-swan-10.png
+PASS: native viewport capture theme-the-swan-15
+PASS: rendered PNG saved theme-the-swan-15
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-swan-15.png
+PASS: native viewport capture theme-the-swan-paused-a
+PASS: rendered PNG saved theme-the-swan-paused-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-swan-paused-a.png
+PASS: native viewport capture theme-the-swan-paused-b
+PASS: rendered PNG saved theme-the-swan-paused-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-swan-paused-b.png
+PASS: native viewport capture theme-the-swan-reduced-a
+PASS: rendered PNG saved theme-the-swan-reduced-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-swan-reduced-a.png
+PASS: native viewport capture theme-the-swan-reduced-b
+PASS: rendered PNG saved theme-the-swan-reduced-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-the-swan-reduced-b.png
+PASS: fixture save is a real validated public-action state
+PASS: fixture round-trips without fabricated history
+PASS: scene ready: studio.tscn
+PASS: native viewport capture theme-sugar-plum-00
+PASS: rendered PNG saved theme-sugar-plum-00
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-sugar-plum-00.png
+PASS: native viewport capture theme-sugar-plum-05
+PASS: rendered PNG saved theme-sugar-plum-05
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-sugar-plum-05.png
+PASS: native viewport capture theme-sugar-plum-10
+PASS: rendered PNG saved theme-sugar-plum-10
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-sugar-plum-10.png
+PASS: native viewport capture theme-sugar-plum-15
+PASS: rendered PNG saved theme-sugar-plum-15
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-sugar-plum-15.png
+PASS: native viewport capture theme-sugar-plum-paused-a
+PASS: rendered PNG saved theme-sugar-plum-paused-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-sugar-plum-paused-a.png
+PASS: native viewport capture theme-sugar-plum-paused-b
+PASS: rendered PNG saved theme-sugar-plum-paused-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-sugar-plum-paused-b.png
+PASS: native viewport capture theme-sugar-plum-reduced-a
+PASS: rendered PNG saved theme-sugar-plum-reduced-a
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-sugar-plum-reduced-a.png
+PASS: native viewport capture theme-sugar-plum-reduced-b
+PASS: rendered PNG saved theme-sugar-plum-reduced-b
+ART_CAPTURE D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-sugar-plum-reduced-b.png
+PASS: actual exported package SHA256 did not change during capture
+ART EVIDENCE COMPLETE: 88 captures; still requires independent visual review
+AUDIO_SHUTDOWN pending=0 wait_ms=0 timed_out=false
+PASS: native QA restores the pre-test tutorial settings bytes
+NATIVE RELEASE SUMMARY (before real-save protection checks): 213 checks, 0 failures
+PASS: audio playbacks and workers drain before test exit
+PASS: real user file untouched: run.json
+PASS: real user file untouched: run.json.bak
+PASS: real user file untouched: library.json
+PASS: real user file untouched: library.json.bak
+PASS: real user file untouched: settings.cfg
+INTEGRATION RESULT: 219 checks, 0 failures

@@ -1,0 +1,121 @@
+{
+  "retrieved_utc": "2026-12-03",
+  "selected_source": "Mutopia-2015/09/02-2047",
+  "files": [
+    {
+      "path": "CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "midi/canon_per_3_violini_e_basso.mid",
+      "bytes": 16705,
+      "sha256": "953b73e270117d388e9ef1a76f8b9e97ff640d1400768849f41a3cf71c59cbc1"
+    },
+    {
+      "path": "midi/violin_one_part.mid",
+      "bytes": 5088,
+      "sha256": "d40eef070fd430d82f75ee0696fd498c9b865f349b22e18279f47a0c1eadef81"
+    },
+    {
+      "path": "midi/violin_three_part.mid",
+      "bytes": 4803,
+      "sha256": "528383ee9cc4c1c2224d41f2d06e397a0dbc0c3bc3db86c14c268daaf8e4d00c"
+    },
+    {
+      "path": "midi/violin_two_part.mid",
+      "bytes": 4946,
+      "sha256": "074504ac1fe6c62837c22b74abba0a6f4578d4234ce3846a638edf72ab879046"
+    },
+    {
+      "path": "midi/violoncellopart.mid",
+      "bytes": 2183,
+      "sha256": "d6e4f1f3f84c8a43e7c82ebccf48903c5ea84d2576b926fbc144c3d18e5fcb08"
+    },
+    {
+      "path": "midi.zip",
+      "bytes": 7021,
+      "sha256": "d05d47d19130688728d43476ee30d7e6c41dfc5369e40f2a1dd50a69d389b29c"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/canon_per_3_violini_e_basso.ly",
+      "bytes": 1221,
+      "sha256": "19d264c0d68b832d7095c4ff791bbff1d331d47b351a1c0c4d588664e486c0fc"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/header.ily",
+      "bytes": 1426,
+      "sha256": "9338d1aaf673772d349f1b019e544c84e5f4cb75f3951b990a971bc7d8194a1c"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/Makefile",
+      "bytes": 1061,
+      "sha256": "91c7f7236b7068bdca5ffe7a04d785e2a5a2f6baa3d6f1acaf0eaaa8d74f91bb"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/midi.ily",
+      "bytes": 41,
+      "sha256": "09c1ad4c40cb3cd5d4d6fc2142d1b979bb2ff8a40c596e1f888fc70fb751c98a"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/paper.ily",
+      "bytes": 139,
+      "sha256": "e015a3ccc07e49de862bccc445193e77d898b75665bcf0930d9e46a2406437d3"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/violin_common.ily",
+      "bytes": 2462,
+      "sha256": "42442889c4a5830fb90bab344253bd9c2c4763454f31589f99babd981e44e5a4"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/violin_one.ily",
+      "bytes": 282,
+      "sha256": "38b81adcc25643bab07e2bf99d22031c67345a50aca71d0b95210d7c9970617e"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/violin_one_part.ly",
+      "bytes": 350,
+      "sha256": "a2a4163e7f14d1590c4f3579f6432ce2dddf5f66b28000576ff1d28e38482f2a"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/violin_three.ily",
+      "bytes": 149,
+      "sha256": "1afa8a6667441d986aa22587586cc8ad369c432fcd21be6f70d7c75ceeb18321"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/violin_three_part.ly",
+      "bytes": 356,
+      "sha256": "58290be5f42527bb369cea359ceb2d95aa070f3a95fbd99fd47444ce8960201a"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/violin_two.ily",
+      "bytes": 237,
+      "sha256": "7fedbac0b998a5da396c2c3646a867a2a9884dde2c2ee3fb42e731a8642053e9"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/violin_two_part.ly",
+      "bytes": 352,
+      "sha256": "82b0114c0c48091afc458792c300ba9289b4bf4fee058d253847dc5ca24c609a"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/violoncello.ily",
+      "bytes": 150,
+      "sha256": "33234ebdcce2adf5724084d1149dcfd9d3d55712c3f86b39ffd85fd553270003"
+    },
+    {
+      "path": "source/Canon_per_3_Violini_e_Basso-lys/violoncellopart.ly",
+      "bytes": 385,
+      "sha256": "647a2721343ff004d2592f1cdf464ba6a767b119ab6c4b4a8165af5d18f2472a"
+    },
+    {
+      "path": "source-page.html",
+      "bytes": 6067,
+      "sha256": "2d29858f1e26cfd11e76e474e493c3deb789f0fdd5ee4330cbaeeeec5d330f87"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 7161,
+      "sha256": "ff8ff9c026f3596844929a5c1a88ba19318c466be5005978f5acbeea81e16272"
+    }
+  ]
+}

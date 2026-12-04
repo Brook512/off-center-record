@@ -1,0 +1,82 @@
+{
+  "asset": "wall-far.png",
+  "role": "窗外远景，不透明",
+  "date": "2026-12-02",
+  "generation": {
+    "tool": "built-in image_gen",
+    "mode": "edit/reference-guided",
+    "requestedWidth": 2560,
+    "requestedHeight": 1440,
+    "actualWidth": 1672,
+    "actualHeight": 941,
+    "native1080RequirementMet": false,
+    "resampled": false,
+    "transparentBackgroundRequested": false,
+    "originalFile": "D:/CodexData/home/generated_images/01a232b1-8934-77f2-b5f7-07d11830fae1/exec-69b17e93-5d47-4c24-bcc9-f47619200704.png",
+    "referenceImages": [
+      "D:/casual/off-center-record/美术参考/选唱片三布局-2026-12-02/01-record-wall.png"
+    ]
+  },
+  "alphaCheck": {
+    "method": "System.Drawing LockBits read-only pixel scan",
+    "asset": "wall-far.png",
+    "width": 1672,
+    "height": 941,
+    "pixelFormat": "Format24bppRgb",
+    "minAlpha": 255,
+    "maxAlpha": 255,
+    "fullyTransparentPixels": 0,
+    "opaquePixels": 1573352,
+    "upperHalfMaxAlpha": 255,
+    "alphaSamples": {
+      "counter": 255,
+      "center": 255,
+      "front": 255,
+      "topCenter": 255,
+      "flowerLeft": 255,
+      "flowerRight": 255
+    },
+    "note": "RGB不透明，全画幅1573352像素alpha等效255。"
+  },
+  "composition": {
+    "coordinateType": "视觉估算百分比，原点为左上角",
+    "skyY": [
+      0,
+      60
+    ],
+    "mountainY": [
+      56,
+      76
+    ],
+    "townY": [
+      62,
+      100
+    ],
+    "visibleWindowRegions": {
+      "left": [
+        2,
+        10,
+        16,
+        62
+      ],
+      "right": [
+        82,
+        10,
+        16,
+        62
+      ]
+    },
+    "note": "归一化整画幅；远景不随中层分割，没有窗框。"
+  },
+  "review": {
+    "opaque": true,
+    "noInterior": true,
+    "noUI": true,
+    "noRainStreaks": true,
+    "noLightHalos": true,
+    "noEmissiveWindowLights": true,
+    "assessment": "冷紫蓝低对比远山和低层屋顶，作为两侧窗洞后的安静静态底层。"
+  },
+  "promptFile": "wall-far.prompt.txt",
+  "constraints": "未修改checkout；未使用代码裁切、抠图、填充或插值。"
+}

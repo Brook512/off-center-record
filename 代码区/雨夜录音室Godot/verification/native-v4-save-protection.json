@@ -1,0 +1,18 @@
+{
+  "formal_before": {
+    "settings.cfg": "3cdbfd0e224f414ff835d4a36f8069bf540901050695436d4a19d6e87d7365a0",
+    "run.json": "f9b3b3c0649b3881bf1873de77e5a5965b1fa255578a563c0b825a60e1283c36",
+    "run.json.bak": "bf59d638c35cae5e9eb95fc312f77788d0503b141f95c8aff3c5b5842481160b",
+    "library.json": null,
+    "library.json.bak": null
+  },
+  "formal_after": {
+    "settings.cfg": "3cdbfd0e224f414ff835d4a36f8069bf540901050695436d4a19d6e87d7365a0",
+    "run.json": "f9b3b3c0649b3881bf1873de77e5a5965b1fa255578a563c0b825a60e1283c36",
+    "run.json.bak": "bf59d638c35cae5e9eb95fc312f77788d0503b141f95c8aff3c5b5842481160b",
+    "library.json": null,
+    "library.json.bak": null
+  },
+  "formal_files_unchanged": true,
+  "prior_qa_files_restored": true
+}

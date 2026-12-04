@@ -1,0 +1,21 @@
+{
+	"failed": 4,
+	"failures": [
+		"rain-night-walk/5/keys/0->2 matches independently enumerated valid/empty-tail expectation",
+		"rain-night-walk/5/keys/1->2 matches independently enumerated valid/empty-tail expectation",
+		"rain-night-walk/5/keys/3->2 matches independently enumerated valid/empty-tail expectation",
+		"all 55 sections x 36 ordered pairs match independent 1956/1980 feasibility"
+	],
+	"pairs": 1980,
+	"passed": 18426,
+	"pcm": [
+		{
+			"compound_sha256": "f67de19f3579c82a5d0235eb1b66b2438c5d3b52fbf55bb78769a8d1699d3601",
+			"full_sha256": "34d1031f60fdff1f61618cc427da74e2960fc1eb6107ffe1575f80740c8ba5bc",
+			"sequence_sha256": "3b81b91987203350b976b7e099c1c03acb6f41746218e4c311acf1c99ba12377",
+			"song": "rain-night-walk"
+		}
+	],
+	"scope": "Actual note/PCM/cache equality, no subjective listening claim; no disk saves or QA settings written.",
+	"valid_pairs": 1953
+}

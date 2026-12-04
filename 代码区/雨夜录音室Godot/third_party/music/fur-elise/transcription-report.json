@@ -1,0 +1,780 @@
+{
+  "song_id": "fur-elise",
+  "sections": 5,
+  "notes_checked": 1145,
+  "quarter_bpm": 72,
+  "seconds": 25.416666666666668,
+  "score_sha256": "51e32dd510524e1d2145ac1c4e7f973af056abdc69479f2c6cd974bb4ee7dcc6",
+  "metadata": {
+    "id": "fur-elise",
+    "name": "致爱丽丝",
+    "subtitle": "主题节选 · 3/8 · 72 BPM",
+    "status": "playable_prototype",
+    "bpm": 72,
+    "meter": [
+      3,
+      8
+    ],
+    "key": "A 小调",
+    "target": 900,
+    "steps_per_beat": 4,
+    "pulse_steps": 2,
+    "score_provider": "MusicScore",
+    "score_file": "res://content/scores/fur-elise.json",
+    "description": "致爱丽丝五段主题节选，约25.4秒；主旋律据公共领域数字谱转录，伴奏为游戏改编。",
+    "attribution": "Ludwig van Beethoven; Mutopia Project #931; Stelios Samelis; Public Domain edition. Theme excerpt and accompaniment adaptation by Rainy Night Records project.",
+    "license_url": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "credits_path": "res://third_party/music/fur-elise/CREDITS.txt",
+    "sections": [
+      {
+        "id": "fur-elise-1",
+        "name": "轻声问候",
+        "bars": 5,
+        "steps": 26.0,
+        "source_bars": [
+          0,
+          4
+        ],
+        "bar_map": [
+          {
+            "source_bar": 0,
+            "source_start_tick": 0,
+            "source_end_tick": 192,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": true,
+            "start_step": 0.0,
+            "length_steps": 2.0,
+            "performance_start_tick": 0,
+            "performance_end_tick": 192
+          },
+          {
+            "source_bar": 1,
+            "source_start_tick": 192,
+            "source_end_tick": 768,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 2.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 192,
+            "performance_end_tick": 768
+          },
+          {
+            "source_bar": 2,
+            "source_start_tick": 768,
+            "source_end_tick": 1344,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 8.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 768,
+            "performance_end_tick": 1344
+          },
+          {
+            "source_bar": 3,
+            "source_start_tick": 1344,
+            "source_end_tick": 1920,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 14.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 1344,
+            "performance_end_tick": 1920
+          },
+          {
+            "source_bar": 4,
+            "source_start_tick": 1920,
+            "source_end_tick": 2496,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 20.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 1920,
+            "performance_end_tick": 2496
+          }
+        ]
+      },
+      {
+        "id": "fur-elise-2",
+        "name": "未完的回信",
+        "bars": 4,
+        "steps": 24.0,
+        "source_bars": [
+          5,
+          8
+        ],
+        "bar_map": [
+          {
+            "source_bar": 5,
+            "source_start_tick": 2496,
+            "source_end_tick": 3072,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 2496,
+            "performance_end_tick": 3072
+          },
+          {
+            "source_bar": 6,
+            "source_start_tick": 3072,
+            "source_end_tick": 3648,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 6.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 3072,
+            "performance_end_tick": 3648
+          },
+          {
+            "source_bar": 7,
+            "source_start_tick": 3648,
+            "source_end_tick": 4224,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 12.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 3648,
+            "performance_end_tick": 4224
+          },
+          {
+            "source_bar": 8,
+            "source_start_tick": 4608,
+            "source_end_tick": 5184,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 18.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 4224,
+            "performance_end_tick": 4800
+          }
+        ]
+      },
+      {
+        "id": "fur-elise-3",
+        "name": "窗边絮语",
+        "bars": 4,
+        "steps": 24.0,
+        "source_bars": [
+          9,
+          12
+        ],
+        "bar_map": [
+          {
+            "source_bar": 9,
+            "source_start_tick": 5184,
+            "source_end_tick": 5760,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 4800,
+            "performance_end_tick": 5376
+          },
+          {
+            "source_bar": 10,
+            "source_start_tick": 5760,
+            "source_end_tick": 6336,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 6.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 5376,
+            "performance_end_tick": 5952
+          },
+          {
+            "source_bar": 11,
+            "source_start_tick": 6336,
+            "source_end_tick": 6912,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 12.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 5952,
+            "performance_end_tick": 6528
+          },
+          {
+            "source_bar": 12,
+            "source_start_tick": 6912,
+            "source_end_tick": 7488,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 18.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 6528,
+            "performance_end_tick": 7104
+          }
+        ]
+      },
+      {
+        "id": "fur-elise-4",
+        "name": "微光回旋",
+        "bars": 4,
+        "steps": 24.0,
+        "source_bars": [
+          13,
+          16
+        ],
+        "bar_map": [
+          {
+            "source_bar": 13,
+            "source_start_tick": 7488,
+            "source_end_tick": 8064,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 7104,
+            "performance_end_tick": 7680
+          },
+          {
+            "source_bar": 14,
+            "source_start_tick": 8064,
+            "source_end_tick": 8640,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 6.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 7680,
+            "performance_end_tick": 8256
+          },
+          {
+            "source_bar": 15,
+            "source_start_tick": 8640,
+            "source_end_tick": 9216,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 12.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 8256,
+            "performance_end_tick": 8832
+          },
+          {
+            "source_bar": 16,
+            "source_start_tick": 9216,
+            "source_end_tick": 9792,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 18.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 8832,
+            "performance_end_tick": 9408
+          }
+        ]
+      },
+      {
+        "id": "fur-elise-5",
+        "name": "再次呼唤",
+        "bars": 4,
+        "steps": 24.0,
+        "source_bars": [
+          17,
+          20
+        ],
+        "bar_map": [
+          {
+            "source_bar": 17,
+            "source_start_tick": 9792,
+            "source_end_tick": 10368,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 0.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 9408,
+            "performance_end_tick": 9984
+          },
+          {
+            "source_bar": 18,
+            "source_start_tick": 10368,
+            "source_end_tick": 10944,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 6.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 9984,
+            "performance_end_tick": 10560
+          },
+          {
+            "source_bar": 19,
+            "source_start_tick": 10944,
+            "source_end_tick": 11520,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 12.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 10560,
+            "performance_end_tick": 11136
+          },
+          {
+            "source_bar": 20,
+            "source_start_tick": 11520,
+            "source_end_tick": 12096,
+            "meter": [
+              3,
+              8
+            ],
+            "pickup": false,
+            "start_step": 18.0,
+            "length_steps": 6.0,
+            "performance_start_tick": 11136,
+            "performance_end_tick": 11712
+          }
+        ]
+      }
+    ]
+  },
+  "source": {
+    "catalog_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931",
+    "title": "致爱丽丝",
+    "composer": "Ludwig van Beethoven",
+    "typesetter": "Stelios Samelis",
+    "edition": "Breitkopf & Härtel, 1888",
+    "license": "Public Domain",
+    "license_url": "https://www.mutopiaproject.org/legal.html#publicdomain",
+    "midi_sha256": "1c12c21c7bbf4cf163896732672648a69d497636059837abd153c71abe50215a",
+    "source_midi_quarter_bpm": 72.00002880001152,
+    "written_tempo": "Poco moto; LilyPond quarter = 72",
+    "part": "Complete up: staff (MIDI track 1), retaining every pitch and chord. Skip first alternative ending source ticks [4224,4608); directly take the second ending for an unrepeated opening theme. This is an explicitly edited excerpt, not a full performance.",
+    "lilypond_evidence": "source.ly:39-55; partial eighth at line 46; first/second alternatives at line 49.",
+    "bar_mapping_kind": "Performed source excerpt bars; explicit pickup is bar 0. Fur Elise removes first ending; all raw note ticks remain auditable.",
+    "source_ppq": 384,
+    "source_metadata": {
+      "ppq": 384,
+      "tempos": [
+        {
+          "tick": 0,
+          "quarter_bpm": 72.00002880001152,
+          "microseconds_per_quarter": 833333
+        }
+      ],
+      "meters": [
+        {
+          "tick": 0,
+          "meter": [
+            3,
+            8
+          ]
+        }
+      ],
+      "keys": [
+        {
+          "tick": 0,
+          "sharps": 0,
+          "minor": true,
+          "track": 1
+        },
+        {
+          "tick": 0,
+          "sharps": 0,
+          "minor": true,
+          "track": 2
+        }
+      ]
+    }
+  },
+  "adaptation": {
+    "tempo_bpm": 72,
+    "tempo_unit": "quarter_note",
+    "melody_gate": 1,
+    "description": "Five contiguous performed sections, theme excerpt (not complete work). Source pitches/durations retained except explicit cross-staff split in Clair de lune. Twelve source-harmony, meter-aware arranged accompaniment patterns per section; no sampled recordings.",
+    "selection": "Complete up: staff (MIDI track 1), retaining every pitch and chord. Skip first alternative ending source ticks [4224,4608); directly take the second ending for an unrepeated opening theme. This is an explicitly edited excerpt, not a full performance.",
+    "removed_source_ranges": [
+      {
+        "start_tick": 4224,
+        "end_tick": 4608,
+        "reason": "Omit first alternative ending; unrepeated route directly uses second ending."
+      }
+    ],
+    "accompaniment_method": "Pulse pitch pools taken from source lower staff, falling back to same-bar upper staff only during empty/unaccompanied material. Bass/keys octave placement is arranged; no chord qualities or melody are fabricated. Percussion follows real bar_map and compound-meter pulse groups."
+  },
+  "source_ranges": [
+    {
+      "id": "fur-elise-1",
+      "source_start_tick": 0,
+      "source_end_tick": 2496,
+      "bar_map": [
+        {
+          "source_bar": 0,
+          "source_start_tick": 0,
+          "source_end_tick": 192,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": true,
+          "start_step": 0.0,
+          "length_steps": 2.0,
+          "performance_start_tick": 0,
+          "performance_end_tick": 192
+        },
+        {
+          "source_bar": 1,
+          "source_start_tick": 192,
+          "source_end_tick": 768,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 2.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 192,
+          "performance_end_tick": 768
+        },
+        {
+          "source_bar": 2,
+          "source_start_tick": 768,
+          "source_end_tick": 1344,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 8.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 768,
+          "performance_end_tick": 1344
+        },
+        {
+          "source_bar": 3,
+          "source_start_tick": 1344,
+          "source_end_tick": 1920,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 14.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 1344,
+          "performance_end_tick": 1920
+        },
+        {
+          "source_bar": 4,
+          "source_start_tick": 1920,
+          "source_end_tick": 2496,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 20.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 1920,
+          "performance_end_tick": 2496
+        }
+      ]
+    },
+    {
+      "id": "fur-elise-2",
+      "source_start_tick": 2496,
+      "source_end_tick": 5184,
+      "bar_map": [
+        {
+          "source_bar": 5,
+          "source_start_tick": 2496,
+          "source_end_tick": 3072,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 2496,
+          "performance_end_tick": 3072
+        },
+        {
+          "source_bar": 6,
+          "source_start_tick": 3072,
+          "source_end_tick": 3648,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 6.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 3072,
+          "performance_end_tick": 3648
+        },
+        {
+          "source_bar": 7,
+          "source_start_tick": 3648,
+          "source_end_tick": 4224,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 12.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 3648,
+          "performance_end_tick": 4224
+        },
+        {
+          "source_bar": 8,
+          "source_start_tick": 4608,
+          "source_end_tick": 5184,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 18.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 4224,
+          "performance_end_tick": 4800
+        }
+      ]
+    },
+    {
+      "id": "fur-elise-3",
+      "source_start_tick": 5184,
+      "source_end_tick": 7488,
+      "bar_map": [
+        {
+          "source_bar": 9,
+          "source_start_tick": 5184,
+          "source_end_tick": 5760,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 4800,
+          "performance_end_tick": 5376
+        },
+        {
+          "source_bar": 10,
+          "source_start_tick": 5760,
+          "source_end_tick": 6336,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 6.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 5376,
+          "performance_end_tick": 5952
+        },
+        {
+          "source_bar": 11,
+          "source_start_tick": 6336,
+          "source_end_tick": 6912,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 12.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 5952,
+          "performance_end_tick": 6528
+        },
+        {
+          "source_bar": 12,
+          "source_start_tick": 6912,
+          "source_end_tick": 7488,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 18.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 6528,
+          "performance_end_tick": 7104
+        }
+      ]
+    },
+    {
+      "id": "fur-elise-4",
+      "source_start_tick": 7488,
+      "source_end_tick": 9792,
+      "bar_map": [
+        {
+          "source_bar": 13,
+          "source_start_tick": 7488,
+          "source_end_tick": 8064,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 7104,
+          "performance_end_tick": 7680
+        },
+        {
+          "source_bar": 14,
+          "source_start_tick": 8064,
+          "source_end_tick": 8640,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 6.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 7680,
+          "performance_end_tick": 8256
+        },
+        {
+          "source_bar": 15,
+          "source_start_tick": 8640,
+          "source_end_tick": 9216,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 12.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 8256,
+          "performance_end_tick": 8832
+        },
+        {
+          "source_bar": 16,
+          "source_start_tick": 9216,
+          "source_end_tick": 9792,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 18.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 8832,
+          "performance_end_tick": 9408
+        }
+      ]
+    },
+    {
+      "id": "fur-elise-5",
+      "source_start_tick": 9792,
+      "source_end_tick": 12096,
+      "bar_map": [
+        {
+          "source_bar": 17,
+          "source_start_tick": 9792,
+          "source_end_tick": 10368,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 9408,
+          "performance_end_tick": 9984
+        },
+        {
+          "source_bar": 18,
+          "source_start_tick": 10368,
+          "source_end_tick": 10944,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 6.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 9984,
+          "performance_end_tick": 10560
+        },
+        {
+          "source_bar": 19,
+          "source_start_tick": 10944,
+          "source_end_tick": 11520,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 12.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 10560,
+          "performance_end_tick": 11136
+        },
+        {
+          "source_bar": 20,
+          "source_start_tick": 11520,
+          "source_end_tick": 12096,
+          "meter": [
+            3,
+            8
+          ],
+          "pickup": false,
+          "start_step": 18.0,
+          "length_steps": 6.0,
+          "performance_start_tick": 11136,
+          "performance_end_tick": 11712
+        }
+      ]
+    }
+  ]
+}

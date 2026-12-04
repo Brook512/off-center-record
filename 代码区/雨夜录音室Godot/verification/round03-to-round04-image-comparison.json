@@ -1,0 +1,94 @@
+{
+  "pages": {
+    "byte_identical": [
+      "19-save-error.png",
+      "20-result-contract.png"
+    ],
+    "changed": [
+      "01-main-menu-empty.png",
+      "01b-library-empty.png",
+      "02-album-page1.png",
+      "03-album-page2.png",
+      "04-commission-select.png",
+      "05-studio-two-empty.png",
+      "06-studio-two-pending.png",
+      "07-studio-two-audible.png",
+      "08-exchange-open.png",
+      "08b-exchange-selected.png",
+      "08c-exchange-cancelled.png",
+      "08d-exchange-committed.png",
+      "09-settings.png",
+      "10-guidance.png",
+      "11-workshop-can-buy.png",
+      "12-workshop-insufficient.png",
+      "13-studio-three-pair.png",
+      "14-replacement-main-tail.png",
+      "15-result.png",
+      "16-library.png",
+      "17-replay.png",
+      "18-main-menu-continue.png",
+      "state-record-cancelled.png",
+      "state-record-hover.png",
+      "state-record-pressed.png"
+    ]
+  },
+  "supplemental": {
+    "byte_identical": [],
+    "changed": [
+      "supp-01-pause.png",
+      "supp-02-draw-pile.png",
+      "supp-03-empty-discard.png",
+      "supp-04-commission-details.png",
+      "supp-05-device-owned.png",
+      "supp-06-device-locked.png",
+      "supp-07-keyboard-focus.png",
+      "supp-08-used-discard.png",
+      "supp-09-device-unlocked.png",
+      "supp-10-manual.png",
+      "supp-11-credits.png",
+      "supp-12-overwrite-free.png",
+      "supp-13-overwrite-session.png",
+      "supp-14-free-mode.png",
+      "supp-15-free-growth.png",
+      "supp-16-legacy-four-replay.png",
+      "supp-17-exchange-insufficient.png",
+      "supp-18-exchange-specialized.png"
+    ]
+  },
+  "themes": {
+    "byte_identical": [
+      "theme-canon-in-d-reduced-a.png",
+      "theme-canon-in-d-reduced-b.png",
+      "theme-fur-elise-reduced-a.png",
+      "theme-fur-elise-reduced-b.png",
+      "theme-rain-night-walk-reduced-a.png",
+      "theme-rain-night-walk-reduced-b.png"
+    ],
+    "changed": [
+      "theme-canon-in-d-00.png",
+      "theme-canon-in-d-05.png",
+      "theme-canon-in-d-10.png",
+      "theme-canon-in-d-15.png",
+      "theme-canon-in-d-paused-a.png",
+      "theme-canon-in-d-paused-b.png",
+      "theme-fur-elise-00.png",
+      "theme-fur-elise-05.png",
+      "theme-fur-elise-10.png",
+      "theme-fur-elise-15.png",
+      "theme-fur-elise-paused-a.png",
+      "theme-fur-elise-paused-b.png",
+      "theme-rain-night-walk-00.png",
+      "theme-rain-night-walk-05.png",
+      "theme-rain-night-walk-10.png",
+      "theme-rain-night-walk-15.png",
+      "theme-rain-night-walk-paused-a.png",
+      "theme-rain-night-walk-paused-b.png",
+      "theme-turkish-march-00.png",
+      "theme-turkish-march-05.png",
+      "theme-turkish-march-10.png",
+      "theme-turkish-march-15.png",
+      "theme-turkish-march-paused-a.png",
+      "theme-turkish-march-paused-b.png"
+    ]
+  }
+}

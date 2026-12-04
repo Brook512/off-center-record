@@ -1,0 +1,310 @@
+{
+  "schema": "rainy-night/classic-runtime-art/v1",
+  "generatedOn": "2026-12-03",
+  "source": "资源区/美术/经典唱片十套-v1",
+  "packaging": "Copied original generated PNGs byte-for-byte. CSS atlas views do not alter source pixels.",
+  "totalBytes": 81688827,
+  "assetCount": 30,
+  "assets": [
+    {
+      "kind": "cover",
+      "path": "canon-in-d/cover.png",
+      "bytes": 3294422,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "e17729e19e9f54469a1eb05023cdfde29f7ffb8652e7ada049ed7cc7054c7139",
+      "sourceFile": "cover.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "scene",
+      "path": "canon-in-d/scene-draft.png",
+      "bytes": 2799403,
+      "width": 1672,
+      "height": 941,
+      "sha256": "d6413b940c064cd6bff4a55e26d30f45b570aeb9944541f6052436b138f2e774",
+      "sourceFile": "scene-draft.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cards",
+      "path": "canon-in-d/cards.png",
+      "bytes": 3079608,
+      "width": 1672,
+      "height": 941,
+      "sha256": "7885128e32d784a0556899e625087bdd4a885b8b0776f684b7cf7c61fdf14a00",
+      "sourceFile": "cards.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cover",
+      "path": "fur-elise/cover.png",
+      "bytes": 3153475,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "e2732079714ef1e402b51d283d4166792c02c4a3df57c3e83a0074995323b6da",
+      "sourceFile": "cover.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "scene",
+      "path": "fur-elise/scene-draft.png",
+      "bytes": 2569216,
+      "width": 1672,
+      "height": 941,
+      "sha256": "cb555cea2b81248be860eb4346e36a875e0482d07c298e306c539f8d182fe2bf",
+      "sourceFile": "scene-draft.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cards",
+      "path": "fur-elise/cards.png",
+      "bytes": 2907318,
+      "width": 1672,
+      "height": 941,
+      "sha256": "fc27621f3c2b3131e511c75688485bbc6e7b08ef71b3471800f508fcc9b22152",
+      "sourceFile": "cards.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cover",
+      "path": "turkish-march/cover.png",
+      "bytes": 3298308,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "d13280afe71e5e41390f14509d7f0ae4e5af1a581eb7ec9a8c03c0d4933ac673",
+      "sourceFile": "cover.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "scene",
+      "path": "turkish-march/scene-draft.png",
+      "bytes": 2657188,
+      "width": 1672,
+      "height": 941,
+      "sha256": "ad24cffde9d2e547f7591bffa738075a1e95159ea04c177491dac07832e02884",
+      "sourceFile": "scene-draft.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cards",
+      "path": "turkish-march/cards.png",
+      "bytes": 2404372,
+      "width": 1672,
+      "height": 941,
+      "sha256": "9861156ff4f17ed5e01b86abf97fd8f29e1c8fcb9532d548eaf7833e4e2d14e2",
+      "sourceFile": "cards.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cover",
+      "path": "sugar-plum/cover.png",
+      "bytes": 3045044,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "baa6d2c49edbbdb6b1adeb32e79d5b34819de24baae6ad39e4c4cdc2addc2b9a",
+      "sourceFile": "cover.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "scene",
+      "path": "sugar-plum/scene-draft.png",
+      "bytes": 2456296,
+      "width": 1672,
+      "height": 941,
+      "sha256": "ac792d2a43b94dbcd975042cb588fa1f0d2d2f100f1bbcbf2eb16700dbc4483a",
+      "sourceFile": "scene-draft.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cards",
+      "path": "sugar-plum/cards.png",
+      "bytes": 2705179,
+      "width": 1672,
+      "height": 941,
+      "sha256": "00670b8b318bb8d244920c2967d102efe96204a43624988e0ca3b907161f8b1a",
+      "sourceFile": "cards.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cover",
+      "path": "nocturne-op9-2/cover.png",
+      "bytes": 2923336,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "6a3481fe6bfecacbc07d4d8b17b9e492928bf7624ad06ca8e4dd7686b341e9be",
+      "sourceFile": "cover.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "scene",
+      "path": "nocturne-op9-2/scene-draft.png",
+      "bytes": 2359565,
+      "width": 1672,
+      "height": 941,
+      "sha256": "63ed83e011e81530faaa9506e9e44b5216eaa40ea0c6991a9dbd7a0ea70c8e3d",
+      "sourceFile": "scene-draft.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cards",
+      "path": "nocturne-op9-2/cards.png",
+      "bytes": 2646535,
+      "width": 1672,
+      "height": 941,
+      "sha256": "836663fcba1b394b0976275b0ec5121ca5f2a577665a536a07d3d69e890f0f7f",
+      "sourceFile": "cards.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cover",
+      "path": "clair-de-lune/cover.png",
+      "bytes": 2755138,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "29b0e72f017db0c37451e4ec294887f6fbb607af40d725ccd75d6097d0ac54d8",
+      "sourceFile": "cover.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "scene",
+      "path": "clair-de-lune/scene-draft.png",
+      "bytes": 2544745,
+      "width": 1672,
+      "height": 941,
+      "sha256": "1a3b0107c9cd97dc09606a1a7d441de7bb2267ac0bb7790dc54eada62d80cb23",
+      "sourceFile": "scene-draft.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cards",
+      "path": "clair-de-lune/cards.png",
+      "bytes": 2634883,
+      "width": 1672,
+      "height": 941,
+      "sha256": "ef45eaff62da5d24126a6f99ed94c0dade149794b0f3b6813f248709f1573574",
+      "sourceFile": "cards.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cover",
+      "path": "spring/cover.png",
+      "bytes": 2694385,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "743057b67ad86a051e80658c488d5b3a1abef930202be61a884853e29b4832c7",
+      "sourceFile": "cover.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "scene",
+      "path": "spring/scene-draft.png",
+      "bytes": 2454053,
+      "width": 1672,
+      "height": 941,
+      "sha256": "18c0096fc4bf4b0fb338e4c5063eaef52e6980348f98937e8079fb190c0c30f2",
+      "sourceFile": "scene-draft.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cards",
+      "path": "spring/cards.png",
+      "bytes": 2670042,
+      "width": 1672,
+      "height": 941,
+      "sha256": "1ddff23663835f27a099fd9fceb540efcb667f9a0fb75f2a2f25226b49a4c376",
+      "sourceFile": "cards.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cover",
+      "path": "the-swan/cover.png",
+      "bytes": 2736500,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "3877f03d90ef190e48530a128bada773ebedcff762ac63f88af704f1c2ddb66d",
+      "sourceFile": "cover.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "scene",
+      "path": "the-swan/scene-draft.png",
+      "bytes": 2407763,
+      "width": 1672,
+      "height": 941,
+      "sha256": "99a45987617ed3f10cca6c5691cbadf461b8facf672f7391b0b057e9dcccec92",
+      "sourceFile": "scene-draft.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cards",
+      "path": "the-swan/cards.png",
+      "bytes": 2138324,
+      "width": 1671,
+      "height": 941,
+      "sha256": "8dea2c583ebe5356c4889d0880fa60391d16c254f34ec0c3357768d8381a7543",
+      "sourceFile": "cards.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cover",
+      "path": "blue-danube/cover.png",
+      "bytes": 2960817,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "ae418e565ff028077ac0de7c033669de89044d94f9b512d4b935bbdf1fb76650",
+      "sourceFile": "cover.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "scene",
+      "path": "blue-danube/scene-draft.png",
+      "bytes": 2641019,
+      "width": 1672,
+      "height": 941,
+      "sha256": "ef184dd91de485c200f4c06ca61222844314bbb2ee4ce30cc239a7b744a3404f",
+      "sourceFile": "scene-draft.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cards",
+      "path": "blue-danube/cards.png",
+      "bytes": 2638647,
+      "width": 1672,
+      "height": 941,
+      "sha256": "f9555072ba1c754135936ef4c0e770b1e7432f9daa21ef99517276ccd22b5f22",
+      "sourceFile": "cards.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cover",
+      "path": "the-entertainer/cover.png",
+      "bytes": 3014077,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "7be3dcd73575c89893279560e37a6eb7a1c680a9fa9afad4c966ecdc12ebe878",
+      "sourceFile": "cover.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "scene",
+      "path": "the-entertainer/scene-draft.png",
+      "bytes": 2585098,
+      "width": 1672,
+      "height": 941,
+      "sha256": "b1626a53bd37f72ded79b122d4d1f9c9dbe4b4c2824f0b2de44eaa3f47f9df50",
+      "sourceFile": "scene-draft.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    },
+    {
+      "kind": "cards",
+      "path": "the-entertainer/cards.png",
+      "bytes": 2514071,
+      "width": 1672,
+      "height": 941,
+      "sha256": "e7b351ffefe8ad4f6349a395f5cc2001c5c2673db771ede0f9f44972abc0d092",
+      "sourceFile": "cards.png",
+      "operation": "byte-for-byte copy; no resampling or image editing"
+    }
+  ]
+}

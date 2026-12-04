@@ -1,0 +1,279 @@
+{
+  "version": "0.3.0-native-interaction",
+  "completed_at": "2026-12-04T03:37:08.4624603+08:00",
+  "status": "passed",
+  "package": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+  "package_sha256": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+  "package_bytes": 157056768,
+  "total_checks": 959,
+  "failures": 0,
+  "suites": [
+    {
+      "suite": "quantized-interaction",
+      "started": "2026-12-04T03:32:10.9255322+08:00",
+      "finished": "2026-12-04T03:32:32.968219+08:00",
+      "package": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+      "package_sha256_before": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "package_sha256_after": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "expected_sha256": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "package_bytes": 157056768,
+      "engine": "D:\\Desktop\\Godot_v4.7.2-stable_mono_win64\\Godot_v4.7.2-stable_mono_win64_console.exe",
+      "arguments": [
+        "--display-driver",
+        "headless",
+        "--audio-driver",
+        "WASAPI",
+        "--verbose",
+        "--main-pack",
+        "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+        "--scene",
+        "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-qa-harness/0.3-final-wasapi60-20261204/quantized-interaction/quantized_interaction_runner.tscn",
+        "--",
+        "--qa",
+        "--qa-production-fps"
+      ],
+      "external_scene": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\exported-qa-harness\\0.3-final-wasapi60-20261204\\quantized-interaction\\quantized_interaction_runner.tscn",
+      "test_source_sha256": {
+        "integration_runner.gd": "D1296B868000ECC66593BBB5E905C9381F7227746BE814459714A4E14838A262",
+        "input_pipeline_runner.gd": "B4E3B792B08AD2869DD16A1D0B080939AB1528BE3C462FBA31D0A1CD0D55D718",
+        "native_release_runner.gd": "688A9C154090D1798C7EB9205258BF55EDE951B1077C4E1926C86AE78FF4FF69",
+        "quantized_interaction_runner.gd": "F7FE0BA8B56B2AEECA3AEEEFE5C28D2327E616A59417ABAFB6916E22502E7671"
+      },
+      "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-quantized-interaction-0.3-final-wasapi60-20261204.log",
+      "exit_code": 0,
+      "checks": 221,
+      "failures": 0,
+      "error_lines": [],
+      "natural_playback": [],
+      "requested_audio_driver": "WASAPI",
+      "requested_fps": 60,
+      "environment_lines": [
+        "QUANTIZED ENVIRONMENT: engine=4.7.2-stable (official) display=headless audio=WASAPI fps=60 master=0"
+      ],
+      "scope": "Production EXE PCK resources and real autoloads/scenes; external test harness; headless display and --qa with isolated saves. Master audio is muted; this does not certify visual quality or listening quality.",
+      "report_path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-quantized-interaction-0.3-final-wasapi60-20261204.json",
+      "shutdown_observation": [
+        "AUDIO_SHUTDOWN pending=0 wait_ms=33 timed_out=false"
+      ]
+    },
+    {
+      "suite": "quantized-interaction",
+      "started": "2026-12-04T03:32:55.7744523+08:00",
+      "finished": "2026-12-04T03:33:17.5970718+08:00",
+      "package": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+      "package_sha256_before": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "package_sha256_after": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "expected_sha256": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "package_bytes": 157056768,
+      "engine": "D:\\Desktop\\Godot_v4.7.2-stable_mono_win64\\Godot_v4.7.2-stable_mono_win64_console.exe",
+      "arguments": [
+        "--display-driver",
+        "headless",
+        "--audio-driver",
+        "Dummy",
+        "--verbose",
+        "--main-pack",
+        "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+        "--scene",
+        "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-qa-harness/0.3-final-dummy240-20261204/quantized-interaction/quantized_interaction_runner.tscn",
+        "--",
+        "--qa"
+      ],
+      "external_scene": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\exported-qa-harness\\0.3-final-dummy240-20261204\\quantized-interaction\\quantized_interaction_runner.tscn",
+      "test_source_sha256": {
+        "integration_runner.gd": "D1296B868000ECC66593BBB5E905C9381F7227746BE814459714A4E14838A262",
+        "input_pipeline_runner.gd": "B4E3B792B08AD2869DD16A1D0B080939AB1528BE3C462FBA31D0A1CD0D55D718",
+        "native_release_runner.gd": "688A9C154090D1798C7EB9205258BF55EDE951B1077C4E1926C86AE78FF4FF69",
+        "quantized_interaction_runner.gd": "F7FE0BA8B56B2AEECA3AEEEFE5C28D2327E616A59417ABAFB6916E22502E7671"
+      },
+      "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-quantized-interaction-0.3-final-dummy240-20261204.log",
+      "exit_code": 0,
+      "checks": 221,
+      "failures": 0,
+      "error_lines": [],
+      "natural_playback": [],
+      "requested_audio_driver": "Dummy",
+      "requested_fps": 240,
+      "environment_lines": [
+        "QUANTIZED ENVIRONMENT: engine=4.7.2-stable (official) display=headless audio=Dummy fps=240 master=0"
+      ],
+      "scope": "Production EXE PCK resources and real autoloads/scenes; external test harness; headless display and --qa with isolated saves. Master audio is muted; this does not certify visual quality or listening quality.",
+      "report_path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-quantized-interaction-0.3-final-dummy240-20261204.json",
+      "shutdown_observation": [
+        "AUDIO_SHUTDOWN pending=0 wait_ms=68 timed_out=false"
+      ]
+    },
+    {
+      "suite": "native-release",
+      "started": "2026-12-04T03:33:32.4572235+08:00",
+      "finished": "2026-12-04T03:35:33.1123387+08:00",
+      "package": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+      "package_sha256_before": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "package_sha256_after": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "expected_sha256": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "package_bytes": 157056768,
+      "engine": "D:\\Desktop\\Godot_v4.7.2-stable_mono_win64\\Godot_v4.7.2-stable_mono_win64_console.exe",
+      "arguments": [
+        "--display-driver",
+        "headless",
+        "--audio-driver",
+        "WASAPI",
+        "--verbose",
+        "--main-pack",
+        "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+        "--scene",
+        "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-qa-harness/0.3-final-wasapi60-20261204/native-release/native_release_runner.tscn",
+        "--",
+        "--qa",
+        "--qa-production-fps"
+      ],
+      "external_scene": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\exported-qa-harness\\0.3-final-wasapi60-20261204\\native-release\\native_release_runner.tscn",
+      "test_source_sha256": {
+        "integration_runner.gd": "D1296B868000ECC66593BBB5E905C9381F7227746BE814459714A4E14838A262",
+        "input_pipeline_runner.gd": "B4E3B792B08AD2869DD16A1D0B080939AB1528BE3C462FBA31D0A1CD0D55D718",
+        "native_release_runner.gd": "688A9C154090D1798C7EB9205258BF55EDE951B1077C4E1926C86AE78FF4FF69",
+        "quantized_interaction_runner.gd": "F7FE0BA8B56B2AEECA3AEEEFE5C28D2327E616A59417ABAFB6916E22502E7671"
+      },
+      "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-native-release-0.3-final-wasapi60-20261204.log",
+      "exit_code": 0,
+      "checks": 408,
+      "failures": 0,
+      "error_lines": [],
+      "natural_playback": [
+        "NATURAL CANON: 57.157 seconds, sections=[0, 1, 2, 3, 4], max_frame=27 ms, build=1320 ms, chunk=1 ms"
+      ],
+      "requested_audio_driver": "WASAPI",
+      "requested_fps": 60,
+      "environment_lines": [
+        "NATIVE ENVIRONMENT: engine=4.7.2-stable (official) display=headless audio=WASAPI fps=60 master=0"
+      ],
+      "scope": "Production EXE PCK resources and real autoloads/scenes; external test harness; headless display and --qa with isolated saves. Master audio is muted; this does not certify visual quality or listening quality.",
+      "report_path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-native-release-0.3-final-wasapi60-20261204.json",
+      "shutdown_observation": [
+        "AUDIO_SHUTDOWN pending=0 wait_ms=0 timed_out=false"
+      ]
+    },
+    {
+      "suite": "legacy-integration",
+      "started": "2026-12-04T03:35:53.7393864+08:00",
+      "finished": "2026-12-04T03:36:06.4837218+08:00",
+      "package": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+      "package_sha256_before": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "package_sha256_after": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "expected_sha256": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "package_bytes": 157056768,
+      "engine": "D:\\Desktop\\Godot_v4.7.2-stable_mono_win64\\Godot_v4.7.2-stable_mono_win64_console.exe",
+      "arguments": [
+        "--display-driver",
+        "headless",
+        "--audio-driver",
+        "Dummy",
+        "--verbose",
+        "--main-pack",
+        "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+        "--scene",
+        "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-qa-harness/0.3-final-dummy240-20261204/legacy-integration/integration_runner.tscn",
+        "--",
+        "--qa"
+      ],
+      "external_scene": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\exported-qa-harness\\0.3-final-dummy240-20261204\\legacy-integration\\integration_runner.tscn",
+      "test_source_sha256": {
+        "integration_runner.gd": "D1296B868000ECC66593BBB5E905C9381F7227746BE814459714A4E14838A262",
+        "input_pipeline_runner.gd": "B4E3B792B08AD2869DD16A1D0B080939AB1528BE3C462FBA31D0A1CD0D55D718",
+        "native_release_runner.gd": "688A9C154090D1798C7EB9205258BF55EDE951B1077C4E1926C86AE78FF4FF69",
+        "quantized_interaction_runner.gd": "F7FE0BA8B56B2AEECA3AEEEFE5C28D2327E616A59417ABAFB6916E22502E7671"
+      },
+      "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-legacy-integration-0.3-final-dummy240-20261204.log",
+      "exit_code": 0,
+      "checks": 90,
+      "failures": 0,
+      "error_lines": [],
+      "natural_playback": [],
+      "requested_audio_driver": "Dummy",
+      "requested_fps": 240,
+      "environment_lines": [],
+      "scope": "Production EXE PCK resources and real autoloads/scenes; external test harness; headless display and --qa with isolated saves. Master audio is muted; this does not certify visual quality or listening quality.",
+      "report_path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-legacy-integration-0.3-final-dummy240-20261204.json",
+      "shutdown_observation": [
+        "AUDIO_SHUTDOWN pending=0 wait_ms=0 timed_out=false"
+      ]
+    },
+    {
+      "suite": "legacy-input",
+      "started": "2026-12-04T03:36:19.3161075+08:00",
+      "finished": "2026-12-04T03:36:20.774297+08:00",
+      "package": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+      "package_sha256_before": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "package_sha256_after": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "expected_sha256": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+      "package_bytes": 157056768,
+      "engine": "D:\\Desktop\\Godot_v4.7.2-stable_mono_win64\\Godot_v4.7.2-stable_mono_win64_console.exe",
+      "arguments": [
+        "--display-driver",
+        "headless",
+        "--audio-driver",
+        "Dummy",
+        "--verbose",
+        "--main-pack",
+        "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\builds\\windows64\\RainyNightRecords.exe",
+        "--scene",
+        "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/exported-qa-harness/0.3-final-dummy240-20261204/legacy-input/input_pipeline_runner.tscn",
+        "--",
+        "--qa"
+      ],
+      "external_scene": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\exported-qa-harness\\0.3-final-dummy240-20261204\\legacy-input\\input_pipeline_runner.tscn",
+      "test_source_sha256": {
+        "integration_runner.gd": "D1296B868000ECC66593BBB5E905C9381F7227746BE814459714A4E14838A262",
+        "input_pipeline_runner.gd": "B4E3B792B08AD2869DD16A1D0B080939AB1528BE3C462FBA31D0A1CD0D55D718",
+        "native_release_runner.gd": "688A9C154090D1798C7EB9205258BF55EDE951B1077C4E1926C86AE78FF4FF69",
+        "quantized_interaction_runner.gd": "F7FE0BA8B56B2AEECA3AEEEFE5C28D2327E616A59417ABAFB6916E22502E7671"
+      },
+      "log": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-legacy-input-0.3-final-dummy240-20261204.log",
+      "exit_code": 0,
+      "checks": 19,
+      "failures": 0,
+      "error_lines": [],
+      "natural_playback": [],
+      "requested_audio_driver": "Dummy",
+      "requested_fps": null,
+      "environment_lines": [],
+      "scope": "Production EXE PCK resources and real autoloads/scenes; external test harness; headless display and --qa with isolated saves. Master audio is muted; this does not certify visual quality or listening quality.",
+      "report_path": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\pck-legacy-input-0.3-final-dummy240-20261204.json",
+      "shutdown_observation": [
+        "AUDIO_SHUTDOWN pending=0 wait_ms=0 timed_out=false"
+      ]
+    }
+  ],
+  "method": "Godot 4.7.2 console loads production EXE PCK via --main-pack, external test scenes/scripts, real autoloads and GUI input. Native/quantized suites restore QA settings; every suite protects real user files and asserts terminal audio drainage.",
+  "scenarios": [
+    "Two real five-section songs; 84 BPM Canon and 120 BPM original; initial two tracks and 3 devices/12 cards via legal growth",
+    "Desired versus audible queue, genuine sample-bar boundaries, quick revisions, held-card boundary release, independent effect LEDs",
+    "First-run audible guide, skip/persist, pause and queued-save restore, three extra menu/continue/play cycles per quantized suite",
+    "Locked and owned-empty device markers do not claim a pending connection; real pending drum does",
+    "Full recording and archive before final animation ends; legacy and modern JSON collection coexist",
+    "Natural five-section Canon single-PCM playback; replay pause including preparation; no mutation of live run or save",
+    "Terminal shutdown observes released playback resources instead of arbitrary fixed sleep"
+  ],
+  "preserved_failed_candidate": "BD829AFE8B92A5994368070EB941A0872857735D979A89EB008D6E7268A8D110: old 0.3-* logs retain the WAV shutdown warning; final-* logs correspond only to the corrected hash.",
+  "diagnostic_notes": "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\quantized-debug-notes-20261204.txt",
+  "limitations": [
+    "Audio master muted: WASAPI tests validate the actual driver lifecycle and timing, not human listening quality.",
+    "Bounded regression and restore cycles do not certify minimum hardware, 30-minute stability, or all display/device changes.",
+    "GPU/native 1920x1080 visuals and ZIP/install artifacts are audited separately by the root agent.",
+    "Two playable songs are one original plus one technically integrated classic; this is not ten complete classical tracks.",
+    "No external-player study, commercial readiness, Steam account/configuration/review, or publishing is certified here."
+  ],
+  "build_manifest": {
+    "product": "Rainy Night Records",
+    "version": "0.3.0-native-interaction",
+    "engine": "4.7.2.stable.mono.official.ed1daf0bf",
+    "preset": "Windows Desktop",
+    "built_utc": "2026-12-03T19:31:49.7718909Z",
+    "executable": "RainyNightRecords.exe",
+    "bytes": 157056768,
+    "sha256": "492C74E3C6E28B8B9713B5145F4A0F35B1D3008CFAA3DAA6164BE0605D99373D",
+    "embedded_pck": true,
+    "resource_audit": "passed",
+    "signed": false
+  }
+}

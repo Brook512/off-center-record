@@ -1,0 +1,338 @@
+{
+  "schema": "rainy-night/album-art-direction/v1",
+  "created": "2026-12-03",
+  "status": "production-brief",
+  "sourceReferences": {
+    "gameplay": "D:/casual/off-center-record/代码区/雨夜像素录音室/验收记录/2026-12-03-字体统一/03-编曲工作台.jpg",
+    "room": "D:/casual/off-center-record/代码区/雨夜像素录音室/dist/assets/paper-c-v1/scene-room.png",
+    "front": "D:/casual/off-center-record/代码区/雨夜像素录音室/dist/assets/paper-c-v1/card-front.png",
+    "back": "D:/casual/off-center-record/代码区/雨夜像素录音室/dist/assets/paper-c-v1/card-back.png",
+    "foreground": "D:/casual/off-center-record/代码区/雨夜像素录音室/dist/assets/paper-c-v1/scene-foreground.png"
+  },
+  "artLanguage": {
+    "medium": "Handmade cut-paper collage with tactile fibers, softly uneven cut edges, warm illustrated 2.5D paper relief and restrained diffuse contact shadows.",
+    "keep": [
+      "Accepted reference C craft materials, not the older pixel art.",
+      "Large simple silhouettes readable at game size.",
+      "Devices, instrument icons, text, buttons, numbers and notes remain independent runtime overlays.",
+      "Card content layout and instrument colors remain shared across themes."
+    ],
+    "avoid": [
+      "Photorealism, glossy plastic, old pixel-art style.",
+      "Text, letters, numbers, logos, watermarks, baked UI or instruments.",
+      "Baked rain streaks, bloom, light beams, sparkles and dramatic hard shadows.",
+      "All important theme motifs placed behind the central screen."
+    ]
+  },
+  "assetContract": {
+    "cover": {
+      "filename": "cover.png",
+      "targetResolution": [
+        2048,
+        2048
+      ],
+      "alpha": false,
+      "framing": "Full-bleed square original illustration; not photographed record sleeve; no protruding vinyl. One clear emotional motif reads at 64–96px. No title, separate UI text.",
+      "preserveNative": "Record actual generated size. Never upscale and claim native detail."
+    },
+    "scene": {
+      "filename": "scene.png",
+      "targetResolution": [
+        2048,
+        1152
+      ],
+      "minimumResolution": [
+        1920,
+        1080
+      ],
+      "alpha": false,
+      "camera": "Fixed near-frontal view, shallow visible tabletop, straight geometry, no tilt or fisheye.",
+      "environmentY": [
+        0,
+        0.76
+      ],
+      "tableY": [
+        0.76,
+        1
+      ],
+      "sillY": 0.76,
+      "uiOcclusion": {
+        "topStatus": {
+          "x": [
+            0.23,
+            0.74
+          ],
+          "y": [
+            0.02,
+            0.11
+          ]
+        },
+        "screen": {
+          "x": [
+            0.19,
+            0.85
+          ],
+          "y": [
+            0.14,
+            0.74
+          ]
+        },
+        "leftRack": {
+          "x": [
+            0.015,
+            0.155
+          ],
+          "y": [
+            0.2,
+            0.76
+          ]
+        },
+        "rightRecorder": {
+          "x": [
+            0.85,
+            0.995
+          ],
+          "y": [
+            0.28,
+            0.79
+          ]
+        },
+        "cards": {
+          "x": [
+            0.22,
+            0.79
+          ],
+          "y": [
+            0.78,
+            1
+          ]
+        }
+      },
+      "composition": "Theme silhouettes in top outer band and edge pockets; calm central area. Empty desk. No screen/rack/recorder/pedals/cards/input controls.",
+      "runtime": "Backdrop below devices; rain/light bloom/flicker are shader effects. Base material color and diffuse relief allowed. Existing pink-flower foreground should be disabled or replaced for themes that conflict."
+    },
+    "cards": {
+      "filename": "cards.png",
+      "targetResolution": [
+        2048,
+        1152
+      ],
+      "alpha": true,
+      "layout": "Two independent near-square portrait cards side by side, left front/right back. Same size, upright, face-on, unskewed, approximately 0.9 width/height each. True transparent background with clear gutter and equal outer padding. No objects or outer cast shadows.",
+      "front": "Cream paper title label at top 3–15%; quiet dark center for instrument icon at 18–65%; thin outline preview box at bottom 66–94%. Theme motifs only in outer edge. No instrument, notes, text or numbers.",
+      "back": "Shared black vinyl circle vocabulary plus emotional theme motif; no title/number. Shape matches front.",
+      "readability": "Dark center is fixed even for bright songs; cream label and independently colored instrument icons remain legible.",
+      "preserveNative": "Record actual generated size and preserve alpha; do not upscale and claim native detail."
+    }
+  },
+  "themeSwitching": {
+    "registryKeys": [
+      "room",
+      "card",
+      "cardback"
+    ],
+    "shared": [
+      "monitor",
+      "rack-frame",
+      "recorder",
+      "module-drums",
+      "module-bass",
+      "module-keys",
+      "instrument icons",
+      "runtime typography"
+    ],
+    "recommendation": "Swap album, scene and card art per song; gameplay semantics and instrument colors remain stable."
+  },
+  "themes": [
+    {
+      "slug": "canon-in-d",
+      "title": "D大调卡农",
+      "emotion": [
+        "安定",
+        "陪伴",
+        "逐层生长"
+      ],
+      "palette": {
+        "dark": "#294A42",
+        "mid": "#91A283",
+        "light": "#F1DDB0",
+        "accent": "#C69B53"
+      },
+      "scene": "蜂蜜金暮色中的花园回廊音乐角；宽而重复的木质拱框，外侧鼠尾草绿叶与茉莉白花，远处重复回廊，桌面为空。保持现有C版平正桌面位置。",
+      "coverMotif": "以根已生成cover.png为准：蜂蜜金与鼠尾草绿的重复回廊，茉莉白花；循环构图表达安定和层次生长。",
+      "cardMotif": "重复回廊的细弧线与茉莉叶，装饰仅在边缘；背面茉莉叶环围绕黑胶圆环。",
+      "runtimeEffects": "极轻细雨可选；暖杏光缓慢呼吸。"
+    },
+    {
+      "slug": "fur-elise",
+      "title": "致爱丽丝",
+      "emotion": [
+        "亲密",
+        "怀念",
+        "欲言又止"
+      ],
+      "palette": {
+        "dark": "#493548",
+        "mid": "#9A6F7D",
+        "light": "#F0DDC2",
+        "accent": "#CB9367"
+      },
+      "scene": "旧宅阁楼的书写与音乐工作桌，秋叶窗框与远处屋顶，暖米色窗帘收在左上边缘；灰粉环境色，桌面为空，无文字信件无实体钢琴。",
+      "coverMotif": "一封未封口的素色信封、轻绕的丝带和一朵压干蔷薇；柔软留白。",
+      "cardMotif": "压花、信封折线与细丝带只装饰边缘；背面折叠信封的对称几何环绕黑胶圆环。",
+      "runtimeEffects": "无雨；柔暖侧光可调，稀少花瓣可选。"
+    },
+    {
+      "slug": "turkish-march",
+      "title": "土耳其进行曲",
+      "emotion": [
+        "轻快",
+        "俏皮",
+        "行进"
+      ],
+      "palette": {
+        "dark": "#234A53",
+        "mid": "#5E9A98",
+        "light": "#F3DEAD",
+        "accent": "#D77B51"
+      },
+      "scene": "明亮拱廊工作间，庭院与红陶屋檐，顶部几何纸艺花砖和小段卷帘；中央空墙低对比，浅胡桃木台。无军事或宗教物件。",
+      "coverMotif": "三道逐次升高的拱门与折纸旗带，表达有弹性的行进步伐；无人物无国旗。",
+      "cardMotif": "菱形、阶梯和成组短条；背面黑胶圆环配四角对称几何。",
+      "runtimeEffects": "无雨；柔和日间暖色；边缘纸带轻摆。"
+    },
+    {
+      "slug": "sugar-plum",
+      "title": "糖梅仙子之舞",
+      "emotion": [
+        "神秘",
+        "轻盈",
+        "童话"
+      ],
+      "palette": {
+        "dark": "#25264C",
+        "mid": "#7568A2",
+        "light": "#EDDFD3",
+        "accent": "#C98FAF"
+      },
+      "scene": "午夜纸艺玩具工坊，顶部浅弧窗框，蓝紫屋顶与小颗星形剪纸，左右角小巧糖晶轮廓，桌面为空。月色只有冷色材质基底，无发光晕。",
+      "coverMotif": "紫色纸艺糖晶悬于迷你音乐盒之上，星形切片绕行；无人物或仙女。",
+      "cardMotif": "小晶面与细星形在边框；背面八角晶花环绕黑胶圆环。",
+      "runtimeEffects": "无雨；淡紫微弱闪烁，少量晶尘仅UI外。"
+    },
+    {
+      "slug": "nocturne-op9-2",
+      "title": "降E大调夜曲",
+      "emotion": [
+        "柔情",
+        "惆怅",
+        "深夜独白"
+      ],
+      "palette": {
+        "dark": "#372B46",
+        "mid": "#765567",
+        "light": "#E9D5BD",
+        "accent": "#C88F5D"
+      },
+      "scene": "临河咖啡馆二层的深夜工作桌，酒红布帘收在左右角，宽窗外深紫河岸与低饱和建筑窗格，深酒红胡桃木台；灯罩可见不烘焙光晕。",
+      "coverMotif": "临河窗边的一只素色杯与安静月影，窗框剪影和水面弧线带出柔情。",
+      "cardMotif": "细腻水波和弯曲窗影压纹只在边缘；背面弧形窗框包围黑胶圆环。",
+      "runtimeEffects": "细雨可选；琥珀柔光，极少光尘。"
+    },
+    {
+      "slug": "clair-de-lune",
+      "title": "月光",
+      "emotion": [
+        "空灵",
+        "宁静",
+        "遥远"
+      ],
+      "palette": {
+        "dark": "#29334D",
+        "mid": "#73849B",
+        "light": "#E4E6DF",
+        "accent": "#B8B3D2"
+      },
+      "scene": "湖畔小屋宽窗工作桌；低矮纸艺山脊、静水、留白天空，右上角一轮平面浅银月；灰蓝窗框与灰褐木台，无月光束无反射闪光。",
+      "coverMotif": "一轮银月与三层低矮山脊投在静湖中，大面积空灵留白。",
+      "cardMotif": "柔和月弧与细水纹边缘；背面弯月和黑胶圆环形成同心轮廓。",
+      "runtimeEffects": "无雨；可调银蓝环境光，极少浮尘。"
+    },
+    {
+      "slug": "spring",
+      "title": "四季·春",
+      "emotion": [
+        "新生",
+        "明朗",
+        "雀跃"
+      ],
+      "palette": {
+        "dark": "#284D48",
+        "mid": "#79A77B",
+        "light": "#F2E8BB",
+        "accent": "#D9B95C"
+      },
+      "scene": "春日温室音乐桌，顶部藤叶，两侧浅绿窗框，远处青绿山丘与白色纸花，明亮天空，浅蜂蜜木台；花丛仅边角，中央浅青低对比。",
+      "coverMotif": "展开绿芽、一只小纸燕与三朵白花围成向上打开的构图，奶黄底。",
+      "cardMotif": "新芽与白花边缘；背面枝条围绕种子般黑胶中心。",
+      "runtimeEffects": "无雨；嫩黄漫射光，稀少花瓣与叶影。"
+    },
+    {
+      "slug": "the-swan",
+      "title": "天鹅",
+      "emotion": [
+        "优雅",
+        "温柔",
+        "脆弱"
+      ],
+      "palette": {
+        "dark": "#354850",
+        "mid": "#92A4A2",
+        "light": "#F1E8DD",
+        "accent": "#CCADAE"
+      },
+      "scene": "清晨湖畔半开放木工作间，细芦苇位于两侧，远景粉灰云与平静湖泊，上缘柔白布幔，浅灰玫瑰木台；不用屏幕中央被遮挡区域放天鹅主体。",
+      "coverMotif": "一只白色剪纸天鹅舒展完整颈部曲线，浮在极淡涟漪上，雾粉与青灰背景。",
+      "cardMotif": "羽毛般圆润曲线边框；背面双羽环绕黑胶圆环。",
+      "runtimeEffects": "无雨；晨光柔和，静水微动。"
+    },
+    {
+      "slug": "blue-danube",
+      "title": "蓝色多瑙河",
+      "emotion": [
+        "舒展",
+        "优雅",
+        "旋转"
+      ],
+      "palette": {
+        "dark": "#193E5B",
+        "mid": "#467EA4",
+        "light": "#ECDAB3",
+        "accent": "#C6A36C"
+      },
+      "scene": "临河典雅工作间，顶部简化金色拱线，两侧深青布帘收起，远景浅蓝河流与少量典雅屋顶，中深胡桃木台；重复弧线暗示三拍。",
+      "coverMotif": "三道蓝河湾像丝带转出圆舞曲弧线，远处一座简化金色拱桥；无舞者。",
+      "cardMotif": "三联弧线与流动水纹边缘；背面三扇形层纸围绕黑胶圆环。",
+      "runtimeEffects": "无雨；蓝金日暮柔光，水纹与布帘轻摆。"
+    },
+    {
+      "slug": "the-entertainer",
+      "title": "娱乐者",
+      "emotion": [
+        "幽默",
+        "松弛",
+        "机灵"
+      ],
+      "palette": {
+        "dark": "#27434C",
+        "mid": "#668B87",
+        "light": "#EED5A6",
+        "accent": "#CE7551"
+      },
+      "scene": "复古街角咖啡馆纸艺工作桌，顶部条纹遮阳篷，远景暖棕砖楼与简化街灯，两侧少量黄铜框，焦糖木台；无人物、文字招牌或设备。",
+      "coverMotif": "小礼帽与阶梯状抽象键盘纸块错位排列，一枚暖珊瑚圆片增添切分感。",
+      "cardMotif": "错位方格、短条与双色纸边；背面黑胶圆环搭配轻微不对称角标。",
+      "runtimeEffects": "无雨；蜂蜜色环境光，物件轻微弹性动画。"
+    }
+  ]
+}

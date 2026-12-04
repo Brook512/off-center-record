@@ -1,0 +1,10 @@
+{
+  "file": "album-sea.png",
+  "source": "D:/CodexData/home/generated_images/01a230e6-9983-7852-a132-5bb487b8ebd2/exec-b9448887-29a7-4daa-a233-97a7a9963992.png",
+  "tool": "built-in image_gen",
+  "requestedNativeResolution": "2048x2048",
+  "actualWidth": 1254,
+  "actualHeight": 1254,
+  "upscaled": false,
+  "prompt": "album-sea.prompt.txt"
+}

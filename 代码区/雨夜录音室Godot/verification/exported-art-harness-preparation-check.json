@@ -1,0 +1,38 @@
+{
+  "prepared_metadata": "D:\\casual\\off-center-record\\\u4ee3\u7801\u533a\\\u96e8\u591c\u5f55\u97f3\u5ba4Godot\\verification\\pck-art-harness-prepare-only-20261204-094249-pages.json",
+  "checks": [
+    {
+      "file": "integration_runner.gd",
+      "authorized_replacements_only": true,
+      "source_sha_current_matches": true,
+      "assertion_count_before": 54,
+      "assertion_count_after": 54
+    },
+    {
+      "file": "input_pipeline_runner.gd",
+      "authorized_replacements_only": true,
+      "source_sha_current_matches": true,
+      "assertion_count_before": 11,
+      "assertion_count_after": 11
+    },
+    {
+      "file": "native_release_runner.gd",
+      "authorized_replacements_only": true,
+      "source_sha_current_matches": true,
+      "assertion_count_before": 68,
+      "assertion_count_after": 68
+    },
+    {
+      "file": "art_capture_runner.gd",
+      "authorized_replacements_only": true,
+      "source_sha_current_matches": true,
+      "assertion_count_before": 40,
+      "assertion_count_after": 40
+    }
+  ],
+  "runtime_digest_python": "7f442bd1a6b477161e9d7f394515290d0dad6610d2aae06a29726fd513be962d",
+  "runtime_digest_powershell": "7f442bd1a6b477161e9d7f394515290d0dad6610d2aae06a29726fd513be962d",
+  "runtime_digest_matches": true,
+  "gui_started": false,
+  "package_qa_executed": false
+}

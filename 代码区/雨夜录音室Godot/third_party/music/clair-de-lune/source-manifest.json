@@ -1,0 +1,39 @@
+{
+  "song_id": "clair-de-lune",
+  "retrieved_utc": "2026-12-04",
+  "edition_license": "Public Domain",
+  "maintainer": "Keith OHara",
+  "catalog_url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778",
+  "files": [
+    {
+      "file": "source-page.html",
+      "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1778",
+      "bytes": 5970,
+      "sha256": "a273c1d38902025e0df518133d4ab73adb6ef010370df3dccad7cdefeb2dfe18"
+    },
+    {
+      "file": "license.html",
+      "url": "https://www.mutopiaproject.org/legal.html",
+      "bytes": 6786,
+      "sha256": "21dd9566f45b2b238be3e79c449d03fb964854e85e5d1d6e6c244d3352136aa3"
+    },
+    {
+      "file": "source.mid",
+      "url": "https://www.mutopiaproject.org/ftp/DebussyC/L75/debussy_Ste_Bergamesq_Clair/debussy_Ste_Bergamesq_Clair.mid",
+      "bytes": 12476,
+      "sha256": "4eee9a1546ffde1ff74cb9824ba0e57cbc821185a15185bfea9faed97820bf8c"
+    },
+    {
+      "file": "source.pdf",
+      "url": "https://www.mutopiaproject.org/ftp/DebussyC/L75/debussy_Ste_Bergamesq_Clair/debussy_Ste_Bergamesq_Clair-a4.pdf",
+      "bytes": 129300,
+      "sha256": "6f8ab460228af0f86663c9eba64e508e1af408bb635dcd593a037241d19b6cc3"
+    },
+    {
+      "file": "source.ly",
+      "url": "https://www.mutopiaproject.org/ftp/DebussyC/L75/debussy_Ste_Bergamesq_Clair/debussy_Ste_Bergamesq_Clair.ly",
+      "bytes": 17978,
+      "sha256": "c1c58f806a8939fc5a157707ea479403abb9655a4820b25bb6b98e39fd781e7a"
+    }
+  ]
+}

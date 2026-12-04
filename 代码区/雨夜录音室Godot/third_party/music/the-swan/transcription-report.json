@@ -1,0 +1,211 @@
+{
+  "song_id": "the-swan",
+  "sections": 5,
+  "notes_checked": 1254,
+  "quarter_bpm": 70,
+  "seconds": 51.42857142857143,
+  "score_sha256": "fa8e251a1c9675d392dc32db7fe7a66b2806373806179122a42c5dd04ae9b31e",
+  "metadata": {
+    "ppq": 480,
+    "tempos": [],
+    "meters": [],
+    "keys": []
+  },
+  "source": {
+    "catalog_url": "https://www.de-bra.nl/arrangements.html#lecygne",
+    "title": "Le Cygne (The Swan), Le Carnaval des Animaux",
+    "composer": "Camille Saint-Saëns",
+    "copyright_notice": "Arrangement by Paul De Bra, 2018. Creative Commons Attribution",
+    "typesetter": "Paul De Bra",
+    "edition": "Paul De Bra, 2018, accordion quintet; source notation license confirmed by author page/PDF and IMSLP 520162/552431",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_file": "source.mscx",
+    "source_sha256": "2d9672bbafb10868f9b26a1e8534e0e0e3b8f188c5d76eb650a3b1f21c9950da",
+    "part": "Complete Acc. 1 concert-pitch voice; source measures 2–11, omitting only the introductory silent melody bar",
+    "selected_tracks": [
+      1
+    ],
+    "harmony_tracks": [
+      2,
+      3,
+      5
+    ],
+    "source_bars": [
+      2,
+      11
+    ]
+  },
+  "adaptation": {
+    "tempo_bpm": 70,
+    "bpm_unit": "quarter_note",
+    "melody_gate": 1,
+    "description": "Five contiguous source-score excerpts; full selected voice retained. Twelve newly arranged patterns follow source accompaniment pitch pools and real meter; no recorded performance used.",
+    "adapter": "Rainy Night Records project / Codex-assisted score pipeline",
+    "data_license": "CC-BY-4.0",
+    "changes": [
+      "Theme excerpt split into five contiguous sections",
+      "Source voice reassigned to synthesized game instrument",
+      "Three instruments with four selectable accompaniment textures each",
+      "Uniform notated durations; expressive rubato and dynamic variation are not simulated",
+      "70 quarter BPM chosen within source's 65–75 marking; introductory silent melody measure 1 omitted"
+    ]
+  },
+  "source_ranges": [
+    {
+      "id": "the-swan-1",
+      "source_start_tick": 2880,
+      "source_end_tick": 8640,
+      "bar_map": [
+        {
+          "source_bar": 2,
+          "source_start_tick": 2880,
+          "source_end_tick": 5760,
+          "meter": [
+            6,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 24.0
+        },
+        {
+          "source_bar": 3,
+          "source_start_tick": 5760,
+          "source_end_tick": 8640,
+          "meter": [
+            6,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 24.0
+        }
+      ]
+    },
+    {
+      "id": "the-swan-2",
+      "source_start_tick": 8640,
+      "source_end_tick": 14400,
+      "bar_map": [
+        {
+          "source_bar": 4,
+          "source_start_tick": 8640,
+          "source_end_tick": 11520,
+          "meter": [
+            6,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 24.0
+        },
+        {
+          "source_bar": 5,
+          "source_start_tick": 11520,
+          "source_end_tick": 14400,
+          "meter": [
+            6,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 24.0
+        }
+      ]
+    },
+    {
+      "id": "the-swan-3",
+      "source_start_tick": 14400,
+      "source_end_tick": 20160,
+      "bar_map": [
+        {
+          "source_bar": 6,
+          "source_start_tick": 14400,
+          "source_end_tick": 17280,
+          "meter": [
+            6,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 24.0
+        },
+        {
+          "source_bar": 7,
+          "source_start_tick": 17280,
+          "source_end_tick": 20160,
+          "meter": [
+            6,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 24.0
+        }
+      ]
+    },
+    {
+      "id": "the-swan-4",
+      "source_start_tick": 20160,
+      "source_end_tick": 25920,
+      "bar_map": [
+        {
+          "source_bar": 8,
+          "source_start_tick": 20160,
+          "source_end_tick": 23040,
+          "meter": [
+            6,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 24.0
+        },
+        {
+          "source_bar": 9,
+          "source_start_tick": 23040,
+          "source_end_tick": 25920,
+          "meter": [
+            6,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 24.0
+        }
+      ]
+    },
+    {
+      "id": "the-swan-5",
+      "source_start_tick": 25920,
+      "source_end_tick": 31680,
+      "bar_map": [
+        {
+          "source_bar": 10,
+          "source_start_tick": 25920,
+          "source_end_tick": 28800,
+          "meter": [
+            6,
+            4
+          ],
+          "pickup": false,
+          "start_step": 0.0,
+          "length_steps": 24.0
+        },
+        {
+          "source_bar": 11,
+          "source_start_tick": 28800,
+          "source_end_tick": 31680,
+          "meter": [
+            6,
+            4
+          ],
+          "pickup": false,
+          "start_step": 24.0,
+          "length_steps": 24.0
+        }
+      ]
+    }
+  ]
+}

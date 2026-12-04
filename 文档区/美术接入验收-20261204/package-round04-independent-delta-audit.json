@@ -1,0 +1,29 @@
+{
+  "reviewer": "/root/dedicated_visual_qa",
+  "method": "Recompute all runtime/art digests independently; substitute authenticated reconstructed prior studio bytes, not an alleged pre-change backup. Read narrow patch and both SHA identities.",
+  "files_count": 237,
+  "prior_runtime_sha256": "7f442bd1a6b477161e9d7f394515290d0dad6610d2aae06a29726fd513be962d",
+  "current_runtime_sha256": "7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224",
+  "prior_matches_round03": true,
+  "current_studio_matches_snapshot": true,
+  "only_changed_runtime_scope": "ui/studio.gd: _show_result non-legacy free-growth branch and new _free_growth; no menu, theme, shared card, shader or art bytes changed",
+  "final_package_sha256": "a23d543d70b5f5d91e035fded1b53100b689564855c2a5e4d6b3a1612a003e90",
+  "actual_round04_visual_regression_samples": [
+    {
+      "id": "13-studio-three-pair",
+      "sha256": "67c901b83da5691e8b16232117011ca1a86352eb2589ab2469422caebecf3f63",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/13-studio-three-pair.png",
+      "status": "PASS",
+      "method": "actual view_image of final package native screenshot",
+      "note": "unchanged layout/title clarity/main-tail complementary actual notes verified against fully reviewed round03 and approved concepts"
+    },
+    {
+      "id": "14-replacement-main-tail",
+      "sha256": "8402082df3b555b05a8c0b1f10eb23b93ef972196f2a4ec3ded52964a03c649a",
+      "path": "D:/casual/off-center-record/代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-pages/14-replacement-main-tail.png",
+      "status": "PASS",
+      "method": "actual view_image of final package native screenshot",
+      "note": "unchanged layout/title clarity/main-tail complementary actual notes verified against fully reviewed round03 and approved concepts"
+    }
+  ]
+}

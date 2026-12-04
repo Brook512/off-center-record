@@ -1,0 +1,12 @@
+{
+  "slug": "nocturne-op9-2",
+  "asset": "cover",
+  "mode": "builtin-image_gen",
+  "source": "D:\\CodexData\\home\\generated_images\\01a23b91-99df-75d1-b806-0a55e2ce62ec\\exec-a91121b6-b743-4186-8cd2-dc8a1d9f6c3b.png",
+  "bytes": 2923336,
+  "height": 1254,
+  "width": 1254,
+  "upscaled": false,
+  "reference": "../canon-in-d/cover.png",
+  "visual_review": "passed: intimate paper-craft cup/window/river, no typography"
+}
