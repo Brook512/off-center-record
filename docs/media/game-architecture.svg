@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+<title id="title">雨夜录音室代码架构</title><desc id="desc">GDScript UI协调确定性规则、共享音符与音频采样时钟；决策状态与实际播放状态分离，数据驱动内容和主题。</desc>
+<rect width="1920" height="1080" fill="#101B2E"/>
+<text x="70" y="65.24" fill="#D7AF67" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="23" font-weight="600" text-anchor="start">RAINY NIGHT RECORDS / GODOT NATIVE ARCHITECTURE</text>
+<text x="70" y="138.64" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="53" font-weight="700" text-anchor="start">一份音符数据，驱动声音、画面与规则</text>
+<text x="70" y="188.76" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="27" font-weight="500" text-anchor="start">Godot 4.7.2 · GDScript  |  箭头表示数据流，调度由 studio.gd 协调</text>
+<polyline points="70,214 1850,214" fill="none" stroke="#3C4D60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="480,345 530,345" fill="none" stroke="#D7AF67" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="530.00,345.00 517.00,337.85 517.00,352.15" fill="#D7AF67"/>
+<polyline points="1090,345 1170,345" fill="none" stroke="#D7AF67" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1170.00,345.00 1157.00,337.85 1157.00,352.15" fill="#D7AF67"/>
+<polyline points="810,465 810,535" fill="none" stroke="#D7AF67" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="810.00,535.00 817.15,522.00 802.85,522.00" fill="#D7AF67"/>
+<text x="832" y="503.12" fill="#D7AF67" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="24" font-weight="500" text-anchor="start">轨道快照</text>
+<polyline points="275,465 275,535" fill="none" stroke="#658094" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="275.00,535.00 282.15,522.00 267.85,522.00" fill="#658094"/>
+<text x="300" y="503.12" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="24" font-weight="500" text-anchor="start">切场景 / 存档</text>
+<polyline points="1090,635 1127,635 1127,478 1170,478" fill="none" stroke="#8DDCC6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1170.00,478.00 1157.00,470.85 1157.00,485.15" fill="#8DDCC6"/>
+<polyline points="1090,715 1170,715" fill="none" stroke="#8DDCC6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1170.00,715.00 1157.00,707.85 1157.00,722.15" fill="#8DDCC6"/>
+<polyline points="1510,525 1510,585" fill="none" stroke="#8DDCC6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1510.00,585.00 1517.15,572.00 1502.85,572.00" fill="#8DDCC6"/>
+<text x="1540" y="563.12" fill="#8DDCC6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="24" font-weight="500" text-anchor="start">实际播放状态</text>
+<polyline points="330,845 330,830 500,830 500,700 530,700" fill="none" stroke="#658094" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 9"/>
+<polygon points="530.00,700.00 517.00,692.85 517.00,707.15" fill="#658094"/>
+<rect x="73" y="252" width="410" height="220" rx="22" fill="#0A1322"/>
+<rect x="70" y="245" width="410" height="220" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<rect x="94" y="269" width="7" height="34" rx="3" fill="#D7AF67"/>
+<text x="118" y="296.92" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="34" font-weight="650" text-anchor="start">界面与交互</text>
+<text x="98" y="351.40" fill="#8DDCC6" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="30" font-weight="600" text-anchor="start">studio.gd · ArtUI</text>
+<text x="98" y="403.88" fill="#F4EAD6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="500" text-anchor="start">选牌 / 接尾 / 撤回 / 录制</text>
+<text x="98" y="442.00" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="25" font-weight="500" text-anchor="start">意图 → 规则校验</text>
+<rect x="533" y="252" width="560" height="220" rx="22" fill="#0A1322"/>
+<rect x="530" y="245" width="560" height="220" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<rect x="554" y="269" width="7" height="34" rx="3" fill="#D7AF67"/>
+<text x="578" y="296.92" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="34" font-weight="650" text-anchor="start">确定性游戏规则</text>
+<text x="558" y="353.16" fill="#8DDCC6" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="32" font-weight="600" text-anchor="start">ArrangementRun</text>
+<text x="558" y="398.64" fill="#F4EAD6" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="28" font-weight="600" text-anchor="start">SessionRules v1 / v2</text>
+<text x="558" y="441.88" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="500" text-anchor="start">牌池 · 预算 · 轨道 · 五段流程</text>
+<rect x="1173" y="252" width="680" height="280" rx="22" fill="#0A1322"/>
+<rect x="1170" y="245" width="680" height="280" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<rect x="1194" y="269" width="7" height="34" rx="3" fill="#8DDCC6"/>
+<text x="1218" y="296.92" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="34" font-weight="650" text-anchor="start">音频调度与本地合成</text>
+<text x="1198" y="349.40" fill="#8DDCC6" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="30" font-weight="600" text-anchor="start">StudioAudio · PCMRenderer</text>
+<text x="1198" y="392.76" fill="#F4EAD6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="27" font-weight="500" text-anchor="start">工作线程准备，小节边界提交；未就绪则顺延</text>
+<rect x="1198" y="414" width="176" height="47" rx="11" fill="#21334B" stroke="#D7AF67" stroke-width="2"/>
+<text x="1286" y="446.64" fill="#D7AF67" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="28" font-weight="600" text-anchor="middle">desired</text>
+<polyline points="1380,437 1405,437" fill="none" stroke="#B3C2D0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1405.00,437.00 1392.00,429.85 1392.00,444.15" fill="#B3C2D0"/>
+<rect x="1412" y="414" width="176" height="47" rx="11" fill="#21334B" stroke="#E7A170" stroke-width="2"/>
+<text x="1500" y="446.64" fill="#E7A170" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="28" font-weight="600" text-anchor="middle">pending</text>
+<polyline points="1594,437 1619,437" fill="none" stroke="#B3C2D0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1619.00,437.00 1606.00,429.85 1606.00,444.15" fill="#B3C2D0"/>
+<rect x="1626" y="414" width="176" height="47" rx="11" fill="#21334B" stroke="#8DDCC6" stroke-width="2"/>
+<text x="1714" y="446.64" fill="#8DDCC6" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="28" font-weight="600" text-anchor="middle">applied</text>
+<text x="1198" y="504.00" fill="#B3C2D0" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="25" font-weight="500" text-anchor="start">applied_tracks  /  applied_revision  /  current_time</text>
+<rect x="73" y="542" width="410" height="235" rx="22" fill="#0A1322"/>
+<rect x="70" y="535" width="410" height="235" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<rect x="94" y="559" width="7" height="34" rx="3" fill="#658094"/>
+<text x="118" y="586.92" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="34" font-weight="650" text-anchor="start">流程与持久化</text>
+<text x="98" y="638.64" fill="#8DDCC6" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="28" font-weight="600" text-anchor="start">App · GGT · GameSettings</text>
+<text x="98" y="684.00" fill="#F4EAD6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="25" font-weight="500" text-anchor="start">版本化 JSON / 续局 / 作品回放</text>
+<text x="98" y="733.00" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="25" font-weight="500" text-anchor="start">UiFeedback → 操作音效</text>
+<rect x="533" y="542" width="560" height="235" rx="22" fill="#0A1322"/>
+<rect x="530" y="535" width="560" height="235" rx="22" fill="#21334B" stroke="#3C4D60" stroke-width="2"/>
+<rect x="554" y="559" width="7" height="34" rx="3" fill="#8DDCC6"/>
+<text x="578" y="586.92" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="34" font-weight="650" text-anchor="start">统一音符入口</text>
+<text x="558" y="643.44" fill="#8DDCC6" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="38" font-weight="650" text-anchor="start">MusicScore.notes()</text>
+<text x="558" y="689.64" fill="#F4EAD6" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="28" font-weight="600" text-anchor="start">SongCatalog · PhraseResolver</text>
+<text x="558" y="732.00" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="25" font-weight="500" text-anchor="start">拍号 / 主尾裁切 / 跨段延音 / 计分读取</text>
+<rect x="1173" y="592" width="680" height="185" rx="22" fill="#0A1322"/>
+<rect x="1170" y="585" width="680" height="185" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<rect x="1194" y="609" width="7" height="34" rx="3" fill="#8DDCC6"/>
+<text x="1218" y="636.92" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="34" font-weight="650" text-anchor="start">实机表现</text>
+<text x="1198" y="685.52" fill="#8DDCC6" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="29" font-weight="600" text-anchor="start">TrackView / music_tracks.gdshader</text>
+<text x="1198" y="738.52" fill="#F4EAD6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="29" font-weight="500" text-anchor="start">实际声音：实线    待接入：虚线</text>
+<text x="70" y="820.36" fill="#D7AF67" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="start">DATA / PRESENTATION / EVIDENCE</text>
+<rect x="73" y="852" width="520" height="150" rx="22" fill="#0A1322"/>
+<rect x="70" y="845" width="520" height="150" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<text x="95" y="887.52" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="29" font-weight="650" text-anchor="start">数据驱动内容</text>
+<text x="95" y="930.76" fill="#8DDCC6" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="27" font-weight="600" text-anchor="start">SongCatalog + content/*.json</text>
+<text x="95" y="973.00" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="25" font-weight="500" text-anchor="start">曲目 / 谱面 / 牌池 / 规则版本</text>
+<rect x="633" y="852" width="600" height="150" rx="22" fill="#0A1322"/>
+<rect x="630" y="845" width="600" height="150" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<text x="655" y="887.52" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="29" font-weight="650" text-anchor="start">可替换主题与独立美术</text>
+<text x="655" y="930.76" fill="#8DDCC6" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="27" font-weight="600" text-anchor="start">AlbumEnvironment + AtlasTexture</text>
+<text x="655" y="973.00" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="25" font-weight="500" text-anchor="start">场景分层 / 局部 shader / 动态时钟</text>
+<rect x="1273" y="852" width="580" height="150" rx="22" fill="#0A1322"/>
+<rect x="1270" y="845" width="580" height="150" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<text x="1295" y="887.52" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="29" font-weight="650" text-anchor="start">验证与交付</text>
+<text x="1295" y="930.76" fill="#8DDCC6" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="27" font-weight="600" text-anchor="start">tests/ + exported PCK capture</text>
+<text x="1295" y="973.00" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="25" font-weight="500" text-anchor="start">规则断言 / 真实输入 / 参考图对照</text>
+<text x="70" y="1050.00" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="25" font-weight="500" text-anchor="start">播放中的可听时刻驱动画面；暂停可静默提交，edit_applied 不等于已经听见。</text>
+</svg>

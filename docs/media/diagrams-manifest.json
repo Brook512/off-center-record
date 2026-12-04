@@ -1,0 +1,64 @@
+{
+  "schema": "rainy-night/readme-diagrams/v1",
+  "renderer": "shared deterministic SVG primitives and Pillow PNG backend; no game runtime or image-generation source pixels modified",
+  "source": "docs/tools/build_readme_diagrams.py",
+  "source_sha256": "448d215adda882fca6dd8178e75ba26a731e3c837f8e9569eecc4dccc5779fbb",
+  "fonts": [
+    "Noto Sans SC (OFL)",
+    "Barlow Semi Condensed (OFL)"
+  ],
+  "content_basis": [
+    "ui/studio.gd",
+    "ui/track_view.gd",
+    "ui/art_ui.gd",
+    "ui/album_environment.gd",
+    "core/arrangement_run.gd",
+    "core/session_rules.gd",
+    "core/session_rules_v2.gd",
+    "core/music_score.gd",
+    "core/phrase_resolver.gd",
+    "audio/studio_audio.gd",
+    "audio/pcm_renderer.gd",
+    "services/app.gd",
+    "framework/scene_router.gd",
+    "文档区/美术接入验收-20261204/final-acceptance.json"
+  ],
+  "assets": [
+    {
+      "file": "reference-driven-ai-workflow.svg",
+      "bytes": 13486,
+      "sha256": "12399786cc6fe79918268982d357142f07d18999fdfa5463de4a99dcf5a5196b",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "reference-driven-ai-workflow.png",
+      "bytes": 465079,
+      "sha256": "640bd6b82f2262a3358c662514e8180484736d213d4787ae9818c70994355704",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "game-architecture.svg",
+      "bytes": 13405,
+      "sha256": "142479e1006afaf927477bb5db9bd22856aa1d4879bb5009e7bddcbad6f7dd21",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "game-architecture.png",
+      "bytes": 569018,
+      "sha256": "a189137e08db47457e155e97e7a515a22204bcd6a26d56e173c64c3320bc282d",
+      "canvas": [
+        1920,
+        1080
+      ]
+    }
+  ]
+}

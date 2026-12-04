@@ -1,0 +1,36 @@
+{
+  "status": "PASS_DOCUMENTATION_MEDIA",
+  "continuous_source_clips": 3,
+  "native_frames": 216,
+  "gif_total_bytes": 3534447,
+  "input_capture_checks": 481,
+  "input_capture_failures": 0,
+  "player_files_preserved": true,
+  "runtime_source_unchanged": true,
+  "visual_reviewed_representative_gif_frames": {
+    "gameplay-live-arrangement": [
+      40
+    ],
+    "gameplay-phrase-tail": [
+      65
+    ],
+    "gameplay-unlock": [
+      0,
+      40
+    ]
+  },
+  "visual_findings": [
+    "Cards, instrument icons and waveform state are legible in the 1280px README copies.",
+    "The same-instrument lead and tail are visibly separate lanes; the last complete bar contains the tail.",
+    "The unlock clip shows the keyboard hardware, four-card pool and the guaranteed new phrase; capacity correctly remains two."
+  ],
+  "limitations": [
+    "GIF has no audio. Audio timing is verified through live transport states, not a listener review.",
+    "Each scenario starts from a legal fixture; the three clips are not one uninterrupted full five-section run.",
+    "Only the README distribution copies are downsampled. Native 1920x1080 PNG sequences remain under verification/readme-showcase/readme-r1 and are intentionally not all committed."
+  ],
+  "logs_local_only": [
+    "verification/readme-showcase-r1.log",
+    "verification/readme-gif-encode.log"
+  ]
+}

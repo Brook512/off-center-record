@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+<title id="title">参考图驱动的 AI 游戏制作流程</title><desc id="desc">人主导参考与取舍；美术、策划、TA分工；独立素材、Godot接入、真实画面QA和包哈希形成回修闭环。</desc>
+<rect width="1920" height="1080" fill="#101B2E"/>
+<text x="70" y="65.24" fill="#D7AF67" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="23" font-weight="600" text-anchor="start">RAINY NIGHT RECORDS / REFERENCE-DRIVEN PRODUCTION</text>
+<text x="70" y="138.64" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="53" font-weight="700" text-anchor="start">参考图是视觉契约，实机是验收依据</text>
+<text x="70" y="188.76" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="27" font-weight="500" text-anchor="start">人主导取舍  ·  AI 分工产出  ·  确定性检查与实机证据闭环</text>
+<polyline points="70,214 1850,214" fill="none" stroke="#3C4D60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="73" y="269" width="410" height="122" rx="22" fill="#0A1322"/>
+<rect x="70" y="262" width="410" height="122" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<rect x="94" y="286" width="7" height="34" rx="3" fill="#D7AF67"/>
+<text x="115" y="309.28" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="31" font-weight="650" text-anchor="start">人确定目标与取舍</text>
+<text x="98" y="359.00" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="25" font-weight="500" text-anchor="start">玩法约束  /  选图  /  方向修正</text>
+<polyline points="485,322 585,322" fill="none" stroke="#D7AF67" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="585.00,322.00 572.00,314.85 572.00,329.15" fill="#D7AF67"/>
+<rect x="603" y="252" width="720" height="158" rx="22" fill="#0A1322"/>
+<rect x="600" y="245" width="720" height="158" rx="22" fill="#F8EDD4" stroke="#3C4D60" stroke-width="2"/>
+<text x="960" y="305.20" fill="#18253A" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="40" font-weight="700" text-anchor="middle">参考图 · 持续校验基准</text>
+<text x="960" y="358.76" fill="#18253A" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="27" font-weight="500" text-anchor="middle">布局 · 材质 · 设备结构 · 交互状态</text>
+<rect x="1453" y="269" width="400" height="122" rx="22" fill="#0A1322"/>
+<rect x="1450" y="262" width="400" height="122" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<rect x="1474" y="286" width="7" height="34" rx="3" fill="#8DDCC6"/>
+<text x="1498" y="307.40" fill="#8DDCC6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="30" font-weight="650" text-anchor="start">验收后才同步 GitHub</text>
+<text x="1482" y="359.00" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="25" font-weight="500" text-anchor="start">包 SHA + 源码 + 验收记录</text>
+<polyline points="960,404 960,437 1735,437" fill="none" stroke="#D7AF67" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 9"/>
+<polyline points="960,437 735,437 735,488" fill="none" stroke="#D7AF67" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 9"/>
+<polygon points="735.00,488.00 742.15,475.00 727.85,475.00" fill="#D7AF67"/>
+<polyline points="1195,437 1195,488" fill="none" stroke="#D7AF67" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 9"/>
+<polygon points="1195.00,488.00 1202.15,475.00 1187.85,475.00" fill="#D7AF67"/>
+<polyline points="1735,437 1735,488" fill="none" stroke="#D7AF67" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 9"/>
+<polygon points="1735.00,488.00 1742.15,475.00 1727.85,475.00" fill="#D7AF67"/>
+<text x="975" y="431.36" fill="#D7AF67" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="22" font-weight="500" text-anchor="start">持续对照</text>
+<polyline points="1850,630 1880,630 1880,323 1850,323" fill="none" stroke="#8DDCC6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1850.00,323.00 1863.00,330.15 1863.00,315.85" fill="#8DDCC6"/>
+<rect x="1755" y="409" width="96" height="43" rx="21" fill="#101B2E"/>
+<text x="1803.0" y="438.24" fill="#8DDCC6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="23" font-weight="600" text-anchor="middle">通过</text>
+<rect x="73" y="507" width="410" height="300" rx="22" fill="#0A1322"/>
+<rect x="70" y="500" width="410" height="300" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<rect x="94" y="524" width="7" height="34" rx="3" fill="#D7AF67"/>
+<text x="118" y="551.16" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="32" font-weight="650" text-anchor="start">多角色评审</text>
+<text x="453" y="549.36" fill="#D7AF67" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end">01</text>
+<text x="98" y="610.88" fill="#F4EAD6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="500" text-anchor="start">美术 / 策划 / TA</text>
+<text x="98" y="655.88" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="500" text-anchor="start">先审构图、规则与动效</text>
+<polyline points="98,682 452,682" fill="none" stroke="#3C4D60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="97" y="716" width="106" height="43" rx="21" fill="#21334B"/>
+<text x="150.0" y="745.24" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="23" font-weight="600" text-anchor="middle">构图</text>
+<rect x="217" y="716" width="106" height="43" rx="21" fill="#21334B"/>
+<text x="270.0" y="745.24" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="23" font-weight="600" text-anchor="middle">玩法</text>
+<rect x="337" y="716" width="106" height="43" rx="21" fill="#21334B"/>
+<text x="390.0" y="745.24" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="23" font-weight="600" text-anchor="middle">TA</text>
+<rect x="533" y="507" width="410" height="300" rx="22" fill="#0A1322"/>
+<rect x="530" y="500" width="410" height="300" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<rect x="554" y="524" width="7" height="34" rx="3" fill="#D7AF67"/>
+<text x="578" y="551.16" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="32" font-weight="650" text-anchor="start">独立素材生成</text>
+<text x="913" y="549.36" fill="#D7AF67" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end">02</text>
+<text x="558" y="610.88" fill="#F4EAD6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="500" text-anchor="start">image_gen → 分层与拆件</text>
+<text x="558" y="655.88" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="500" text-anchor="start">原图 / prompt / manifest</text>
+<polyline points="558,682 912,682" fill="none" stroke="#3C4D60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="559" y="711" width="104" height="55" rx="9" fill="#21334B" stroke="#D7AF67" stroke-width="1"/>
+<text x="611" y="747.24" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="23" font-weight="500" text-anchor="middle">背景</text>
+<rect x="678" y="711" width="104" height="55" rx="9" fill="#21334B" stroke="#D7AF67" stroke-width="1"/>
+<text x="730" y="747.24" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="23" font-weight="500" text-anchor="middle">图标</text>
+<rect x="797" y="711" width="104" height="55" rx="9" fill="#21334B" stroke="#D7AF67" stroke-width="1"/>
+<text x="849" y="747.24" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="23" font-weight="500" text-anchor="middle">卡框</text>
+<rect x="993" y="507" width="410" height="300" rx="22" fill="#0A1322"/>
+<rect x="990" y="500" width="410" height="300" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<rect x="1014" y="524" width="7" height="34" rx="3" fill="#D7AF67"/>
+<text x="1038" y="551.16" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="32" font-weight="650" text-anchor="start">Godot 模块接入</text>
+<text x="1373" y="549.36" fill="#D7AF67" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end">03</text>
+<text x="1018" y="610.88" fill="#F4EAD6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="500" text-anchor="start">UI / 材质 / shader</text>
+<text x="1018" y="655.88" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="500" text-anchor="start">状态、音频与画面同步</text>
+<polyline points="1018,682 1372,682" fill="none" stroke="#3C4D60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1019" y="741.88" fill="#8DDCC6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="500" text-anchor="start">独立贴图  +  可复用组件</text>
+<rect x="1453" y="507" width="400" height="300" rx="22" fill="#0A1322"/>
+<rect x="1450" y="500" width="400" height="300" rx="22" fill="#1B2A41" stroke="#3C4D60" stroke-width="2"/>
+<rect x="1474" y="524" width="7" height="34" rx="3" fill="#8DDCC6"/>
+<text x="1498" y="551.16" fill="#F8EDD4" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="32" font-weight="650" text-anchor="start">独立 AI QA</text>
+<text x="1823" y="549.36" fill="#D7AF67" font-family="Barlow Semi Condensed,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end">04</text>
+<text x="1478" y="610.88" fill="#F4EAD6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="500" text-anchor="start">1920 × 1080 实机画面</text>
+<text x="1478" y="655.88" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="500" text-anchor="start">对照参考 · 复查交互状态</text>
+<polyline points="1478,682 1822,682" fill="none" stroke="#3C4D60" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1479" y="741.88" fill="#8DDCC6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="500" text-anchor="start">视觉审阅  +  状态断言</text>
+<polyline points="486,650 520,650" fill="none" stroke="#8DDCC6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="520.00,650.00 507.00,642.85 507.00,657.15" fill="#8DDCC6"/>
+<polyline points="946,650 980,650" fill="none" stroke="#8DDCC6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="980.00,650.00 967.00,642.85 967.00,657.15" fill="#8DDCC6"/>
+<polyline points="1406,650 1440,650" fill="none" stroke="#8DDCC6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1440.00,650.00 1427.00,642.85 1427.00,657.15" fill="#8DDCC6"/>
+<polyline points="1650,805 1650,870 275,870 275,805" fill="none" stroke="#E7A170" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="275.00,805.00 267.85,818.00 282.15,818.00" fill="#E7A170"/>
+<rect x="625" y="845" width="670" height="47" rx="12" fill="#101B2E"/>
+<text x="960" y="876.64" fill="#E7A170" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="28" font-weight="600" text-anchor="middle">不一致 → 回到对应环节修复，再次实机验收</text>
+<rect x="70" y="933" width="1780" height="75" rx="15" fill="#21334B"/>
+<circle cx="109" cy="968" r="6" fill="#8DDCC6"/>
+<text x="134" y="977.52" fill="#F4EAD6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="29" font-weight="600" text-anchor="start">原始素材可追溯</text>
+<circle cx="689" cy="968" r="6" fill="#8DDCC6"/>
+<text x="714" y="977.52" fill="#F4EAD6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="29" font-weight="600" text-anchor="start">产物与点击区域分离</text>
+<circle cx="1269" cy="968" r="6" fill="#8DDCC6"/>
+<text x="1294" y="977.52" fill="#F4EAD6" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="29" font-weight="600" text-anchor="start">验收绑定具体构建</text>
+<text x="70" y="1050.24" fill="#B3C2D0" font-family="Noto Sans SC,Microsoft YaHei,PingFang SC,sans-serif" font-size="23" font-weight="500" text-anchor="start">本项目的实际协作流程；AI 视觉验收不代替真人听音与外部玩家测试。</text>
+</svg>

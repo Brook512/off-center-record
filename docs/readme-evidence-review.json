@@ -1,0 +1,158 @@
+{
+  "schema": "rainy-night/readme-evidence-review/v1",
+  "date": "2026-12-04",
+  "reviewer": "independent AI agent /root/readme_evidence_review",
+  "scope": "Read-only review of code, tracked paths and existing acceptance records; no new playtest or human listening claim.",
+  "base_commit": "64cb96ed85d83f7ff74a78e2f9dbdba2653e8ab6",
+  "facts": [
+    {
+      "claim": "Godot 4.7.2 + GDScript，采用固定版本 GGT 核心服务与独立玩法层。",
+      "evidence": [
+        "代码区/雨夜录音室Godot/project.godot:11",
+        "代码区/雨夜录音室Godot/FRAMEWORK.md:3",
+        "代码区/雨夜录音室Godot/third_party/ggt/PROVENANCE.json",
+        "文档区/美术接入验收-20261204/integration-release.json"
+      ],
+      "qualification": "不是从零手写全部引擎/框架；Mono 编辑器不代表项目依赖 C#。实际 autoload 还包括 UiFeedback，旧 FRAMEWORK 示例未列出它。"
+    },
+    {
+      "claim": "同一音符数据入口贯通伴奏合成、Shader 谱线、委托评分与作品回放。",
+      "evidence": [
+        "代码区/雨夜录音室Godot/core/music_score.gd:24",
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:223",
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:383",
+        "代码区/雨夜录音室Godot/ui/track_view.gd:106",
+        "代码区/雨夜录音室Godot/core/session_rules_v2.gd:75"
+      ],
+      "qualification": "MusicScore.notes 统一乐谱语义；评分读取编配音符，不能说评分直接由音频采样时钟驱动。"
+    },
+    {
+      "claim": "分离目标编配与实际发声状态，在可用小节边界接入新伴奏。",
+      "evidence": [
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:309",
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:353",
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:429",
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:436",
+        "代码区/雨夜录音室Godot/audio/studio_audio.gd:446",
+        "代码区/雨夜录音室Godot/ui/studio.gd:143",
+        "代码区/雨夜录音室Godot/ui/studio.gd:395"
+      ],
+      "qualification": "冷合成未就绪会顺延，不能写零延迟立即发声。暂停时允许静默提交，所以 edit_applied 信号本身不等于玩家已经听到。实线表示当前声音，虚线表示待接入编配。"
+    },
+    {
+      "claim": "主句与尾句占用两条轨道，按实际小节映射确定尾句范围。",
+      "evidence": [
+        "代码区/雨夜录音室Godot/core/phrase_resolver.gd:12",
+        "代码区/雨夜录音室Godot/core/phrase_resolver.gd:15",
+        "代码区/雨夜录音室Godot/core/phrase_resolver.gd:34",
+        "代码区/雨夜录音室Godot/core/phrase_resolver.gd:78",
+        "代码区/雨夜录音室Godot/core/session_rules_v2.gd:37"
+      ],
+      "qualification": "仅新委托规则 2 支持。需要至少两个完整小节且本段以完整小节结束；尾句使用最后一个完整小节中的原始起音，拒绝无起音、连接不完整或没有实际音乐变化的组合。不能泛称任意曲目任意卡都能接尾。"
+    },
+    {
+      "claim": "三件乐器、十二种乐句，初始两轨；设备解锁牌池，第三轨带来音色与主尾结构的取舍。",
+      "evidence": [
+        "代码区/雨夜录音室Godot/content/playtest_catalog.json",
+        "代码区/雨夜录音室Godot/core/arrangement_run.gd:1174",
+        "代码区/雨夜录音室Godot/core/session_rules_v2.gd:31"
+      ],
+      "qualification": "委托中的新设备、扩轨、专精有实际预算价格；自由录音的成长规则不同。描述主尾必须注明新委托模式。"
+    },
+    {
+      "claim": "版本化存档校验、备份恢复与完整作品回放。",
+      "evidence": [
+        "代码区/雨夜录音室Godot/core/arrangement_run.gd:440",
+        "代码区/雨夜录音室Godot/core/arrangement_run.gd:1067",
+        "代码区/雨夜录音室Godot/services/app.gd:76",
+        "代码区/雨夜录音室Godot/services/app.gd:94",
+        "代码区/雨夜录音室Godot/services/app.gd:116",
+        "代码区/雨夜录音室Godot/services/app.gd:150",
+        "代码区/雨夜录音室Godot/ui/studio.gd:48"
+      ],
+      "qualification": "兼容 schema 1/2/3；委托记录通过合法行动重放校验。JSON 写入使用临时文件和 .bak 回退；不能扩大为云存档、加密、防作弊服务器或全场景绝对防损坏。"
+    },
+    {
+      "claim": "参考图驱动的 AI 协作美术流程，独立图片与交互、材质、场景动态分离。",
+      "evidence": [
+        "文档区/UI美术升级-20261204/完整UI美术方案.txt",
+        "资源区/美术/Godot独立UI素材-v1-20261204",
+        "资源区/美术/歌曲动态场景-v1-20261204/records/environment-generation.json",
+        "代码区/雨夜录音室Godot/assets/ui-kit/manifest.json",
+        "代码区/雨夜录音室Godot/ui/art_ui.gd:9",
+        "代码区/雨夜录音室Godot/ui/album_environment.gd",
+        "文档区/美术接入验收-20261204/final-acceptance.json"
+      ],
+      "qualification": "人决定方向与参考图；美术、策划、TA 和 QA 是 AI agent 分工。存在失败、修复和重新验收；不是一条提示词全自动生成或真实多人团队。"
+    }
+  ],
+  "numbers": {
+    "97": "当前 UI manifest 中的 PNG 条目数，含 86 项新生成和 11 张复用封面；不是全部新增，也不代表全项目图片总数。",
+    "11": "新主线可玩唱片及对应独立环境数：原创雨夜行记 + 10 首经典主题节选；before_rain 是额外旧版兼容内容。",
+    "18": "逐唱片环境新原图数：11 张 2172×724 远景 + 7 张透明运动件，独立于 97 项 UI 清单。",
+    "27": "本次美术接入的必验矩阵项数量，27/27 PASS。",
+    "133": "批准包的原生 1920×1080 截图数量：27 主页面 + 18 次级页面 + 88 场景状态。不是 133 张都重新人工逐图检查；详细方法有定向复验与未变范围继承。",
+    "571": "最终导出包三个运行采集套件的检查断言总数：184 + 168 + 219，失败 0。不是 571 位玩家，也不宜称 571 个独立测试用例。",
+    "assertions_18434_and_12971": "规则测试循环累计断言数量；简历通常没必要把这些大数堆在首页。"
+  },
+  "resume_bullets": [
+    "主导 Godot 音乐编曲 Roguelite 原型，结合 AI 协作完成五段录音流程、三件乐器与十二种乐句；通过装备牌池、双轨起步和主尾组合设计构筑取舍。",
+    "建立统一音符数据入口，将声音合成、Shader 谱线、委托评分和回放连接起来；分离目标编配与实际发声状态，实现小节边界接入和待播放谱线预览。",
+    "建立参考图驱动的 AI 美术迭代与独立 QA 流程，将分层场景、UI 贴图和状态反馈模块化接入；为批准的 Windows 包归档 27 项验收、133 张原生截图及 571 项运行检查。"
+  ],
+  "readme_recommendations": [
+    "首页以雨夜录音室 Godot 0.7 为唯一当前主线；开头一句玩法定位 + 真实 GIF，再谈工程亮点和流程图。",
+    "三条简历描述应由项目负责人根据自己实际承担的工作确认，明确 AI 协作，不暗示所有代码和画作均独立手写。",
+    "未跟踪的 代码区/ThreeJS唱机/README.md 与 代码区/双主题Godot/README.md 不应保留为 GitHub 首页链接；已提交网页原型可放到简短历史入口。",
+    "旧押分、三面演出、3D 唱机探索应移到历史索引，不与新主线玩法混写。",
+    "根目录未发现项目级 LICENSE，不给整个仓库挂 MIT/Open Source 许可徽章；明确 Godot/GGT、字体、谱源分别有自己的许可。",
+    "无声 GIF 只展示操作与画面，建议配直接试玩入口或可听视频；不要让动画暗示已完成真人听感验收。",
+    "Steam/小游戏仍为路线规划，不能写已发行、已适配所有平台、商业销量、性能提升百分比或外部玩家满意率。"
+  ],
+  "approval_scope": "Code facts, number definitions, both diagram PNGs, final README and PORTFOLIO reviewed. Publication assumes the stated new docs/media files are committed; no independent human playtest or audio listening is claimed.",
+  "diagram_review": {
+    "status": "PASS",
+    "actual_viewed": [
+      "docs/media/reference-driven-ai-workflow.png",
+      "docs/media/game-architecture.png"
+    ],
+    "sha256": {
+      "docs\\media\\reference-driven-ai-workflow.png": "640bd6b82f2262a3358c662514e8180484736d213d4787ae9818c70994355704",
+      "docs\\media\\game-architecture.png": "a189137e08db47457e155e97e7a515a22204bcd6a26d56e173c64c3320bc282d"
+    },
+    "notes": [
+      "Both 1920x1080 PNGs were actually viewed; no clipped wording or contradictory data flow observed.",
+      "Workflow explicitly identifies human direction, AI role collaboration, independent AI QA and a correction loop.",
+      "Architecture distinguishes shared note semantics from actual sample-clock playback state and explicitly handles paused silent commits.",
+      "No invented ECS, server, zero-latency, human-team or Steam-release claims."
+    ],
+    "blocking_issues": []
+  },
+  "final_readme_review": {
+    "status": "PASS",
+    "files": [
+      "README.md",
+      "docs/PORTFOLIO.md"
+    ],
+    "sha256": {
+      "README.md": "4e9771c6dbff844efed4e200acabd22f9466de1780b3efc642eac7d78878b824",
+      "docs/PORTFOLIO.md": "69a1b7996d854a7e016c042a627f8b95aeaf7250024c45c7ac39e89f5f4e7e30"
+    },
+    "relative_links_checked": 38,
+    "missing_targets": [],
+    "untracked_outside_new_docs": [],
+    "new_docs_will_be_committed": true,
+    "anchor_review": "README section anchors and Godot README #启动 resolve to existing headings.",
+    "gif_evidence": "Checked capture harness public-action fixtures, frame-state transitions, all three GIF SHA/byte sizes, and representative native frames live-arrangement/0025, phrase-tail/0065, unlock/0040. No new audio listening or full-run playtest is claimed.",
+    "gif_story_matches": true,
+    "notes": [
+      "Three clips are explicitly disclosed as separate legal fixtures, silent GIF, native 1920x1080 capture and 1280x720/10 fps README distribution.",
+      "Rule-2-only lead/tail is described as new commissions; the third lane versus instrument diversity tradeoff matches gameplay.",
+      "README distinguishes shared note semantics from actual audio clock and does not promise zero latency.",
+      "27 acceptance items, 133 screenshots and 571 checks retain the correct units and package-bound limitations.",
+      "Individual direction plus AI agents, classical excerpts, no Steam release, no project-wide MIT license and outstanding human listening/player evaluation are explicitly stated.",
+      "All current relative targets exist. Existing non-docs targets are already tracked; new docs/media and portfolio/report files are intended additions."
+    ],
+    "blocking_issues": []
+  }
+}

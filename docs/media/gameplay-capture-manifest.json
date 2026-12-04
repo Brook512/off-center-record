@@ -1,0 +1,209 @@
+{
+  "schema": "rainy-night/readme-gifs/v1",
+  "runtime_sha256": "7da05ef6c5b0f4629d88a2b776248a2b19012a9c9809f53c012cc4dc46b16224",
+  "capture_harness_sha256": "04c862cfe5832bdb7400553cc52479fc1075d86bec86fba6ddf38149cc5165e2",
+  "engine": "4.7.2-stable (official)",
+  "native_canvas": [
+    1920,
+    1080
+  ],
+  "gif_is_silent": true,
+  "capture_method": "continuous actual Godot viewport frames with real press/release input",
+  "playback_policy": "All captured frames in original order at target capture FPS. No interpolation, staged screenshot tween, intentional speed-up or AI-generated gameplay.",
+  "fixture_policy": "Only public constructor/actions; normal viewport mouse press/release. Scenario setup precedes each continuous take.",
+  "clips": [
+    {
+      "file": "docs/media/gameplay-live-arrangement.gif",
+      "sha256": "7382dd6f72b7c9fc37d1aa6a6aa2c08691e445bd415bdc38af0cba8f7cca4c5f",
+      "bytes": 1059610,
+      "canvas": [
+        1280,
+        720
+      ],
+      "frames": 61,
+      "duration_ms": 6100,
+      "native_capture_duration_seconds": 6.074176,
+      "description": "Start with two accompaniment lanes; click drums, then add bass during playback. Pending dashed notes settle at an actual bar boundary.",
+      "actions": [
+        {
+          "button": "Card_phrase_4",
+          "description": "place drum phrase",
+          "elapsed_ms": 785.127
+        },
+        {
+          "button": "Card_phrase_8",
+          "description": "add bass while music is playing",
+          "elapsed_ms": 2256.453
+        }
+      ],
+      "native_frame_directory_local_only": "verification/readme-showcase/readme-r1/gameplay-live-arrangement",
+      "commands": [
+        [
+          "D:/casual/off-center-record/output/readme-tools/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe",
+          "-hide_banner",
+          "-loglevel",
+          "warning",
+          "-y",
+          "-framerate",
+          "10",
+          "-i",
+          "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\readme-showcase\\readme-r1\\gameplay-live-arrangement\\%04d.png",
+          "-vf",
+          "scale=1280:-1:flags=lanczos,palettegen=max_colors=160:stats_mode=diff",
+          "-frames:v",
+          "1",
+          "-update",
+          "1",
+          "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\readme-showcase\\readme-r1\\gameplay-live-arrangement\\readme-palette.png"
+        ],
+        [
+          "D:/casual/off-center-record/output/readme-tools/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe",
+          "-hide_banner",
+          "-loglevel",
+          "warning",
+          "-y",
+          "-framerate",
+          "10",
+          "-i",
+          "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\readme-showcase\\readme-r1\\gameplay-live-arrangement\\%04d.png",
+          "-i",
+          "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\readme-showcase\\readme-r1\\gameplay-live-arrangement\\readme-palette.png",
+          "-lavfi",
+          "[0:v]scale=1280:-1:flags=lanczos[x];[x][1:v]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle",
+          "-loop",
+          "0",
+          "-gifflags",
+          "+transdiff",
+          "D:\\casual\\off-center-record\\docs\\media\\gameplay-live-arrangement.gif"
+        ]
+      ]
+    },
+    {
+      "file": "docs/media/gameplay-phrase-tail.gif",
+      "sha256": "05a30807983a94f16729e347d44e2d93fb46f66a7b4372bf93a127b0411e6545",
+      "bytes": 1321128,
+      "canvas": [
+        1280,
+        720
+      ],
+      "frames": 94,
+      "duration_ms": 9400,
+      "native_capture_duration_seconds": 9.41435,
+      "description": "Legally earned third lane: a same-instrument lead and tail occupy two physical lanes, leaving one lane for another instrument. The tail only plays the final complete bar.",
+      "actions": [
+        {
+          "button": "LinkTail_phrase_4",
+          "description": "attach a same-instrument ending phrase",
+          "elapsed_ms": 706.175
+        }
+      ],
+      "native_frame_directory_local_only": "verification/readme-showcase/readme-r1/gameplay-phrase-tail",
+      "commands": [
+        [
+          "D:/casual/off-center-record/output/readme-tools/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe",
+          "-hide_banner",
+          "-loglevel",
+          "warning",
+          "-y",
+          "-framerate",
+          "10",
+          "-i",
+          "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\readme-showcase\\readme-r1\\gameplay-phrase-tail\\%04d.png",
+          "-vf",
+          "scale=1280:-1:flags=lanczos,palettegen=max_colors=160:stats_mode=diff",
+          "-frames:v",
+          "1",
+          "-update",
+          "1",
+          "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\readme-showcase\\readme-r1\\gameplay-phrase-tail\\readme-palette.png"
+        ],
+        [
+          "D:/casual/off-center-record/output/readme-tools/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe",
+          "-hide_banner",
+          "-loglevel",
+          "warning",
+          "-y",
+          "-framerate",
+          "10",
+          "-i",
+          "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\readme-showcase\\readme-r1\\gameplay-phrase-tail\\%04d.png",
+          "-i",
+          "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\readme-showcase\\readme-r1\\gameplay-phrase-tail\\readme-palette.png",
+          "-lavfi",
+          "[0:v]scale=1280:-1:flags=lanczos[x];[x][1:v]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle",
+          "-loop",
+          "0",
+          "-gifflags",
+          "+transdiff",
+          "D:\\casual\\off-center-record\\docs\\media\\gameplay-phrase-tail.gif"
+        ]
+      ]
+    },
+    {
+      "file": "docs/media/gameplay-unlock.gif",
+      "sha256": "6d76a88a56154df5854b6cb886fa6dc0e43351f06fdffe901a4f7a9699a73e05",
+      "bytes": 1153709,
+      "canvas": [
+        1280,
+        720
+      ],
+      "frames": 61,
+      "duration_ms": 6100,
+      "native_capture_duration_seconds": 6.053299,
+      "description": "A real first-section reward unlocks the electric piano and four matching phrase cards; the guaranteed new keyboard card enters one of the two existing accompaniment lanes.",
+      "actions": [
+        {
+          "button": "FreeGrowth_keys",
+          "description": "unlock electric piano and its four-card pool",
+          "elapsed_ms": 1430.873
+        },
+        {
+          "button": "Card_phrase_10",
+          "description": "place the guaranteed newly unlocked keyboard phrase",
+          "elapsed_ms": 2667.551
+        }
+      ],
+      "native_frame_directory_local_only": "verification/readme-showcase/readme-r1/gameplay-unlock",
+      "commands": [
+        [
+          "D:/casual/off-center-record/output/readme-tools/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe",
+          "-hide_banner",
+          "-loglevel",
+          "warning",
+          "-y",
+          "-framerate",
+          "10",
+          "-i",
+          "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\readme-showcase\\readme-r1\\gameplay-unlock\\%04d.png",
+          "-vf",
+          "scale=1280:-1:flags=lanczos,palettegen=max_colors=160:stats_mode=diff",
+          "-frames:v",
+          "1",
+          "-update",
+          "1",
+          "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\readme-showcase\\readme-r1\\gameplay-unlock\\readme-palette.png"
+        ],
+        [
+          "D:/casual/off-center-record/output/readme-tools/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe",
+          "-hide_banner",
+          "-loglevel",
+          "warning",
+          "-y",
+          "-framerate",
+          "10",
+          "-i",
+          "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\readme-showcase\\readme-r1\\gameplay-unlock\\%04d.png",
+          "-i",
+          "D:\\casual\\off-center-record\\代码区\\雨夜录音室Godot\\verification\\readme-showcase\\readme-r1\\gameplay-unlock\\readme-palette.png",
+          "-lavfi",
+          "[0:v]scale=1280:-1:flags=lanczos[x];[x][1:v]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle",
+          "-loop",
+          "0",
+          "-gifflags",
+          "+transdiff",
+          "D:\\casual\\off-center-record\\docs\\media\\gameplay-unlock.gif"
+        ]
+      ]
+    }
+  ]
+}
