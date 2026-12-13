@@ -1,0 +1,37 @@
+{
+  "requests": [
+    {
+      "prompt": "Render the same recording-studio desk scene from Picture 1 with fully defined materials and real lighting, keeping Picture 1's composition, layout and paper-craft art direction. Walnut wood shell with visible grain and soft specular highlights, brushed brass trim with warm reflections, deep navy enamel panels, cream paper cards with visible fibre texture, a tape recorder with metal reels and rubber buttons. A desk lamp casts a warm pool of light with soft contact shadows under every object, and cool blue rain light from the window behind falls across the desk surface.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-10%2F8811d4d0-29e2-4f5a-82a2-208c7d68ea73.png?x-oss-credential=STS.NbDzUAK4ANZqCgKyw7CAJ6xu1%2F20261210%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261210T115048Z&x-oss-expires=1643&x-oss-security-token=CAIShgN1q6Ft5B2yfSjIr6HxMe%2F1putg%2BZiaQUH6nXdiT85m2b3e0zz2IHhMe3JhAOEcsv4ymmlW7%2F4flpx6U4dyQ0nGYdRt8pdHrh2nc4vMvZOo8KcdmoKmQ23WUkGqgp6KOrijFY2AKrL9VQzHujFjwOMv8s01kgD3X6eSgLtLM%2F41PGDhHxckaf5SIgx90rx4UVLaKfeqNDPzn2PUFzAGkwFgiGR5m8%2Fdq4%2FmnXi4tlDhzfIPrIncO4Wta9IWXK1ySNCoxud7BMGjuWxyk0Ebqfkr0fUdomia4YDAWgFrjk%2FYY7aOwLpGNxRkY6U2IalAocXnmOdw0u6pzNyvlE0cZLAPD36CGtn%2BmZOZAqyoOt8wbqn8IXfKyNyCLNys7g4tMXhBbgoSI4p7IHMoWEZwEGCDIKK3ZpsL9v8kn8NvuYFBMvodpz2AlbLirOjcQjYuHGgyjj4tvTLJJp8rrP0sSKVylyYmna2pCXhbo2vd4t7QV20G02%2B2dGlUqlsz2VmWTJrb8Px3Ae0agAGjA4%2B1Dj7DVF2s6e4x954Jj8kznypwEzlOy9YVhZ6vzV7b6itsEx76JJ5Wt6sEo7cMY9Y1G%2BFFT9t3OeUwjJ26YnFBwnIHfq36yRtDbGv%2F10V%2Bsk5mteYpa8P%2Bbm57runiCv2FZAY6XO4wfd5HTVCnXm7WP8YU1cylW7IlskOQySAA&x-oss-signature=8999f0d14e1faf340a0ef55f9389d37f4a1376131bd2df7663cde98bd26d19ba&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/png"
+        }
+      ],
+      "aspect_ratio": "16:9",
+      "output_file": "ref-01-material-lighting"
+    },
+    {
+      "prompt": "Render the rainy-night city view from Picture 1 as a layered depth study with atmospheric perspective: distant city lights dissolving into blue rain haze, a mid-ground window frame with glass, running water droplets and soft reflections, warm interior lamp light spilling onto the sill, and a few out-of-focus foreground objects close to the viewer. Keep Picture 1's palette and paper-craft illustration style.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-10%2Fa8c6ef5e-1a8b-4688-afdd-d263e84ea230.png?x-oss-credential=STS.NbDzUAK4ANZqCgKyw7CAJ6xu1%2F20261210%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261210T115049Z&x-oss-expires=1642&x-oss-security-token=CAIShgN1q6Ft5B2yfSjIr6HxMe%2F1putg%2BZiaQUH6nXdiT85m2b3e0zz2IHhMe3JhAOEcsv4ymmlW7%2F4flpx6U4dyQ0nGYdRt8pdHrh2nc4vMvZOo8KcdmoKmQ23WUkGqgp6KOrijFY2AKrL9VQzHujFjwOMv8s01kgD3X6eSgLtLM%2F41PGDhHxckaf5SIgx90rx4UVLaKfeqNDPzn2PUFzAGkwFgiGR5m8%2Fdq4%2FmnXi4tlDhzfIPrIncO4Wta9IWXK1ySNCoxud7BMGjuWxyk0Ebqfkr0fUdomia4YDAWgFrjk%2FYY7aOwLpGNxRkY6U2IalAocXnmOdw0u6pzNyvlE0cZLAPD36CGtn%2BmZOZAqyoOt8wbqn8IXfKyNyCLNys7g4tMXhBbgoSI4p7IHMoWEZwEGCDIKK3ZpsL9v8kn8NvuYFBMvodpz2AlbLirOjcQjYuHGgyjj4tvTLJJp8rrP0sSKVylyYmna2pCXhbo2vd4t7QV20G02%2B2dGlUqlsz2VmWTJrb8Px3Ae0agAGjA4%2B1Dj7DVF2s6e4x954Jj8kznypwEzlOy9YVhZ6vzV7b6itsEx76JJ5Wt6sEo7cMY9Y1G%2BFFT9t3OeUwjJ26YnFBwnIHfq36yRtDbGv%2F10V%2Bsk5mteYpa8P%2Bbm57runiCv2FZAY6XO4wfd5HTVCnXm7WP8YU1cylW7IlskOQySAA&x-oss-signature=6a36978946c63f420a6d80ddc8fb0357ebe5cca9bb303f7b82dd9cb1ca5c350d&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/png"
+        }
+      ],
+      "aspect_ratio": "16:9",
+      "output_file": "ref-02-scene-depth"
+    },
+    {
+      "prompt": "A 3x2 reference sheet of game-feel effect vocabulary for the paper-craft recording studio card game in Picture 1, same art direction and palette of deep navy, cream paper, brass and amber. Panel 1: a playing card with a holographic foil sheen sweeping across it. Panel 2: a card slot pulsing with a warm amber glow as a phrase connects. Panel 3: a tape reel spinning with a red recording lamp and light streaks. Panel 4: an ink stamp pressing down with a paper burst and dust particles. Panel 5: a brass knob with a small spark and a shockwave ring. Panel 6: a window pane with rain streaks and a soft lightning flash. Each panel 16:9, hand-made paper-craft illustration with soft lighting.",
+      "reference_images": [
+        {
+          "url": "https://matrix-internal-cn.oss-cn-shanghai.aliyuncs.com/user_file_upload_tmp%2F2026-12-10%2F8811d4d0-29e2-4f5a-82a2-208c7d68ea73.png?x-oss-credential=STS.NbDzUAK4ANZqCgKyw7CAJ6xu1%2F20261210%2Fcn-shanghai%2Foss%2Faliyun_v4_request&x-oss-date=20261210T115048Z&x-oss-expires=1643&x-oss-security-token=CAIShgN1q6Ft5B2yfSjIr6HxMe%2F1putg%2BZiaQUH6nXdiT85m2b3e0zz2IHhMe3JhAOEcsv4ymmlW7%2F4flpx6U4dyQ0nGYdRt8pdHrh2nc4vMvZOo8KcdmoKmQ23WUkGqgp6KOrijFY2AKrL9VQzHujFjwOMv8s01kgD3X6eSgLtLM%2F41PGDhHxckaf5SIgx90rx4UVLaKfeqNDPzn2PUFzAGkwFgiGR5m8%2Fdq4%2FmnXi4tlDhzfIPrIncO4Wta9IWXK1ySNCoxud7BMGjuWxyk0Ebqfkr0fUdomia4YDAWgFrjk%2FYY7aOwLpGNxRkY6U2IalAocXnmOdw0u6pzNyvlE0cZLAPD36CGtn%2BmZOZAqyoOt8wbqn8IXfKyNyCLNys7g4tMXhBbgoSI4p7IHMoWEZwEGCDIKK3ZpsL9v8kn8NvuYFBMvodpz2AlbLirOjcQjYuHGgyjj4tvTLJJp8rrP0sSKVylyYmna2pCXhbo2vd4t7QV20G02%2B2dGlUqlsz2VmWTJrb8Px3Ae0agAGjA4%2B1Dj7DVF2s6e4x954Jj8kznypwEzlOy9YVhZ6vzV7b6itsEx76JJ5Wt6sEo7cMY9Y1G%2BFFT9t3OeUwjJ26YnFBwnIHfq36yRtDbGv%2F10V%2Bsk5mteYpa8P%2Bbm57runiCv2FZAY6XO4wfd5HTVCnXm7WP8YU1cylW7IlskOQySAA&x-oss-signature=8999f0d14e1faf340a0ef55f9389d37f4a1376131bd2df7663cde98bd26d19ba&x-oss-signature-version=OSS4-HMAC-SHA256",
+          "mime_type": "image/png"
+        }
+      ],
+      "aspect_ratio": "16:9",
+      "output_file": "ref-03-vfx-vocabulary"
+    }
+  ]
+}

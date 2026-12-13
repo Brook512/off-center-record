@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雨夜录音室 · 材料同源与美术分层 参考图板（修订）</title>
+<style>
+  :root {
+    --bg: #101A2B; --panel: #202439; --panel2: #191E30; --line: #2E3550;
+    --paper: #F1DAB0; --brass: #BE8B44; --drum: #F4AD43; --bass: #63D8C0;
+    --keys: #B38BE4; --rec: #E45C48; --text: #E8E6E1; --dim: #9AA3BD;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+    line-height: 1.65; font-size: 15px; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 40px 28px 80px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 32px; }
+  h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: .5px; }
+  h2 { font-size: 21px; margin: 48px 0 6px; padding-top: 8px; }
+  h3 { font-size: 16px; margin: 22px 0 6px; color: var(--paper); }
+  p { margin: 8px 0; }
+  .sub { color: var(--dim); font-size: 14px; margin: 0; }
+  .tag { display: inline-block; padding: 1px 8px; border-radius: 3px; font-size: 12px;
+         border: 1px solid var(--line); color: var(--dim); margin-right: 6px; }
+  .tag.on { border-color: var(--bass); color: var(--bass); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media (max-width: 900px) { .grid2, .grid3 { grid-template-columns: 1fr; } }
+  figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  figure img { display: block; width: 100%; height: auto; background: #000; }
+  figcaption { padding: 10px 12px 12px; font-size: 13px; color: var(--dim); }
+  figcaption b { color: var(--text); font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13.5px; background: var(--panel2); }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel); color: var(--paper); font-weight: 600; white-space: nowrap; }
+  td.rowhead { background: var(--panel); color: var(--paper); font-weight: 600; white-space: nowrap; }
+  .dyn { color: var(--bass); font-weight: 600; }
+  .sta { color: var(--dim); font-weight: 600; }
+  .fx { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; margin: 12px 0; }
+  .fx h4 { margin: 0 0 6px; font-size: 15px; color: var(--paper); }
+  .fx ul { margin: 0; padding-left: 18px; font-size: 13.5px; color: var(--dim); }
+  .fx ul b { color: var(--text); }
+  .decision { background: #1B2238; border: 1px solid var(--brass); border-radius: 6px; padding: 14px 16px; margin: 14px 0; }
+  .decision h4 { margin: 0 0 8px; color: var(--brass); font-size: 15px; }
+  .opt { padding: 6px 0; border-top: 1px dashed var(--line); }
+  .opt:first-of-type { border-top: 0; }
+  .note { background: var(--panel2); border-left: 3px solid var(--dim); padding: 10px 14px; color: var(--dim); font-size: 13px; margin: 14px 0; }
+  .note b { color: var(--text); }
+  .note.warn { border-left-color: var(--rec); }
+  a { color: var(--bass); }
+  code { background: #0C1322; padding: 1px 5px; border-radius: 3px; font-size: 12.5px; color: var(--paper); }
+  svg { max-width: 100%; height: auto; display: block; margin: 14px 0; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--dim); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>雨夜录音室 · 材料同源与美术分层 参考图板（修订）</h1>
+  <p class="sub">2026-12-10 修订 · 交互用图板。看完回「板号 + 选项」即可。</p>
+  <p class="sub" style="margin-top:6px">详细方案：<a href="方案一-双端收敛.md">方案一 · 材料同源</a> · <a href="方案二-美术资源分层.md">方案二 · 场景分层与特效</a></p>
+  <p class="sub" style="margin-top:10px">
+    <span class="tag on">已定</span>材料统一用网页端现有材料　
+    <span class="tag on">已定</span>网页端只做视觉评估（音频不管）　
+    <span class="tag on">已定</span>美术方向参考 A
+  </p>
+</header>
+
+<h2>板 1 · 现状对照</h2>
+<p class="sub">左列网页端（2026-12-03/04 试玩评审截图），右列 Godot 0.7（原生 1920×1080 采集）。</p>
+<div class="grid2" style="margin-top:14px">
+  <figure>
+    <img src="../../代码区/雨夜像素录音室/试玩评审/2026-12-03/art-game-initial.jpg" alt="网页端工作台">
+    <figcaption><b>网页端 · 工作台</b><br>底图 + 全画幅透明前景 + 独立木架 + 设备贴图；雨和灯由一个 shader 画。</figcaption>
+  </figure>
+  <figure>
+    <img src="../../代码区/雨夜录音室Godot/verification/art-integration-20261204/package-round04-themes/theme-rain-night-walk-00.png" alt="Godot 雨夜行记工作台">
+    <figcaption><b>Godot · 《雨夜行记》</b><br>原生 2172×724 远景 + 独立桌面 + 动件；与网页端是两套素材体系。</figcaption>
+  </figure>
+</div>
+
+<h2>板 2 · 新定位：视觉同源，不是玩法同步</h2>
+<table>
+  <tr><th>端</th><th>新定位</th><th>要做什么</th><th>不再做什么</th></tr>
+  <tr><td class="rowhead">网页端</td><td><b>视觉评估台</b></td><td>改材料即时可见、参数面板、截图导出、与 Godot 并排对照</td><td>不再同步玩法与音频；规则分叉不再维护</td></tr>
+  <tr><td class="rowhead">Godot</td><td><b>正式客户端</b></td><td>加载同一份材料包；场景三层同坐标；雨与灯用同一份数据图与参数</td><td>不再单独做美术；ui-kit 与 album-environments 逐步退役</td></tr>
+</table>
+
+<div class="note warn">
+<b>代价（必须知道）：</b>网页端场景底图实测 <b>1672×941</b>，文档写明"未达到原生 1920×1080"；Godot 现在用的是原生 2172×724。统一到网页端材料后，<b>Godot 的场景分辨率会回退</b>。缓解办法是把分辨率做成材料包的一等字段，之后升级素材时两端同时受益。
+</div>
+
+<h2>板 3 · 目标参考（方向 A：材质与光照）</h2>
+<p class="sub">三张由图像模型生成的方向参考，不是游戏资产。看的是质感与层次，不是构图。</p>
+<div class="grid3" style="margin-top:14px">
+  <figure>
+    <img src="参考图/ref-01-material-lighting.jpg" alt="材质与光照">
+    <figcaption><b>参考 A · 材质与光照（已选）</b><br>木纹高光、黄铜反射、搪瓷、纸张纤维、接触阴影、冷暖两种光。</figcaption>
+  </figure>
+  <figure>
+    <img src="参考图/ref-02-scene-depth.jpg" alt="场景纵深">
+    <figcaption><b>参考 B · 场景纵深</b><br>远景退入雨雾、玻璃水痕、室内暖光洒在窗台、前景虚化。</figcaption>
+  </figure>
+  <figure>
+    <img src="参考图/ref-03-vfx-vocabulary.jpg" alt="特效词汇">
+    <figcaption><b>参考 C · 特效词汇</b><br>箔面、槽位脉冲、磁带与红灯、盖章爆纸、旋钮火花、窗外闪电。</figcaption>
+  </figure>
+</div>
+
+<h2>板 4 · 材料包规范：以网页端 skin v1 为基础</h2>
+<p class="sub">现有 schema <code>rainy-workbench-skin/v1</code>，48 个图层，每层四个字段。这一板是"什么是材料、哪些约定必须保留"。</p>
+
+<table>
+  <tr><th>字段</th><th>取值</th><th>含义</th></tr>
+  <tr><td class="rowhead">src</td><td>相对路径</td><td>贴图文件</td></tr>
+  <tr><td class="rowhead">fit</td><td>cover / contain / repeat / stretch</td><td>铺放方式</td></tr>
+  <tr><td class="rowhead">opacity</td><td>0–1</td><td>强度</td></tr>
+  <tr><td class="rowhead">tileSize</td><td>64–2048</td><td>平铺尺寸</td></tr>
+</table>
+
+<h3>必须保留的约定（网页端文档已写）</h3>
+<table>
+  <tr><th>约定</th><th>内容</th></tr>
+  <tr><td class="rowhead">场景三层</td><td>远/中/近同一全画幅 16:9 构图坐标；远景不透明，中近景真透明；保留完整透明留白，<b>不 trim、不紧裁、不用 cover 裁掉画面</b></td></tr>
+  <tr><td class="rowhead">不烘焙</td><td>PNG 只放固有材质与轮廓；<b>雨丝、灯光、光晕、反射由 shader 渲染</b>，不进场景 PNG</td></tr>
+  <tr><td class="rowhead">职责分离</td><td>背景只放环境；金属木纹只放材质；卡面保留文字净空；控制器、数值、插孔、旋钮不烘焙进背景</td></tr>
+  <tr><td class="rowhead">换图不改逻辑</td><td>换图不改变结构、点击区域、音符数据、动画逻辑</td></tr>
+</table>
+
+<h3>要统一的第一件事：三套场景三种分层法</h3>
+<table>
+  <tr><th>场景</th><th>现在的分层</th></tr>
+  <tr><td class="rowhead">工作台</td><td>底图 + 全画幅透明前景 + 独立木架 + 录音机支架 + 跳线轨</td></tr>
+  <tr><td class="rowhead">主菜单 / 唱片墙</td><td>远 / 中 / 近三层</td></tr>
+  <tr><td class="rowhead">经典唱片主题</td><td>单张合成底图</td></tr>
+</table>
+
+<h3>新增三段（不破坏 v1）</h3>
+<table>
+  <tr><th>段</th><th>内容</th></tr>
+  <tr><td class="rowhead">scene</td><td>每个场景的远/中/近三层 + 数据图（深度 / 控制 / 流场 / 玻璃遮罩）+ 灯位与灯参数 + 视差系数</td></tr>
+  <tr><td class="rowhead">material</td><td>每个材质的受光参数：粗糙度、高光强度、法线扰动、菲涅尔</td></tr>
+  <tr><td class="rowhead">fx</td><td>每个效果的物理量与噪声参数</td></tr>
+</table>
+
+<h2>板 5 · 场景按数据图分层（大部分动态）</h2>
+<p class="sub">场景从"一张底图 + 一个混合 shader"改成"固有层 + 数据图 + 独立 pass"。<b>固有层是唯一静态的东西。</b></p>
+
+<table>
+  <tr><th>层</th><th>静态/动态</th><th>输入</th><th>渲染方式</th></tr>
+  <tr><td class="rowhead">固有层（远/中/近）</td><td class="sta">静态</td><td>三张同构图 PNG，只含固有色与轮廓</td><td>直接贴图，不做任何光照</td></tr>
+  <tr><td class="rowhead">深度图</td><td class="sta">静态数据</td><td>单通道，与固有层同尺寸</td><td>供其它 pass 采样</td></tr>
+  <tr><td class="rowhead">控制图</td><td class="sta">静态数据</td><td>单通道分区：窗外 / 玻璃 / 室内 / 桌面</td><td>决定每个 pass 在哪里生效</td></tr>
+  <tr><td class="rowhead">灯位图 + 灯参数</td><td class="dyn">动态</td><td>灯位图 + 位置、色温、强度、锥角、闪烁</td><td>光照 pass</td></tr>
+  <tr><td class="rowhead">材质层</td><td class="dyn">动态</td><td>平铺材质 + 粗糙度 / 高光 / 法线扰动 / 菲涅尔</td><td>材质 pass</td></tr>
+  <tr><td class="rowhead">雨 pass</td><td class="dyn">动态</td><td>流场图 + 深度图 + 控制图 + 共享噪声</td><td>雨 shader</td></tr>
+  <tr><td class="rowhead">玻璃 pass</td><td class="dyn">动态</td><td>玻璃遮罩 + 水痕流场 + 共享噪声</td><td>玻璃 shader</td></tr>
+  <tr><td class="rowhead">视差</td><td class="dyn">动态</td><td>指针或镜头位置 + 每层深度系数</td><td>顶点位移</td></tr>
+  <tr><td class="rowhead">遮挡</td><td class="sta">静态数据</td><td>前景 alpha</td><td>混合</td></tr>
+</table>
+
+<div class="note">
+<b>合格判据：</b>关掉所有动态层之后，画面应该退化成"没有光照的固有色"。如果还留着暖晕或高光，说明有东西被烘焙进固有层了。
+</div>
+
+<h3>静态 / 动态划分</h3>
+<table>
+  <tr><th>元素</th><th>静态还是动态</th><th>驱动源</th></tr>
+  <tr><td>建筑轮廓、窗框结构、桌面轮廓</td><td class="sta">静态</td><td>—</td></tr>
+  <tr><td>固有色（未受光）</td><td class="sta">静态</td><td>—</td></tr>
+  <tr><td>灯光强度、色温、闪烁</td><td class="dyn">动态</td><td>时间 + 低频噪声 + 事件</td></tr>
+  <tr><td>材质高光、法线扰动</td><td class="dyn">动态</td><td>灯位 + 噪声</td></tr>
+  <tr><td>雨丝、水痕、玻璃反射</td><td class="dyn">动态</td><td>流场 + 噪声 + 时间</td></tr>
+  <tr><td>远处窗灯、车灯</td><td class="dyn">动态</td><td>噪声 + 时间</td></tr>
+  <tr><td>枝叶、帘幕</td><td class="dyn">动态</td><td>噪声摆动 + 锚点</td></tr>
+  <tr><td>视差位移</td><td class="dyn">动态</td><td>指针或镜头</td></tr>
+  <tr><td>接触阴影</td><td class="dyn">动态</td><td>物件位置</td></tr>
+  <tr><td>录制红灯、印章光</td><td class="dyn">动态</td><td>事件</td></tr>
+</table>
+
+<h3>现状缺口（已核对源码）</h3>
+<table>
+  <tr><th>缺口</th><th>证据</th></tr>
+  <tr><td class="rowhead">雨和灯混在一个 shader，位置写死</td><td>网页端 <code>paper-atmosphere.js</code>：灯位常量 (0.04, 0.20)，雨用 <code>smoothstep(.69,.79,p.y)</code> 截断；Godot <code>paper_atmosphere.gdshader</code>：glow 常量 (0.12, 0.2)，雨 + rim + glow 混在一起</td></tr>
+  <tr><td class="rowhead">材质不受光</td><td>皮肤只有 <code>src/fit/opacity/tileSize</code>，没有粗糙度、高光、法线扰动、菲涅尔</td></tr>
+</table>
+
+<h2>板 6 · 特效：物理、噪声、现实表现</h2>
+<p class="sub">上一版把特效写成"打击感表 + 六层反馈"，那只是表现清单。这一版按 TA 的三层重做：<b>物体怎么动</b>（物理）、<b>形态怎么不重复</b>（噪声）、<b>表面怎么对光反应</b>（现实表现）。</p>
+
+<h3>物理层（运动）</h3>
+<table>
+  <tr><th>机制</th><th>参数</th><th>用在哪</th></tr>
+  <tr><td class="rowhead">弹簧阻尼</td><td>刚度 k、阻尼比 ζ、质量 m</td><td>卡牌悬浮与回弹、指示灯、印章下压</td></tr>
+  <tr><td class="rowhead">重力 + 空气阻力</td><td>重力、阻力系数、终端速度、角速度、寿命</td><td>纸屑、尘埃、落叶</td></tr>
+  <tr><td class="rowhead">抛物线 + 初速度</td><td>初速度、方向、重力</td><td>发牌、飞牌</td></tr>
+  <tr><td class="rowhead">碰撞与边界</td><td>桌面高度、反弹系数</td><td>纸屑落桌后停止并淡出</td></tr>
+  <tr><td class="rowhead">惯性倾斜</td><td>倾角 ∝ 指针速度，角速度积分</td><td>卡牌跟随指针</td></tr>
+  <tr><td class="rowhead">卷径守恒</td><td>角速度 = 线速度 ÷ 半径；供带盘减、收带盘增</td><td>磁带卷盘（网页端文档写明尚未模拟卷径与带量变化）</td></tr>
+</table>
+<p class="sub">阻尼比经验值：ζ &lt; 1 欠阻尼（会弹）、ζ = 1 临界（稳）、ζ &gt; 1 过阻尼（慢）。卡牌回弹 ζ ≈ 0.6–0.7，印章下压 ζ ≈ 1。</p>
+
+<h3>噪声层（形态与节奏）</h3>
+<table>
+  <tr><th>用途</th><th>噪声类型</th><th>理由</th></tr>
+  <tr><td class="rowhead">震屏位移</td><td>simplex 2D，时间作第三维</td><td>连续、无机械感（正弦波太规律）</td></tr>
+  <tr><td class="rowhead">灯芯闪烁</td><td>fbm，2–3 octave，0.3–1.2 Hz</td><td>低频、有机</td></tr>
+  <tr><td class="rowhead">雨丝分布</td><td>列 / 行哈希</td><td>便宜、可控</td></tr>
+  <tr><td class="rowhead">水痕路径</td><td>1D 噪声 + 间歇模型</td><td>下滑路径自然</td></tr>
+  <tr><td class="rowhead">材质法线扰动</td><td>共享噪声图采样</td><td>便宜、全项目统一</td></tr>
+  <tr><td class="rowhead">粒子初速</td><td>哈希</td><td>便宜</td></tr>
+  <tr><td class="rowhead">雨雾、水面、灯晕流动</td><td>域扭曲，2–3 轮</td><td>有流动感</td></tr>
+</table>
+<p class="sub">噪声参数统一写进材料包 <code>fx</code> 段：频率、octave、lacunarity、gain、种子、演化速度。<b>全项目共用一张 512 噪声图</b>，不每个效果自带一张。</p>
+
+<h3>现实表现层（光与材质）</h3>
+<table>
+  <tr><th>现象</th><th>做法</th></tr>
+  <tr><td class="rowhead">高光</td><td>法线 + 粗糙度；随灯位和视角移动</td></tr>
+  <tr><td class="rowhead">菲涅尔</td><td>玻璃、搪瓷边缘更亮</td></tr>
+  <tr><td class="rowhead">接触阴影</td><td>位置 + 半径 + 强度；物件抬起时半径变大、强度变低</td></tr>
+  <tr><td class="rowhead">次表面透光</td><td>纸张被灯照透、磁带半透明</td></tr>
+  <tr><td class="rowhead">反射</td><td>玻璃上的室内反射、桌面上的窗光、雨夜路灯光斑</td></tr>
+  <tr><td class="rowhead">体积感</td><td>灯光的光锥、雨中的光晕</td></tr>
+  <tr><td class="rowhead">拖影 / 景深</td><td>飞牌与雨丝的运动模糊；前景虚化</td></tr>
+</table>
+
+<h3>六个效果的规格（首批样板）</h3>
+
+<div class="fx">
+  <h4>① 卡牌悬浮与倾斜</h4>
+  <ul>
+    <li><b>输入</b>：指针位置、指针速度、卡牌状态</li>
+    <li><b>物理</b>：弹簧阻尼驱动抬起高度与倾角（k≈180、ζ≈0.7）；倾角目标 ∝ 指针偏移；叠加惯性项</li>
+    <li><b>噪声</b>：极低频抖动（0.2 Hz、0.3°），避免完全静止</li>
+    <li><b>现实表现</b>：抬起时接触阴影半径增大、强度降低；边缘高光随倾角移动</li>
+    <li><b>预算</b>：每卡 1 个 shader 实例，采样 ≤ 2</li>
+  </ul>
+</div>
+
+<div class="fx">
+  <h4>② 纸屑 / 光点爆开（接入瞬间）</h4>
+  <ul>
+    <li><b>输入</b>：事件位置、事件强度</li>
+    <li><b>物理</b>：初速度 = 方向 × 强度；重力、空气阻力、终端速度、角速度、寿命 0.4–0.8 s；落到桌面高度停止并淡出</li>
+    <li><b>噪声</b>：初速方向与大小用哈希扰动；翻转相位用噪声</li>
+    <li><b>现实表现</b>：纸屑正反面明暗不同；受灯光染色</li>
+    <li><b>预算</b>：≤ 12 粒，单次 draw call</li>
+  </ul>
+</div>
+
+<div class="fx">
+  <h4>③ 灯芯呼吸与闪烁</h4>
+  <ul>
+    <li><b>输入</b>：时间、事件</li>
+    <li><b>物理</b>：强度变化用弹簧，避免突变</li>
+    <li><b>噪声</b>：低频 fbm 驱动强度 ±8%；偶发闪烁用高阈值噪声脉冲</li>
+    <li><b>现实表现</b>：灯位图 + 色温；材质高光随之变化；光锥体积感</li>
+    <li><b>预算</b>：1 个 pass，采样 ≤ 3</li>
+  </ul>
+</div>
+
+<div class="fx">
+  <h4>④ 雨丝与玻璃水痕</h4>
+  <ul>
+    <li><b>输入</b>：时间、流场图、控制图、深度图、玻璃遮罩、共享噪声</li>
+    <li><b>物理</b>：水痕用"加速—停顿—再加速"的间歇模型；雨丝匀速下落</li>
+    <li><b>噪声</b>：列哈希分布 + 噪声抖动；水痕路径用噪声扰动</li>
+    <li><b>现实表现</b>：玻璃折射与反射、水痕高光、近灯处雨丝被染暖</li>
+    <li><b>预算</b>：2 个 pass，各采样 ≤ 4</li>
+  </ul>
+</div>
+
+<div class="fx">
+  <h4>⑤ 磁带卷盘</h4>
+  <ul>
+    <li><b>输入</b>：播放状态、带量、音频时钟</li>
+    <li><b>物理</b>：角速度 = 线速度 ÷ 半径；卷径按带量守恒变化；启停有角加速度</li>
+    <li><b>噪声</b>：无</li>
+    <li><b>现实表现</b>：卷盘高光随转动、磁带反光</li>
+    <li><b>预算</b>：2 个旋转节点</li>
+  </ul>
+</div>
+
+<div class="fx">
+  <h4>⑥ 盖章（委托达成）</h4>
+  <ul>
+    <li><b>输入</b>：事件、印章位置</li>
+    <li><b>物理</b>：下压弹簧（先加速后阻尼停止）；纸面形变回弹</li>
+    <li><b>噪声</b>：纸面纤维抖动</li>
+    <li><b>现实表现</b>：接触阴影随下压变实；印泥边缘毛边；油墨渗透</li>
+    <li><b>预算</b>：1 个 shader + 少量粒子</li>
+  </ul>
+</div>
+
+<div class="note">
+<b>和打击感表的关系：</b>打击感表（行：出手方/受击方/特效/音效/全局；列：预兆/起手/冲击/余韵/留场/回常态）定义<b>谁在什么时间相做什么</b>；效果规格定义<b>每一格用什么物理量与噪声实现</b>。音乐游戏三条硬约束保留：顿帧不能停音乐、震屏不整屏、闪白只提亮本体。
+</div>
+
+<h2>板 7 · 架构：一份材料包，两个读取器</h2>
+<svg viewBox="0 0 980 360" role="img" aria-label="材料同源架构图">
+  <rect x="0" y="0" width="980" height="360" fill="#101A2B"/>
+  <rect x="60" y="20" width="860" height="104" rx="6" fill="#202439" stroke="#BE8B44"/>
+  <text x="80" y="48" fill="#F1DAB0" font-size="16" font-weight="600">材料包（唯一真源）</text>
+  <text x="80" y="72" fill="#E8E6E1" font-size="13">layers 48 层（src / fit / opacity / tileSize）· scene（远中近 + 数据图 + 灯位 + 视差）</text>
+  <text x="80" y="94" fill="#E8E6E1" font-size="13">material（粗糙度 / 高光 / 法线扰动 / 菲涅尔）· fx（物理量 + 噪声参数）· 共享噪声图</text>
+
+  <path d="M280 124 L280 176" stroke="#BE8B44" fill="none" stroke-width="2"/>
+  <path d="M700 124 L700 176" stroke="#BE8B44" fill="none" stroke-width="2"/>
+
+  <rect x="100" y="176" width="360" height="106" rx="6" fill="#202439" stroke="#63D8C0"/>
+  <text x="118" y="204" fill="#63D8C0" font-size="16" font-weight="600">网页端 · 视觉评估台</text>
+  <text x="118" y="228" fill="#E8E6E1" font-size="13">CSS / WebGL 读取器</text>
+  <text x="118" y="250" fill="#9AA3BD" font-size="13">改材料即时可见 · 参数面板 · 截图导出</text>
+  <text x="118" y="270" fill="#9AA3BD" font-size="13">玩法与音频冻结</text>
+
+  <rect x="520" y="176" width="360" height="106" rx="6" fill="#202439" stroke="#B38BE4"/>
+  <text x="538" y="204" fill="#B38BE4" font-size="16" font-weight="600">Godot · 正式客户端</text>
+  <text x="538" y="228" fill="#E8E6E1" font-size="13">材料包加载器</text>
+  <text x="538" y="250" fill="#9AA3BD" font-size="13">场景三层同坐标 · 同一份数据图与参数</text>
+  <text x="538" y="270" fill="#9AA3BD" font-size="13">ui-kit 与 album-environments 逐步退役</text>
+
+  <path d="M460 229 L520 229" stroke="#E8E6E1" fill="none" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="466" y="220" fill="#E8E6E1" font-size="12">截图对照</text>
+
+  <rect x="100" y="302" width="780" height="40" rx="5" fill="#1B2238" stroke="#F4AD43"/>
+  <text x="118" y="327" fill="#F4AD43" font-size="13" font-weight="600">两端共用同一份材料包校验：图层 id 集合 · 文件存在 · 尺寸与 alpha · SHA</text>
+</svg>
+
+<h2>待确认</h2>
+<div class="decision">
+  <h4>1 · Godot 迁移范围</h4>
+  <div class="opt"><b>A 先换场景 + 桌面 + 设备外观</b>，UI 组件（按钮、图标、状态）留到第二阶段。</div>
+  <div class="opt"><b>B 连 UI 组件一起换</b>，一次性统一到网页端材料。</div>
+</div>
+<div class="decision">
+  <h4>2 · 分辨率回退</h4>
+  <div class="opt"><b>A 接受</b>：先统一，Godot 场景从原生 2172×724 降到网页端的 1672×941。</div>
+  <div class="opt"><b>B 先升级再统一</b>：先把网页端场景素材做到原生 1080p，再统一。</div>
+</div>
+<div class="decision">
+  <h4>3 · 首批样板</h4>
+  <div class="opt"><b>A 场景用《雨夜行记》+ 效果先做卡牌悬浮、纸屑、灯芯</b>（物理、粒子、光照各一个）。</div>
+  <div class="opt"><b>B 换别的组合</b>：直接说你要哪几个。</div>
+</div>
+<div class="decision">
+  <h4>4 · 数据图制作方式</h4>
+  <div class="opt"><b>A 先用程序从现有分层推导</b>（alpha 生成遮罩、远中近亮度估深度），再人工修正。</div>
+  <div class="opt"><b>B 直接手绘</b>：控制图、深度图、流场图、玻璃遮罩逐场景画。</div>
+</div>
+
+<footer>
+  <p><b>来源</b>：项目内 <code>代码区/雨夜像素录音室/换肤系统说明.txt</code>、<code>2.5D设备与素材说明.md</code>、<code>参考图贴图改造说明.md</code>、<code>dist/skins/default.json</code>、<code>dist/textures.js</code>、<code>dist/paper-atmosphere.js</code>；Godot <code>shaders/paper_atmosphere.gdshader</code>、<code>content/paper_skin.json</code>、<code>ui/art_ui.gd</code>；<code>文档区/歌曲动态场景评审-20261204/ta-audit.json</code>；参考视频 <a href="https://www.bilibili.com/video/BV1ZSCLzKEf8/">如何制作2D水面 第二期</a>、<a href="https://www.bilibili.com/video/BV11T4q67Ey8">开箱也能拥有打击感</a>、<a href="https://www.bilibili.com/video/BV1kvWg6aEdP">Godot打击感怎么做？把这一刀拆成6层</a>。</p>
+  <p><b>边界</b>：基于源码与文档阅读、实机截图核对，<b>未运行游戏、未实测 shader 效果与性能、未实测两端渲染差异</b>。板 3 三张图为图像模型生成的方向参考，不是游戏资产。板 6 的物理参数（k≈180、ζ≈0.7 等）是经验起点，未经实机调校。</p>
+</footer>
+
+</div>
+</body>
+</html>
