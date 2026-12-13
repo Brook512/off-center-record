@@ -16,7 +16,7 @@
 #album-theme-label:hover{transform:translateY(-3px);background:#3c424deb}
 #album-theme-label:active{transform:translateY(1px)}
 .menu-mode #album-theme-label{visibility:hidden}
-.shop-wall .wall-album{left:calc(21.6% + var(--column) * 14.2%);top:calc(25% + var(--row) * 24.8%);width:216px;height:216px;margin-left:-108px;filter:drop-shadow(5px 9px 4px #080d1d80)}
+.shop-wall .wall-album{left:calc(21.6% + var(--column) * 11.6%);top:calc(25% + var(--row) * 24.8%);width:172px;height:172px;margin-left:-86px;filter:drop-shadow(5px 9px 4px #080d1d80)}
 .shop-wall .wall-album>img{object-fit:cover;image-rendering:auto;border:6px solid #e5d2af;box-sizing:border-box}
 .shop-wall .album-caption{position:absolute;left:-14px;right:-14px;top:calc(100% + 7px);color:#fff0d5;font:20px var(--font-title);text-shadow:0 2px 3px #171420;white-space:nowrap}
 .shop-wall .selected .album-caption{color:#ffe4a6}
