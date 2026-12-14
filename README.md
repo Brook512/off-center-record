@@ -4,7 +4,13 @@
 
 [美术工作台](文档区/美术工作台/海岸采样器/) · [录音台操作](文档区/美术工作台/海岸采样器/desk3d/README.md) · [Icon 摄影棚](文档区/美术工作台/海岸采样器/desk3d/BOOTH.md) · [Godot 源码](代码区/雨夜录音室Godot/) · [编曲设计](文档区/编曲肉鸽核心与可扩展布局-v2.md)
 
-![V6 录音台美术师模式下的前后对比](文档区/美术工作台/海岸采样器/checks/3d-artist-split.png)
+## 2.5D 像素录音台
+
+[下载离线试玩版 · 27.7 MiB](https://github.com/Brook512/off-center-record/raw/refs/heads/main/downloads/Coast-Pixel.html) · [原画与像素对比](文档区/美术工作台/海岸采样器/desk3d/pixel-frames/实时对比.jpg) · [斜俯视角](文档区/美术工作台/海岸采样器/desk3d/pixel-frames/斜俯3px.png) · [使用说明](文档区/美术工作台/海岸采样器/desk3d/README.md)
+
+把 `Coast-Pixel.html` 保存到电脑，用 Chrome 或 Edge 打开。默认展示 4 px 街机效果。点击「左右对比」拖动分界线，按空格试听。想看下图的角度，选择「斜俯」并把像素边长调到 3 px。
+
+![海岸采样器 · 3 px 像素着色与斜俯视角](文档区/美术工作台/海岸采样器/desk3d/pixel-frames/斜俯3px.png)
 
 ## 在本地打开 V6
 
@@ -18,6 +24,7 @@ git clone --depth 1 https://github.com/Brook512/off-center-record.git
 
 | 想做什么 | 打开的文件 |
 | --- | --- |
+| 对比原画和像素风，调整边长、描边和调色板 | `desk3d/pixel.html` |
 | 点选设备、调材质、切换灯光、比较效果 | `desk3d/index.html` |
 | 调整单件图标的材质与构图 | `desk3d/icons.html` |
 | 查看二维录音台与素材入口 | `index.html` |

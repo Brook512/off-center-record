@@ -20,7 +20,7 @@ function node(parent,tag,text){
 function button(parent,label,attr,key,fn,image){
  const btn=node(parent,'button')
  btn.type='button';btn.dataset[attr]=key;btn.title=label;btn.setAttribute('aria-label',label)
- if(image){const pic=node(btn,'img');pic.alt='';pic.src='desk-thumbs/'+image;node(btn,'span',label)}
+ if(image){const pic=node(btn,'img');pic.alt='';pic.src=globalThis.coastOffline?.['desk-thumbs/'+image]??'desk-thumbs/'+image;node(btn,'span',label)}
  btn.onclick=fn;return btn
 }
 function slider(parent,key,title,help,lo='',hi=''){
@@ -271,4 +271,3 @@ export function createDeskArtist({device,mats,lights,lightBase,choose,focus,appl
    get split(){return comparing?+$('#da-divider input').value/100:null},
    get active(){return enabled},cancelCompare:()=>setComparison(false)}
 }
-

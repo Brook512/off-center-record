@@ -2,6 +2,8 @@
 
 项目编号 COAST-01，V6 三维录音台美术师模式。解压后保留目录结构，用 Chrome 或 Edge 打开 [index.html](index.html)。不需要服务器。三维页面需要启用 WebGL 2 并支持 DecompressionStream。
 
+**2.5D 像素录音台**　[本地入口](desk3d/pixel.html) · [下载独立试玩版](https://github.com/Brook512/off-center-record/raw/refs/heads/main/downloads/Coast-Pixel.html) · [对照画面](desk3d/pixel-frames/实时对比.jpg)
+
 **录音台美术师模式**　[直接调材质和灯光](desk3d/index.html) · [前后对比](checks/3d-artist-split.png) · [蓝色机壳示例](desk3d/desk-finish.json) · [使用说明](desk3d/README.md)
 
 **Icon 摄影棚**　[进入美术师模式](desk3d/icons.html) · [新版界面](checks/artist.png) · [使用说明](desk3d/BOOTH.md) · [五件图集](desk3d/icons-512.png) · [精修后录音台](desk3d/studio-desk.png) · [示例方案](desk3d/studio.json)

@@ -1,4 +1,6 @@
 import * as T from 'three'
+import {pixelPanel} from './pixel-panel.mjs'
+import {pixelDefaults} from './pixel.mjs'
 import {createDeskArtist,deskLights} from './desk-artist.mjs'
 import {setupBooth} from './booth.mjs'
 import {makeDevice} from './device.mjs'
@@ -18,7 +20,7 @@ const tabs={art:'美术师模式',jam:'乐句编排',material:'物件材质',lig
 const presets={front:[0,-.09,11,0,16.97],desk:[0,-.17,27,-9,19.6],keys:[0,2.24,29,-5,11.9],deck:[5.75,-1.32,25,12,5.65]}
 const pose={x:0,z:0,pitch:5,yaw:0,width:17.05}
 const scoreFields=[{key:'viz',label:'屏幕标尺',options:{note:'节拍编号',wave:'实时波形'}},{key:'cover',label:'委托插画',options:{highway:'海岸公路',coast:'海湾晴昼',city:'雨夜山城',relief:'立体浮雕'}}]
-let deskArt,originalEnv,booth,renderer,device,lights,mats,audio,lightBase,dirty=true,shadow=true,tab='jam',compare=false,level=0,tipTimer,last=0,highlight,highlightUntil=0
+let pixels,deskArt,originalEnv,booth,renderer,device,lights,mats,audio,lightBase,dirty=true,shadow=true,tab='jam',compare=false,level=0,tipTimer,last=0,highlight,highlightUntil=0
 const scene=new T.Scene(), camera=new T.OrthographicCamera(-8.5,8.5,4.78,-4.78,1,62)
 scene.background=new T.Color(0x123d3b)
 const dataFields=[],progress=text=>$('#loader b').textContent=text
@@ -73,7 +75,7 @@ function control(parent,obj,f,onChange=()=>invalidate()){
  input.oninput=()=>{obj[f.key]=input.type==='range'?+input.value:input.value;sync();onChange(f.key)}
  el.append(input);parent.append(el);dataFields.push(sync);sync()
 }
-function syncFields(){dataFields.forEach(f=>f())}
+function syncFields(){dataFields.forEach(f=>f());pixels?.refresh()}
 function block(parent,title,hint=''){
  const div=document.createElement('div');div.className='block'
  div.innerHTML='<h3>'+title+'</h3>'+(hint?'<p style="margin-top:7px" class="hint">'+hint+'</p>':'')
@@ -83,6 +85,7 @@ function btn(p,text,fn){
  const b=document.createElement('button');b.textContent=text;b.onclick=fn;p.append(b);return b
 }
 function changeTab(k){
+ if(k!=='look')pixels?.close()
  if(compare)toggleRef()
  if(k!=='art')deskArt?.leave()
  document.body.classList.toggle('desk-art',k==='art')
@@ -170,6 +173,7 @@ function act(id,hit){
  }
 }
 function toggleRef(){
+ pixels?.close()
  if(!compare&&deskArt?.split!=null)deskArt.cancelCompare()
  compare=!compare;$('#v2').hidden=!compare;$('#reference').textContent=compare?'返回 3D':'V2 原稿'
  if(compare)$('#tip').hidden=true
@@ -196,6 +200,7 @@ function initPanels(){
   if(cat)p=block($('#light'),cat)
   control(p,lights.params,f)
  }
+ pixels=pixelPanel({lights,block,control,btn,syncFields,invalidate,changeTab})
  for(const f of lights.styles){
   if(f.key==='style')p=block($('#look'),'全局着色','实时合成场景色彩、深度轮廓与高光。')
   if(f.key==='bloom')p=block($('#look'),'后期效果')
@@ -232,6 +237,7 @@ function initPanels(){
   if(tab==='jam'){audio.stop();Object.assign(s,D.initial(),{glow:fx.glow})}
   if(tab==='material'){if(Object.keys(mats.save()).length>0&&!confirm('还原全部物件的材质？已导出的方案仍可载入。'))return;mats.reset()}
   if(tab==='light'||tab==='look')for(const f of lights[tab==='light'?'lights':'styles'])lights.params[f.key]=lightBase[f.key]
+  if(tab==='look')Object.assign(lights.params,pixelDefaults)
   if(tab==='motion'){Object.assign(fx,baseFx);s.glow=fx.glow}
   syncUI();toast('已还原'+tabs[tab])
  }
@@ -282,14 +288,14 @@ function gestures(){
    const obj=hit(e)?.object,id=obj?.userData.control||'',isMat=tab==='art'||tab==='material'||e.shiftKey
    const i=id.startsWith('Cart_')?+id.slice(5)-1:-1
    canvas.style.cursor=isMat?'crosshair':id?'pointer':'grab'
-   if(tab==='jam'||tab==='motion'){
+   if(tab==='jam'||tab==='motion'||tab==='look'){
     if(over!==i){if(i!==-1||over!==-1)hover(i);over=i}
    }
    if(tab==='art'&&obj)showTip(e,deskArt.targets.label(obj))
    else if(isMat&&obj)showTip(e,obj.userData.family+' · '+obj.userData.part)
    else showTip(e,i>=0?'':id.startsWith('Key_')?D.presets[+id.slice(4)-1]:fieldNames[id])
  }
- canvas.onpointerleave=()=>{tip.hidden=true;if(!drag&&over!==-1){over=-1;if(tab==='jam'||tab==='motion')hover(-1)}}
+ canvas.onpointerleave=()=>{tip.hidden=true;if(!drag&&over!==-1){over=-1;if(tab==='jam'||tab==='motion'||tab==='look')hover(-1)}}
  canvas.onpointercancel=()=>{drag=null;tip.hidden=true}
  canvas.onpointerup=e=>{
   const d=drag;drag=null;tip.hidden=true;canvas.style.cursor='grab'
@@ -377,7 +383,9 @@ function files(){
    for(const [k,a,b] of [['section',1,5],['done',0,5],['hover',-1,4],['bpm',65,156]])if(Number.isFinite(q[k]))s[k]=clamp(Math.round(q[k]),a,b)
    importVals(s,q,[...scoreFields,range('volume','',0,1),range('pos','',0,15.99)])
    importVals(pose,d.pose,[range('x','',-9,9),range('z','',-6,6),range('pitch','',0,70),range('yaw','',-70,70),range('width','',1.6,24)])
-   importVals(lights.params,d.settings,lights.lights.concat(lights.styles))
+   Object.assign(lights.params,pixelDefaults)
+   importVals(lights.params,d.settings,lights.lights.concat(lights.styles,lights.pixelFields))
+   lights.params.pixelSize=Math.round(lights.params.pixelSize)
    importVals(fx,d.fx,animFields);s.glow=fx.glow
    booth.restore(d.icons);device.setCover()
    if(tab==='art')deskArt.leave()
@@ -393,7 +401,7 @@ function files(){
    size(1920,1080);draw(0,performance.now()/1000,true)
    canvas.toBlob(b=>{if(b){download(b,'海岸录音台-3D-1920.png');toast('已导出 1920 × 1080 三维画面')}})
    resize()
-   if(deskArt.split!=null)invalidate()
+   if(deskArt.split!=null||lights.pixelSplit!=null)invalidate()
  }
 }
 function size(w,h){
@@ -423,7 +431,7 @@ function draw(dt,t,force=false){
  }
  moving=device.update(split!=null&&split>0?0:dt,t,level)||moving
  try{
-   if(split!==1)lights.render(camera,t,force||shadow||moving||s.playing||split!=null,split!=null?[split,1]:null)
+   if(split!==1)lights.render(camera,t,force||shadow||moving||s.playing||split!=null,split!=null?[split,1]:null,force?null:lights.pixelSplit)
  }
  finally{device.restore()}
  shadow=moving;dirty=moving
@@ -459,15 +467,16 @@ async function init(){
    syncUI();invalidate();toast(accept?'已应用摄影棚材质、造型与反射设置':'已取消，录音台保持入棚前设置')
  }})
  applyView('front');resize();initPanels();gestures();files();syncUI()
- if(location.hash!=='#jam'&&location.hash!=='#icons')changeTab('art')
+ if(location.hash==='#pixel'||(!location.hash&&globalThis.coastOffline)){changeTab('look');pixels.choose('arcade')}
+ else if(location.hash!=='#jam'&&location.hash!=='#icons')changeTab('art')
  $('#summary').textContent='海岸公路　/　'+device.meshes.length+' 件可编辑物件　·　WebGL 2'
  window.addEventListener('resize',resize)
  new ResizeObserver(resize).observe(canvas)
  canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();audio.stop();toast('显卡连接已中断，请刷新页面重新载入。',45000)})
+ window.addEventListener('hashchange',()=>{if(location.hash==='#pixel'&&!booth.active){changeTab('look');pixels.choose('arcade')}})
  draw(.016,performance.now()/1000,true);$('#loader').hidden=true
  if(location.hash==='#icons')$('#openBooth').click()
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)invalidate()})
  requestAnimationFrame(frame)
 }
 init().catch(e=>{console.error(e);progress('三维加载失败 · '+e.message+'　请用启用硬件加速的 Chrome 或 Edge 打开完整文件夹。')})
-

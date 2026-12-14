@@ -29,6 +29,12 @@ export async function unpack(size, chunks) {
 }
 
 export function readModel(id, onDecode) {
+  if (globalThis.coastOffline?.model?.[0] === id) {
+    const [,size,chunks] = globalThis.coastOffline.model;
+    delete globalThis.coastOffline.model;
+    onDecode();
+    return unpack(size, chunks);
+  }
   return new Promise((resolve, reject) => {
     const script = document.createElement('script');
     let pending = true;

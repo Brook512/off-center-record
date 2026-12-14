@@ -195,7 +195,8 @@ export function createArtist({mats,view,names,message,syncFields,scheduleTiles,s
  function syncLight(){
    if(!enabled())return
    for(const {b,img,look} of thumbs){
-     const url='lights/'+(state.index<0?3:state.index)+'-'+look.id+'.webp'
+     const path='lights/'+(state.index<0?3:state.index)+'-'+look.id+'.webp'
+     const url=globalThis.coastOffline?.[path]??path
      if(img.getAttribute('src')!==url)img.src=url
      press(b,!rig.getHDR()&&rig.params.preset===look.id&&state.back===look.back)
    }
@@ -272,4 +273,3 @@ export function createArtist({mats,view,names,message,syncFields,scheduleTiles,s
  mats.onRefresh(refresh)
  return {get simple(){return simple},begin,ready,piece,selected,recipe,compared,updateGuide,switchMode}
 }
-

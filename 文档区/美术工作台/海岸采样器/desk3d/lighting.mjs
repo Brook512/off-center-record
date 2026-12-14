@@ -1,3 +1,4 @@
+import {createPixels,pixelDefaults,pixelFields} from './pixel.mjs'
 import {
   DirectionalLight, HemisphereLight, PCFShadowMap, PMREMGenerator, MathUtils,
   WebGLRenderTarget, DepthTexture, HalfFloatType, UnsignedByteType,
@@ -173,7 +174,8 @@ void main(){
 
 // All fields are JSON-safe. A host can persist the values and assign them back before render.
 export function createLighting({scene,renderer}){
-  const params={...defaults}
+  const params={...defaults,...pixelDefaults}
+  let pixels
   const saved={
     environment:scene.environment,env:scene.environmentIntensity,turn:scene.environmentRotation.clone(),
     tone:renderer.toneMapping,shadows:renderer.shadowMap.enabled,
@@ -230,7 +232,7 @@ export function createLighting({scene,renderer}){
   }
   resize(first.x,first.y)
   let lastSun=''
-  function render(camera,timeSec,shadowDirty=false,crop=null){
+  function render(camera,timeSec,shadowDirty=false,crop=null,pixelCut=null){
     const p=params
     const phi=MathUtils.degToRad(p.angle),el=MathUtils.degToRad(p.height)
     const sun=p.angle+' / '+p.height
@@ -257,23 +259,29 @@ export function createLighting({scene,renderer}){
     if(p.bloom>.001||p.style==='night'){
       renderer.setRenderTarget(bright);quad.material=glow;quad.render(renderer)
     }
-    renderer.setRenderTarget(null);quad.material=composite
+    quad.material=composite
+    let output=quad
+    if(p.pixelSize>1){
+      pixels??=createPixels(renderer,scene,frame.depthTexture)
+      output=pixels.prepare(quad,camera,p,pixelCut,frame.width,frame.height)
+    }
+    renderer.setRenderTarget(null)
     if(crop){
       const w=renderer.domElement.width,h=renderer.domElement.height
       const x=Math.round(w*crop[0])
       renderer.setScissor(x,0,Math.round(w*crop[1])-x,h)
       renderer.setScissorTest(true)
     }
-    try{quad.render(renderer)}
+    try{output.render(renderer)}
     finally{if(crop)renderer.setScissorTest(false)}
   }
   function dispose(){
     scene.remove(key,key.target,rim,rim.target,fill)
-    key.shadow.dispose();quad.dispose();glow.dispose();composite.dispose();frame.dispose();bright.dispose()
+    pixels?.dispose();key.shadow.dispose();quad.dispose();glow.dispose();composite.dispose();frame.dispose();bright.dispose()
     scene.environment=saved.environment;scene.environmentIntensity=saved.env
     scene.environmentRotation.copy(saved.turn);env?.dispose()
     renderer.toneMapping=saved.tone
     Object.assign(renderer.shadowMap,{enabled:saved.shadows,type:saved.shadowType,autoUpdate:saved.auto})
   }
-  return {params,lights:lightFields,styles:styleFields,render,resize,dispose}
+  return {params,lights:lightFields,styles:styleFields,pixelFields,pixelSplit:null,render,resize,dispose}
 }
