@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海岸采样器 · 3D 录音台</title>
+<link rel="stylesheet" href="desk.css"><link rel="stylesheet" href="booth.css"><link rel="stylesheet" href="artist.css"><link rel="stylesheet" href="desk-artist.css">
+</head>
+<body>
+<header>
+ <a class="brand" href="../index.html" title="返回二维工作台"><i></i><b>海岸采样器</b><span>3D 录音台</span></a>
+ <nav id="tabs" aria-label="工作模式">
+  <div class="mode-switch"><button data-tab="jam" class="active">编曲模式</button><button data-tab="art">美术师模式</button></div><div class="pro-strip"><span>高级</span><button data-tab="material">材质</button><button data-tab="light">灯光</button><button data-tab="look">风格</button><button data-tab="motion">动效</button></div>
+ </nav>
+ <div class="actions"><button id="openBooth">Icon 摄影棚</button><button id="save">保存方案</button><button id="load">载入</button><input type="file" id="file" accept="application/json,.json" hidden>
+ <button id="export" class="orange">导出 PNG ↓</button></div>
+</header>
+<main>
+ <div class="workspace">
+ <section class="monitor">
+  <div class="bar">
+   <div class="views"><button data-view="front" class="chosen">正面</button><button data-view="desk">斜俯</button><button data-view="keys">卡匣</button><button data-view="deck">录制区</button></div>
+   <div class="row tools"><button class="da-only" id="da-audio" title="在美术模式下试听编曲">▶ 试听</button><button class="da-only" id="da-compare" title="对照原始材质、光照和画面风格">前后对比</button><button id="reference">V2 原稿</button><button id="full">全屏</button><button id="sidebar" aria-label="收起面板">收起面板</button></div>
+  </div>
+  <div id="frame">
+   <canvas width="1920" height="1080" tabindex="0" aria-label="三维录音台，可旋转、缩放、点击物件"></canvas>
+   <img id="v2" src="../guide/reference-v2.png" alt="V2 参考图" hidden>
+   <div id="da-divider" hidden><span>原始效果</span><span>当前调整</span><i></i><input type="range" min="0" max="100" value="50" aria-label="拖动分界线对比原始与当前效果"></div>
+   <div id="loader"><i></i><b>正在装入三维采样器…</b></div>
+   <div id="tip" hidden></div>
+   <div id="toast" role="status" hidden></div>
+  </div>
+  <div class="bar meta"><span id="instruction">悬停试听卡匣，点击装入或取下</span><span class="hint">拖动环绕　滚轮缩放　右键平移　双击聚焦</span></div>
+  <div class="da-only" id="da-guidance" role="status">
+    <div><strong id="da-step"></strong><span id="da-hint"></span></div>
+    <div class="row"><button id="da-next"></button><button id="da-skip">跳过</button></div>
+  </div>
+  <section class="da-only" id="da-library">
+   <div class="bar"><div class="row"><h3>材质库</h3><span id="da-dest" class="hint"></span></div>
+    <div class="row"><select id="da-category" aria-label="材质库分类"></select><label><input type="checkbox" id="da-keep"> 保留底色</label><button id="da-revert" title="仅还原当前选区的材质，可撤销">还原所选</button></div>
+   </div>
+   <div id="da-swatches"></div>
+  </section>
+  <div class="transport">
+   <div class="controls"><button id="play" class="mint">▶ 试听</button><button id="loop" aria-pressed="true">循环</button><button id="rec">● 录制</button></div>
+   <div class="rail"><div class="bar"><b id="section">03　副歌</b><span id="beat">04 / 16</span></div>
+   <input id="seek" type="range" min="0" max="15.99" step=".01" value="3.8" aria-label="播放位置"></div>
+   <div class="tempo"><div class="bar"><label for="tempo">速度</label><strong id="speed">112 BPM</strong></div><input type="range" min="65" max="156" step="1" value="112" id="tempo"></div>
+  </div>
+ </section>
+ </div>
+ <aside>
+  <div class="bar top"><h2 id="panelTitle">乐句编排</h2><button class="subtle" id="reset">还原本页</button></div>
+  <div id="panels">
+   <div id="jam" class="panel">
+    <div class="block"><div class="bar"><h3>伴奏轨道</h3><strong id="trackCount">2 / 3</strong></div>
+     <div id="cards"></div><p class="hint" id="hoverInfo"></p>
+    </div>
+    <div class="block"><h3>当前段落</h3><div class="presets" id="sections"></div><div id="mix"></div>
+    <button class="wide mint" id="wav" hidden>下载上次录音 · WAV ↓</button></div>
+    <div class="block"><h3>效果器</h3><div class="presets" id="pedals"></div></div>
+    <div class="block" id="display"></div>
+   </div>
+   <div id="art" class="panel" hidden>
+     <section class="da-group" id="da-targets">
+       <div class="bar"><h3>当前物件</h3><button id="da-guide" class="subtle">ⓘ 新手引导</button></div>
+       <div id="da-chooser"><select id="da-object" aria-label="快速选择物件"></select><button id="da-focus" title="放大到所选物件，按 F 也可聚焦">放大看</button></div>
+       <div class="bar" id="da-scope"><button id="da-whole">整件</button><button id="da-single">单个零件</button></div>
+       <div class="bar" id="da-detail"><span id="da-name"></span><span id="da-count"></span></div>
+       <div class="da-colors"><span>颜色</span><div id="da-paints"></div><label title="自选颜色" class="a-custom"><input id="da-color" type="color" aria-label="自定义物件颜色"></label></div>
+     </section>
+     <section class="da-group" id="da-finish">
+       <div class="bar"><h3>调整质感</h3><div class="row"><button id="da-undo" title="撤销材质操作 (Ctrl + Z)">↶ 撤销材质</button><button id="da-redo" title="重做材质操作 (Ctrl + Shift + Z)">↷ 重做</button></div></div>
+       <div id="da-knobs"></div>
+     </section>
+     <section class="da-group" id="da-lighting">
+       <div class="bar"><h3>全景灯光</h3><button class="subtle" id="da-light-reset">还原灯光</button></div>
+       <div id="da-lights"></div>
+       <div id="da-adjust"></div>
+     </section>
+     <section class="da-group" id="da-grade">
+       <div class="bar"><label for="da-style">画面风格</label><select id="da-style"></select></div>
+       <div id="da-mix"></div>
+     </section>
+   </div>
+   <div id="material" class="panel" hidden></div>
+   <div id="light" class="panel" hidden></div>
+   <div id="look" class="panel" hidden></div>
+   <div id="motion" class="panel" hidden></div>
+  </div>
+ </aside>
+</main>
+<footer><span id="summary">海岸公路　/　实时三维预览</span><div><a href="../index.html">二维工作台</a><a href="../viewer/index.html">模型检视</a><a href="README.md">操作说明</a></div></footer>
+<section id="booth" hidden>
+<div class="b-top">
+ <div class="brand"><i></i><b>Icon 摄影棚</b><span>海岸采样器</span></div>
+ <div class="a-modes"><div class="a-seg" aria-label="编辑模式"><button id="a-simple">美术师模式</button><button id="a-pro">高级模式</button></div><button id="a-tour" title="重新开始新手引导"><span>?</span> 新手引导</button></div>
+ <div class="row b-project"><button id="b-load">载入方案</button><button id="b-save">保存方案</button><div id="a-download" class="a-only"></div><button id="b-discard">取消并返回</button><button id="b-apply" class="mint">应用到录音台 ↗</button></div>
+</div>
+<div class="b-layout">
+ <div id="b-instruments" class="b-shelf" aria-label="乐器与部件"><h3 class="a-only">选乐器</h3></div>
+ <div class="b-center">
+   <div class="bar b-toolbar">
+    <div class="row" id="b-objects"><h2 id="a-title" class="a-only"></h2><button data-obj="solo">独立乐器</button><button data-obj="cart">连卡匣</button><button data-obj="ball">材质球</button></div>
+    <div class="row b-right"><button id="b-ab">A / B 对照</button><button id="b-spin">自动旋转</button><button id="b-frame">重置视角</button></div>
+   </div>
+   <div id="b-stage">
+    <canvas id="b-canvas" width="1920" height="1080" aria-label="摄影棚实时三维预览" tabindex="0"></canvas>
+    <div id="b-name"></div><div id="b-readout"></div>
+    <div class="a-only" id="a-gestures">点选零件　·　拖动旋转　·　滚轮缩放</div>
+    <div id="b-curtain" hidden><b>入棚前</b><b>调整后</b><i></i><input aria-label="对照分界" type="range" min="0" max="100" value="50"></div>
+    <div id="b-msg" role="status" hidden></div>
+   </div>
+   <div class="a-only" id="a-guide" hidden>
+     <div class="a-guide-copy" aria-live="polite"><strong id="a-step"></strong><span id="a-tip"></span></div>
+     <div class="row"><button id="a-next"></button><button id="a-skip" title="结束引导，下次可以从顶部重新打开" aria-label="结束引导">跳过</button></div>
+   </div>
+   <div class="bar b-under">
+    <div class="row"><button data-eye="face">正面</button><button data-eye="angled">斜俯</button><button data-eye="macro">微距</button>
+     <select id="b-pass" aria-label="检查通道"><option value="pbr">完整渲染</option><option value="clay">白模</option><option value="color">基础色</option><option value="n">视图法线</option><option value="r">粗糙度</option><option value="m">金属度</option><option value="wire">线框</option></select></div>
+    <div class="row" id="b-export"><select id="b-out" aria-label="导出尺寸"><option value="1024">透明 1024²</option><option value="512">透明 512²</option><option value="256">透明 256²</option><option value="96">透明 96²</option><option value="1920">场景 1080p</option></select><button id="b-png" class="orange">导出 PNG ↓</button></div>
+   </div>
+   <div class="b-library"><div class="bar"><div class="row"><h3>材质库</h3><span class="a-only" id="a-dest" aria-live="polite"></span></div><div class="row">
+    <select id="b-cat" aria-label="材质库分类"></select>
+    <label><input type="checkbox" id="b-tint"> 保留底色</label><button id="b-collect">＋ 收藏材质</button></div></div>
+    <div id="b-swatches"></div>
+   </div>
+   <p class="b-help">点模型选零件　·　拖动旋转　·　滚轮缩放　·　右键平移　·　双击聚焦</p>
+ </div>
+ <div class="a-only" id="a-side">
+  <section class="a-group" id="a-edit">
+    <div class="bar"><h3>修改范围</h3><span class="a-muted" id="a-count"></span></div>
+    <div class="a-seg" id="a-scope"><button id="a-whole">整件乐器</button><button id="a-one">单个零件</button></div>
+    <div id="a-parts" hidden><select id="a-part" aria-label="选择要编辑的零件"></select><button id="a-zoom">放大看</button></div>
+    <div id="a-palette"><label for="a-color">颜色</label><div id="a-colors"></div><label class="a-custom" title="自定义颜色"><input id="a-color" type="color" aria-label="自定义颜色"></label></div>
+  </section>
+  <section class="a-group" id="a-feel">
+    <div class="bar"><h3>调整质感</h3><div class="row"><button id="a-undo" title="撤销上次材质操作 (Ctrl Z)">↶ 撤销材质</button><button id="a-redo" title="重做材质操作 (Ctrl Shift Z)">↷ 重做</button></div></div>
+    <div id="a-slides"></div>
+    <div class="a-actions"><button id="a-polish" title="应用当前整件乐器的精修造型与分件配色">一键精修</button><button id="a-reset" title="恢复当前整件乐器入棚时的材质和造型">还原这件乐器</button></div>
+  </section>
+  <section class="a-group" id="a-light">
+    <div class="bar"><h3>选择灯光</h3><button id="a-relight">还原灯光</button></div>
+    <div id="a-looks"></div>
+    <label class="a-range" id="a-exposure"><span>画面亮度</span><input type="range" min="-2" max="2" step=".01" aria-label="画面亮度"><output></output></label>
+  </section>
+  <div class="a-group" id="a-sync">
+    <details><summary>附加同步　<span id="a-linked">图标和反射</span></summary>
+    <label><input type="checkbox" id="a-music"> 更新五件乐器的乐谱图标</label>
+    <label><input type="checkbox" id="a-environment"> 同步环境反射到整台设备</label>
+    <p>录音台保留自己的主光和背景。灯光缩略图展示精修样板。</p></details>
+  </div>
+ </div>
+ <div class="b-rail">
+  <div id="b-tabs"><button data-pane="finish">材质</button><button data-pane="rig">棚光与反射</button><button data-pane="form">造型与样板</button></div>
+  <div id="b-scroll">
+   <div id="b-finish"><div id="b-current" class="bar"><div><small>当前选件</small><div id="b-piece"></div></div><button id="b-alone">单独看</button></div></div>
+   <div id="b-rig" hidden></div>
+   <div id="b-form" hidden>
+    <div class="block"><h3>乐谱与图集</h3>
+    <label class="b-link"><input type="checkbox" id="b-score" checked> 同步五件图标到录音台乐谱</label>
+    <p class="hint">采用统一斜俯视角和当前棚光。取消勾选可恢复原有插画。</p>
+    <button class="wide" id="b-atlas">导出五件透明图集 · 2560 × 512</button></div>
+    <div class="block"><h3>乐器精修</h3><p class="hint">当前乐器的形体与材质分别调整。使用 A / B 对照检查入棚前后的差异。</p>
+    <button class="wide mint" id="b-sample">套用本件样板</button><button class="wide" id="b-every">套用五件样板</button><button class="wide" id="b-original">还原本件到入棚前</button></div>
+    <div class="block" id="b-geometry"><h3>造型比例</h3></div>
+    <div class="block"><h3>小尺寸检查</h3><p class="hint">点击生成当前视角的透明图标，检查琴弦、键帽、金属细节在实际使用尺寸下是否清晰。</p>
+     <div id="b-mini"></div><button class="wide" id="b-refresh">生成 48 / 96 / 144 px 预览</button></div>
+   </div>
+  </div>
+ </div>
+</div>
+</section>
+<script src="../source/textures.js"></script><script src="../source/paint.js"></script><script src="desk.js"></script>
+</body>
+</html>

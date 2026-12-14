@@ -1,0 +1,13 @@
+{
+  "runtime": "isolated offline Chrome, WebGL 2",
+  "checks": [
+    "WebGL 2 · 665 parts and 1920 × 1080 export",
+    "Pointer raycast · cart insert/remove, limit, hover, section, score seek",
+    "Sound clock, physical recording key, non-silent WAV 6.154 s",
+    "Single part, brushed surface, group and section finishes, undo/redo, oblique camera",
+    "Light changes and five shader outputs",
+    "Motion controls and configuration roundtrip",
+    "Relief, waveform, pedal, narrow layout"
+  ],
+  "errors": []
+}

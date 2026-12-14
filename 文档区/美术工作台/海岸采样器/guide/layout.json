@@ -1,0 +1,1195 @@
+{
+  "viewport": [
+    1920,
+    1080
+  ],
+  "design": [
+    1672,
+    941
+  ],
+  "tracks": [
+    407,
+    625,
+    843,
+    1058,
+    1272
+  ],
+  "stages": [
+    483,
+    673,
+    860,
+    1046,
+    1234
+  ],
+  "voice": [
+    {
+      "id": "snare",
+      "title": "碎拍",
+      "instrument": "小军鼓",
+      "color": "#ff9c30",
+      "light": "#ffcf68",
+      "ink": "#632700",
+      "line": "#ff8532",
+      "pitch": [
+        0,
+        null,
+        0,
+        0
+      ],
+      "midi": [
+        38,
+        null,
+        38,
+        38
+      ],
+      "dur": [
+        0.58,
+        0,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "bass",
+      "title": "放克",
+      "instrument": "电贝斯",
+      "color": "#85d89f",
+      "light": "#c6efab",
+      "ink": "#154928",
+      "line": "#53f6ac",
+      "pitch": [
+        0,
+        null,
+        1,
+        0
+      ],
+      "midi": [
+        36,
+        null,
+        43,
+        36
+      ],
+      "dur": [
+        1.7,
+        0,
+        0.68,
+        0.7
+      ]
+    },
+    {
+      "id": "keys",
+      "title": "分解",
+      "instrument": "电钢琴",
+      "color": "#be7aeb",
+      "light": "#f4bcfa",
+      "ink": "#401650",
+      "line": "#e796ff",
+      "pitch": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "midi": [
+        60,
+        64,
+        67,
+        64
+      ],
+      "dur": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    {
+      "id": "horn",
+      "title": "齐奏",
+      "instrument": "小号",
+      "color": "#ffbd21",
+      "light": "#ffe387",
+      "ink": "#5b3404",
+      "line": "#ffd447",
+      "pitch": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "midi": [
+        67,
+        67,
+        67,
+        67
+      ],
+      "dur": [
+        0.6,
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "id": "congas",
+      "title": "切分",
+      "instrument": "康加鼓",
+      "color": "#fa8463",
+      "light": "#ffbc8a",
+      "ink": "#582214",
+      "line": "#ff806f",
+      "pitch": [
+        null,
+        0,
+        1,
+        null
+      ],
+      "midi": [
+        null,
+        61,
+        63,
+        null
+      ],
+      "dur": [
+        0,
+        0.55,
+        0.75,
+        0
+      ]
+    }
+  ],
+  "melody": [
+    72,
+    74,
+    76,
+    79,
+    76,
+    74,
+    72,
+    null,
+    69,
+    72,
+    74,
+    76,
+    79,
+    81,
+    79,
+    76
+  ],
+  "components": [
+    {
+      "file": "frames/01-console.png",
+      "width": 1920,
+      "height": 1080,
+      "key": "full",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "frames/02-playing.png",
+      "width": 1920,
+      "height": 1080,
+      "key": "full",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "frames/03-menu.png",
+      "width": 1920,
+      "height": 1080,
+      "key": "menu",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "frames/04-menu-night.png",
+      "width": 1920,
+      "height": 1080,
+      "key": "menu",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "frames/05-cartridges.png",
+      "width": 1920,
+      "height": 1080,
+      "key": "hand",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "frames/06-pedals.png",
+      "width": 1920,
+      "height": 1080,
+      "key": "rack",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "frames/07-album.png",
+      "width": 1920,
+      "height": 1080,
+      "key": "result",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "frames/08-limit.png",
+      "width": 1920,
+      "height": 1080,
+      "key": "full",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "frames/shell.png",
+      "width": 1920,
+      "height": 1080,
+      "key": "shell",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        1672,
+        941
+      ]
+    },
+    {
+      "file": "slices/sections.png",
+      "width": 1890,
+      "height": 188,
+      "key": "sections",
+      "n": 0,
+      "designRect": [
+        385,
+        46,
+        945,
+        94
+      ]
+    },
+    {
+      "file": "slices/ticket.png",
+      "width": 542,
+      "height": 840,
+      "key": "ticket",
+      "n": 0,
+      "designRect": [
+        78,
+        137,
+        271,
+        420
+      ]
+    },
+    {
+      "file": "slices/screen.png",
+      "width": 1974,
+      "height": 810,
+      "key": "screen",
+      "n": 0,
+      "designRect": [
+        358,
+        129,
+        987,
+        405
+      ]
+    },
+    {
+      "file": "slices/pointer.png",
+      "width": 1732,
+      "height": 712,
+      "key": "pointer",
+      "n": 0,
+      "designRect": [
+        486,
+        170,
+        866,
+        356
+      ]
+    },
+    {
+      "file": "slices/controls.png",
+      "width": 542,
+      "height": 1080,
+      "key": "controls",
+      "n": 0,
+      "designRect": [
+        1348,
+        42,
+        271,
+        540
+      ]
+    },
+    {
+      "file": "slices/deck.png",
+      "width": 478,
+      "height": 576,
+      "key": "deck",
+      "n": 0,
+      "designRect": [
+        44,
+        605,
+        239,
+        288
+      ]
+    },
+    {
+      "file": "slices/cassette.png",
+      "width": 466,
+      "height": 382,
+      "key": "cassette",
+      "n": 0,
+      "designRect": [
+        1393,
+        631,
+        233,
+        191
+      ]
+    },
+    {
+      "file": "slices/cards.png",
+      "width": 2296,
+      "height": 900,
+      "key": "cards",
+      "n": 0,
+      "designRect": [
+        265,
+        481,
+        1148,
+        450
+      ]
+    },
+    {
+      "file": "slices/knob.png",
+      "width": 528,
+      "height": 330,
+      "key": "knob",
+      "n": 0,
+      "designRect": [
+        1354,
+        36,
+        264,
+        165
+      ]
+    },
+    {
+      "file": "slices/record.png",
+      "width": 456,
+      "height": 452,
+      "key": "record",
+      "n": 0,
+      "designRect": [
+        1367,
+        350,
+        228,
+        226
+      ]
+    },
+    {
+      "file": "slices/vu.png",
+      "width": 500,
+      "height": 222,
+      "key": "vu",
+      "n": 0,
+      "designRect": [
+        1359,
+        180,
+        250,
+        111
+      ]
+    },
+    {
+      "file": "slices/transport.png",
+      "width": 502,
+      "height": 188,
+      "key": "transport",
+      "n": 0,
+      "designRect": [
+        1359,
+        281,
+        251,
+        94
+      ]
+    },
+    {
+      "file": "slices/button.png",
+      "width": 400,
+      "height": 200,
+      "key": "button",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        200,
+        100
+      ]
+    },
+    {
+      "file": "slices/lamp.png",
+      "width": 72,
+      "height": 72,
+      "key": "lamp",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        36,
+        36
+      ]
+    },
+    {
+      "file": "slices/check.png",
+      "width": 120,
+      "height": 120,
+      "key": "check",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        60,
+        60
+      ]
+    },
+    {
+      "file": "slices/badge.png",
+      "width": 144,
+      "height": 144,
+      "key": "badge",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        72,
+        72
+      ]
+    },
+    {
+      "file": "slices/dialog.png",
+      "width": 1264,
+      "height": 800,
+      "key": "dialog",
+      "n": 0,
+      "designRect": [
+        520,
+        250,
+        632,
+        400
+      ]
+    },
+    {
+      "file": "slices/slider.png",
+      "width": 740,
+      "height": 104,
+      "key": "slider",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        370,
+        52
+      ]
+    },
+    {
+      "file": "slices/tag.png",
+      "width": 450,
+      "height": 132,
+      "key": "tag",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        225,
+        66
+      ]
+    },
+    {
+      "file": "slices/progress.png",
+      "width": 1056,
+      "height": 80,
+      "key": "progress",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        528,
+        40
+      ]
+    },
+    {
+      "file": "slices/hint.png",
+      "width": 724,
+      "height": 180,
+      "key": "hint",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        362,
+        90
+      ]
+    },
+    {
+      "file": "slices/wave.png",
+      "width": 1640,
+      "height": 120,
+      "key": "wave",
+      "n": 0,
+      "designRect": [
+        510,
+        140,
+        820,
+        60
+      ]
+    },
+    {
+      "file": "slices/record-stop.png",
+      "width": 456,
+      "height": 452,
+      "key": "record",
+      "n": 0,
+      "designRect": [
+        1367,
+        350,
+        228,
+        226
+      ]
+    },
+    {
+      "file": "slices/pause.png",
+      "width": 502,
+      "height": 188,
+      "key": "transport",
+      "n": 0,
+      "designRect": [
+        1359,
+        281,
+        251,
+        94
+      ]
+    },
+    {
+      "file": "slices/empty-lanes.png",
+      "width": 1974,
+      "height": 810,
+      "key": "screen",
+      "n": 0,
+      "designRect": [
+        358,
+        129,
+        987,
+        405
+      ]
+    },
+    {
+      "file": "slices/snare-idle.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/snare-picked.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/snare-live.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/snare-disabled.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/snare-rare.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/snare-special.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/snare-pattern.png",
+      "width": 1680,
+      "height": 192,
+      "key": "note",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        840,
+        96
+      ]
+    },
+    {
+      "file": "slices/snare-pending.png",
+      "width": 1680,
+      "height": 192,
+      "key": "note",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        840,
+        96
+      ]
+    },
+    {
+      "file": "slices/bass-idle.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 1,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/bass-picked.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 1,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/bass-live.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 1,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/bass-disabled.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 1,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/bass-rare.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 1,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/bass-special.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 1,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/bass-pattern.png",
+      "width": 1680,
+      "height": 192,
+      "key": "note",
+      "n": 1,
+      "designRect": [
+        0,
+        0,
+        840,
+        96
+      ]
+    },
+    {
+      "file": "slices/bass-pending.png",
+      "width": 1680,
+      "height": 192,
+      "key": "note",
+      "n": 1,
+      "designRect": [
+        0,
+        0,
+        840,
+        96
+      ]
+    },
+    {
+      "file": "slices/keys-idle.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 2,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/keys-picked.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 2,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/keys-live.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 2,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/keys-disabled.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 2,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/keys-rare.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 2,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/keys-special.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 2,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/keys-pattern.png",
+      "width": 1680,
+      "height": 192,
+      "key": "note",
+      "n": 2,
+      "designRect": [
+        0,
+        0,
+        840,
+        96
+      ]
+    },
+    {
+      "file": "slices/keys-pending.png",
+      "width": 1680,
+      "height": 192,
+      "key": "note",
+      "n": 2,
+      "designRect": [
+        0,
+        0,
+        840,
+        96
+      ]
+    },
+    {
+      "file": "slices/horn-idle.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 3,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/horn-picked.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 3,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/horn-live.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 3,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/horn-disabled.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 3,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/horn-rare.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 3,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/horn-special.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 3,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/horn-pattern.png",
+      "width": 1680,
+      "height": 192,
+      "key": "note",
+      "n": 3,
+      "designRect": [
+        0,
+        0,
+        840,
+        96
+      ]
+    },
+    {
+      "file": "slices/horn-pending.png",
+      "width": 1680,
+      "height": 192,
+      "key": "note",
+      "n": 3,
+      "designRect": [
+        0,
+        0,
+        840,
+        96
+      ]
+    },
+    {
+      "file": "slices/congas-idle.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 4,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/congas-picked.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 4,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/congas-live.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 4,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/congas-disabled.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 4,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/congas-rare.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 4,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/congas-special.png",
+      "width": 580,
+      "height": 744,
+      "key": "card",
+      "n": 4,
+      "designRect": [
+        0,
+        0,
+        290,
+        372
+      ]
+    },
+    {
+      "file": "slices/congas-pattern.png",
+      "width": 1680,
+      "height": 192,
+      "key": "note",
+      "n": 4,
+      "designRect": [
+        0,
+        0,
+        840,
+        96
+      ]
+    },
+    {
+      "file": "slices/congas-pending.png",
+      "width": 1680,
+      "height": 192,
+      "key": "note",
+      "n": 4,
+      "designRect": [
+        0,
+        0,
+        840,
+        96
+      ]
+    },
+    {
+      "file": "slices/delay.png",
+      "width": 720,
+      "height": 880,
+      "key": "fx",
+      "n": 0,
+      "designRect": [
+        0,
+        0,
+        360,
+        440
+      ]
+    },
+    {
+      "file": "slices/reverb.png",
+      "width": 720,
+      "height": 880,
+      "key": "fx",
+      "n": 1,
+      "designRect": [
+        0,
+        0,
+        360,
+        440
+      ]
+    },
+    {
+      "file": "slices/compression.png",
+      "width": 720,
+      "height": 880,
+      "key": "fx",
+      "n": 2,
+      "designRect": [
+        0,
+        0,
+        360,
+        440
+      ]
+    },
+    {
+      "file": "slices/distortion.png",
+      "width": 720,
+      "height": 880,
+      "key": "fx",
+      "n": 3,
+      "designRect": [
+        0,
+        0,
+        360,
+        440
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "type": "coast-3d-1",
+  "icons": null,
+  "pose": {
+    "x": 0,
+    "z": -0.17,
+    "pitch": 27,
+    "yaw": -9,
+    "width": 19.6
+  },
+  "settings": {
+    "color": "#fff0de",
+    "power": 2.61,
+    "angle": -128,
+    "height": 54,
+    "ambient": 0.26,
+    "fill": "#fff7ea",
+    "env": 0.285,
+    "turn": 28,
+    "rimColor": "#dcefff",
+    "rim": 0.54,
+    "shadow": 0.82,
+    "softness": 3.3,
+    "contact": 1.03,
+    "sun": 0.42,
+    "exposure": -0.28,
+    "style": "toy",
+    "mix": 0.86,
+    "bloom": 0.12,
+    "saturation": 1.08,
+    "contrast": 1.13,
+    "ink": 0,
+    "vignette": 0.17,
+    "grain": 0.08
+  },
+  "fx": {
+    "lift": 0.76,
+    "tilt": 4,
+    "speed": 17,
+    "spring": 0.47,
+    "press": 0.082,
+    "edge": 1.05,
+    "glow": 1,
+    "beat": 0.87,
+    "needle": 1.18,
+    "reel": 1
+  },
+  "materials": {
+    "Upper deck • beveled screen opening": {
+      "color": "#97cfe4",
+      "roughness": 0.24,
+      "metalness": 0.4,
+      "clearcoat": 0.68,
+      "clearcoatRoughness": 0.29,
+      "density": 1.52,
+      "relief": 0.33,
+      "surface": "brushed"
+    }
+  },
+  "session": {
+    "slots": [
+      0,
+      1
+    ],
+    "hover": 2,
+    "section": 3,
+    "done": 2,
+    "loop": true,
+    "volume": 0.64,
+    "selectedFx": [],
+    "bpm": 112,
+    "pos": 3.8,
+    "cover": "highway",
+    "viz": "note"
+  }
+}
