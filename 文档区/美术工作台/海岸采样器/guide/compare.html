@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>录音台美术对比 · 海岸采样器</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#b7ecd0;--coral:#ffb06e;--ink:#102927;--pan:43.6%}
+body{margin:0;background:#0c2022;color:#fff0d7;font:15px/1.5 "Microsoft YaHei",system-ui,sans-serif}
+main{width:min(96%,1920px);margin:auto;max-width:max(910px,calc((100svh - 193px) * 1.7778))}
+header,nav,section,.chips,.open{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;min-height:74px;gap:4px}
+h1{font-size:19px;font-weight:700;display:flex;gap:12px;align-items:center;margin:0}
+h1:before{content:"";display:block;width:30px;height:30px;border:2px solid #47635b;border-radius:50%;background:radial-gradient(circle,#132a2c 6%,var(--coral) 7% 25%,transparent 26%),repeating-radial-gradient(circle,#0b1f23 0 2px,#405652 2px 3px)}
+button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none;white-space:nowrap;border:0;background:none;padding:7px 12px;font-size:14px;border-radius:8px}
+button:hover,a:hover{background:#ffffff13}
+a.primary,button[aria-pressed=true]{background:var(--mint);color:var(--ink);font-weight:bold}
+a.primary:hover{background:#cdfcdf}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+nav{gap:3px;color:#bcd6ce}
+nav span{font-size:13px;margin-right:6px}
+nav a{color:var(--mint)}
+.stage{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:14px;box-shadow:0 10px 28px #0003;background:#143434;isolation:isolate}
+.stage img,#left,.slider{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:fill;user-select:none;pointer-events:none}
+.stage img{transform-origin:0 0}
+#left{clip-path:inset(0 calc(100% - var(--pan)) 0 0)}
+#bar{z-index:2;position:absolute;left:var(--pan);top:0;height:100%;width:2px;background:#fffadf;box-shadow:0 0 5px #082518b0;pointer-events:none}
+#bar::before{content:'‹ ›';font:600 22px/1 system-ui,sans-serif;position:absolute;display:grid;place-items:center;left:50%;top:50%;transform:translate(-50%,-50%);width:40px;height:40px;border:2px solid #fff7df;border-radius:50%;background:#123531;color:#fff7df;box-shadow:0 3px 10px #14241770}
+input.slider{opacity:0;cursor:ew-resize;pointer-events:auto;touch-action:pan-y;margin:0;z-index:3}
+.stage:focus-within{outline:2px solid var(--mint);outline-offset:3px}
+section{justify-content:space-between;min-height:53px;padding:7px 0}
+section button{color:#b5d4c8;font-size:13px;padding:5px 10px}
+section span{font-size:14px;color:#9db8b0}
+.chips{gap:4px}
+.chips button{border:1px solid #ffffff25}
+#detail{margin:0 0 15px;color:#cadcd1;max-width:70em}
+strong{color:var(--coral)}
+#readout{color:#9db8b0;font-size:12px;font-variant-numeric:tabular-nums}
+.open{gap:4px}
+@media(max-width:1020px){h1{font-size:17px}header{padding:10px 0}nav{order:3;flex-basis:100%}section{gap:5px}button,a,section button,section span,nav span{font-size:12px;padding:6px 7px}.chips{gap:4px}#detail{font-size:14px}.stage{border-radius:9px}#bar::before{width:32px;height:32px}main{width:96%}}
+@media(max-width:510px){h1:before,#readout,.download{display:none}.chips{width:100%}section .chips button{flex:auto}h1{font-size:15px}}
+</style>
+<main>
+<header><h1>录音台美术对比</h1>
+<nav aria-label="左侧画面"><span>左图</span><button data-src="console-v1.png" aria-pressed="true">工作台初版</button><button data-src="reference-v2.png" aria-pressed="false">V2 原稿</button><span>　右图</span><strong>新版</strong></nav>
+<div class="open"><a class="download" href="../frames/01-console.png" download>下载新版 ↓</a><a class="primary" href="../index.html">试玩录音台 ↗</a></div></header>
+<div class="stage">
+<img src="../frames/01-console.png" alt="优化后的录音台">
+<div id="left"><img src="console-v1.png" alt="工作台初版"></div>
+<i id="bar"></i><input class="slider" type="range" min="0" max="1000" value="436" aria-label="拖动分界线对比录音台">
+</div>
+<section><div class="chips" aria-label="放大局部"></div>
+<div><button id="previous">只看左图</button><button id="reset">拖动对比</button><button id="next">只看新版</button></div>
+<span id="readout"></span></section>
+<p id="detail" aria-live="polite"></p>
+</main>
+<script>
+const $=q=>document.querySelector(q), range=$('.slider'),left=$('#left img'),buttons=[]
+const views=[
+ ['整机',1,0,0,436,'原来的机壳、布局和三条伴奏轨都保留了。向左右拖动分界线，或选一个部件放大查看。'],
+ ['卡匣',2.05,.504,.754,486,'键盘抬起后露出四枚触点。卡底做了半月形指槽，未抬起的卡匣用同色侧壁遮住接口。'],
+ ['谱面',1.70,.51,.35,490,'四拍分界更亮，细网格压暗。实心灯条表示已加入，虚线音块和抬起的卡匣配色一致。'],
+ ['录制区',1.73,.79,.336,763,'音量旋钮缩小后露出侧面防滑纹。录制键加厚底座与按压行程，电平表增加红色刻度区。'],
+ ['委托单',1.83,.2,.36,227,'带压纹的纸签、四角螺钉和浮雕星级让委托单更像固定在机身上的旅行票据。'],
+ ['磁带',3.12,.867,.774,730,'透明外壳、卷带盘和标签分层绘制。回到工作台试听，可看到两枚卷轴随音乐转动。']
+]
+let focus=0
+function pan(v){
+ range.value=v
+ $('.stage').style.setProperty('--pan',range.value/10+'%')
+ const name=left.alt
+ range.setAttribute('aria-valuetext',name+'占'+range.value/10+'%，新版占'+(1000-range.value)/10+'%')
+ $('#bar').hidden=+range.value===0||+range.value===1000
+}
+function choose(i){
+ focus=i
+ const [title,k,cx,cy,split,note]=views[i]
+ const delta=n=>Math.min(0,Math.max(1-k,.5-n*k))*100
+ for(const img of document.querySelectorAll('.stage img'))img.style.transform='translate('+delta(cx)+'%,'+delta(cy)+'%) scale('+k+')'
+ for(const [j,b] of buttons.entries())b.setAttribute('aria-pressed',j===i)
+ $('#readout').textContent=title+'　'+k.toFixed(2)+'×'
+ $('#detail').textContent=note
+ pan(split)
+}
+for(const [i,data] of views.entries()){
+ const b=document.createElement('button');b.textContent=data[0];b.onclick=()=>choose(i);buttons.push(b);$('.chips').append(b)
+}
+for(const b of document.querySelectorAll('nav button'))b.onclick=()=>{
+ left.src=b.dataset.src;left.alt=b.textContent
+ document.querySelectorAll('nav button').forEach(t=>t.setAttribute('aria-pressed',t===b))
+ pan(+range.value===0?views[focus][4]:range.value)
+}
+range.oninput=()=>pan(range.value)
+$('#next').onclick=()=>pan(0)
+$('#previous').onclick=()=>pan(1000)
+$('#reset').onclick=()=>pan(views[focus][4])
+choose(0)
+</script></html>

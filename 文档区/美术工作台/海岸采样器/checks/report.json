@@ -1,0 +1,24 @@
+{
+  "tested": "local file via isolated Chrome",
+  "checks": [
+    "第 3 段 · 副歌　/　伴奏 2/3　预览「分解」 · 点击装入",
+    "comparison modes, slider, closeups and phone width",
+    "3/3",
+    "limit dialog",
+    "config roundtrip and single-piece PNG",
+    "live playback head and hover preview",
+    "adjust, play, pause",
+    "section, recording, result, return",
+    "1920x1080 exported",
+    "menu, night, hand, small",
+    "12 editable vector icons",
+    "sampler visible",
+    "turntable visible",
+    "pedals visible",
+    "studio visible",
+    "band visible",
+    "keyboard isolated",
+    "WebGL export passed"
+  ],
+  "errors": []
+}

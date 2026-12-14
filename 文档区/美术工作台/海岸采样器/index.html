@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>海岸采样器 · 美术工作台</title>
+<link rel="stylesheet" href="source/lab.css"></head>
+<body>
+<header><div class="brand"><span class="logo" aria-hidden="true"><i></i></span><b>海岸采样器</b></div>
+<nav aria-label="视图"><button data-page="menu">主菜单</button><button data-page="desk" class="active">录音台</button><button data-page="hand">卡匣</button><button data-page="rack">效果器</button><button data-page="result">结算</button>
+<a class="enter3d" href="desk3d/index.html">3D 录音台 ↗</a><a href="desk3d/icons.html">Icon 摄影棚 ↗</a><a href="viewer/index.html">三维检视 ↗</a></nav>
+<div class="right"><a class="revisions" href="guide/compare.html">新旧对比 ↗</a><button id="compare">原稿对照</button><button class="orange" id="png">导出 PNG</button></div>
+</header>
+<main>
+<div class="stage">
+ <div class="frame" id="frame"><canvas width="1920" height="1080" aria-label="海岸公路音乐编排台"></canvas><img id="ref" hidden alt="海岸公路 V2 原稿" src="guide/reference-v2.png"><div id="targets"></div>
+ <div id="busy">正在装入卡匣…</div></div>
+ <div class="status"><span id="status" aria-live="polite">悬停预览，点击装入。再次点击取下。</span><div class="actions">
+ <button id="audio">▶ 试听</button><button id="zoom">全屏</button><button id="tune">调整素材</button></div></div>
+</div>
+<aside hidden>
+ <div class="line"><h2>实时调整</h2><button id="close">收起</button></div>
+ <label>曲名<input type="text" id="title" maxlength="6" value="海岸公路"></label>
+ <label>委托目标<input type="text" id="goal" maxlength="9" value="让副歌更轻快"></label>
+ <label>委托插画<select id="cover"><option value="highway">海岸公路</option><option value="city">山城雨夜</option><option value="coast">海湾晴昼</option></select></label>
+ <label>卡匣抬起高度<output id="liftVal"></output><input type="range" id="lift" min="25" max="64" value="55"></label>
+ <label>指示灯亮度<output id="glowVal"></output><input type="range" id="glow" min="0" max="2" value="1" step=".1"></label>
+ <label>速度 BPM<output id="bpmVal"></output><input type="range" id="bpm" min="65" max="156" value="112"></label>
+ <label>键盘预览色<input type="color" id="accent" value="#e796ff"></label>
+ <label>谱面标尺<select id="viz"><option value="note">节拍编号</option><option value="wave">试听波形</option></select></label>
+ <label>卡匣版本<select id="rare"><option value="0">普通</option><option value="1">稀有</option><option value="2">典藏</option></select></label>
+ <label>可见图层</label><div id="layers"></div>
+ <label>当前配色单件导出<select id="piece"><option value="card">键盘卡匣</option><option value="cards">整手卡匣</option><option value="screen">谱面</option><option value="ticket">委托单</option><option value="controls">控制区</option></select></label>
+ <div class="line"><button id="pieceExport">导出单件</button><button id="import">读取配置</button><input id="loadFile" type="file" hidden accept="application/json"></div>
+ <div class="line" style="margin-top:10px"><button id="reset">恢复初始</button><button id="config">导出配置</button></div>
+</aside>
+</main>
+<section class="resources"><div class="line"><h2>素材库</h2><div><a href="guide/console.psd" download>分层 PSD ↓</a><a href="guide/console-layers.svg" download>SVG ↓</a><a href="guide/layout.json" download>坐标与乐句 ↓</a><a href="guide/index.html">美术规范与清单 ↗</a></div></div>
+<div class="filters" id="types"></div><div id="gallery"></div></section>
+<footer><span>海岸录音室　/　V2 参考　·　录音台精修版</span><a href="../游戏流程与参考图.html" id="parent">返回美术工作台</a></footer>
+<script src="source/textures.js"></script><script src="source/catalog.js"></script><script src="source/paint.js"></script><script src="source/icon-catalog.js"></script><script src="source/app.js"></script></body></html>
