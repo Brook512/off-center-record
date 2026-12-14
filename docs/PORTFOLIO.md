@@ -1,6 +1,6 @@
 # 项目经历与面试要点
 
-下面的描述对应当前仓库中可核验的实现。个人承担的职责请按真实经历使用；开发过程包含 AI agents 协作，不宜改写成全部代码和美术均由个人手工制作。
+以下记录对应[清理前的雨夜录音室 0.7 工程](https://github.com/Brook512/off-center-record/tree/1a70ac2e8a62ceaa17169af8069faf1acd76c91c)。个人承担的职责请按真实经历使用；开发过程包含 AI agents 协作，不宜改写成全部代码和美术均由个人手工制作。
 
 ## 一句话介绍
 
@@ -18,12 +18,12 @@
 | --- | --- |
 | 为什么选牌后不强制立即换声？ | 音乐连续性与小节边界；desired／pending／applied 分离，冷合成时允许顺延并明确提示。查看 [StudioAudio](../代码区/雨夜录音室Godot/audio/studio_audio.gd)。 |
 | 为什么主尾组合要占两轨？ | 让乐句衔接与乐器多样性形成资源取舍，而不是无成本叠加。查看 [PhraseResolver](../代码区/雨夜录音室Godot/core/phrase_resolver.gd)。 |
-| 怎样避免“AI 参考图好看，实机却不像”？ | 独立拆件、透明边界清单、器材结构检查、真实包截图对照以及失败回修。查看 [最终验收记录](../文档区/美术接入验收-20261204/final-acceptance.json)。 |
+| 怎样避免“AI 参考图好看，实机却不像”？ | 独立拆件、透明边界清单、器材结构检查、真实包截图对照以及失败回修。查看 [最终验收记录](https://github.com/Brook512/off-center-record/blob/1a70ac2e8a62ceaa17169af8069faf1acd76c91c/文档区/美术接入验收-20261204/final-acceptance.json)。 |
 | 怎么避免 UI 的目标状态冒充已经听到的声音？ | 实线显示已应用编配、虚线显示待接入编配；播放头依据实际音频时钟。查看 [工作台控制器](../代码区/雨夜录音室Godot/ui/studio.gd)。 |
-| 为什么不能把测试数字当游戏完成度？ | 数字覆盖指定断言和状态；真人音乐听感、外部玩家体验与发行验收仍需分别完成。查看 [验收边界](../文档区/美术接入验收-20261204/最终验收结论.txt)。 |
+| 为什么不能把测试数字当游戏完成度？ | 数字覆盖指定断言和状态；真人音乐听感、外部玩家体验与发行验收仍需分别完成。查看 [验收边界](https://github.com/Brook512/off-center-record/blob/1a70ac2e8a62ceaa17169af8069faf1acd76c91c/文档区/美术接入验收-20261204/最终验收结论.txt)。 |
 
 ## 表述边界
 
 不使用没有实测依据的“性能提升 X%”“留存提升”“商业上线”等描述；不将 AI 角色评审称为真人团队或玩家调研；不将 Godot／GGT 的 MIT 许可扩展成整个仓库的许可。玩法 GIF 无声，不能作为混音与听感质量的证据。
 
-[事实核查清单](readme-evidence-review.json) · [返回项目首页](../README.md)
+[事实核查清单](https://github.com/Brook512/off-center-record/blob/1a70ac2e8a62ceaa17169af8069faf1acd76c91c/docs/readme-evidence-review.json) · [返回项目首页](../README.md)

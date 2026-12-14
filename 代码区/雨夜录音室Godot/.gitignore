@@ -5,3 +5,16 @@ verification/*.log
 __pycache__/
 *.pyc
 verification/*qa-file-backup.json
+
+# Keep legacy game content local to the source archive.
+/assets/
+/content/
+/third_party/music/
+/material-src.json
+/verification/**
+!/verification/**/
+!/verification/**/*.ps1
+!/verification/**/*.py
+!/verification/**/*.gd
+!/verification/**/*.gd.uid
+!/verification/**/*.tscn
